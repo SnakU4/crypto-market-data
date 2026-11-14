@@ -33,6 +33,28 @@ class Tests(unittest.TestCase):
     def seed(self,tmp,findings):
         p=pathlib.Path(tmp)/m.INPUT;p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text(json.dumps({"findings":findings}),encoding="utf8")
+    def test_publisher_correction_is_versioned_and_never_backdated(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.seed(tmp,[record()])
+            _,state,_=m.collect(tmp,[A],NOW+dt.timedelta(minutes=2),live=True)
+            old=state["events"][0]
+            old["first_observed_utc"]=m.stamp(NOW-dt.timedelta(hours=2))
+            p=pathlib.Path(tmp)/m.HISTORY
+            p.parent.mkdir(parents=True,exist_ok=True)
+            p.write_text(json.dumps(state),encoding="utf8")
+            modified=record(publisher_date_only=(NOW-dt.timedelta(days=1)).date().isoformat(),
+                original_source_summary=BODY+" The revised source verification corrects a previously misquoted publication date and clarifies which contracts were affected.")
+            self.seed(tmp,[modified])
+            current,versioned,audit=m.collect(tmp,[A],NOW+dt.timedelta(minutes=2),live=True)
+            self.assertEqual(audit["source_review_corrections_new"],1)
+            self.assertEqual(len(versioned["superseded_events"]),1)
+            self.assertEqual(current[0]["publisher_calendar_date"],modified["publisher_date_only"])
+            p.write_text(json.dumps(versioned),encoding="utf8")
+            historical,_,_=m.collect(tmp,[A],NOW-dt.timedelta(hours=1),live=False)
+            self.assertEqual(len(historical),1)
+            self.assertEqual(historical[0]["publisher_calendar_date"],record()["publisher_date_only"])
+            self.assertNotEqual(historical[0]["excerpt"],current[0]["excerpt"])
+
     def test_source_date_not_converted_to_fake_utc_midnight(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.seed(tmp,[record()])
