@@ -105,7 +105,9 @@ def collect(root,assets,cutoff,live=False):
     retained=[]
     for e in indexed.values():
         observed=parsed(e.get("first_observed_utc"))
-        if observed and observed<=cutoff:
+        linked=e.get("candidate_cmc_ids") or []
+        if (observed and observed<=cutoff and linked and linked[0] in ids
+            and e.get("project_mapped_cmc_id")==linked[0]):
             retained.append(e)
     retained.sort(key=lambda e:e.get("first_observed_utc") or "")
     audit={
