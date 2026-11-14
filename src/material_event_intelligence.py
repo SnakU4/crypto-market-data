@@ -151,7 +151,16 @@ def direct_event_subject(category,event,asset,patterns,title,body):
         if not title_mention:
             return False,"TITLE_EVENT_SUBJECT_NOT_THE_COIN"
     else:
-        if not title_matches and not body_mention:
+        # A Snapshot proposal is already pinned to a verified DAO space and
+        # carries its original proposal ID. Generic titles like "Ethena"
+        # are still genuine governance records even when the body doesn't
+        # repeat the token name. Count the proposal's EXISTENCE, never its
+        # passage, execution or asset-price effect.
+        snapshot_document=(category=="GOVERNANCE"
+            and event.get("source_plane")=="snapshot_governance"
+            and bool(event.get("snapshot_proposal_id"))
+            and event.get("project_mapped_cmc_id")==cid)
+        if not snapshot_document and not title_matches and not body_mention:
             return False,"PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT"
     # Category-specific *subject* filters: a forum mentioning tokens, a
     # software changelog mentioning votes, or settlement-of-payments should
