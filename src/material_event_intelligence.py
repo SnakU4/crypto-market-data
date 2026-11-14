@@ -153,6 +153,52 @@ def direct_event_subject(category,event,asset,patterns,title,body):
     else:
         if not title_matches and not body_mention:
             return False,"PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT"
+    # Category-specific *subject* filters: a forum mentioning tokens, a
+    # software changelog mentioning votes, or settlement-of-payments should
+    # never automatically become a market-material governance/legal event.
+    if category=="REGULATORY_LEGAL":
+        if not re.search(
+            r"\b(?:SEC|CFTC|DOJ|FCA|BaFin|ESMA|court|judge|regulator|"
+            r"regulatory|lawsuit|litigation|legal|enforcement|ETF)\b",
+            title,re.I):
+            return False,"NO_EXPLICIT_LEGAL_REGULATOR_ACTION_IN_HEADLINE"
+        if re.search(r"\b(?:payment|atomic|transaction)\s+settlement\b",
+                     title,re.I):
+            return False,"PAYMENT_SETTLEMENT_NOT_LEGAL_SETTLEMENT"
+    if category=="SECURITY_INCIDENT":
+        if not re.search(
+            r"\b(?:hack(?:ed|ing)?|exploit(?:ed)?|data\s+breach|"
+            r"drain(?:ed)?|stolen|compromis(?:ed|e)|"
+            r"unauthori[sz]ed|security\s+(?:incident|breach|vulnerabilit)|"
+            r"cyberattack|attack)\b",title,re.I):
+            return False,"NO_INCIDENT_IN_TITLE_SECURITY_ENGINEERING_ONLY"
+    if category=="GOVERNANCE":
+        if SOFTWARE.search(title) or not re.search(
+            r"\b(?:vote|voting|proposal|referendum|governance|"
+            r"executed|approved|rejected|defeated|AIP|RFC|"
+            r"temp\s+check)\b",title,re.I):
+            return False,"NOT_A_NAMED_GOVERNANCE_DECISION_OR_PROPOSAL"
+    if category=="EXCHANGE_LISTING":
+        if not re.search(r"\b(?:list(?:s|ed|ing)?|delist(?:ed|ing)?|"
+             r"available\s+for\s+trading|trading\s+pair|"
+             r"trading\s+suspend(?:ed|s|ing)?)\b",title,re.I):
+            return False,"NO_LISTING_OR_DELISTING_IN_TITLE"
+    if category=="TOKENOMICS":
+        if re.search(r"\b(?:needs\s+(?:an?\s+)?tokenomics\s+overhaul|"
+           r"discussion|debate|what\s+has\s+to\s+happen)\b",
+           title,re.I):
+            return False,"TOKEN_ECONOMIC_OPINION_NOT_ACTION"
+        if not title_matches:
+            # Body-only mention must be explicitly about the TARGET token,
+            # not a third-party token inside a multi-project governance post.
+            if len(names)==0:
+                return False,"BODY_ONLY_TOKEN_ACTION_IDENTITY_AMBIGUOUS"
+            action_positions=[m.start() for sub,p in patterns
+                              for m in p.finditer(body)]
+            name_positions=[m.start() for n in names
+                            for m in re.finditer(r"(?<!\w)"+re.escape(n)+r"(?!\w)",body,re.I)]
+            if not any(abs(a-n)<=110 for a in action_positions for n in name_positions):
+                return False,"TOKENOMICS_CLAIM_CONCERNS_OTHER_ASSET_OR_BACKGROUND"
     # Other actors remain useful market news but are NOT a direct token
     # security or regulatory incident. Examples: Bitcoin in Binance hack
     # coverage; Stellar (XLM) reacting to XRP/Ripple's SEC settlement.
