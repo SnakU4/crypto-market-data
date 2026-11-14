@@ -69,6 +69,14 @@ class Tests(unittest.TestCase):
             ({"cmc_id":29270,"symbol":"AERO","name":"Aero"},
              "https://help.wealthsimple.com/hc/en-ca/articles/51333835002907-Aero-AERO-Previously-Aerodrome-Finance-AERO",
              "https://support.valr.com/hc/en-us/articles/31265183991068-Migration-of-Aerodrome-Finance-AERO-on-VALR"),
+            ({"cmc_id":2634,"symbol":"XDC","name":"XDC Network"},
+             "https://xdc.org/articles/xdc-weekly-nov-1",None),
+            ({"cmc_id":4705,"symbol":"PAXG","name":"PAX Gold"},
+             "https://www.paxos.com/blog/paxg-launches-on-base-bringing-regulated-gold-to-borrowers-on-coinbase",None),
+            ({"cmc_id":13502,"symbol":"WLD","name":"Worldcoin"},
+             "https://world.org/blog/announcements/trusted-agent-delegation-cloudflare-world",None),
+            ({"cmc_id":11092,"symbol":"BGB","name":"Bitget Token"},
+             "https://www.bitget.com/de/support/articles/12560603849567",None),
         ]
         for a,source,second in targets:
             r=record(cmc_id=a["cmc_id"],symbol=a["symbol"],name=a["name"],
