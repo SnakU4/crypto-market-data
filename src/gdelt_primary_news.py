@@ -106,6 +106,11 @@ def candidate(asset,entry,cutoff,article_fetcher,substantive):
     except (OSError,TimeoutError,ValueError):body=None
     if not body or not substantive(title,body,asset):
         return None,"DIRECT_PUBLISHER_TEXT_NOT_SUBSTANTIVE_OR_UNAVAILABLE"
+    # Independent identity guard: even if a mocked or future quality
+    # classifier is overly permissive, the original text MUST mention
+    # the target asset rather than an unrelated token with a shared ticker.
+    if not title_relevant(str(body),asset):
+        return None,"ASSET_NOT_IN_PUBLISHER_BODY"
     body=re.sub(r"\s+"," ",str(body)).strip()[:900]
     if not MATERIAL_TERMS.search(title+" "+body):
         return None,"NO_EVENT_OR_RESEARCH_CONTEXT_IN_SOURCE"
@@ -158,6 +163,20 @@ def collect(root,assets,cutoff,network=False,max_coins=8,events=(),
     covered={cid for e in events if isinstance(e,dict)
         and has_additional_information(e.get("title"),e.get("excerpt"))
         for cid in (e.get("candidate_cmc_ids") or [])}
+    global_block=parsed(previous.get("global_rate_limited_utc"))
+    if global_block and dt.timedelta(0)<=dt.datetime.now(UTC)-global_block<dt.timedelta(hours=36):
+        return cache,{"schema_version":"gdelt-original-articles-v1",
+            "events":cache,"checks":checks,"global_rate_limited_utc":previous.get("global_rate_limited_utc"),
+            "discovery_attribution":"https://www.gdeltproject.org/",
+            "GDELT_index_seendate_not_publication_date":True}, {
+            "source":"GDELT_DOC_2_0_DIRECT_PUBLISHER_LINKS",
+            "queries_attempted":0,"direct_publisher_articles_new":0,
+            "direct_publisher_articles_cached":len(cache),
+            "rate_limit_circuit_open":True,"global_cooldown_hours":36,
+            "per_coin_scans":[],"source_articles_not_claim_verified":True,
+            "index_seen_never_presented_as_publication_time":True,
+            "no_paid_api_or_authentication":True,
+            "requests_spaced_at_least_6_seconds":True}
     chosen=[]
     for a in sorted(assets,key=lambda a:(int(a["cmc_id"]) in covered,int(a["cmc_id"]))):
         cid=int(a["cmc_id"])
@@ -178,6 +197,7 @@ def collect(root,assets,cutoff,network=False,max_coins=8,events=(),
                    "status":status,"indexed_links_received":len(rows)}
             if status in ("HTTP_429","HTTP_403"):
                 blocked=True
+                previous["global_rate_limited_utc"]=iso(dt.datetime.now(UTC))
                 audit["no_more_network_lookups_this_run"]=True
             extracted=[];rejected=collections.Counter()
             if status=="OK":
@@ -208,6 +228,7 @@ def collect(root,assets,cutoff,network=False,max_coins=8,events=(),
            "requests_spaced_at_least_6_seconds":True}
     return items,{"schema_version":"gdelt-original-articles-v1",
          "events":items,"checks":checks,
+         "global_rate_limited_utc":previous.get("global_rate_limited_utc"),
          "copyright_policy":"Limited short extracted attributed excerpts, not full articles",
          "discovery_attribution":"https://www.gdeltproject.org/",
          "GDELT_index_seendate_not_publication_date":True},audit
