@@ -117,6 +117,63 @@ The opaque Google News redirect experiment yielded **0 substantive original
 articles out of 32 attempts**. The collector stops repeating that approach
 after sustained failures rather than incurring unnecessary network load.
 
+
+## 14 November 2026 — material-event research and direct governance
+
+The live GitHub Actions test
+[completed successfully](https://github.com/SnakU4/crypto-market-data/actions/runs/43595070607)
+at source cutoff **2026-11-14T18:43:45Z**, including collection, quality
+audit, published output and full evidence artifact.
+
+The original **100/100 individual source-backed project descriptions**
+remain intact, but the research now has a separate six-lane event pipeline:
+
+- `TOKENOMICS`: unlocks, emissions, token burns/buybacks, supply policy.
+- `GOVERNANCE`: actual original-source proposals and votes.
+- `EXCHANGE_LISTING`: official exchange listings, delistings, suspensions.
+- `REGULATORY_LEGAL`: direct actions, filings, court/enforcement decisions.
+- `SECURITY_INCIDENT`: actual exploits/breaches, separate from patches.
+- `ONCHAIN_FLOW`: transaction/block-linked activity, not unsourced whale posts.
+
+`src/material_event_intelligence.py` creates
+`docs/intelligence/material_event_candidates.json` with exact CMC IDs, original
+source links, quoted short excerpts, publisher timestamps, candidate event
+class, identity checks, uncertainty, and explicit **unverified** flags.
+`docs/intelligence/material_event_research_queue.json` lists the **unperformed**
+source checks by category for every coin; a pending research task is not a
+discovered event.
+
+**Real direct-source discovery:** `src/snapshot_governance_sources.py`
+collects original off-chain governance proposals from the keyless public
+Snapshot GraphQL endpoint, checking both the space ID and project identity.
+The first run recorded **25 substantive proposals across 5 CMC100 coins**
+(AAVE, UNI, ARB, LDO, CAKE), with proposal ID, state and original link in
+`docs/intelligence/snapshot_governance_events.json`. A pending/closed
+Snapshot proposal is not an adopted or on-chain-executed governance measure.
+The source URL fragment uniquely identifying each proposal is preserved in
+URL deduplication.
+
+A first broad rule pass misattributed several high-profile *spillover* stories
+(such as Binance security news to BTC and Ripple litigation to XLM).
+Those misleading direct-event tags were then excluded by subject checks.
+The latest strict audit found **9/100 coins with unverified potentially
+material event candidates**, **one** with a source publication in the last
+24 hours; **zero** are independently established token-price catalysts.
+Categories with no eligible candidate are **not** proven event-free.
+
+Separately, **63/100 coins** have individual substantive
+news/project-activity context. **37/100** still lack such source text.
+Whole-corpus substantive evidence excerpt ratio: **20.11%**, with the full
+low-information denominator preserved. The overall status correctly remains
+`PARTIAL_RESEARCH`.
+
+The existing scheduled pipeline remains free: no paid unlock service, no
+API-key requirement for Snapshot or the public GitHub Release API, no automated
+LLM calls, and no newly introduced push-triggered quality tests. The
+test suites in `.github/workflows/quality-tests.yml` remain manual-only.
+Source assertions still require independent contextual/contract validation
+before interpreting them as tradeable events.
+
 ## Verified live result – 14 November 2026
 
 A fresh Github Actions run at cutoff **2026-11-14T13:36:14Z** completed
