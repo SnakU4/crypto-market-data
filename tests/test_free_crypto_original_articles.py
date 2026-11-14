@@ -35,6 +35,7 @@ class Cases(unittest.TestCase):
                 depth_checker=lambda t,b:len(b)>180,
                 sleep=lambda _:None)
             self.assertEqual(audit["coins_with_new_original_article"],1)
+            self.assertIn("7083",history["checks"])
             self.assertEqual(len(results),1)
             self.assertEqual(results[0]["candidate_cmc_ids"],[7083])
             self.assertTrue(results[0]["not_independent_claim_verification"])
@@ -45,6 +46,11 @@ class Cases(unittest.TestCase):
                 network=False,index_fetcher=lambda _: (_ for _ in ()).throw(AssertionError("network")))
             self.assertEqual(len(replay),1)
             self.assertEqual(a["coins_index_queried"],0)
+            cooldown,_,nextaudit=mod.collect(tmp,[A],[],NOW+dt.timedelta(minutes=4),
+                network=True,index_fetcher=lambda _: (_ for _ in ()).throw(
+                    AssertionError("Cooldown should skip duplicate provider requests")),
+                sleep=lambda _:None)
+            self.assertEqual(nextaudit["coins_index_queried"],0)
     def test_date_estimated_is_never_publication_time(self):
         r=dict(item());r["dateEstimated"]=True
         found,reason=mod.original_article(A,r,NOW,lambda _:TEXT,
