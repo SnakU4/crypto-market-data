@@ -147,6 +147,8 @@ def classify(event,asset,cutoff,check_depth=None):
     if NOISE.search(title) and not any(x in body.casefold() for x in
                                       ("onchain","governance proposal","breach","court ruling","token unlock")):
         return [],"PRICE_OR_BOT_NOISE"
+    if DENIAL.search(title+" "+body[:240]):
+        return [],"EXPLICITLY_REFUTED_OR_NEGATED_NOT_POSITIVE_EVENT"
     found=[]
     for category,patterns in COMPILED.items():
         matched=[sub for sub,pat in patterns if pat.search(combined)]
@@ -171,13 +173,19 @@ def classify(event,asset,cutoff,check_depth=None):
         if SOFTWARE.search(title) and category in ("TOKENOMICS","SECURITY_INCIDENT") and
            not re.search(r"\b(?:tokenomics|token\s+(?:unlock|burn|mint)|supply\s+(?:cap|change)|funds?\s+(?:stolen|drained)|exploit|data\s+breach)\b",combined,re.I):
             continue
-        asserted="UNCONFIRMED_OR_NEGATED" if DENIAL.search(combined) else (
-            "HYPOTHESIS_OR_PROPOSAL" if HEDGE.search(title+" "+body[:180]) else
-            "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED")
+        asserted=("HYPOTHESIS_OR_PROPOSAL" if (HEDGE.search(title+" "+body[:180])
+                    or category=="GOVERNANCE" and re.search(
+                        r"\b(?:proposed|proposal|consultation|vote opened|voting begins)\b",
+                        title+" "+body[:180],re.I))
+                  else "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED")
         if event.get("source_project_mapping") or event.get("source_plane")=="linked_project_repository":
             origin="PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION"
         elif event.get("source_plane") in ("direct_project_feed","direct_project_sitemap"):
             origin="PUBLISHER_PROJECT_WEBSITE"
+        elif str(event.get("source_id") or "") in ("sec","cftc_press"):
+            origin="REGULATOR_PRESS_SOURCE_NOT_ASSET_ID_VERIFICATION"
+        elif str(event.get("source_id") or "")=="coinbase_blog":
+            origin="EXCHANGE_FIRST_PARTY_PUBLICATION_NOT_FACT_CHECKED"
         else:
             origin="THIRD_PARTY_OR_UNVERIFIED_NEWS"
         found.append({
