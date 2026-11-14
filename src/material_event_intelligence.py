@@ -156,8 +156,8 @@ def classify(event,asset,cutoff,check_depth=None):
             # project's list of deployable features.
             if re.search(r"\b(?:nft|artwork|collection)\s+list(?:ed|ing)\b",combined,re.I):
                 continue
-        if category=="SECURITY_INCIDENT" and SECURITY_FIX.search(combined) and
-           not re.search(r"\b(?:hack|exploit|breach|drained|stolen|compromis)\b",combined,re.I):
+        if (category=="SECURITY_INCIDENT" and SECURITY_FIX.search(combined) and
+            not re.search(r"\b(?:hack|exploit|breach|drained|stolen|compromis)\b",combined,re.I)):
             # Security patch is documented software operations, not evidence
             # of an actually exploited security incident.
             continue
