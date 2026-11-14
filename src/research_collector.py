@@ -69,6 +69,7 @@ SOURCE_CATALOG=[
     ('ethereum_blog','PROTOCOL_UPGRADE_EVENTS','rss','https://blog.ethereum.org/feed.xml'),
     ('solana_blog','PROTOCOL_UPGRADE_EVENTS','rss','https://solana.com/news/rss.xml'),
     ('coinbase_blog','EXCHANGE_LISTINGS_EVENTS','rss','https://www.coinbase.com/blog/rss.xml'),
+    ('kraken_blog','EXCHANGE_PRIMARY_NOTICE','rss','https://blog.kraken.com/feed/'),
     # PRIMARY-SOURCE FIRST: independently query project release notes, open
     # governance forums and central-bank communications instead of relying on
     # thousands of syndicated Google News headlines. Availability is audited:
