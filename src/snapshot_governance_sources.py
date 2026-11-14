@@ -25,7 +25,8 @@ SPACES={
   8000:("LDO","lido-snapshot.eth","lido"),
   11841:("ARB","arbitrumfoundation.eth","arbitrum"),
   7278:("AAVE","aavedao.eth","aave"),
-  7186:("CAKE","cakevote.eth","pancake")
+  7186:("CAKE","cakevote.eth","pancake"),
+  34104:("MORPHO","morpho.eth","morpho")
 }
 QUERY="""query($space:String!,$created:Int!) {
  proposals(first:8,skip:0,where:{space:$space,created_gte:$created},
