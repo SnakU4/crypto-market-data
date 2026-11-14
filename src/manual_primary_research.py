@@ -22,7 +22,9 @@ DOMAINS={1659:{"forum.gnosis.io"},26997:{"layerzero.network"},
          21159:{"ondo.finance"},6538:{"news.curve.finance"},
          2011:{"tezos.com"},9481:{"investor.pendle.finance"},
          2694:{"blog.kraken.com"},5690:{"github.com"},
-         35697:{"minepi.com"},29270:{"help.wealthsimple.com"}}
+         35697:{"minepi.com"},29270:{"help.wealthsimple.com"},
+         2634:{"xdc.org"},4705:{"www.paxos.com"},
+         13502:{"world.org"},11092:{"www.bitget.com"}}
 
 def stamp(t):
     return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")
@@ -45,6 +47,8 @@ def validate_record(row,assets):
         return "NOT_PINNED_ORIGINAL_PUBLISHER"
     if cid==5690 and (u.path!="/RenderNetwork/RNPs/blob/main/RNP-024.md"):
         return "UNRELATED_GITHUB_REPOSITORY_OR_PROPOSAL"
+    if cid==11092 and u.path!="/de/support/articles/12560603849567":
+        return "UNRELATED_BGB_PLATFORM_NOTICE"
     second=row.get("corroborating_source_url")
     if second:
         s=urllib.parse.urlsplit(str(second))
