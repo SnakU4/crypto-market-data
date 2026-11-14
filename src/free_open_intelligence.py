@@ -1350,7 +1350,9 @@ def main():
            "docs/intelligence/coin_feed_probe_history.json",
            "docs/intelligence/coin_repository_releases.json",
            "docs/intelligence/coin_project_sitemap_history.json",
-           "docs/intelligence/news_event_coverage.json"],
+           "docs/intelligence/news_event_coverage.json",
+           "docs/intelligence/material_event_candidates.json",
+           "docs/intelligence/material_event_research_queue.json"],
            cwd=ROOT,check=True,timeout=15)
     print(json.dumps({"status":"SUCCESS","manifest":manifest,
        "evidence_counts":coverage["evidence_counts"],
