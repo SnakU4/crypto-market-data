@@ -673,7 +673,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     except ImportError:from src.coin_primary_feed_research import collect as collect_coin_project_feeds
     feed_events,feed_history,feed_audit=collect_coin_project_feeds(
         root,assets,profile_doc["profiles"],events,cutoff,
-        network=bool(network and live_collection),max_coins=12)
+        network=bool(network and live_collection),max_coins=26)
     if feed_events:
         events=deduplicate(events+feed_events)
     # Find actual article text on dated blog/news URLs in project sitemaps,
@@ -682,7 +682,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     except ImportError:from src.coin_project_sitemap_news import collect as collect_coin_sitemap_news
     sitemap_events,sitemap_history,sitemap_audit=collect_coin_sitemap_news(
         root,assets,profile_doc["profiles"],events,cutoff,
-        network=bool(network and live_collection),max_domains=12)
+        network=bool(network and live_collection),max_domains=26)
     if sitemap_events:
         events=deduplicate(events+sitemap_events)
     # Feed-provided descriptions and newly retrieved publisher text are BOTH
