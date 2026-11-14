@@ -76,9 +76,11 @@ def collect(root,assets,cutoff,live=False):
     except (OSError,ValueError,TypeError):past={}
     old=past.get("events") or []
     indexed={e["id"]:e for e in old if isinstance(e,dict) and e.get("id")}
+    superseded=[e for e in past.get("superseded_events") or []
+                if isinstance(e,dict) and e.get("id")]
     ids={int(a["cmc_id"]):a for a in assets}
     rejected={}
-    new=0
+    new=0;corrected=0
     if live:
         now=dt.datetime.now(UTC)
         # The caller's initial cutoff is a few microseconds older than this
@@ -99,7 +101,7 @@ def collect(root,assets,cutoff,live=False):
             cid=int(row["cmc_id"])
             url=row["source_url"]
             key="MW:"+hashlib.sha256((str(cid)+":"+url).encode()).hexdigest()[:20]
-            if key in indexed:continue
+            was=indexed.get(key)
             indexed[key]={
                 "id":key,"title":str(row["title"])[:230],"url":url,
                 "excerpt":row["original_source_summary"][:850],
@@ -124,18 +126,38 @@ def collect(root,assets,cutoff,live=False):
                 "claim_status":"ORIGINAL_PUBLISHER_PUBLICATION_NOT_INDEPENDENT_FACT_CONFIRMATION",
                 "priority":65,"themes":[],"provenance_ids":[key]
             }
-            new+=1
+            if was:
+                compared=("title","excerpt","publisher_calendar_date",
+                    "source_assertions_not_independently_verified",
+                    "primary_review_claim_status","second_independent_primary_source_url",
+                    "corroborated_occurrence_claim")
+                if all(was.get(k)==indexed[key].get(k) for k in compared):
+                    indexed[key]=was
+                    continue
+                prior={**was,"superseded_at_utc":stamp(now),
+                    "superseded_reason":"MANUAL_SOURCE_REVIEW_CORRECTION_NOT_RETROACTIVE"}
+                superseded.append(prior)
+                indexed[key]["supersedes_earlier_observation"]=True
+                corrected+=1
+            else:
+                new+=1
     retained=[]
-    for e in indexed.values():
+    for e in superseded+list(indexed.values()):
         observed=parsed(e.get("first_observed_utc"))
+        superseded_at=parsed(e.get("superseded_at_utc"))
         linked=e.get("candidate_cmc_ids") or []
-        if (observed and observed<=cutoff and linked and linked[0] in ids
+        if (observed and observed<=cutoff
+            and (not superseded_at or cutoff<superseded_at)
+            and linked and linked[0] in ids
             and e.get("project_mapped_cmc_id")==linked[0]):
             retained.append(e)
     retained.sort(key=lambda e:e.get("first_observed_utc") or "")
     audit={
         "source_type":"REVIEWED_ORIGINAL_PUBLISHER_DOCUMENTS",
         "original_publications_new":new,
+        "source_review_corrections_new":corrected,
+        "earlier_source_versions_preserved":len(superseded),
+        "source_review_revisions_never_backdated":True,
         "original_publications_available_at_cutoff":len(retained),
         "coin_count_with_reviewed_original_publication":len({e["candidate_cmc_ids"][0] for e in retained}),
         "date_only_never_promoted_to_timestamp":True,
@@ -148,4 +170,5 @@ def collect(root,assets,cutoff,live=False):
     }
     return retained,{"schema_version":"reviewed-original-publications-v1",
                      "events":list(indexed.values()),
+                     "superseded_events":superseded[-250:],
                      "date_only_is_not_published_utc":True},audit
