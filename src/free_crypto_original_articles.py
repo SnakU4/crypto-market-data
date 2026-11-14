@@ -229,9 +229,13 @@ def collect(root,assets,events,cutoff,network=False,max_coins=MAX_SEARCH,
             if blocked:break
     total={e["id"]:e for e in prior+new}
     stored=list(total.values())[-1200:]
+    # Keep checks made *during* this run: using the timestamp recorded at
+    # function entry silently deleted every fresh attempt a few seconds later,
+    # causing the same barren API searches on each scheduled execution.
+    retention_now=dt.datetime.now(UTC)
     checks={k:v for k,v in checks.items() if isinstance(v,dict) and
            (t:=parse(v.get("last_attempt"))) and
-           dt.timedelta(0)<=current-t<=dt.timedelta(days=65)}
+           dt.timedelta(seconds=-2)<=retention_now-t<=dt.timedelta(days=65)}
     doc={"schema_version":"free-index-to-original-publisher-v1",
          "events":stored,"checks":checks,
          "index_name":"cryptocurrency.cv",
