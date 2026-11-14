@@ -101,6 +101,50 @@ class Cases(unittest.TestCase):
         got=[r for r in found if r["category"]=="ONCHAIN_FLOW"]
         self.assertEqual(len(got),1)
         self.assertFalse(got[0]["onchain_transaction_verified"])
+    def test_binance_security_incident_not_bitcoin_security_incident(self):
+        btc={"cmc_id":1,"name":"Bitcoin","symbol":"BTC"}
+        x=event("Binance $6 billion hack hurts Bitcoin sentiment",
+           ("Bitcoin markets reacted to a Binance exchange security incident "
+            "in which customer assets were reportedly drained from multiple "
+            "exchange wallets. The company announced reimbursement plans, "
+            "technical investigations, account protections and further "
+            "exchange-side infrastructure checks."),btc)
+        found,_=triage.classify(x,btc,NOW)
+        self.assertFalse(any(q["category"]=="SECURITY_INCIDENT" for q in found))
+
+    def test_ripple_lawsuit_does_not_become_stellar_regulatory_event(self):
+        xlm={"cmc_id":512,"name":"Stellar","symbol":"XLM"}
+        x=event("Stellar XLM price rises after Ripple XRP SEC settlement",
+            ("Stellar Lumens market prices increased following an SEC court "
+             "settlement involving Ripple Labs and XRP. Analysts discussed "
+             "spillovers, risk appetite, crypto market sentiment and the "
+             "wider outlook for regulatory enforcement across blockchain "
+             "technologies. The settlement did not involve Stellar."),xlm)
+        found,_=triage.classify(x,xlm,NOW)
+        self.assertFalse(any(q["category"]=="REGULATORY_LEGAL" for q in found))
+
+    def test_uniswap_governance_source_not_owned_by_avalanche_token(self):
+        avax={"cmc_id":5805,"name":"Avalanche","symbol":"AVAX"}
+        x=event("Governance proposal to update Avalanche bridge parameters",
+           ("Uniswap governance members considered a proposal about crosschain "
+            "bridge permissions involving Avalanche network addresses and "
+            "deployment roles. The discussion concerned Uniswap's DAO "
+            "access-control contract, not a vote by Avalanche tokenholders."),
+           avax,source_project_mapping="EXPLICIT_CURATED_PUBLISHER_TO_CMC_COIN",
+           project_mapped_cmc_id=7083)
+        found,_=triage.classify(x,avax,NOW)
+        self.assertFalse(any(q["category"]=="GOVERNANCE" for q in found))
+
+    def test_onchain_percentage_without_transaction_proof_rejected(self):
+        x=event("XRP whale wallet deposits 100 million tokens",
+           ("XRP holders were reported to have sent one hundred million "
+            "units to exchange deposit addresses. The story cites an onchain "
+            "chart and argues that market liquidity and large-holder behavior "
+            "changed in recent sessions without providing a transaction "
+            "hash, a block height, the actual addresses or an explorer link."))
+        found,_=triage.classify(x,A,NOW)
+        self.assertFalse(any(q["category"]=="ONCHAIN_FLOW" for q in found))
+
     def test_exchange_listing_nft_context_not_token_listing(self):
         e=event("BNB NFT collection listing on Binance",("An NFT artwork collection "
             "was listed on a marketplace while BNB transactions continue "
