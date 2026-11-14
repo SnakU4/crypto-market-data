@@ -604,6 +604,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
                 if linked_cid in valid_ids:
                     z["candidate_cmc_ids"]=sorted(set(z["candidate_cmc_ids"]+[linked_cid]))
                     z["source_project_mapping"]="EXPLICIT_CURATED_PUBLISHER_TO_CMC_COIN"
+                    z["project_mapped_cmc_id"]=linked_cid
                     z["source_project_mapping_status"]="PROJECT_RELEASE_OR_GOVERNANCE_NOT_PRICE_CAUSALITY"
                     z["identity_status"]="CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT"
                     explicit_project_source_counts[linked_cid]+=1
