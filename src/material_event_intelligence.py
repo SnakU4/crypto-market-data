@@ -170,8 +170,8 @@ def classify(event,asset,cutoff,check_depth=None):
         # Generic software releases mention the words "mint" and "security":
         # only promote an explicit material clause in the title or concrete
         # named event detail in body; otherwise retain operational category.
-        if SOFTWARE.search(title) and category in ("TOKENOMICS","SECURITY_INCIDENT") and
-           not re.search(r"\b(?:tokenomics|token\s+(?:unlock|burn|mint)|supply\s+(?:cap|change)|funds?\s+(?:stolen|drained)|exploit|data\s+breach)\b",combined,re.I):
+        if (SOFTWARE.search(title) and category in ("TOKENOMICS","SECURITY_INCIDENT") and
+            not re.search(r"\b(?:tokenomics|token\s+(?:unlock|burn|mint)|supply\s+(?:cap|change)|funds?\s+(?:stolen|drained)|exploit|data\s+breach)\b",combined,re.I)):
             continue
         asserted=("HYPOTHESIS_OR_PROPOSAL" if (HEDGE.search(title+" "+body[:180])
                     or category=="GOVERNANCE" and re.search(
