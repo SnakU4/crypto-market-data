@@ -928,6 +928,12 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     # Freeze a live snapshot only AFTER source and adaptive network collection.
     # This avoids claiming evidence first seen during the run was known earlier.
     if live_collection:cutoff=dt.datetime.now(UTC)
+    # Material EVENT CLAIMS are independently classified from project
+    # background and general technical releases. Source text is not verified
+    # price causality, and every coin may legitimately have no new event.
+    try:from material_event_intelligence import build as build_material_events
+    except ImportError:from src.material_event_intelligence import build as build_material_events
+    material_events=build_material_events(events,assets,cutoff)
     g={"cutoff_utc":iso(cutoff),"market_context":market.get("market_context"),
        "global_research_quantitative_families":global_research_families,
        "unassigned_structured_counts_by_source":dict(global_structured_counts),
@@ -1193,6 +1199,14 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "direct_coin_project_feed_discovery_audit":feed_audit,
       "coin_linked_repository_release_audit":repo_audit,
       "coin_project_sitemap_article_audit":sitemap_audit,
+      "material_event_triage":{
+          "coins_with_any_material_event_candidate":material_events["coins_with_any_material_event_candidate"],
+          "coins_with_material_candidate_published_last_24h":material_events["coins_with_material_candidate_published_last_24h"],
+          "coins_with_material_candidate_published_last_72h":material_events["coins_with_material_candidate_published_last_72h"],
+          "coins_per_category":material_events["coins_per_category"],
+          "rejections":material_events["rejections"],
+          "verified_market_catalysts":0,
+          "source_claims_not_price_predictions":True},
       "coin_substantive_news_freshness_summary":{
          "coins_with_substantive_published_item_24h":news_coverage["coins_with_substantive_published_item_24h"],
          "coins_with_substantive_published_item_72h":news_coverage["coins_with_substantive_published_item_72h"],
@@ -1249,6 +1263,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "coin_repository_release_history_file":"docs/intelligence/coin_repository_releases.json",
        "coin_project_sitemap_history_file":"docs/intelligence/coin_project_sitemap_history.json",
        "news_event_coverage_file":"docs/intelligence/news_event_coverage.json",
+       "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
        "knowledge_file":"docs/intelligence/knowledge_index.json",
        "source_backed_project_profile_file":"docs/intelligence/coin_profiles.json",
        "original_issuer_project_context_file":"docs/intelligence/primary_coin_context.json",
@@ -1291,6 +1306,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"coin_repository_releases.json",repo_history)
     write(out/"coin_project_sitemap_history.json",sitemap_history)
     write(out/"news_event_coverage.json",news_coverage)
+    write(out/"material_event_candidates.json",material_events)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
     p=export/"evidence_index.jsonl"
     with p.open("w",encoding="utf-8") as f:
