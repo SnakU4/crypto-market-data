@@ -306,7 +306,14 @@ def deduplicate(events):
     by_key={}
     for e in events:
         u=urllib.parse.urlsplit(e["url"])
-        key=(u.scheme,u.hostname or "",u.path.rstrip("/")) if u.hostname and "news.google." not in (u.hostname or "") else ("title",re.sub(r"[^a-z0-9]+"," ",e["title"].lower()).strip())
+        # Snapshot SPA routes put the unique proposal ID AFTER '#'.
+        # Dropping fragments collapsed every Snapshot vote into one URL
+        # and mixed unrelated CMC IDs. This is an explicit safe exception
+        # to normal publisher URL canonicalization.
+        if (u.hostname or "").lower() in ("snapshot.box","www.snapshot.box") and u.fragment.startswith("/s:"):
+            key=(u.scheme,u.hostname,u.path.rstrip("/"),u.fragment)
+        else:
+            key=(u.scheme,u.hostname or "",u.path.rstrip("/")) if u.hostname and "news.google." not in (u.hostname or "") else ("title",re.sub(r"[^a-z0-9]+"," ",e["title"].lower()).strip())
         if not any(key):key=("id",e["id"])
         if key not in by_key:
             by_key[key]={**e,"provenance_ids":[e["id"]]}
