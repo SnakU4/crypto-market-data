@@ -653,6 +653,13 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
         network=bool(network and live_collection),max_repos=15)
     if repo_events:
         events=deduplicate(events+repo_events)
+    # Identity-pinned Snapshot public off-chain DAO governance proposals.
+    try:from snapshot_governance_sources import collect as collect_snapshot_governance
+    except ImportError:from src.snapshot_governance_sources import collect as collect_snapshot_governance
+    snapshot_events,snapshot_cache,snapshot_audit=collect_snapshot_governance(
+        root,assets,cutoff,network=bool(network and live_collection),max_spaces=5)
+    if snapshot_events:
+        events=deduplicate(events+snapshot_events)
     # Expand coverage from directly published site feeds rather than opaque
     # Google News links, only for coins lacking substantive articles.
     try:from coin_primary_feed_research import collect as collect_coin_project_feeds
@@ -1139,6 +1146,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
           "new_source_discovery_items":len(dynamic_events),
           "new_coin_project_feed_events":len(feed_events),
           "cumulative_linked_repository_release_events":len(repo_events),
+          "snapshot_public_governance_proposals":len(snapshot_events),
           "project_sitemap_substantive_article_items":len(sitemap_events),
           "manual_verified_source_annotations_loaded":manual_status["eligible"],
           "adjacent_full_event_rows":len(adjacent.get("events") or []),
@@ -1202,6 +1210,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "safe_google_news_to_publisher_audit":google_audit,
       "direct_coin_project_feed_discovery_audit":feed_audit,
       "coin_linked_repository_release_audit":repo_audit,
+      "public_snapshot_governance_audit":snapshot_audit,
       "coin_project_sitemap_article_audit":sitemap_audit,
       "material_event_triage":{
           "coins_with_any_material_event_candidate":material_events["coins_with_any_material_event_candidate"],
@@ -1268,6 +1277,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "coin_project_sitemap_history_file":"docs/intelligence/coin_project_sitemap_history.json",
        "news_event_coverage_file":"docs/intelligence/news_event_coverage.json",
        "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
+       "snapshot_governance_file":"docs/intelligence/snapshot_governance_events.json",
        "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
        "knowledge_file":"docs/intelligence/knowledge_index.json",
        "source_backed_project_profile_file":"docs/intelligence/coin_profiles.json",
@@ -1312,6 +1322,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"coin_project_sitemap_history.json",sitemap_history)
     write(out/"news_event_coverage.json",news_coverage)
     write(out/"material_event_candidates.json",material_events)
+    write(out/"snapshot_governance_events.json",snapshot_cache)
     write(out/"material_event_research_queue.json",material_queue)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
     p=export/"evidence_index.jsonl"
@@ -1353,6 +1364,7 @@ def main():
            "docs/intelligence/coin_project_sitemap_history.json",
            "docs/intelligence/news_event_coverage.json",
            "docs/intelligence/material_event_candidates.json",
+           "docs/intelligence/snapshot_governance_events.json",
            "docs/intelligence/material_event_research_queue.json"],
            cwd=ROOT,check=True,timeout=15)
     print(json.dumps({"status":"SUCCESS","manifest":manifest,
