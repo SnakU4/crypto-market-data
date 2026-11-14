@@ -664,7 +664,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     try:from snapshot_governance_sources import collect as collect_snapshot_governance
     except ImportError:from src.snapshot_governance_sources import collect as collect_snapshot_governance
     snapshot_events,snapshot_cache,snapshot_audit=collect_snapshot_governance(
-        root,assets,cutoff,network=bool(network and live_collection),max_spaces=5)
+        root,assets,cutoff,network=bool(network and live_collection),max_spaces=6)
     if snapshot_events:
         events=deduplicate(events+snapshot_events)
     # Expand coverage from directly published site feeds rather than opaque
