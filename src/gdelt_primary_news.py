@@ -90,7 +90,10 @@ def candidate(asset,entry,cutoff,article_fetcher,substantive):
     cid=int(asset["cmc_id"])
     url=str(entry.get("url") or "")
     title=re.sub(r"\s+"," ",str(entry.get("title") or "")).strip()[:230]
-    if not public_html_url(url) or not title or INVALID_NEWS.search(title):
+    host=(urllib.parse.urlsplit(url).hostname or "").lower()
+    if (not public_html_url(url) or host.startswith("news.google.")
+        or host in ("google.com","www.google.com","api.gdeltproject.org")
+        or not title or INVALID_NEWS.search(title)):
         return None,"NO_PUBLIC_MATERIAL_PUBLISHER_URL"
     # Matching by full name or ticker in BOTH the article title and body
     # prevents GDELT mention/keyword false positives.
