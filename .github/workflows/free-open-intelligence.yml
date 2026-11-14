@@ -26,7 +26,7 @@ jobs:
           python-version: '3.12'
 
       - name: Verify production code syntax; optional offline tests run manually
-        run: python -m py_compile src/free_open_intelligence.py src/coin_context_sources.py src/targeted_primary_context.py src/primary_source_discovery.py src/coin_news_resolution.py src/coin_primary_feed_research.py src/coin_repository_releases.py src/coin_project_sitemap_news.py src/material_event_intelligence.py src/snapshot_governance_sources.py
+        run: python -m py_compile src/free_open_intelligence.py src/coin_context_sources.py src/targeted_primary_context.py src/primary_source_discovery.py src/coin_news_resolution.py src/coin_primary_feed_research.py src/coin_repository_releases.py src/coin_project_sitemap_news.py src/material_event_intelligence.py src/snapshot_governance_sources.py src/event_evidence_dossiers.py
 
       - name: Integrate all research planes and EXECUTE bounded free follow-up searches
         run: |
@@ -92,6 +92,10 @@ jobs:
           followups=json.loads((p/"material_event_research_queue.json").read_text())
           assert material["all_100_coins_checked"] and len(material["by_coin"])==100
           assert len(material["candidate_categories"])==6
+          dossiers=json.loads((p/"event_evidence_dossiers.json").read_text())
+          assert dossiers["full_100_coin_dossiers"] and len(dossiers["coins"])==100
+          assert dossiers["metrics"]["independently_verified_event_claims"]==0
+          assert m["event_evidence_dossiers_file"]=="docs/intelligence/event_evidence_dossiers.json"
           assert len(followups["cases"])==100
           assert followups["investigation_performed_by_queue"]==0
           assert c["material_event_triage"]["verified_market_catalysts"]==0
@@ -158,6 +162,7 @@ jobs:
             docs/intelligence/coin_project_sitemap_history.json
             docs/intelligence/news_event_coverage.json
             docs/intelligence/material_event_candidates.json
+            docs/intelligence/event_evidence_dossiers.json
             docs/intelligence/snapshot_governance_events.json
             docs/intelligence/material_event_research_queue.json
 
@@ -183,6 +188,7 @@ jobs:
             docs/intelligence/coin_project_sitemap_history.json \
             docs/intelligence/news_event_coverage.json \
             docs/intelligence/material_event_candidates.json \
+            docs/intelligence/event_evidence_dossiers.json \
             docs/intelligence/snapshot_governance_events.json \
             docs/intelligence/material_event_research_queue.json \
             docs/intelligence/knowledge_index.json
