@@ -93,6 +93,7 @@ def candidate_asset_identity(event,asset):
     if cid not in ids or event.get("scope")!="ASSET_CANDIDATE":
         return "UNCONFIRMED"
     mapped=(event.get("source_project_mapping")=="EXPLICIT_CURATED_PUBLISHER_TO_CMC_COIN"
+            and event.get("project_mapped_cmc_id")==cid
             or event.get("source_plane") in {
                 "linked_project_repository","direct_project_feed","direct_project_sitemap"
             })
@@ -115,6 +116,70 @@ def candidate_asset_identity(event,asset):
     if symbol in AMBIGUOUS:return "AMBIGUOUS_SYMBOL"
     if plain and in_body:return "ASSET_TICKER_TITLE_AND_BODY"
     return "UNCONFIRMED"
+
+def direct_event_subject(category,event,asset,patterns,title,body):
+    """Require the MATERIAL EVENT itself to concern this coin/network.
+
+    Third-party headlines linking a coin price to another company's hack,
+    lawsuit, or governance event are indirect spillovers, not token events.
+    Project-owned release notes with generic titles may qualify only when
+    the original body contains an explicit asset/issuer reference near the
+    material clause. This is conservative triage, not semantic fact checking.
+    """
+    cid=int(asset["cmc_id"])
+    owner=event.get("project_mapped_cmc_id")
+    if owner is not None and int(owner)!=cid:
+        return False,"OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER"
+    owned=(owner==cid or
+           event.get("source_plane") in ("linked_project_repository",
+              "direct_project_feed","direct_project_sitemap"))
+    title_matches=any(p.search(title) for _,p in patterns)
+    name=norm(asset.get("name"))
+    name=re.sub(r"\s*(?:\[(?:New|Old)\]|\((?:prev\.|previously)[^)]*\))\s*$",
+        "",name,flags=re.I)
+    sym=norm(asset.get("symbol"))
+    names=[name] if len(name)>=4 else []
+    if len(sym)>=3 and sym not in AMBIGUOUS:
+        names.append(sym)
+    title_mention=any(re.search(r"(?<!\w)"+re.escape(x)+r"(?!\w)",title,re.I)
+                      for x in names)
+    body_mention=any(re.search(r"(?<!\w)"+re.escape(x)+r"(?!\w)",body,re.I)
+                     for x in names)
+    if not owned:
+        if not title_matches:
+            return False,"MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE"
+        if not title_mention:
+            return False,"TITLE_EVENT_SUBJECT_NOT_THE_COIN"
+    else:
+        if not title_matches and not body_mention:
+            return False,"PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT"
+    # Other actors remain useful market news but are NOT a direct token
+    # security or regulatory incident. Examples: Bitcoin in Binance hack
+    # coverage; Stellar (XLM) reacting to XRP/Ripple's SEC settlement.
+    if category in ("SECURITY_INCIDENT","REGULATORY_LEGAL"):
+        other_actor=re.search(
+            r"\b(?:binance|tsmc|nvidia|anthropic|bitget|coinbase|ftx|ripple|xrp)\b"
+            r".{0,45}\b(?:hack|breach|compromis|settlement|lawsuit|sec\b)\b",
+            title,re.I)
+        if other_actor:
+            label=other_actor.group(0).split()[0].casefold()
+            self_aliases={name.casefold(),sym.casefold()}
+            if label not in self_aliases:
+                return False,"OTHER_ENTITY_SECURITY_OR_REGULATORY_EVENT"
+        if re.search(r"\b(?:after|despite|amid|as\s+a\s+result\s+of)\b"
+                     r".{0,85}\b(?:sec|lawsuit|settlement|hack|breach)\b",
+                     title,re.I) and category=="REGULATORY_LEGAL":
+            return False,"SECOND_ORDER_REACTION_NOT_DIRECT_LEGAL_EVENT"
+    if category=="TOKENOMICS" and re.search(
+        r"\b(?:price|narrative|prediction|debate|opinion|risks?)\b",title,re.I):
+        return False,"TOKENOMICS_COMMENTARY_NOT_REPORTED_SUPPLY_CHANGE"
+    # A tracked transfer must identify a lookup-able transaction or block,
+    # not merely a reported whale move, percent change, or a vendor chart.
+    if category=="ONCHAIN_FLOW" and not re.search(
+        r"(?:0x[a-fA-F0-9]{40}\b|\b(?:tx(?:id|hash)?|transaction\s+hash)\s*[:#]?\s*[a-fA-F0-9]{32,}\b|\bblock\s*#?\s*\d{7,}\b)",
+        title+" "+body,re.I):
+        return False,"ONCHAIN_ASSERTION_WITHOUT_BLOCK_OR_TRANSACTION_EVIDENCE"
+    return True,"DIRECT_ASSET_EVENT_SUBJECT_CANDIDATE"
 
 def publication_window(published,cutoff):
     if not published:return "PUBLICATION_TIME_UNKNOWN"
@@ -149,10 +214,14 @@ def classify(event,asset,cutoff,check_depth=None):
         return [],"PRICE_OR_BOT_NOISE"
     if DENIAL.search(title+" "+body[:240]):
         return [],"EXPLICITLY_REFUTED_OR_NEGATED_NOT_POSITIVE_EVENT"
-    found=[]
+    found=[];subject_rejections=[]
     for category,patterns in COMPILED.items():
         matched=[sub for sub,pat in patterns if pat.search(combined)]
         if not matched:continue
+        is_direct,reason=direct_event_subject(category,event,asset,patterns,title,body)
+        if not is_direct:
+            subject_rejections.append(reason)
+            continue
         if category=="EXCHANGE_LISTING":
             # Trading-venue news, not NFTs, derivatives predictions or a
             # project's list of deployable features.
@@ -178,7 +247,8 @@ def classify(event,asset,cutoff,check_depth=None):
                         r"\b(?:proposed|proposal|consultation|vote opened|voting begins)\b",
                         title+" "+body[:180],re.I))
                   else "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED")
-        if event.get("source_project_mapping") or event.get("source_plane")=="linked_project_repository":
+        if (event.get("project_mapped_cmc_id")==int(asset["cmc_id"])
+            or event.get("source_plane")=="linked_project_repository"):
             origin="PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION"
         elif event.get("source_plane") in ("direct_project_feed","direct_project_sitemap"):
             origin="PUBLISHER_PROJECT_WEBSITE"
@@ -207,7 +277,8 @@ def classify(event,asset,cutoff,check_depth=None):
           "title":title[:230],"source_excerpt":body[:650],
           "reason":"Material event keyword context; requires claim-specific human/AI review",
         })
-    return found,"CANDIDATES" if found else "NO_MATERIAL_EVENT_CLAUSE"
+    return found,("CANDIDATES" if found else
+                  (subject_rejections[0] if subject_rejections else "NO_MATERIAL_EVENT_CLAUSE"))
 
 def followup_queue(ledger):
     """Research tasks are explicitly UNEXECUTED and not source evidence.
