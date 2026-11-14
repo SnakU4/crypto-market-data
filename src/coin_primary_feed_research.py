@@ -20,6 +20,10 @@ HISTORY="docs/intelligence/coin_feed_probe_history.json"
 # Multi-asset exchanges require the coin to be identifiable in BOTH fields.
 # This prevents a generic exchange article from being attributed to every
 # associated exchange token. Project-owned publisher websites are more focused.
+GENERIC_PROJECT_ANNOUNCEMENT_TITLE=re.compile(
+    r"\b(?:release|upgrade|migration|validator|protocol|network|"
+    r"governance|vote|roadmap|maintenance|security|update|launch|"
+    r"announcement|deployment|proposal|tokenomics)\b",re.I)
 MULTI_ASSET_PUBLISHERS={"binance.com","kucoin.com","bitfinex.com",
     "bitget.com","okx.com","okex.com","gate.io","coinbase.com","paxos.com"}
 # The CMC100 #28298 gaming BEAM is not the older Beam Mimblewimble chain.
@@ -133,8 +137,11 @@ def collect(root,assets,profiles,events,cutoff,network=False,max_coins=12,
                     # the asset in BOTH title and body because they discuss
                     # thousands of other assets on one site.
                     if not title_relevant(excerpt,asset):continue
-                    if domain in MULTI_ASSET_PUBLISHERS and not title_relevant(title,asset):
-                        continue
+                    if not title_relevant(title,asset):
+                        if domain in MULTI_ASSET_PUBLISHERS:continue
+                        # Generic dedicated-project headlines are allowed
+                        # ONLY for plausible technical/event announcements.
+                        if not GENERIC_PROJECT_ANNOUNCEMENT_TITLE.search(title):continue
                     if not has_additional_information(title,excerpt):continue
                     fullurl=str(row.get("url") or "")
                     if not fullurl.startswith("https://"):continue
