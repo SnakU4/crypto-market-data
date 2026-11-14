@@ -126,7 +126,7 @@ def candidate(asset,entry,cutoff,article_fetcher,substantive):
         "source_date_note":"AUTHOR_PUBLICATION_TIMESTAMP_UNKNOWN_UNLESS_INDEPENDENTLY_ESTABLISHED"
     },None
 
-def collect(root,assets,cutoff,network=False,max_coins=8,
+def collect(root,assets,cutoff,network=False,max_coins=8,events=(),
             fetch_index=None,fetch_article=None,pause=None):
     path=pathlib.Path(root)/PATH
     try:previous=json.loads(path.read_text(encoding="utf-8"))
@@ -136,9 +136,10 @@ def collect(root,assets,cutoff,network=False,max_coins=8,
     known={int(a["cmc_id"]):a for a in assets}
     cache=[]
     for row in previous.get("events") or []:
+        if not isinstance(row,dict):continue
         ids=row.get("candidate_cmc_ids") or []
         observed=parsed(row.get("first_observed_utc"))
-        if isinstance(row,dict) and ids and ids[0] in known and observed and observed<=cutoff:
+        if ids and ids[0] in known and observed and observed<=cutoff:
             cache.append(row)
     try:from coin_news_resolution import substantive_article
     except ImportError:from src.coin_news_resolution import substantive_article
@@ -147,8 +148,15 @@ def collect(root,assets,cutoff,network=False,max_coins=8,
     fetch_index=fetch_index or download
     fetch_article=fetch_article or extract_article
     pause=pause or time.sleep
+    # Investigate truly undercovered coins first. A static project
+    # description or a headline-only link does not count as news text.
+    try:from discovery_quality import has_additional_information
+    except ImportError:from src.discovery_quality import has_additional_information
+    covered={cid for e in events if isinstance(e,dict)
+        and has_additional_information(e.get("title"),e.get("excerpt"))
+        for cid in (e.get("candidate_cmc_ids") or [])}
     chosen=[]
-    for a in assets:
+    for a in sorted(assets,key=lambda a:(int(a["cmc_id"]) in covered,int(a["cmc_id"]))):
         cid=int(a["cmc_id"])
         last=checks.get(str(cid)) or {}
         age=parsed(last.get("checked_utc"))
