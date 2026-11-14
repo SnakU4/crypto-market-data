@@ -20,7 +20,8 @@ INPUT="docs/intelligence/manual_primary_publication_reviews.json"
 HISTORY="docs/intelligence/primary_web_review_evidence.json"
 DOMAINS={1659:{"forum.gnosis.io"},26997:{"layerzero.network"},
          21159:{"ondo.finance"},6538:{"news.curve.finance"},
-         2011:{"tezos.com"},9481:{"investor.pendle.finance"}}
+         2011:{"tezos.com"},9481:{"investor.pendle.finance"},
+         2694:{"blog.kraken.com"}}
 
 def stamp(t):
     return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")
@@ -41,6 +42,13 @@ def validate_record(row,assets):
     u=urllib.parse.urlsplit(str(row.get("source_url") or ""))
     if u.scheme!="https" or (u.hostname or "").lower() not in DOMAINS.get(cid,set()):
         return "NOT_PINNED_ORIGINAL_PUBLISHER"
+    second=row.get("corroborating_source_url")
+    if second:
+        s=urllib.parse.urlsplit(str(second))
+        if (cid!=2694 or s.scheme!="https" or
+            s.hostname!="nexo.com" or s.hostname==u.hostname
+            or not row.get("corroborated_exact_claim")):
+            return "CORROBORATION_SOURCE_IDENTITY_NOT_PINNED"
     date=row.get("publisher_date_only")
     if not isinstance(date,str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):
         return "NO_EXPLICIT_SOURCE_CALENDAR_DATE"
@@ -101,6 +109,9 @@ def collect(root,assets,cutoff,live=False):
                 "publication_time_status":"SOURCE_DAY_ONLY_NO_PRECISE_UTC_TIME",
                 "first_observed_utc":stamp(now),
                 "source_assertions_not_independently_verified":row["facts_as_source_assertions"],
+                "second_independent_primary_source_url":row.get("corroborating_source_url"),
+                "manually_corrobated_event_occurrence":bool(row.get("corroborating_source_url")),
+                "corroborated_occurrence_claim":row.get("corroborated_exact_claim"),
                 "primary_review_claim_status":row.get("claim_status"),
                 "claim_status":"ORIGINAL_PUBLISHER_PUBLICATION_NOT_INDEPENDENT_FACT_CONFIRMATION",
                 "priority":65,"themes":[],"provenance_ids":[key]
@@ -122,6 +133,9 @@ def collect(root,assets,cutoff,live=False):
         "date_only_never_promoted_to_timestamp":True,
         "source_text_not_independent_claim_verification":True,
         "source_identity_rejections":rejected,
+        "manual_two_primary_publisher_event_confirmations":sum(
+            bool(e.get("manually_corrobated_event_occurrence")) for e in retained),
+        "event_occurrence_is_not_verified_token_price_effect":True,
         "CI_uses_no_LLM_or_paid_api":True
     }
     return retained,{"schema_version":"reviewed-original-publications-v1",
