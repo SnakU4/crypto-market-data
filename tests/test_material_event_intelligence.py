@@ -91,7 +91,7 @@ class Cases(unittest.TestCase):
         self.assertEqual(len(q["candidate_categories"]),6)
         self.assertTrue(q["all_100_coins_checked"] is False)  # only 2 test coins
     def test_onchain_requires_quantified_claim_not_verified_transaction(self):
-        e=event("XRP whale deposits to Binance",("An XRP whale wallet transferred "
+        e=event("XRP whale transferred tokens to exchange",("An XRP whale wallet transferred "
             "125 million XRP to exchange wallets via an onchain transaction, "
             "according to a public blockchain-tracking account. The report "
             "cites reported address activity and claims the transfer "
