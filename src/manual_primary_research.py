@@ -21,7 +21,8 @@ HISTORY="docs/intelligence/primary_web_review_evidence.json"
 DOMAINS={1659:{"forum.gnosis.io"},26997:{"layerzero.network"},
          21159:{"ondo.finance"},6538:{"news.curve.finance"},
          2011:{"tezos.com"},9481:{"investor.pendle.finance"},
-         2694:{"blog.kraken.com"}}
+         2694:{"blog.kraken.com"},5690:{"github.com"},
+         35697:{"minepi.com"},29270:{"help.wealthsimple.com"}}
 
 def stamp(t):
     return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")
@@ -42,11 +43,14 @@ def validate_record(row,assets):
     u=urllib.parse.urlsplit(str(row.get("source_url") or ""))
     if u.scheme!="https" or (u.hostname or "").lower() not in DOMAINS.get(cid,set()):
         return "NOT_PINNED_ORIGINAL_PUBLISHER"
+    if cid==5690 and (u.path!="/RenderNetwork/RNPs/blob/main/RNP-024.md"):
+        return "UNRELATED_GITHUB_REPOSITORY_OR_PROPOSAL"
     second=row.get("corroborating_source_url")
     if second:
         s=urllib.parse.urlsplit(str(second))
-        if (cid!=2694 or s.scheme!="https" or
-            s.hostname!="nexo.com" or s.hostname==u.hostname
+        secondary_host={2694:"nexo.com",29270:"support.valr.com"}.get(cid)
+        if (not secondary_host or s.scheme!="https" or
+            s.hostname!=secondary_host or s.hostname==u.hostname
             or not row.get("corroborated_exact_claim")):
             return "CORROBORATION_SOURCE_IDENTITY_NOT_PINNED"
     date=row.get("publisher_date_only")
