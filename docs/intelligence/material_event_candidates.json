@@ -118,7 +118,7 @@
           "cmc_id": 11841,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:b638864aa763134788bdd8",
-          "first_observed_utc": "2026-11-14T19:10:15Z",
+          "first_observed_utc": "2026-11-14T19:13:29Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-11-09T14:10:50Z",
@@ -715,7 +715,7 @@
           "cmc_id": 34104,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:6cdee53e93ec99cb752748",
-          "first_observed_utc": "2026-11-14T19:10:16Z",
+          "first_observed_utc": "2026-11-14T19:13:30Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-11-10T14:28:23Z",
@@ -1646,7 +1646,7 @@
           "cmc_id": 7186,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:4aadde2b3e187fbc1c6c72",
-          "first_observed_utc": "2026-11-14T19:10:16Z",
+          "first_observed_utc": "2026-11-14T19:13:30Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-10-21T07:52:22Z",
@@ -1674,7 +1674,7 @@
           "cmc_id": 7186,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:ba7ad8ffd1392a010677e0",
-          "first_observed_utc": "2026-11-14T19:10:16Z",
+          "first_observed_utc": "2026-11-14T19:13:30Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-10-21T07:52:22Z",
@@ -1759,7 +1759,7 @@
           "cmc_id": 7278,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:b1ede8feda903ae47f5e0e",
-          "first_observed_utc": "2026-11-14T19:10:16Z",
+          "first_observed_utc": "2026-11-14T19:13:29Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-11-14T08:25:48Z",
@@ -1907,7 +1907,7 @@
           "cmc_id": 8000,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:8933d2e2c73d4a9367e3ec",
-          "first_observed_utc": "2026-11-14T19:10:15Z",
+          "first_observed_utc": "2026-11-14T19:13:29Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-11-13T13:10:04Z",
@@ -1961,7 +1961,7 @@
           "cmc_id": 8000,
           "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
           "event_id": "MC:628f069e783a770f8e2fc7",
-          "first_observed_utc": "2026-11-14T19:10:15Z",
+          "first_observed_utc": "2026-11-14T19:13:29Z",
           "independent_corroboration": "NOT_ESTABLISHED",
           "onchain_transaction_verified": false,
           "publication_utc": "2026-09-21T13:39:07Z",
@@ -2426,7 +2426,7 @@
       "symbol": "LIT"
     }
   ],
-  "cutoff_utc": "2026-11-14T19:11:00Z",
+  "cutoff_utc": "2026-11-14T19:13:41Z",
   "limitations": [
     "All categories are source-backed claims, not independent event verification.",
     "Sitemap lastmod is never a publication date.",
@@ -2436,13 +2436,13 @@
     "Historical cutoff and source-first-observed timestamps must not be backdated."
   ],
   "rejections": {
-    "ASSET_IDENTITY_INSUFFICIENT": 137,
+    "ASSET_IDENTITY_INSUFFICIENT": 138,
     "MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE": 18,
     "NOT_A_NAMED_GOVERNANCE_DECISION_OR_PROPOSAL": 6,
     "NO_EXPLICIT_LEGAL_REGULATOR_ACTION_IN_HEADLINE": 11,
     "NO_INCIDENT_IN_TITLE_SECURITY_ENGINEERING_ONLY": 4,
     "NO_LISTING_OR_DELISTING_IN_TITLE": 1,
-    "NO_MATERIAL_EVENT_CLAUSE": 864,
+    "NO_MATERIAL_EVENT_CLAUSE": 863,
     "NO_SUBSTANTIVE_TEXT": 10118,
     "OTHER_ENTITY_SECURITY_OR_REGULATORY_EVENT": 5,
     "OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER": 4,
@@ -2456,5 +2456,44 @@
   "schema_version": "cmc100-material-claim-triage-v1",
   "shortlisted_source_rows": 30,
   "source_coin_mappings_with_event_candidate": 48,
-  "source_events_with_coin_link_scanned": 10451
+  "source_events_with_coin_link_scanned": 10451,
+  "unresolved_cross_source_schedule_disagreements": [
+    {
+      "category": "TOKENOMICS",
+      "cmc_id": 11841,
+      "event": "Scheduled team and investor token vesting cliff",
+      "research_next": [
+        "Identify issuer foundation vesting schedule primary source or vesting contracts",
+        "Verify unlock transaction or contract-emitted release after execution",
+        "Separate vesting unlock from market-sale hypothesis"
+      ],
+      "source_url_count": 3,
+      "status": "MULTIPLE_PUBLISHED_SCHEDULES_DISAGREE_NO_ONCHAIN_EXECUTION_CONFIRMED",
+      "symbol": "ARB",
+      "unresolved": [
+        "Nov 15 versus Nov 16 scheduling and UTC/local date conventions",
+        "Circulating-float share vs total-supply denominator; USD values fluctuate with spot price",
+        "Actual on-chain release, exchange transfers, and realized sales not observed or independently established"
+      ]
+    },
+    {
+      "category": "TOKENOMICS",
+      "cmc_id": 26997,
+      "event": "Scheduled monthly partner/contributor token releases",
+      "research_next": [
+        "Reconcile the foundation's revised May/June 2026 allocation disclosures with each vendor's unlock model",
+        "Obtain the exact vesting contract or issuer-defined allocation ledger",
+        "Determine UTC unlock block and observed tokens released before any pricing inference"
+      ],
+      "source_url_count": 4,
+      "status": "MULTIPLE_PUBLISHED_SCHEDULES_DISAGREE_NO_ONCHAIN_EXECUTION_CONFIRMED",
+      "symbol": "ZRO",
+      "unresolved": [
+        "One-day difference in unlock dates",
+        "Reported quantities 23.63m, 25.71m and 31.25m ZRO",
+        "Possible differences in treatment of reacquired/relocked allocations",
+        "No verified transaction or realization of market sell pressure"
+      ]
+    }
+  ]
 }
