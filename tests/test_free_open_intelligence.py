@@ -286,4 +286,20 @@ class FreeIntelligenceTests(unittest.TestCase):
         self.assertEqual(len(found),1)
         self.assertEqual(audit[0]["status"],"OK")
         self.assertEqual(tasks[0]["status"],"QUERIED")
+class SnapshotFragmentDedupTest(unittest.TestCase):
+    def test_snapshot_proposals_on_same_host_do_not_collapse_across_assets(self):
+        def record(cid,space,pid):
+            return {"id":"SN:"+str(pid),"source_plane":"snapshot_governance",
+                "scope":"ASSET_CANDIDATE","candidate_cmc_ids":[cid],
+                "url":"https://snapshot.box/#/s:"+space+"/proposal/0x"+str(pid).zfill(64),
+                "title":"Governance proposal "+str(pid),"excerpt":"Source text",
+                "priority":75,"themes":[],"provenance_ids":["SN:"+str(pid)]}
+        rows=[record(7083,"uniswapgovernance.eth",1),
+              record(8000,"lido-snapshot.eth",2),
+              record(7083,"uniswapgovernance.eth",3)]
+        out=foi.deduplicate(rows)
+        self.assertEqual(len(out),3)
+        self.assertEqual(sorted(x["candidate_cmc_ids"] for x in out),[[7083],[7083],[8000]])
+        self.assertEqual(len(foi.deduplicate(rows+rows)),3)
+
 if __name__=="__main__":unittest.main()
