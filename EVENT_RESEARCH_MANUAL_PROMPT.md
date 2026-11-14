@@ -7,11 +7,12 @@ specifically for recent source-backed events and their relevant context.
 ## Inputs
 
 Upload the most recent GitHub Actions artifact
-\`CMC100-Free-Open-Intelligence-Evidence\`, or supply its contents:
-\`manifest.json\`, \`news_event_coverage.json\`, \`coverage_audit.json\`,
-\`deep_research_queue.json\`, five \`coin_batches/*.json\` files and
-\`publisher_excerpts.json\`. Use \`manifest.cutoff_utc\` as the known
-reference point. Verify all 100 CMC IDs against the official \`docs/latest.json\`
+`CMC100-Free-Open-Intelligence-Evidence`, or supply its contents:
+`manifest.json`, `news_event_coverage.json`, `material_event_candidates.json`,
+`material_event_research_queue.json`, `snapshot_governance_events.json`,
+`coverage_audit.json`, `deep_research_queue.json`, five `coin_batches/*.json`
+files and `publisher_excerpts.json`. Use `manifest.cutoff_utc` as the known
+reference point. Verify all 100 CMC IDs against the official `docs/latest.json`
 snapshot; do not remap on ticker alone.
 
 ## The prompt (copy into a normal ChatGPT conversation)
@@ -19,9 +20,15 @@ snapshot; do not remap on ticker alone.
 Act as an evidence-first crypto market researcher. I am supplying a complete
 CMC100 GitHub source bundle and want a **manually researched source-enrichment
 pass** across the entire universe, prioritizing those with the weakest
-individual NEWS/EVENT context in \`news_event_coverage.json\`.
+individual NEWS/EVENT context in `news_event_coverage.json`.
 
 **Source discovery:**
+First inspect the category-specific queue in `material_event_research_queue.json` and the
+unverified source claims in `material_event_candidates.json`. Do not confuse
+another project's exploit/legal case with a direct event for the named coin.
+For Snapshot, a closed off-chain vote is not on-chain execution. For on-chain
+flows, require real transaction IDs, block records or independently verifiable
+contract/address evidence.
 1. Work outward, not from a fixed list. For each undercovered coin, search
    independently for first-party project release notes, protocol/consensus
    upgrades, governance votes and proposals, vesting/token-unlock schedules,
@@ -48,8 +55,8 @@ individual NEWS/EVENT context in \`news_event_coverage.json\`.
    label competing explanations, unresolved information and evidence gaps.
 6. Cross-check material claims with a second, independent source where
    feasible. The absence of an article after a broad source search must be
-   labeled \`NO_VERIFIABLE_NEW_EVENT_FOUND\`, not
-   \`PROJECT_NOT_RESEARCHED\` or an invented claim.
+   labeled `NO_VERIFIABLE_NEW_EVENT_FOUND`, not
+   `PROJECT_NOT_RESEARCHED` or an invented claim.
 7. Do not infer price direction, forecasts, profitability or alpha from
    the number of articles or from vendor/source assertions. Save structured
    evidence suitable for a later separate quantitative assessment.
@@ -57,9 +64,9 @@ individual NEWS/EVENT context in \`news_event_coverage.json\`.
 **Mandatory outputs:**
 - A **coverage table for all 100 CMC IDs** with source families actually
   investigated, newest reliable dated publication, newest substantive
-  event, and explicit status \`SUBSTANTIVE_CURRENT\`,
-  \`SUBSTANTIVE_OLDER\`, \`SEARCHED_NO_VERIFIABLE_EVENT\`,
-  \`ACCESS_LIMITED\` or \`NOT_YET_SEARCHED\`.
+  event, and explicit status `SUBSTANTIVE_CURRENT`,
+  `SUBSTANTIVE_OLDER`, `SEARCHED_NO_VERIFIABLE_EVENT`,
+  `ACCESS_LIMITED` or `NOT_YET_SEARCHED`.
 - A **source-backed event ledger** with short original-source excerpts
   (not full copied articles), publisher URL, observed UTC, source-published
   UTC if known, event date if distinct, mapped CMC IDs, source class,
@@ -67,14 +74,14 @@ individual NEWS/EVENT context in \`news_event_coverage.json\`.
   evidence and new cross-sector discoveries. No contentless placeholders.
 - A **gap report** describing which exact source categories or direct
   publisher texts remain inaccessible, and what was tried, per coin.
-- An append-only **\`findings.jsonl\`** compatible with
-  \`docs/intelligence/manual_inputs/findings.jsonl\`. Include only findings
+- An append-only **`findings.jsonl`** compatible with
+  `docs/intelligence/manual_inputs/findings.jsonl`. Include only findings
   that satisfy the schema:
-  \`id\`, \`title\`, \`scope\` (ASSET/MULTI_ASSET/SECTOR/GLOBAL),
-  \`cmc_ids\` when asset-scoped, \`source_url\`, \`source_excerpt\`,
-  \`published_utc\` when proven, \`first_observed_utc\` as the **actual
+  `id`, `title`, `scope` (ASSET/MULTI_ASSET/SECTOR/GLOBAL),
+  `cmc_ids` when asset-scoped, `source_url`, `source_excerpt`,
+  `published_utc` when proven, `first_observed_utc` as the **actual
   UTC time the document was first found in this manual investigation**,
-  \`reviewer: "chatgpt_manual"\`, \`verification_note\`.
+  `reviewer: "chatgpt_manual"`, `verification_note`.
   The first-observed time must never be invented or backdated. Exclude
   unverifiable claim-only headlines from that file.
 
