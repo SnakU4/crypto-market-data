@@ -949,6 +949,9 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     try:from material_event_intelligence import build as build_material_events
     except ImportError:from src.material_event_intelligence import build as build_material_events
     material_events=build_material_events(events,assets,cutoff)
+    try:from event_evidence_dossiers import build as build_event_dossiers
+    except ImportError:from src.event_evidence_dossiers import build as build_event_dossiers
+    event_dossiers=build_event_dossiers(material_events)
     try:from material_event_intelligence import followup_queue as material_followups
     except ImportError:from src.material_event_intelligence import followup_queue as material_followups
     material_queue=material_followups(material_events)
@@ -1219,6 +1222,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "coin_linked_repository_release_audit":repo_audit,
       "public_snapshot_governance_audit":snapshot_audit,
       "coin_project_sitemap_article_audit":sitemap_audit,
+      "event_evidence_dossier_audit":event_dossiers["metrics"],
       "material_event_triage":{
           "coins_with_any_material_event_candidate":material_events["coins_with_any_material_event_candidate"],
           "coins_with_material_candidate_published_last_24h":material_events["coins_with_material_candidate_published_last_24h"],
@@ -1284,6 +1288,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "coin_project_sitemap_history_file":"docs/intelligence/coin_project_sitemap_history.json",
        "news_event_coverage_file":"docs/intelligence/news_event_coverage.json",
        "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
+       "event_evidence_dossiers_file":"docs/intelligence/event_evidence_dossiers.json",
        "snapshot_governance_file":"docs/intelligence/snapshot_governance_events.json",
        "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
        "knowledge_file":"docs/intelligence/knowledge_index.json",
@@ -1329,6 +1334,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"coin_project_sitemap_history.json",sitemap_history)
     write(out/"news_event_coverage.json",news_coverage)
     write(out/"material_event_candidates.json",material_events)
+    write(out/"event_evidence_dossiers.json",event_dossiers)
     write(out/"snapshot_governance_events.json",snapshot_cache)
     write(out/"material_event_research_queue.json",material_queue)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
@@ -1371,6 +1377,7 @@ def main():
            "docs/intelligence/coin_project_sitemap_history.json",
            "docs/intelligence/news_event_coverage.json",
            "docs/intelligence/material_event_candidates.json",
+           "docs/intelligence/event_evidence_dossiers.json",
            "docs/intelligence/snapshot_governance_events.json",
            "docs/intelligence/material_event_research_queue.json"],
            cwd=ROOT,check=True,timeout=15)
