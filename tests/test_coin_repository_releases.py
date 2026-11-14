@@ -48,7 +48,7 @@ class ReleaseEvidenceTests(unittest.TestCase):
                 network=False)
             self.assertEqual(replay_audit["repositories_probed"],0)
             self.assertEqual(len(replay),1)
-            older,_,_=mod.collect(tmp,[ASSET],PROFILE,NOW-dt.timedelta(days=4),
+            older,_,_=mod.collect(tmp,[ASSET],PROFILE,[],NOW-dt.timedelta(days=4),
                 network=False)
             self.assertEqual(older,[])
 
@@ -96,7 +96,7 @@ class ReleaseEvidenceTests(unittest.TestCase):
         self.assertIsNone(mod.release_event(ASSET,"example-org/example-project",bad,NOW,
                             mod.stamp(NOW),{}))
         with tempfile.TemporaryDirectory() as tmp:
-            events,_,audit=mod.collect(tmp,[ASSET],PROFILE,NOW,network=True,
+            events,_,audit=mod.collect(tmp,[ASSET],PROFILE,[],NOW,network=True,
                 download=lambda u:(feed(date=FUTURE),"OK"))
             self.assertFalse(events)
             self.assertEqual(audit["new_substantive_release_events"],0)
