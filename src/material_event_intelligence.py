@@ -209,6 +209,50 @@ def classify(event,asset,cutoff,check_depth=None):
         })
     return found,"CANDIDATES" if found else "NO_MATERIAL_EVENT_CLAUSE"
 
+def followup_queue(ledger):
+    """Research tasks are explicitly UNEXECUTED and not source evidence.
+
+    Prioritize coins with zero substantive material-event candidates, then
+    those without source-dated 24h events. The manual search is intentionally
+    open-ended and the category/source gap is never marked as checked merely
+    because it has been queued.
+    """
+    lanes={
+      "TOKENOMICS":"issuer vesting schedules, escrow/unlocks, burn/mint transactions and token supply",
+      "GOVERNANCE":"original governance forum, Snapshot/on-chain proposal, execution transaction",
+      "EXCHANGE_LISTING":"official exchange listing/delisting and suspension notices",
+      "REGULATORY_LEGAL":"regulator publication, court docket, issuer/exchange filing",
+      "SECURITY_INCIDENT":"original security disclosure, incident response, exploit transaction",
+      "ONCHAIN_FLOW":"chain explorer transaction IDs, exact contract/address, independent flow context"
+    }
+    items=[]
+    for cid,row in ledger["by_coin"].items():
+        existing=set(row["categories"])
+        missing=[k for k in CATEGORIES if k not in existing]
+        priority=0 if row["candidate_count"]==0 else (1 if row["recent_24h"]==0 else 2)
+        items.append({
+          "cmc_id":int(cid),"symbol":row["symbol"],"name":row["name"],
+          "priority":priority,
+          "source_evidence_status":"NOT_INDEPENDENTLY_VERIFIED",
+          "known_event_candidate_count":row["candidate_count"],
+          "has_material_candidate_published_24h":row["recent_24h"]>0,
+          "still_uninvestigated_categories":missing,
+          "investigation_not_performed_by_this_queue":True,
+          "sources_to_investigate":[{"category":k,"research_direction":lanes[k],
+              "status":"PENDING_DIRECT_SOURCE_RESEARCH"} for k in missing],
+          "open_ended_new_sources_allowed":True,
+          "no_new_event_found_is_not_equivalent_to_no_event_occurred":True,
+        })
+    items.sort(key=lambda r:(r["priority"],r["known_event_candidate_count"],r["cmc_id"]))
+    return {
+      "schema_version":"cmc100-material-event-followups-v1",
+      "cutoff_utc":ledger["cutoff_utc"],
+      "cases":items,
+      "uncovered_coins":sum(x["priority"]==0 for x in items),
+      "investigation_performed_by_queue":0,
+      "notes":"Queue is a to-do list, NOT evidence of verified new 24h catalysts."
+    }
+
 def build(events,assets,cutoff,max_per_coin=12):
     """Compact, auditable 100-coin event triage; not a simulated trade book."""
     ids={int(x["cmc_id"]):x for x in assets}
