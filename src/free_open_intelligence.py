@@ -967,7 +967,8 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     material_queue=material_followups(material_events)
     # Manually observed cross-source date/amount contradictions are deeper
     # research leads, not automatically verified token release events.
-    conflict_doc=read(root/"docs/intelligence/manual_unlock_source_discrepancies.json")
+    conflict_path=root/"docs/intelligence/manual_unlock_source_discrepancies.json"
+    conflict_doc=read(conflict_path) if conflict_path.is_file() else {}
     conflict_rows=[];asset_ids={int(a["cmc_id"]) for a in assets}
     conflict_seen=parse_time(conflict_doc.get("observation_utc"))
     if conflict_seen and conflict_seen<=cutoff:
