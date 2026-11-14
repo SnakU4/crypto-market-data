@@ -934,6 +934,9 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     try:from material_event_intelligence import build as build_material_events
     except ImportError:from src.material_event_intelligence import build as build_material_events
     material_events=build_material_events(events,assets,cutoff)
+    try:from material_event_intelligence import followup_queue as material_followups
+    except ImportError:from src.material_event_intelligence import followup_queue as material_followups
+    material_queue=material_followups(material_events)
     g={"cutoff_utc":iso(cutoff),"market_context":market.get("market_context"),
        "global_research_quantitative_families":global_research_families,
        "unassigned_structured_counts_by_source":dict(global_structured_counts),
@@ -1264,6 +1267,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "coin_project_sitemap_history_file":"docs/intelligence/coin_project_sitemap_history.json",
        "news_event_coverage_file":"docs/intelligence/news_event_coverage.json",
        "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
+       "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
        "knowledge_file":"docs/intelligence/knowledge_index.json",
        "source_backed_project_profile_file":"docs/intelligence/coin_profiles.json",
        "original_issuer_project_context_file":"docs/intelligence/primary_coin_context.json",
@@ -1307,6 +1311,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"coin_project_sitemap_history.json",sitemap_history)
     write(out/"news_event_coverage.json",news_coverage)
     write(out/"material_event_candidates.json",material_events)
+    write(out/"material_event_research_queue.json",material_queue)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
     p=export/"evidence_index.jsonl"
     with p.open("w",encoding="utf-8") as f:
