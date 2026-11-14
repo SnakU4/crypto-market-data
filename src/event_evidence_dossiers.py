@@ -16,7 +16,7 @@ import urllib.parse
 MIN_SENTENCE=35
 UNITS=re.compile(
     r"(?<!\w)(?:[$€£]\s*)?\d[\d,.]*(?:\s*(?:%|bps|billion|million|thousand|"
-    r"trillion|bn|mm|m|k|BTC|ETH|USDT|USDC|tokens?|coins?|USD|EUR))\b",
+    r"trillion|bn|mm|m|k|BTC|ETH|USDT|USDC|tokens?|coins?|USD|EUR))(?=\W|$)",
     re.I)
 CHAIN_IDS=re.compile(r"\b0x[a-f0-9]{40,64}\b|\b(?:block|height)\s*#?\d{6,}\b",re.I)
 STOP={"a","an","and","the","of","with","from","for","after","about","will",
