@@ -42,12 +42,12 @@
       "task_id": "T:a43c35691ce5"
     },
     {
-      "results": 5,
+      "results": 4,
       "status": "OK",
       "task_id": "T:200d08633937"
     },
     {
-      "results": 5,
+      "results": 8,
       "status": "OK",
       "task_id": "T:fc35c83f416c"
     },
@@ -94,12 +94,12 @@
     {
       "results": 12,
       "status": "OK",
-      "task_id": "T:e58f4ea0610e"
+      "task_id": "T:018fc976fb7a"
     },
     {
       "results": 12,
       "status": "OK",
-      "task_id": "T:018fc976fb7a"
+      "task_id": "T:aba7cbe84ed1"
     }
   ],
   "adjacent_discovery_source": {
@@ -119,7 +119,7 @@
   "coin_descriptive_sources_audit": {
     "all_100_substantive_background": false,
     "assets": 100,
-    "calls": 1,
+    "calls": 3,
     "coins_with_cross_exchange_market_observations": 93,
     "coins_with_dated_third_party_events": 0,
     "coins_with_substantive_dated_event_details": 0,
@@ -130,9 +130,7 @@
       "coingecko_public_coin_profiles"
     ],
     "disclaimer": "Third-party descriptive context is not independently verified, current news, or token-price causality.",
-    "errors": [
-      "coingecko_list:HTTPError"
-    ],
+    "errors": [],
     "extra_calls": 0,
     "extra_endpoint_state": {},
     "extra_ok": {
@@ -157,12 +155,12 @@
     "profile_present": 99,
     "recent_24h_catalyst_coverage_NOT_INFERRED": true,
     "source_status": {
-      "coingecko_coin_list": "FAILED",
+      "coingecko_coin_list": "OK",
       "coinpaprika_coin_list": "OK"
     },
     "strict_name_and_symbol_matching": true,
     "substantive_project_profiles": 98,
-    "success": 0
+    "success": 1
   },
   "coin_linked_repository_release_audit": {
     "all_raw_titles_and_feeds_not_counted_without_substantive_text": true,
@@ -191,16 +189,22 @@
     }
   },
   "coin_project_sitemap_article_audit": {
-    "cached_substantive_site_articles": 3,
-    "coins_with_new_substantive_site_articles": 2,
+    "cached_substantive_site_articles": 6,
+    "coins_with_new_substantive_site_articles": 3,
     "never_claims_confirmed_token_catalyst": true,
-    "new_substantive_undated_site_articles": 3,
+    "new_substantive_undated_site_articles": 5,
     "project_sitemaps_probed": 12,
-    "quarantine": [],
+    "quarantine": [
+      {
+        "cmc_id": 28298,
+        "host": "beam.mw",
+        "reason": "UNRELATED_BEAM_CHAIN"
+      }
+    ],
     "sitemap_lastmod_is_not_article_publication_time": true,
     "sites": [
       {
-        "host": "fetch.ai",
+        "host": "ondo.foundation",
         "pages_attempted": 0,
         "sitemaps": 1,
         "status": [
@@ -208,10 +212,23 @@
           "parse:URLSET"
         ],
         "substantive": 0,
-        "symbol": "FET"
+        "symbol": "ONDO"
       },
       {
-        "host": "just.network",
+        "host": "starknet.io",
+        "pages_attempted": 2,
+        "sitemaps": 3,
+        "status": [
+          "root:OK",
+          "parse:SITEMAPINDEX",
+          "nested:OK",
+          "nested:OK"
+        ],
+        "substantive": 2,
+        "symbol": "STRK"
+      },
+      {
+        "host": "bonkcoin.com",
         "pages_attempted": 0,
         "sitemaps": 1,
         "status": [
@@ -219,64 +236,33 @@
           "parse:URLSET"
         ],
         "substantive": 0,
-        "symbol": "JST"
+        "symbol": "BONK"
       },
       {
-        "host": "rendernetwork.com",
-        "pages_attempted": 0,
-        "sitemaps": 1,
-        "status": [
-          "root:OK",
-          "parse:URLSET"
-        ],
-        "substantive": 0,
-        "symbol": "RENDER"
-      },
-      {
-        "host": "curve.fi",
-        "pages_attempted": 0,
-        "sitemaps": 1,
-        "status": [
-          "root:OK",
-          "parse:INVALID_XML"
-        ],
-        "substantive": 0,
-        "symbol": "CRV"
-      },
-      {
-        "host": "raydium.io",
-        "pages_attempted": 0,
-        "sitemaps": 0,
-        "status": [
-          "root:HTTPError"
-        ],
-        "substantive": 0,
-        "symbol": "RAY"
-      },
-      {
-        "host": "internetcomputer.org",
+        "host": "layerzero.network",
         "pages_attempted": 4,
         "sitemaps": 1,
         "status": [
           "root:OK",
           "parse:URLSET"
         ],
-        "substantive": 2,
-        "symbol": "ICP"
+        "substantive": 0,
+        "symbol": "ZRO"
       },
       {
-        "host": "pendle.finance",
+        "host": "mantle.xyz",
         "pages_attempted": 0,
-        "sitemaps": 1,
+        "sitemaps": 2,
         "status": [
           "root:OK",
-          "parse:URLSET"
+          "parse:SITEMAPINDEX",
+          "nested:OK"
         ],
         "substantive": 0,
-        "symbol": "PENDLE"
+        "symbol": "MNT"
       },
       {
-        "host": "sun.io",
+        "host": "app.aero.xyz",
         "pages_attempted": 0,
         "sitemaps": 1,
         "status": [
@@ -284,41 +270,41 @@
           "parse:INVALID_XML"
         ],
         "substantive": 0,
-        "symbol": "SUN"
+        "symbol": "AERO"
       },
       {
-        "host": "bitget.com",
+        "host": "ether.fi",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:ROBOTS_DISALLOW"
+        ],
+        "substantive": 0,
+        "symbol": "ETHFI"
+      },
+      {
+        "host": "morpho.org",
+        "pages_attempted": 2,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 2,
+        "symbol": "MORPHO"
+      },
+      {
+        "host": "gettrumpmemes.com",
         "pages_attempted": 0,
         "sitemaps": 0,
         "status": [
           "root:HTTPError"
         ],
         "substantive": 0,
-        "symbol": "BGB"
+        "symbol": "TRUMP"
       },
       {
-        "host": "worldcoin.org",
-        "pages_attempted": 0,
-        "sitemaps": 0,
-        "status": [
-          "root:OVERSIZED"
-        ],
-        "substantive": 0,
-        "symbol": "WLD"
-      },
-      {
-        "host": "bt.io",
-        "pages_attempted": 0,
-        "sitemaps": 1,
-        "status": [
-          "root:OK",
-          "parse:INVALID_XML"
-        ],
-        "substantive": 0,
-        "symbol": "BTT"
-      },
-      {
-        "host": "sui.io",
+        "host": "venice.ai",
         "pages_attempted": 4,
         "sitemaps": 1,
         "status": [
@@ -326,15 +312,37 @@
           "parse:URLSET"
         ],
         "substantive": 1,
-        "symbol": "SUI"
+        "symbol": "VVV"
+      },
+      {
+        "host": "minepi.com",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:INVALID_XML"
+        ],
+        "substantive": 0,
+        "symbol": "PI"
+      },
+      {
+        "host": "asterdex.com",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "ASTER"
       }
     ],
     "skips": {
-      "cooldown": 11
+      "cooldown": 21
     }
   },
   "coin_substantive_news_freshness_summary": {
-    "coins_with_any_substantive_source_item": 58,
+    "coins_with_any_substantive_source_item": 60,
     "coins_with_substantive_published_item_24h": 13,
     "coins_with_substantive_published_item_72h": 30,
     "coins_with_substantive_published_item_7d": 34
@@ -511,24 +519,24 @@
   "evidence_counts": {
     "adjacent_full_event_rows": 709,
     "adjacent_read_index_event_rows": 500,
-    "canonical_research_leads": 13126,
+    "canonical_research_leads": 13150,
     "cumulative_linked_repository_release_events": 8,
-    "direct_publisher_article_excerpts": 314,
+    "direct_publisher_article_excerpts": 324,
     "direct_publisher_article_fetch_attempted": 20,
     "engine_rows": 3218,
     "expanded_rows": 10339,
-    "free_adaptive_followup_leads": 210,
+    "free_adaptive_followup_leads": 212,
     "global_research_quantitative_data_families": 3,
     "integrated_event_rows_before_dedup": 14090,
-    "long_excerpts_by_character_count_not_claim_verification": 6052,
+    "long_excerpts_by_character_count_not_claim_verification": 6068,
     "manual_high_context_selection_count": 300,
     "manual_verified_source_annotations_loaded": 0,
     "new_coin_project_feed_events": 0,
-    "new_source_discovery_items": 0,
+    "new_source_discovery_items": 20,
     "non_asset_structured_market_and_network_observations": 2833,
-    "project_sitemap_substantive_article_items": 6,
+    "project_sitemap_substantive_article_items": 11,
     "research_event_rows": 3042,
-    "substantive_source_excerpt_leads": 2599
+    "substantive_source_excerpt_leads": 2615
   },
   "excluded_ambiguous_okx_structured_records": 2,
   "global_observation_classification": "Noncoin/unlinked data are first-class global/network evidence, NOT token cash flows.",
@@ -547,20 +555,24 @@
   "material_event_triage": {
     "coins_per_category": {
       "EXCHANGE_LISTING": 1,
-      "GOVERNANCE": 9,
-      "ONCHAIN_FLOW": 1,
-      "REGULATORY_LEGAL": 11,
-      "SECURITY_INCIDENT": 7,
-      "TOKENOMICS": 16
+      "GOVERNANCE": 5,
+      "REGULATORY_LEGAL": 6,
+      "SECURITY_INCIDENT": 3,
+      "TOKENOMICS": 9
     },
-    "coins_with_any_material_event_candidate": 23,
-    "coins_with_material_candidate_published_last_24h": 3,
-    "coins_with_material_candidate_published_last_72h": 9,
+    "coins_with_any_material_event_candidate": 12,
+    "coins_with_material_candidate_published_last_24h": 1,
+    "coins_with_material_candidate_published_last_72h": 1,
     "rejections": {
-      "ASSET_IDENTITY_INSUFFICIENT": 137,
-      "NO_MATERIAL_EVENT_CLAUSE": 839,
+      "ASSET_IDENTITY_INSUFFICIENT": 138,
+      "MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE": 18,
+      "NO_MATERIAL_EVENT_CLAUSE": 836,
       "NO_SUBSTANTIVE_TEXT": 10118,
-      "PRICE_OR_BOT_NOISE": 10
+      "OTHER_ENTITY_SECURITY_OR_REGULATORY_EVENT": 5,
+      "OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER": 4,
+      "PRICE_OR_BOT_NOISE": 10,
+      "PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT": 22,
+      "TOKENOMICS_COMMENTARY_NOT_REPORTED_SUPPLY_CHANGE": 3
     },
     "source_claims_not_price_predictions": true,
     "verified_market_catalysts": 0
@@ -568,13 +580,32 @@
   "new_public_source_discovery_audit": {
     "advertised_existing_feed_count": 0,
     "domain_cooldown_hours": 72,
-    "domains_attempted": 0,
-    "domains_found_content": 0,
+    "domains_attempted": 2,
+    "domains_found_content": 1,
     "domains_skipped_due_to_recent_probe": 86,
-    "new_feed_items": 0,
+    "new_feed_items": 20,
     "not_verified_facts": true,
-    "sources": [],
-    "substantive_feed_items": 0
+    "sources": [
+      {
+        "advertised_feeds": [],
+        "article_count": 0,
+        "domain": "internetcomputer.org",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "OK",
+        "substantive": 0
+      },
+      {
+        "advertised_feeds": [
+          "https://www.sui.io/blog/rss.xml"
+        ],
+        "article_count": 20,
+        "domain": "sui.io",
+        "feed_status": "OK",
+        "home_status": "OK",
+        "substantive": 1
+      }
+    ],
+    "substantive_feed_items": 1
   },
   "official_assets": 100,
   "per_coin": {
@@ -585,11 +616,11 @@
     "coins_with_curated_project_source_context": 36,
     "coins_with_public_cross_exchange_market_data": 93,
     "coins_with_substantive_coin_specific_context": 100,
-    "coins_with_substantive_coinspecific_article_context": 58,
+    "coins_with_substantive_coinspecific_article_context": 61,
     "coins_with_substantive_dated_third_party_events": 0,
     "coins_with_substantive_project_background_combined": 100,
     "coins_with_substantive_project_source_context": 33,
-    "coins_without_substantive_coinspecific_article_context": 42,
+    "coins_without_substantive_coinspecific_article_context": 39,
     "coins_without_substantive_project_background": 2,
     "curated_exchange_only_docs_substantive": 0,
     "curated_issuer_docs_substantive": 8,
@@ -603,15 +634,15 @@
   "publisher_article_enrichment_audit": {
     "attempted": 20,
     "by_scope": {
-      "GLOBAL_UNRESOLVED": 5
+      "GLOBAL_UNRESOLVED": 10
     },
-    "cached_substantive_reused": 309,
+    "cached_substantive_reused": 314,
     "candidate_coins_targeted": 5,
     "candidate_coins_with_substantive_publisher_excerpt": 0,
-    "cumulative_substantive_current_corpus": 314,
+    "cumulative_substantive_current_corpus": 324,
     "selection_policy": "PREFER_UNCOVERED_COINS_THEN_SECTOR_AND_GLOBAL",
-    "substantive": 5,
-    "succeeded": 10
+    "substantive": 10,
+    "succeeded": 15
   },
   "quality_caveat": "Search origin and provider metrics are NOT independently verified causal asset claims.",
   "research_quality_gate": {
@@ -626,11 +657,11 @@
     "material_research_status": "PARTIAL_RESEARCH",
     "project_background_context_status": "COMPLETE",
     "project_background_not_fresh_catalyst": true,
-    "publisher_excerpts": 314,
+    "publisher_excerpts": 324,
     "publisher_source_attempted": 20,
     "raw_all_leads_denominator_unchanged": true,
     "reason": "Extraction and discovery are not proof of independently verified 24h causal facts.",
-    "substantive_context_share": 0.198,
+    "substantive_context_share": 0.1989,
     "substantive_context_target_met": false,
     "technical_source_integration": "PASSED"
   },
@@ -678,14 +709,14 @@
       },
       "direct_project_sitemap:DIRECT_SOURCE": {
         "article_extract_count": 0,
-        "distinct_source_domains": 4,
+        "distinct_source_domains": 6,
         "feed_summary_count": 0,
-        "published_date_missing": 6,
+        "published_date_missing": 10,
         "published_last_24h": 0,
         "published_last_72h": 0,
-        "substantive": 6,
+        "substantive": 10,
         "substantive_published_last_72h": 0,
-        "total": 6
+        "total": 10
       },
       "expanded:DIRECT_SOURCE": {
         "article_extract_count": 0,
@@ -704,7 +735,7 @@
         "feed_summary_count": 0,
         "published_date_missing": 0,
         "published_last_24h": 0,
-        "published_last_72h": 2949,
+        "published_last_72h": 2945,
         "substantive": 0,
         "substantive_published_last_72h": 0,
         "total": 9524
@@ -720,14 +751,25 @@
         "substantive_published_last_72h": 0,
         "total": 8
       },
+      "new_primary_source:DIRECT_SOURCE": {
+        "article_extract_count": 5,
+        "distinct_source_domains": 1,
+        "feed_summary_count": 15,
+        "published_date_missing": 0,
+        "published_last_24h": 0,
+        "published_last_72h": 0,
+        "substantive": 7,
+        "substantive_published_last_72h": 0,
+        "total": 20
+      },
       "research:DIRECT_SOURCE": {
-        "article_extract_count": 291,
+        "article_extract_count": 296,
         "distinct_source_domains": 82,
         "feed_summary_count": 2402,
         "published_date_missing": 10,
-        "published_last_24h": 188,
+        "published_last_24h": 186,
         "published_last_72h": 1107,
-        "substantive": 2291,
+        "substantive": 2296,
         "substantive_published_last_72h": 945,
         "total": 2862
       }
@@ -757,7 +799,19 @@
         "substantive": 1,
         "total": 1
       },
+      "COIN_SITE_SITEMAP_22691": {
+        "substantive": 2,
+        "total": 2
+      },
       "COIN_SITE_SITEMAP_3155": {
+        "substantive": 1,
+        "total": 1
+      },
+      "COIN_SITE_SITEMAP_34104": {
+        "substantive": 2,
+        "total": 2
+      },
+      "COIN_SITE_SITEMAP_35509": {
         "substantive": 1,
         "total": 1
       },
@@ -772,6 +826,10 @@
       "DEVELOPER_COMMUNITY": {
         "substantive": 0,
         "total": 1
+      },
+      "DYNAMIC_sui.io": {
+        "substantive": 6,
+        "total": 19
       },
       "GOVERNANCE_EVENTS": {
         "substantive": 1,
@@ -1286,7 +1344,7 @@
         "total": 10
       },
       "huggingface_blog": {
-        "substantive": 54,
+        "substantive": 59,
         "total": 72
       },
       "huggingface_transformers_releases": {
@@ -1602,8 +1660,8 @@
         "total": 10
       }
     },
-    "direct_research_substantive_count": 2291,
-    "direct_research_substantive_ratio": 0.8005,
+    "direct_research_substantive_count": 2296,
+    "direct_research_substantive_ratio": 0.8022,
     "direct_research_total": 2862,
     "disclaimer": "Substantive source text, not verified 24h causal evidence."
   },
