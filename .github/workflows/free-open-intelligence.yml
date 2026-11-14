@@ -39,6 +39,7 @@ jobs:
           import snapshot_governance_sources
           import event_evidence_dossiers
           import gdelt_primary_news
+          import free_crypto_original_articles
           print("All production research modules imported successfully")
           PY
 
@@ -110,6 +111,11 @@ jobs:
           assert dossiers["full_100_coin_dossiers"] and len(dossiers["coins"])==100
           assert dossiers["metrics"]["independently_verified_event_claims"]==0
           assert m["event_evidence_dossiers_file"]=="docs/intelligence/event_evidence_dossiers.json"
+          assert m["original_publisher_news_file"]=="docs/intelligence/coin_original_article_deepening.json"
+          expanded=json.loads((p/"coin_original_article_deepening.json").read_text())
+          assert expanded["schema_version"]=="free-index-to-original-publisher-v1"
+          assert expanded["original_url_only_substantive_news"]
+          assert c["original_news_publisher_deepening_audit"]["new_original_publisher_substantive_articles"]>=0
           assert m["gdelt_direct_publisher_file"]=="docs/intelligence/gdelt_original_articles.json"
           gdelt=json.loads((p/"gdelt_original_articles.json").read_text())
           assert gdelt["schema_version"]=="gdelt-original-articles-v1"
@@ -189,6 +195,7 @@ jobs:
             docs/intelligence/material_event_candidates.json
             docs/intelligence/event_evidence_dossiers.json
             docs/intelligence/gdelt_original_articles.json
+            docs/intelligence/coin_original_article_deepening.json
             docs/intelligence/quality_test_results.json
             docs/intelligence/manual_unlock_source_discrepancies.json
             docs/intelligence/snapshot_governance_events.json
@@ -218,6 +225,7 @@ jobs:
             docs/intelligence/material_event_candidates.json \
             docs/intelligence/event_evidence_dossiers.json \
             docs/intelligence/gdelt_original_articles.json \
+            docs/intelligence/coin_original_article_deepening.json \
             docs/intelligence/quality_test_results.json \
             docs/intelligence/snapshot_governance_events.json \
             docs/intelligence/material_event_research_queue.json \
