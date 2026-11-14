@@ -685,6 +685,15 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
         network=bool(network and live_collection),max_domains=26)
     if sitemap_events:
         events=deduplicate(events+sitemap_events)
+    # Actual news index -> ORIGINAL publisher HTML, not another RSS
+    # headline-only source. Rotate undercovered coins across scheduled runs.
+    try:from free_crypto_original_articles import collect as collect_original_news
+    except ImportError:from src.free_crypto_original_articles import collect as collect_original_news
+    original_news,original_news_history,original_news_audit=collect_original_news(
+        root,assets,events,cutoff,
+        network=bool(network and live_collection),max_coins=14)
+    if original_news:
+        events=deduplicate(events+original_news)
     # Independent publisher URL discovery without opaque Google News IDs.
     # GDELT is only an index. Only actual fetched body text becomes context;
     # index 'seendate' is never asserted as author publication time.
@@ -1258,6 +1267,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "public_snapshot_governance_audit":snapshot_audit,
       "coin_project_sitemap_article_audit":sitemap_audit,
       "gdelt_original_publisher_discovery_audit":gdelt_audit,
+      "original_news_publisher_deepening_audit":original_news_audit,
       "event_evidence_dossier_audit":event_dossiers["metrics"],
       "cross_source_schedule_discrepancy_audit":{
           "reviewed_discrepancy_cases":len(conflict_rows),
@@ -1332,6 +1342,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
        "event_evidence_dossiers_file":"docs/intelligence/event_evidence_dossiers.json",
        "gdelt_direct_publisher_file":"docs/intelligence/gdelt_original_articles.json",
+       "original_publisher_news_file":"docs/intelligence/coin_original_article_deepening.json",
        "manual_source_discrepancy_file":"docs/intelligence/manual_unlock_source_discrepancies.json",
        "snapshot_governance_file":"docs/intelligence/snapshot_governance_events.json",
        "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
@@ -1380,6 +1391,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"material_event_candidates.json",material_events)
     write(out/"event_evidence_dossiers.json",event_dossiers)
     write(out/"gdelt_original_articles.json",gdelt_history)
+    write(out/"coin_original_article_deepening.json",original_news_history)
     write(out/"snapshot_governance_events.json",snapshot_cache)
     write(out/"material_event_research_queue.json",material_queue)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
@@ -1455,6 +1467,7 @@ def main():
            "docs/intelligence/material_event_candidates.json",
            "docs/intelligence/event_evidence_dossiers.json",
            "docs/intelligence/gdelt_original_articles.json",
+           "docs/intelligence/coin_original_article_deepening.json",
            "docs/intelligence/quality_test_results.json",
            "docs/intelligence/snapshot_governance_events.json",
            "docs/intelligence/material_event_research_queue.json"],
