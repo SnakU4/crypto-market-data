@@ -7,7 +7,7 @@ import tempfile
 import unittest
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"src"))
 import gdelt_primary_news as m
-NOW=dt.datetime(2026,11,14,18,45,tzinfo=dt.timezone.utc)
+NOW=dt.datetime.now(dt.timezone.utc)
 ASSET={"cmc_id":7083,"symbol":"UNI","name":"Uniswap"}
 SOURCE="https://example.org/crypto/uniswap-governance-vote"
 BODY=("Uniswap governance members opened a public vote on a possible "
@@ -17,7 +17,8 @@ BODY=("Uniswap governance members opened a public vote on a possible "
       "by several delegates and a suggested implementation schedule. "
       "This is a source report only, not proof of an executed onchain vote.")
 
-def rec(seen="20261114T173000Z"):
+def rec(seen=None):
+    seen=seen or (NOW-dt.timedelta(hours=1)).strftime("%Y%m%dT%H%M%SZ")
     return {"title":"Uniswap governance vote on protocol fee policy",
       "url":SOURCE,"seendate":seen,"domain":"example.org"}
 
@@ -31,7 +32,8 @@ class Tests(unittest.TestCase):
             self.assertEqual(audit["direct_publisher_articles_new"],1)
             self.assertEqual(len(rows),1)
             self.assertIsNone(rows[0]["published_utc"])
-            self.assertEqual(rows[0]["index_seen_utc"],"2026-11-14T17:30:00Z")
+            self.assertEqual(rows[0]["index_seen_utc"],
+                (NOW-dt.timedelta(hours=1)).replace(microsecond=0).isoformat().replace("+00:00","Z"))
             self.assertTrue(rows[0]["index_seen_is_not_publication_time"])
             self.assertEqual(rows[0]["candidate_cmc_ids"],[7083])
             p=pathlib.Path(tmp)/m.PATH;p.parent.mkdir(parents=True,exist_ok=True)
@@ -47,7 +49,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(row,None)
         self.assertEqual(reason,"NO_PUBLIC_MATERIAL_PUBLISHER_URL")
     def test_future_index_date_and_wrong_publisher_title_rejected(self):
-        row,reason=m.candidate(ASSET,rec("20261115T100000Z"),NOW,
+        row,reason=m.candidate(ASSET,rec((NOW+dt.timedelta(days=1)).strftime("%Y%m%dT%H%M%SZ")),NOW,
              lambda _:BODY,lambda *a:True)
         self.assertEqual(row,None)
         self.assertEqual(reason,"POST_CUTOFF_INDEX_ROW")
