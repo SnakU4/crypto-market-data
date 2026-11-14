@@ -26,7 +26,21 @@ jobs:
           python-version: '3.12'
 
       - name: Verify production code syntax; optional offline tests run manually
-        run: python -m py_compile src/free_open_intelligence.py src/coin_context_sources.py src/targeted_primary_context.py src/primary_source_discovery.py src/coin_news_resolution.py src/coin_primary_feed_research.py src/coin_repository_releases.py src/coin_project_sitemap_news.py src/material_event_intelligence.py src/snapshot_governance_sources.py src/event_evidence_dossiers.py src/gdelt_primary_news.py
+        run: |
+          python -m compileall -q src
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "src")
+          import free_open_intelligence
+          import coin_primary_feed_research
+          import coin_project_sitemap_news
+          import coin_repository_releases
+          import material_event_intelligence
+          import snapshot_governance_sources
+          import event_evidence_dossiers
+          import gdelt_primary_news
+          print("All production research modules imported successfully")
+          PY
 
       - name: Integrate all research planes and EXECUTE bounded free follow-up searches
         run: |
