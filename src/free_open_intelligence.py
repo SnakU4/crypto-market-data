@@ -965,6 +965,29 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     try:from material_event_intelligence import followup_queue as material_followups
     except ImportError:from src.material_event_intelligence import followup_queue as material_followups
     material_queue=material_followups(material_events)
+    # Manually observed cross-source date/amount contradictions are deeper
+    # research leads, not automatically verified token release events.
+    conflict_doc=read(root/"docs/intelligence/manual_unlock_source_discrepancies.json")
+    conflict_rows=[];asset_ids={int(a["cmc_id"]) for a in assets}
+    conflict_seen=parse_time(conflict_doc.get("observation_utc"))
+    if conflict_seen and conflict_seen<=cutoff:
+        for finding in conflict_doc.get("findings") or []:
+            if not isinstance(finding,dict):continue
+            cid=finding.get("cmc_id")
+            sources=finding.get("source_comparison") or []
+            if cid not in asset_ids or len({x.get("url") for x in sources if isinstance(x,dict)})<2:
+                continue
+            conflict_rows.append({"cmc_id":cid,"symbol":finding.get("symbol"),
+                "category":finding.get("category"),
+                "event":finding.get("event"),
+                "source_url_count":len(sources),
+                "unresolved":finding.get("unresolved_discrepancies") or [],
+                "research_next":finding.get("research_next") or [],
+                "status":"MULTIPLE_PUBLISHED_SCHEDULES_DISAGREE_NO_ONCHAIN_EXECUTION_CONFIRMED"})
+    conflicts_by_cid={x["cmc_id"]:x for x in conflict_rows}
+    for item in material_queue["cases"]:
+        item["cross_source_discrepancy_to_investigate"]=conflicts_by_cid.get(item["cmc_id"])
+    material_events["unresolved_cross_source_schedule_disagreements"]=conflict_rows
     g={"cutoff_utc":iso(cutoff),"market_context":market.get("market_context"),
        "global_research_quantitative_families":global_research_families,
        "unassigned_structured_counts_by_source":dict(global_structured_counts),
@@ -1235,6 +1258,12 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "coin_project_sitemap_article_audit":sitemap_audit,
       "gdelt_original_publisher_discovery_audit":gdelt_audit,
       "event_evidence_dossier_audit":event_dossiers["metrics"],
+      "cross_source_schedule_discrepancy_audit":{
+          "reviewed_discrepancy_cases":len(conflict_rows),
+          "still_unresolved":len(conflict_rows),
+          "independently_verified_token_movements":0,
+          "sources_may_use_different_date_conventions":True,
+          "source_conflicts_are_not_trading_signals":True},
       "material_event_triage":{
           "coins_with_any_material_event_candidate":material_events["coins_with_any_material_event_candidate"],
           "coins_with_material_candidate_published_last_24h":material_events["coins_with_material_candidate_published_last_24h"],
@@ -1302,6 +1331,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
        "event_evidence_dossiers_file":"docs/intelligence/event_evidence_dossiers.json",
        "gdelt_direct_publisher_file":"docs/intelligence/gdelt_original_articles.json",
+       "manual_source_discrepancy_file":"docs/intelligence/manual_unlock_source_discrepancies.json",
        "snapshot_governance_file":"docs/intelligence/snapshot_governance_events.json",
        "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
        "knowledge_file":"docs/intelligence/knowledge_index.json",
