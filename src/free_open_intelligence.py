@@ -1443,6 +1443,7 @@ def main():
     if os.environ.get("GITHUB_ACTIONS")=="true" and a.out is None:
         import subprocess,sys
         test_names=[
+            "test_manual_primary_research.py",
             "test_free_crypto_original_articles.py",
             "test_gdelt_primary_news.py","test_event_evidence_dossiers.py",
             "test_material_event_intelligence.py",
