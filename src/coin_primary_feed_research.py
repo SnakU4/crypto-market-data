@@ -13,6 +13,7 @@ import datetime as dt
 import hashlib
 import json
 import pathlib
+import re
 import urllib.parse
 
 UTC=dt.timezone.utc
