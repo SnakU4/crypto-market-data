@@ -1382,7 +1382,38 @@ def main():
     # data paths; the workflow still owns commits, publishing and permissions.
     import os
     if os.environ.get("GITHUB_ACTIONS")=="true" and a.out is None:
-        import subprocess
+        import subprocess,sys
+        test_names=[
+            "test_gdelt_primary_news.py","test_event_evidence_dossiers.py",
+            "test_material_event_intelligence.py",
+            "test_snapshot_governance_sources.py",
+            "test_coin_primary_feed_research.py",
+            "test_coin_repository_releases.py",
+            "test_coin_project_sitemap_news.py",
+        ]
+        tests=[];failed=0
+        for name in test_names:
+            try:
+                t=subprocess.run([sys.executable,"-m","unittest","discover",
+                    "-s","tests","-p",name,"-q"],cwd=ROOT,
+                    capture_output=True,text=True,timeout=28)
+                out=(t.stdout+"\n"+t.stderr).strip()[-3000:]
+                result={"suite":name,"status":"PASSED" if t.returncode==0 else "FAILED",
+                    "log_tail":out}
+            except subprocess.TimeoutExpired:
+                result={"suite":name,"status":"TIMEOUT","log_tail":"Over 28 seconds"}
+            failed+=int(result["status"]!="PASSED")
+            tests.append(result)
+            print("[OFFLINE UNIT QUALITY]",name,result["status"],flush=True)
+        test_audit={"schema_version":"cmc100-manual-quality-tests-v1",
+            "run_utc":iso(dt.datetime.now(UTC)),"suites":tests,
+            "suite_count":len(tests),"passed_suites":len(tests)-failed,
+            "failed_suites":failed,
+            "status":"PASSED" if failed==0 else "REQUIRES_FIX",
+            "tests_are_offline_no_external_api":True,
+            "unit_tests_are_not_independent_market_catalyst_verification":True}
+        write(ROOT/"docs/intelligence/quality_test_results.json",test_audit)
+        if failed:print("[QUALITY AUDIT] Offline tests require correction; production source research remains partial",flush=True)
         subprocess.run(["git","add","--",
            "docs/intelligence/primary_coin_context.json",
            "docs/intelligence/google_news_resolution_history.json",
@@ -1393,6 +1424,7 @@ def main():
            "docs/intelligence/material_event_candidates.json",
            "docs/intelligence/event_evidence_dossiers.json",
            "docs/intelligence/gdelt_original_articles.json",
+           "docs/intelligence/quality_test_results.json",
            "docs/intelligence/snapshot_governance_events.json",
            "docs/intelligence/material_event_research_queue.json"],
            cwd=ROOT,check=True,timeout=15)
