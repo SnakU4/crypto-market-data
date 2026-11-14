@@ -47,7 +47,7 @@
       "task_id": "T:200d08633937"
     },
     {
-      "results": 5,
+      "results": 8,
       "status": "OK",
       "task_id": "T:fc35c83f416c"
     },
@@ -406,17 +406,17 @@
   "evidence_counts": {
     "adjacent_full_event_rows": 709,
     "adjacent_read_index_event_rows": 500,
-    "canonical_research_leads": 13210,
+    "canonical_research_leads": 13219,
     "cumulative_linked_repository_release_events": 8,
     "direct_publisher_article_excerpts": 328,
     "direct_publisher_article_fetch_attempted": 5,
     "engine_rows": 3218,
     "expanded_rows": 10339,
-    "free_adaptive_followup_leads": 212,
+    "free_adaptive_followup_leads": 215,
     "gdelt_original_publisher_article_items": 0,
     "global_research_quantitative_data_families": 3,
     "integrated_event_rows_before_dedup": 14090,
-    "long_excerpts_by_character_count_not_claim_verification": 6150,
+    "long_excerpts_by_character_count_not_claim_verification": 6159,
     "manual_high_context_selection_count": 300,
     "manual_verified_source_annotations_loaded": 0,
     "new_coin_project_feed_events": 9,
@@ -425,7 +425,7 @@
     "project_sitemap_substantive_article_items": 34,
     "research_event_rows": 3042,
     "snapshot_public_governance_proposals": 28,
-    "substantive_source_excerpt_leads": 2697
+    "substantive_source_excerpt_leads": 2706
   },
   "excluded_ambiguous_okx_structured_records": 2,
   "gdelt_original_publisher_discovery_audit": {
@@ -453,11 +453,14 @@
     "CI_uses_no_LLM_or_paid_api": true,
     "coin_count_with_reviewed_original_publication": 14,
     "date_only_never_promoted_to_timestamp": true,
+    "earlier_source_versions_preserved": 1,
     "event_occurrence_is_not_verified_token_price_effect": true,
     "manual_two_primary_publisher_event_confirmations": 2,
     "original_publications_available_at_cutoff": 14,
-    "original_publications_new": 4,
+    "original_publications_new": 0,
     "source_identity_rejections": {},
+    "source_review_corrections_new": 1,
+    "source_review_revisions_never_backdated": true,
     "source_text_not_independent_claim_verification": true,
     "source_type": "REVIEWED_ORIGINAL_PUBLISHER_DOCUMENTS"
   },
@@ -476,19 +479,19 @@
     "coins_with_material_candidate_published_last_24h": 1,
     "coins_with_material_candidate_published_last_72h": 2,
     "rejections": {
-      "ASSET_IDENTITY_INSUFFICIENT": 137,
+      "ASSET_IDENTITY_INSUFFICIENT": 138,
       "MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE": 19,
       "NOT_A_NAMED_GOVERNANCE_DECISION_OR_PROPOSAL": 6,
       "NO_EXPLICIT_LEGAL_REGULATOR_ACTION_IN_HEADLINE": 11,
       "NO_INCIDENT_IN_TITLE_SECURITY_ENGINEERING_ONLY": 5,
       "NO_LISTING_OR_DELISTING_IN_TITLE": 1,
-      "NO_MATERIAL_EVENT_CLAUSE": 877,
+      "NO_MATERIAL_EVENT_CLAUSE": 886,
       "NO_SUBSTANTIVE_TEXT": 10118,
       "OTHER_ENTITY_SECURITY_OR_REGULATORY_EVENT": 5,
       "OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER": 4,
       "PRICE_OR_BOT_NOISE": 10,
       "PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT": 23,
-      "TOKENOMICS_CLAIM_CONCERNS_OTHER_ASSET_OR_BACKGROUND": 12,
+      "TOKENOMICS_CLAIM_CONCERNS_OTHER_ASSET_OR_BACKGROUND": 11,
       "TOKENOMICS_COMMENTARY_NOT_REPORTED_SUPPLY_CHANGE": 3,
       "TOKEN_ECONOMIC_OPINION_NOT_ACTION": 3
     },
@@ -498,167 +501,177 @@
   "new_public_source_discovery_audit": {
     "advertised_existing_feed_count": 0,
     "domain_cooldown_hours": 72,
-    "domains_attempted": 0,
+    "domains_attempted": 1,
     "domains_found_content": 0,
     "domains_skipped_due_to_recent_probe": 98,
     "new_feed_items": 0,
     "not_verified_facts": true,
-    "sources": [],
+    "sources": [
+      {
+        "advertised_feeds": [],
+        "article_count": 0,
+        "domain": "cryptodaily.co.uk",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "OK",
+        "substantive": 0
+      }
+    ],
     "substantive_feed_items": 0
   },
   "official_assets": 100,
   "original_news_publisher_deepening_audit": {
     "by_coin": [
       {
-        "cmc_id": 36341,
+        "cmc_id": 512,
+        "index_articles": 6,
+        "index_status": "OK",
+        "pages_attempted": 1,
+        "publisher_substantive": 1,
+        "rejections": {
+          "INDEX_IDENTITY_INSUFFICIENT": 5
+        },
+        "symbol": "XLM"
+      },
+      {
+        "cmc_id": 1027,
+        "index_articles": 12,
+        "index_status": "OK",
+        "pages_attempted": 3,
+        "publisher_substantive": 2,
+        "rejections": {
+          "INDEX_IDENTITY_INSUFFICIENT": 1,
+          "ORIGINAL_PUBLISHER_NOT_READABLE": 1
+        },
+        "symbol": "ETH"
+      },
+      {
+        "cmc_id": 1321,
         "index_articles": 0,
-        "index_status": "NETWORK_OR_PARSE_ERROR",
+        "index_status": "OK",
         "pages_attempted": 0,
         "publisher_substantive": 0,
         "rejections": {},
-        "symbol": "ASTER"
+        "symbol": "ETC"
       },
       {
-        "cmc_id": 36507,
+        "cmc_id": 1437,
         "index_articles": 1,
         "index_status": "OK",
         "pages_attempted": 1,
-        "publisher_substantive": 0,
-        "rejections": {
-          "ORIGINAL_PUBLISHER_NOT_READABLE": 1
-        },
-        "symbol": "PUMP"
+        "publisher_substantive": 1,
+        "rejections": {},
+        "symbol": "ZEC"
       },
       {
-        "cmc_id": 36645,
+        "cmc_id": 1831,
         "index_articles": 0,
         "index_status": "OK",
         "pages_attempted": 0,
         "publisher_substantive": 0,
         "rejections": {},
-        "symbol": "XPL"
+        "symbol": "BCH"
       },
       {
-        "cmc_id": 38482,
-        "index_articles": 0,
+        "cmc_id": 1839,
+        "index_articles": 6,
         "index_status": "OK",
-        "pages_attempted": 0,
-        "publisher_substantive": 0,
-        "rejections": {},
-        "symbol": "FF"
-      },
-      {
-        "cmc_id": 38590,
-        "index_articles": 0,
-        "index_status": "OK",
-        "pages_attempted": 0,
-        "publisher_substantive": 0,
-        "rejections": {},
-        "symbol": "币安人生"
-      },
-      {
-        "cmc_id": 38828,
-        "index_articles": 0,
-        "index_status": "OK",
-        "pages_attempted": 0,
-        "publisher_substantive": 0,
-        "rejections": {},
-        "symbol": "KITE"
-      },
-      {
-        "cmc_id": 38849,
-        "index_articles": 0,
-        "index_status": "OK",
-        "pages_attempted": 0,
-        "publisher_substantive": 0,
-        "rejections": {},
-        "symbol": "PIEVERSE"
-      },
-      {
-        "cmc_id": 38892,
-        "index_articles": 12,
-        "index_status": "OK",
-        "pages_attempted": 1,
-        "publisher_substantive": 0,
-        "rejections": {
-          "INDEX_IDENTITY_INSUFFICIENT": 11,
-          "PUBLISHER_BODY_ASSET_IDENTITY_MISMATCH": 1
-        },
-        "symbol": "STABLE"
-      },
-      {
-        "cmc_id": 1,
-        "index_articles": 12,
-        "index_status": "OK",
-        "pages_attempted": 3,
-        "publisher_substantive": 0,
-        "rejections": {
-          "INDEX_IDENTITY_INSUFFICIENT": 3,
-          "ORIGINAL_PUBLISHER_NOT_READABLE": 3
-        },
-        "symbol": "BTC"
-      },
-      {
-        "cmc_id": 2,
-        "index_articles": 0,
-        "index_status": "OK",
-        "pages_attempted": 0,
-        "publisher_substantive": 0,
-        "rejections": {},
-        "symbol": "LTC"
-      },
-      {
-        "cmc_id": 52,
-        "index_articles": 12,
-        "index_status": "OK",
-        "pages_attempted": 3,
+        "pages_attempted": 2,
         "publisher_substantive": 1,
         "rejections": {
           "INDEX_IDENTITY_INSUFFICIENT": 4,
-          "ORIGINAL_PUBLISHER_NOT_READABLE": 1,
-          "ORIGINAL_PUBLISHER_NOT_SUBSTANTIVE": 1
+          "INDEX_LINK_NOT_SUITABLE_ORIGINAL_ARTICLE": 1
         },
-        "symbol": "XRP"
+        "symbol": "BNB"
       },
       {
-        "cmc_id": 74,
-        "index_articles": 10,
+        "cmc_id": 1958,
+        "index_articles": 12,
+        "index_status": "OK",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {
+          "INDEX_IDENTITY_INSUFFICIENT": 12
+        },
+        "symbol": "TRX"
+      },
+      {
+        "cmc_id": 1975,
+        "index_articles": 6,
         "index_status": "OK",
         "pages_attempted": 3,
         "publisher_substantive": 3,
         "rejections": {
-          "INDEX_IDENTITY_INSUFFICIENT": 5
+          "INDEX_IDENTITY_INSUFFICIENT": 1
         },
-        "symbol": "DOGE"
+        "symbol": "LINK"
       },
       {
-        "cmc_id": 131,
+        "cmc_id": 2010,
+        "index_articles": 6,
+        "index_status": "OK",
+        "pages_attempted": 3,
+        "publisher_substantive": 1,
+        "rejections": {
+          "INDEX_IDENTITY_INSUFFICIENT": 1,
+          "ORIGINAL_PUBLISHER_NOT_READABLE": 2
+        },
+        "symbol": "ADA"
+      },
+      {
+        "cmc_id": 2280,
+        "index_articles": 1,
+        "index_status": "OK",
+        "pages_attempted": 1,
+        "publisher_substantive": 1,
+        "rejections": {},
+        "symbol": "FIL"
+      },
+      {
+        "cmc_id": 3077,
         "index_articles": 0,
         "index_status": "OK",
         "pages_attempted": 0,
         "publisher_substantive": 0,
         "rejections": {},
-        "symbol": "DASH"
+        "symbol": "VET"
       },
       {
-        "cmc_id": 328,
-        "index_articles": 3,
+        "cmc_id": 3155,
+        "index_articles": 12,
         "index_status": "OK",
         "pages_attempted": 0,
         "publisher_substantive": 0,
         "rejections": {
-          "INDEX_IDENTITY_INSUFFICIENT": 3
+          "INDEX_IDENTITY_INSUFFICIENT": 12
         },
-        "symbol": "XMR"
+        "symbol": "QNT"
+      },
+      {
+        "cmc_id": 3602,
+        "index_articles": 0,
+        "index_status": "OK",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "BSV"
+      },
+      {
+        "cmc_id": 3635,
+        "index_articles": 0,
+        "index_status": "OK",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "CRO"
       }
     ],
-    "cached_original_publisher_articles": 3,
+    "cached_original_publisher_articles": 7,
     "coins_index_queried": 14,
-    "coins_with_new_original_article": 2,
-    "failed_index_queries": 1,
-    "new_original_publisher_substantive_articles": 4,
+    "coins_with_new_original_article": 7,
+    "failed_index_queries": 0,
+    "new_original_publisher_substantive_articles": 10,
     "no_content_is_not_no_news": true,
-    "publisher_pages_attempted": 11,
+    "publisher_pages_attempted": 14,
     "source_index_rate_limited": false
   },
   "per_coin": {
@@ -772,7 +785,7 @@
     "publisher_source_attempted": 5,
     "raw_all_leads_denominator_unchanged": true,
     "reason": "Extraction and discovery are not proof of independently verified 24h causal facts.",
-    "substantive_context_share": 0.2042,
+    "substantive_context_share": 0.2047,
     "substantive_context_target_met": true,
     "technical_source_integration": "PASSED"
   },
@@ -820,14 +833,14 @@
       },
       "direct_news_publisher:DIRECT_SOURCE": {
         "article_extract_count": 0,
-        "distinct_source_domains": 4,
+        "distinct_source_domains": 9,
         "feed_summary_count": 0,
         "published_date_missing": 0,
-        "published_last_24h": 1,
-        "published_last_72h": 1,
-        "substantive": 6,
-        "substantive_published_last_72h": 1,
-        "total": 6
+        "published_last_24h": 3,
+        "published_last_72h": 4,
+        "substantive": 15,
+        "substantive_published_last_72h": 4,
+        "total": 15
       },
       "direct_project_feed:DIRECT_SOURCE": {
         "article_extract_count": 0,
@@ -868,7 +881,7 @@
         "feed_summary_count": 0,
         "published_date_missing": 0,
         "published_last_24h": 0,
-        "published_last_72h": 2841,
+        "published_last_72h": 2840,
         "substantive": 0,
         "substantive_published_last_72h": 0,
         "total": 9524
@@ -900,10 +913,10 @@
         "distinct_source_domains": 82,
         "feed_summary_count": 2402,
         "published_date_missing": 10,
-        "published_last_24h": 157,
-        "published_last_72h": 1100,
+        "published_last_24h": 150,
+        "published_last_72h": 1098,
         "substantive": 2305,
-        "substantive_published_last_72h": 940,
+        "substantive_published_last_72h": 939,
         "total": 2862
       },
       "snapshot_governance:DIRECT_SOURCE": {
@@ -919,13 +932,41 @@
       }
     },
     "by_source_id": {
+      "COIN_NEWS_ORIGINAL_1027": {
+        "substantive": 2,
+        "total": 2
+      },
+      "COIN_NEWS_ORIGINAL_1437": {
+        "substantive": 1,
+        "total": 1
+      },
+      "COIN_NEWS_ORIGINAL_1839": {
+        "substantive": 1,
+        "total": 1
+      },
+      "COIN_NEWS_ORIGINAL_1975": {
+        "substantive": 3,
+        "total": 3
+      },
+      "COIN_NEWS_ORIGINAL_2010": {
+        "substantive": 1,
+        "total": 1
+      },
       "COIN_NEWS_ORIGINAL_21159": {
+        "substantive": 1,
+        "total": 1
+      },
+      "COIN_NEWS_ORIGINAL_2280": {
         "substantive": 1,
         "total": 1
       },
       "COIN_NEWS_ORIGINAL_26997": {
         "substantive": 2,
         "total": 2
+      },
+      "COIN_NEWS_ORIGINAL_512": {
+        "substantive": 1,
+        "total": 1
       },
       "COIN_NEWS_ORIGINAL_52": {
         "substantive": 1,
@@ -1300,8 +1341,8 @@
         "total": 25
       },
       "coinjournal_news": {
-        "substantive": 8,
-        "total": 8
+        "substantive": 7,
+        "total": 7
       },
       "coinspeaker_news": {
         "substantive": 10,
