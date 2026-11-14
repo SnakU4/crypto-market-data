@@ -694,6 +694,17 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
         network=bool(network and live_collection),max_coins=14)
     if original_news:
         events=deduplicate(events+original_news)
+    # A limited number of genuine first-party publications was reviewed
+    # directly by ChatGPT on publicly readable originals. Preserve these
+    # source summaries with first-observed timestamps; no paid model calls
+    # occur on the GitHub runner and no claim gains independent verification.
+    try:from manual_primary_research import collect as collect_reviewed_publications
+    except ImportError:from src.manual_primary_research import collect as collect_reviewed_publications
+    reviewed,reviewed_history,reviewed_audit=collect_reviewed_publications(
+        root,assets,dt.datetime.now(UTC) if live_collection else cutoff,
+        live=live_collection)
+    if reviewed:
+        events=deduplicate(events+reviewed)
     # Independent publisher URL discovery without opaque Google News IDs.
     # GDELT is only an index. Only actual fetched body text becomes context;
     # index 'seendate' is never asserted as author publication time.
@@ -1040,6 +1051,8 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
         for e in source_items:
             if e.get("source_project_mapping") or e.get("source_plane")=="linked_project_repository":
                 source_types["PROJECT_SOFTWARE_OR_GOVERNANCE_ACTIVITY"]+=1
+            elif e.get("source_plane")=="manual_original_research":
+                source_types["ORIGINAL_DOCUMENT_MANUALLY_REVIEWED_NOT_FACT_VERIFIED"]+=1
             elif e.get("source_plane")=="direct_project_feed":
                 source_types["PROJECT_WEBSITE_PUBLICATION"]+=1
             else:
@@ -1268,6 +1281,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "coin_project_sitemap_article_audit":sitemap_audit,
       "gdelt_original_publisher_discovery_audit":gdelt_audit,
       "original_news_publisher_deepening_audit":original_news_audit,
+      "manual_primary_publication_review_audit":reviewed_audit,
       "event_evidence_dossier_audit":event_dossiers["metrics"],
       "cross_source_schedule_discrepancy_audit":{
           "reviewed_discrepancy_cases":len(conflict_rows),
@@ -1343,6 +1357,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "event_evidence_dossiers_file":"docs/intelligence/event_evidence_dossiers.json",
        "gdelt_direct_publisher_file":"docs/intelligence/gdelt_original_articles.json",
        "original_publisher_news_file":"docs/intelligence/coin_original_article_deepening.json",
+       "manual_original_publication_file":"docs/intelligence/primary_web_review_evidence.json",
        "manual_source_discrepancy_file":"docs/intelligence/manual_unlock_source_discrepancies.json",
        "snapshot_governance_file":"docs/intelligence/snapshot_governance_events.json",
        "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
@@ -1392,6 +1407,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"event_evidence_dossiers.json",event_dossiers)
     write(out/"gdelt_original_articles.json",gdelt_history)
     write(out/"coin_original_article_deepening.json",original_news_history)
+    write(out/"primary_web_review_evidence.json",reviewed_history)
     write(out/"snapshot_governance_events.json",snapshot_cache)
     write(out/"material_event_research_queue.json",material_queue)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
@@ -1469,6 +1485,7 @@ def main():
            "docs/intelligence/event_evidence_dossiers.json",
            "docs/intelligence/gdelt_original_articles.json",
            "docs/intelligence/coin_original_article_deepening.json",
+           "docs/intelligence/primary_web_review_evidence.json",
            "docs/intelligence/quality_test_results.json",
            "docs/intelligence/snapshot_governance_events.json",
            "docs/intelligence/material_event_research_queue.json"],
