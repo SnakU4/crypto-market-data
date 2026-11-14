@@ -14,41 +14,11 @@
       "undated": 0
     },
     "1027": {
-      "candidate_count": 1,
-      "categories": {
-        "SECURITY_INCIDENT": 1
-      },
+      "candidate_count": 0,
+      "categories": {},
       "cmc_id": 1027,
-      "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
-      "events": [
-        {
-          "category": "SECURITY_INCIDENT",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 1027,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:6324551bced68b81705469",
-          "first_observed_utc": "2026-11-06T14:06:13Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-05-12T00:00:00Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "blog.ethereum.org",
-          "source_event_id": "research:f4f24c71181597b091",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "An Ethereum Working Group consisting of wallet developers, security firms and the Ethereum Foundation’s Trillion Dollar Security Initiative today launched an open standard designed to end blind signing — a structural flaw that has contributed to billions in user losses, including the Bybit hack. Ethereum Foundation’s Trillion Dollar Security Initiative...",
-          "source_id": "ethereum_blog",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://blog.ethereum.org/en/2026/05/12/clear-signing-announcement",
-          "subtypes": [
-            "FUNDS_OR_SERVICE_COMPROMISE"
-          ],
-          "symbol": "ETH",
-          "title": "Clear Signing: Making Transaction Approvals Safer on Ethereum",
-          "token_price_mechanism_verified": false
-        }
-      ],
+      "event_coverage_status": "NO_MATERIAL_CANDIDATE_FOUND_NOT_PROOF_OF_NO_EVENT",
+      "events": [],
       "name": "Ethereum",
       "recent_24h": 0,
       "recent_72h": 0,
@@ -92,42 +62,13 @@
       "undated": 0
     },
     "11840": {
-      "candidate_count": 4,
+      "candidate_count": 1,
       "categories": {
-        "GOVERNANCE": 1,
-        "REGULATORY_LEGAL": 1,
-        "TOKENOMICS": 2
+        "GOVERNANCE": 1
       },
       "cmc_id": 11840,
       "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
       "events": [
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11840,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:f6e581ab9e6d9876132ebd",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-08-15T03:54:41Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "gov.optimism.io",
-          "source_event_id": "research:4cec615e4144ec0997",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "I am putting together OP Security Proxy, which is a fast JSON-RPC middleware layer I wrote in Rust. You can check out the code at GitHub - Ishant5436/op-sec-proxy · GitHub . It essentially sits between a standard wallet or client and the public Optimism RPC nodes. The core mechanic is that whenever a transaction goes out via eth_sendRawTransaction, the proxy catches it. It then uses the revm engine to fork the network state locally and run a quick simulation. If it detects that the transaction is going to revert, halt, or burn the whole gas limit without touching the state, the proxy just drops it before it ever hits the public mempool. I bui",
-          "source_id": "optimism_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://gov.optimism.io/t/op-security-proxy-a-local-rpc-middleware-to-prevent-paying-for-failed-l2-executions/10810",
-          "subtypes": [
-            "TOKEN_BURN"
-          ],
-          "symbol": "OP",
-          "title": "OP Security Proxy: A local RPC middleware to prevent paying for failed L2 executions",
-          "token_price_mechanism_verified": false
-        },
         {
           "category": "GOVERNANCE",
           "claim_assertion_status": "HYPOTHESIS_OR_PROPOSAL",
@@ -154,60 +95,6 @@
           "symbol": "OP",
           "title": "Maintenance Upgrade Proposal: Unichain ProxyAdmin Owner Transition to Standard Optimism Governance",
           "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11840,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:7bbb131f1e57af98ce4091",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-09-04T11:02:28Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "gov.optimism.io",
-          "source_event_id": "research:c6dec1ad627e22a631",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Hi everyone. I am a solo systems developer building OP Security Proxy ( GitHub - Ishant5436/op-sec-proxy · GitHub ), which is an open-source JSON-RPC middleware written in Rust that intercepts and simulates transactions before broadcasting to OP Stack nodes. On EVM rollups, end users and automated agents pay gas fees even when transactions revert on chain due to stale oracle states, localized slippage, or sandwich attacks. For retail users, burning gas on a failed execution creates frustration, and for wallet teams it leads to avoidable support tickets. The proxy sits between standard wallets or clients and public Optimism RPC nodes. When a c",
-          "source_id": "optimism_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://gov.optimism.io/t/builder-grant-proposal-op-security-proxy-local-pre-execution-revert-interception-for-the-superchain/10845",
-          "subtypes": [
-            "TOKEN_BURN"
-          ],
-          "symbol": "OP",
-          "title": "[Builder Grant Proposal] OP Security Proxy: Local Pre-Execution & Revert Interception for the Superchain",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11840,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:c7063866f4c08658c76d30",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-29T14:44:31Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "gov.optimism.io",
-          "source_event_id": "research:932169e10bd1331573",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Proposal Type : Rights protection Executive Summary The Optimism Foundation requests approval to offer select partners a rebate on the sequencer fees generated by activity they bring to OP Mainnet. Rebates may be used only for activity critical market development partners bring, never to general network activity. Because a rebate is a share of fees that would not exist without the partner, it adds a performance-based incentive to the partnership toolkit without spending OP. Motivation Growing OP Mainnet is one of the Collective’s core objectives, and partnerships are one of the most effective ways to do it. Apps and institutions that move rea",
-          "source_id": "optimism_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://gov.optimism.io/t/proposal-for-sequencer-fee-rebates-on-op-mainnet/10940",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "OP",
-          "title": "Proposal for Sequencer Fee Rebates on OP Mainnet",
-          "token_price_mechanism_verified": false
         }
       ],
       "name": "Optimism",
@@ -217,123 +104,13 @@
       "undated": 0
     },
     "11841": {
-      "candidate_count": 10,
+      "candidate_count": 1,
       "categories": {
-        "REGULATORY_LEGAL": 5,
-        "SECURITY_INCIDENT": 3,
-        "TOKENOMICS": 2
+        "TOKENOMICS": 1
       },
       "cmc_id": 11841,
       "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
       "events": [
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:75e61e0cad6f437d362b0b",
-          "first_observed_utc": "2026-11-13T07:07:03Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-06-03T20:41:02Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "blog.arbitrum.io",
-          "source_event_id": "research:e63bcd70a3f59ed600",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Mastercard has announced a major expansion of its global settlement capabilities , choosing Arbitrum as one of the networks to support its new onchain infrastructure. As payment flows shift toward an internet-native paradigm, Mastercard is making 24/7 financial operations a reality by introducing intraday, weekend, and holiday settlement options. By routing regulated stablecoins like USDC and PYUSD through Arbitrum, Mastercard provides near-instant cross-border velocity for its issuers and acquirers by leveraging the network’s multi-billion dollar stablecoin ecosystem . While various blockchains were chosen for this expansion, Mastercard’s de",
-          "source_id": "arbitrum_blog",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://blog.arbitrum.io/mastercard-stablecoin-settlement/",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "ARB",
-          "title": "Mastercard Taps Arbitrum For Global Stablecoin Settlement",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:6eb022a66e686b12a4a4a4",
-          "first_observed_utc": "2026-11-13T07:07:03Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-06-12T19:10:51Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "blog.arbitrum.io",
-          "source_event_id": "research:0d0c2f096022de10ed",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "LG Electronics is piloting an onchain advertising network on Arbitrum. Developed by the company's Blockchain Research Lab, the project tests whether advertising performance can be recorded in a form that the people who rely on it can check. The work is aimed at one of digital advertising's oldest complaints - the industry counts everything and lets almost nobody check the count. Impressions, clicks and conversions are measured inside closed systems; settlement arrives weeks later through processes neither advertiser nor publisher can inspect; and disputes come down to contracts and audits. WARC forecasts global advertising spend at $1.3 trill",
-          "source_id": "arbitrum_blog",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://blog.arbitrum.io/lg-electronics-pilot/",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "ARB",
-          "title": "LG Electronics Pilots Onchain Advertising Network on Arbitrum",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:75439feb62b36706ce02b4",
-          "first_observed_utc": "2026-11-13T07:07:03Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-07-08T15:58:59Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "blog.arbitrum.io",
-          "source_event_id": "research:8628666f5993c42945",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Developers now have two new pathways for building agentic payment and settlement flows on Arbitrum. Arbitrum is supported by Coinbase’s hosted x402 facilitator , and Offchain has published arbitrum-mpp , an open-source implementation for making payments over MPP on Arbitrum. This is an early step toward making Arbitrum a practical home for agentic finance. Agents are starting to call APIs, buy data, execute strategies, and settle transactions with other agents. As that activity grows, they will need fast, programmable settlement and access to the financial infrastructure where capital already moves . Arbitrum powers the programmable economy: ",
-          "source_id": "arbitrum_blog",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://blog.arbitrum.io/x402-and-mpp-for-agentic-finance-on-arbitrum/",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "ARB",
-          "title": "Arbitrum Supports x402 and MPP For Agentic Finance",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:383ee7f1fdc3610d0bcfe0",
-          "first_observed_utc": "2026-11-13T07:07:03Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-08-20T13:37:49Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "blog.arbitrum.io",
-          "source_event_id": "research:479a8fd7c5ba08ec00",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Earlier this year, a roadmap of the engineering work underway across the Arbitrum Platform outlined the path to help make it the best infrastructure for building financial products in the programmable economy. A key part of that roadmap is a multi-proving model powered by zero-knowledge (ZK) technology . Bringing ZK proving to Arbitrum One* and dedicated blockchains built with Arbitrum Platform can give the ecosystem a faster path to L1 withdrawals. Instead of relying solely on the traditional seven-day challenge window, ZK proving can reduce asset settlement times from days to hours . This helps increase capital efficiency for users, bridges",
-          "source_id": "arbitrum_blog",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://blog.arbitrum.io/zk-settlement-is-coming/",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "ARB",
-          "title": "ZK Settlement is Coming to Arbitrum",
-          "token_price_mechanism_verified": false
-        },
         {
           "category": "TOKENOMICS",
           "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
@@ -359,141 +136,6 @@
           ],
           "symbol": "ARB",
           "title": "Rewarding votes, not delegation: participation incentives under DVP quorum",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:14ffdd25526fa2f2dc80c6",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-14T14:24:12Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.arbitrum.foundation",
-          "source_event_id": "research:88b9cb0e084a829069",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "1. Executive Summary Project: Fist (by Fist Commerce) Grant Amount: $40,000 Network: Arbitrum One Website: https://app.fistcommerce.com Questbook Application: View Grant Proposal Project Overview Fist is an onchain receivables-financing platform developed by Fist Commerce, a company with an established background in trade finance, including invoice discounting, letters of credit and supply-chain financing. Many businesses deliver goods or services on credit and wait weeks or months to receive payment. This creates a working-capital gap, particularly for businesses that need funds to fulfil new orders while earlier invoices remain unpaid. Fist",
-          "source_id": "arbitrum_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.arbitrum.foundation/t/final-grant-report-fist-commerce-onchain-receivables-financing-on-arbitrum/31587",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "ARB",
-          "title": "[Final Grant Report] Fist Commerce: Onchain Receivables Financing on Arbitrum",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "SECURITY_INCIDENT",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:1e7709cbc751f0cb9d00b9",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-14T17:21:40Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.arbitrum.foundation",
-          "source_event_id": "research:090d270181607f3be7",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Hi everyone, My name is Shay, and I’m currently working on my final project for a blockchain course, focusing on how decentralized Arbitrum really is in practice. I’ve been reading about BoLD and found it fascinating that validation on Arbitrum One is now permissionless, with the Arbitrum Foundation stepping in as the first active proposer. There’s one thing I couldn’t find a clear answer to, and I’d really appreciate hearing from people who are closer to it: are there actually independent parties running BoLD validators today? And if someone outside the Foundation wanted to take on the proposer role, what would that realistically involve? Al",
-          "source_id": "arbitrum_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.arbitrum.foundation/t/reaserch-questions-blockchain-course-focusing-on-how-decentralized-arbitrum-really-is-in-practice/31590",
-          "subtypes": [
-            "FUNDS_OR_SERVICE_COMPROMISE"
-          ],
-          "symbol": "ARB",
-          "title": "reaserch questions - blockchain course, focusing on how decentralized Arbitrum really is in practice",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:984b16290343e37fb69364",
-          "first_observed_utc": "2026-11-13T07:07:03Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-15T13:43:20Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "blog.arbitrum.io",
-          "source_event_id": "research:a382994ce95cc071d6",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "The Arbitrum Stablecoin Growth Program is now open to protocols with at least $1M in stablecoin balances. Eligible protocols that commit to building with USDG as their primary stablecoin may be eligible for performance based incentives from the Arbitrum Foundation as they grow. The first 10 teams in the program to reach $10M of USDG TVL will each receive an additional 200K ARB from a 2M ARB prize pool. Global Dollar (USDG) is issued by Paxos Digital Singapore Pte. Ltd., a Major Payments Institution supervised by the Monetary Authority of Singapore, and by Paxos Issuance Europe Oy under the supervision of the FIN-FSA and in compliance with MiC",
-          "source_id": "arbitrum_blog",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://blog.arbitrum.io/stablecoin-growth-program/",
-          "subtypes": [
-            "SUPPLY_ISSUANCE"
-          ],
-          "symbol": "ARB",
-          "title": "Introducing the Arbitrum Stablecoin Growth Program",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "SECURITY_INCIDENT",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:1d7b2c11d86c239dafba79",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-30T01:22:18Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.arbitrum.foundation",
-          "source_event_id": "research:fbbf697a546e138fd1",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "At 8:08am HKT, 30th October 2026, the Security Council executed an emergency action to freeze 8,425 ETH and 74,559,805.2 ARB held on Arbitrum One by an address identified with today’s Binance exploit. The funds are now held at 0x0000000000000000000000000000000000000DA0 . The funds can only be moved by an ArbitrumDAO Governance vote, which will be coordinated with relevant parties. Key point: Funds associated with the Binance exploit are frozen on Arbitrum One. No other user’s funds or applications were affected. Security Council Actions The technical approach taken by the Security Council was to implement an atomic action to upgrade the inbox",
-          "source_id": "arbitrum_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.arbitrum.foundation/t/security-council-emergency-action-30-10-2026/31625",
-          "subtypes": [
-            "FUNDS_OR_SERVICE_COMPROMISE"
-          ],
-          "symbol": "ARB",
-          "title": "Security Council Emergency Action – 30/10/2026",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "SECURITY_INCIDENT",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 11841,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:e226b7f77ad76cd21bb547",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-11-05T14:55:58Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.arbitrum.foundation",
-          "source_event_id": "research:efcbdfd3493e601910",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Authors: Binance Proposal Type: Constitutional AIP Abstract This proposal asks the ArbitrumDAO to approve the release of the 8,425.997 ETH and 74,559,805.2 ARB currently immobilized on Arbitrum One. The funds were frozen by the Arbitrum Security Council as part of a wider ecosystem effort to halt the theft of funds due to the exploit of Binance’s hot wallet. The released funds will be returned to Binance, from whose wallet they were stolen, and applied as described under “Use of Funds” to help make affected Binance users whole. Motivation On 29th October 2026, the Arbitrum Security Council froze 8,425.997 ETH and 74,559,805.2 ARB held by the ",
-          "source_id": "arbitrum_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.arbitrum.foundation/t/constitutional-aip-approve-release-of-frozen-eth-and-arb/31655",
-          "subtypes": [
-            "FUNDS_OR_SERVICE_COMPROMISE"
-          ],
-          "symbol": "ARB",
-          "title": "[Constitutional] AIP: Approve Release of Frozen ETH and ARB",
           "token_price_mechanism_verified": false
         }
       ],
@@ -780,41 +422,11 @@
       "undated": 0
     },
     "23149": {
-      "candidate_count": 1,
-      "categories": {
-        "GOVERNANCE": 1
-      },
+      "candidate_count": 0,
+      "categories": {},
       "cmc_id": 23149,
-      "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
-      "events": [
-        {
-          "category": "GOVERNANCE",
-          "claim_assertion_status": "HYPOTHESIS_OR_PROPOSAL",
-          "cmc_id": 23149,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:0dcbfd053b3a0f69e9967e",
-          "first_observed_utc": "2026-11-13T07:07:06Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-01T19:10:01Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "github.com",
-          "source_event_id": "research:c4fc0f4d709612df8d",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "🚨 FlatKV Migration ⚠️ This release will be used for the FlatKV migration on atlantic-2 , triggered by governance proposal #256 . All nodes are recommended to upgrade to this release. ⬆️ What's Changed Bump version to v6.7.0-rc3 in prep for release by @alexander-sei in #4339 Backport release/v6.7 : fix(seidb): keep writes in the old DB until the migration boundary first moves by @seidroid [bot] in #4371 Backport release/v6.7: Raise goreleaser timeout to 2h ( #4375 ) by @masih in #4378 Backport release/v6.7 : Fix FlatKV state sync bad-hash scenario. by @seidroid [bot] in #4377 Backport release/v6.7 : fix(evmrpc): release eth_getLogs DB-read slo",
-          "source_id": "sei_releases",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://github.com/sei-protocol/sei-chain/releases/tag/v6.7.0-rc4",
-          "subtypes": [
-            "PROPOSAL_VOTE"
-          ],
-          "symbol": "SEI",
-          "title": "v6.7.0-rc4",
-          "token_price_mechanism_verified": false
-        }
-      ],
+      "event_coverage_status": "NO_MATERIAL_CANDIDATE_FOUND_NOT_PROOF_OF_NO_EVENT",
+      "events": [],
       "name": "Sei",
       "recent_24h": 0,
       "recent_72h": 0,
@@ -1038,44 +650,14 @@
       "undated": 0
     },
     "33038": {
-      "candidate_count": 1,
-      "categories": {
-        "REGULATORY_LEGAL": 1
-      },
+      "candidate_count": 0,
+      "categories": {},
       "cmc_id": 33038,
-      "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
-      "events": [
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 33038,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:e058f58ce9e011745093c9",
-          "first_observed_utc": "2026-11-13T22:40:58Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-11-13T18:49:53Z",
-          "publication_window": "0_24H",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.skyeco.com",
-          "source_event_id": "research:15898c96d11f6bc5cc",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "MSC #14 - Settlement Summary (October 2026) Methodology The Monthly Settlement Cycle (MSC) brings together the ecosystem’s monthly revenue calculations, settlement adjustments and payment instructions. Demand Side Primitives — Incentives to Prime Agents to drive USDS adoption, together with treasury income. Supply Side Primitives — Returns on capital allocated by Prime Agents, after borrowing costs and the applicable Sky Direct Exposure treatment. October-earned revenue is shown separately from adjustments. Instructions include Reconciliation IV once, together with the other adjustments shown below. Final mint and transfer amounts are rounded",
-          "source_id": "sky_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.skyeco.com/t/msc-14-settlement-summary-october-2026/28406",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "SKY",
-          "title": "MSC #14 - Settlement Summary (October 2026)",
-          "token_price_mechanism_verified": false
-        }
-      ],
+      "event_coverage_status": "NO_MATERIAL_CANDIDATE_FOUND_NOT_PROOF_OF_NO_EVENT",
+      "events": [],
       "name": "Sky",
-      "recent_24h": 1,
-      "recent_72h": 1,
+      "recent_24h": 0,
+      "recent_72h": 0,
       "symbol": "SKY",
       "undated": 0
     },
@@ -1278,261 +860,11 @@
       "undated": 0
     },
     "3794": {
-      "candidate_count": 9,
-      "categories": {
-        "EXCHANGE_LISTING": 1,
-        "GOVERNANCE": 3,
-        "REGULATORY_LEGAL": 1,
-        "TOKENOMICS": 4
-      },
+      "candidate_count": 0,
+      "categories": {},
       "cmc_id": 3794,
-      "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
-      "events": [
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:b1d1fcce8a9b15f99398fa",
-          "first_observed_utc": "2026-11-12T20:01:58Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-17T09:49:41Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:d387e31e6e46c6e7bc",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Hey Cosmonauts, I’ve been exploring an idea for a privacy-focused Cosmos SDK chain and wanted to bring it here before going too far into implementation. The idea is called VeilRoute — a sovereign Cosmos blockchain that acts as a confidential settlement and asset-routing layer between IBC-connected chains. The problem I’m interested in is relatively simple: Cosmos has interoperability through IBC, but what if applications could route assets through a common privacy layer without publicly exposing every internal transfer, amount, balance, or ownership relationship? I’m not proposing changes to the Cosmos Hub or requesting governance funding. Th",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/discussion-veilroute-an-ibc-native-confidential-routing-chain-with-threshold-governed-disclosure/17476",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "ATOM",
-          "title": "[Discussion] VeilRoute: An IBC-Native Confidential Routing Chain with Threshold-Governed Disclosure",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "GOVERNANCE",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:95e04235500b5242c99cd8",
-          "first_observed_utc": "2026-11-12T20:01:58Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-19T18:03:16Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:7a3fcc6221088624dd",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Hi everyone, I hold 2,700.003 ATOM (IBC) on UX Chain (formerly Umee, chain-id umee-1). UX Chain announced a wind-down earlier this year, and the network has been halted since July 10, 2026 (last block 24,110,081). I missed the withdrawal window, so these ATOM can no longer be transferred back to the Cosmos Hub via IBC. As I understand it, the underlying ATOM are still held in the Cosmos Hub’s IBC escrow account for the Hub <> UX Chain transfer channel. They are not lost, just unreachable while UX Chain is halted. My details: UX Chain address: umee13x95n9s3v9k92qxjv2efzdstexkpzn3pwrjufn Cosmos Hub address (destination): cosmos13x95n9s3v9k92qxj",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/atom-stuck-on-halted-ux-chain-umee-1-request-for-recovery-path-from-ibc-escrow/17483",
-          "subtypes": [
-            "PROPOSAL_VOTE"
-          ],
-          "symbol": "ATOM",
-          "title": "ATOM stuck on halted UX Chain (umee-1): request for recovery path from IBC escrow",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:175d976d1bfea2ef1bc764",
-          "first_observed_utc": "2026-11-12T20:01:58Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-20T17:52:51Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:1ed3dd1d8c07585d5f",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Summary The Cosmos Hub community pool holds 566,067.055810 USDC.n (Noble-issued USDC). Circle pauses the Noble USDC contract and all Cross-Chain Transfer Protocol (CCTP) routes to and from Noble on January 12, 2027. This proposal sends the full USDC.n balance of the community pool to a 4-of-6 DAODAO multisig composed of six Cosmos community members and validators to migrate to USDC.inj (Injective-issued USDC). The multisig will migrate the funds to USDC.inj and return the USDC.inj to the community pool. The multisig holds the funds for the duration of the migration only and has no other mandate. Changelog 2026-10-20: Draft posted for communit",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/migrate-community-pool-usdc-n-to-usdc-inj-via-a-community-multisig/17492",
-          "subtypes": [
-            "SUPPLY_ISSUANCE"
-          ],
-          "symbol": "ATOM",
-          "title": "Migrate Community Pool USDC.n to USDC.inj via a Community Multisig",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:3c1527db3d34a8056d9317",
-          "first_observed_utc": "2026-11-12T20:01:58Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-22T08:02:43Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:bb160d3d8161b30cdf",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Hi everyone, We just opened the public testnet of Luggom, a Cosmos SDK app-chain with one job: turn a real tax payment into money you own, proven end to end with TLSNotary. No KYC. No third parties. The bank session never leaves the user's device. ## Why another chain? Because Cosmos is at its best when an app-chain brings a new kind of user. Luggom brings the taxpayer. There is no subsidy and no token sale. The inflow is a real payment that already leaves people's accounts every year. The chain's job is to prove it happened and mint against it. ## How it works 1. The user pays a real tax at their bank, as always. 2. TLSNotary proves the paid",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/luggom-a-cosmos-sdk-app-chain-where-you-mine-lug-by-paying-real-taxes-public-testnet/17496",
-          "subtypes": [
-            "SUPPLY_ISSUANCE"
-          ],
-          "symbol": "ATOM",
-          "title": "Luggom — a Cosmos SDK app-chain where you mine LUG by paying real taxes (public testnet)",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "GOVERNANCE",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:6c2801c098797a1b51eddd",
-          "first_observed_utc": "2026-11-12T20:01:57Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-23T06:27:52Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "github.com",
-          "source_event_id": "research:72207775ef89336d75",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Gaia v29.0.1 Release Notes 📝 Changelog Check out the changelog for a list of relevant changes or compare all changes from last release. Refer to the upgrading guide when migrating from v29.0.0 to v29.0.1 . 🚀 Highlights This is a non-state-breaking patch release that rebuilds Gaia with Go 1.26.10 , which includes crypto/x509 ( GO-2026-6809 ). Important Use v29.0.1 instead of v29.0.0 for the v29.0.0 upgrade at height 33,618,500 . With Cosmovisor, place the binary in cosmovisor/upgrades/v29.0.0/bin/ . Nodes already running v29.0.0 can switch to v29.0.1 at any time by replacing the binary and restarting. No governance proposal is required. 🔨 Buil",
-          "source_id": "cosmos_releases",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://github.com/cosmos/gaia/releases/tag/v29.0.1",
-          "subtypes": [
-            "PROPOSAL_VOTE"
-          ],
-          "symbol": "ATOM",
-          "title": "v29.0.1",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:3caaa5e93cc65382851564",
-          "first_observed_utc": "2026-11-12T20:01:58Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-28T07:11:33Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:a36a6fcdfd42f9a95a",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Two threads here this month made me look at the same problem from both ends. In one , a holder has ATOM on UX Chain, which halted in July, and RoboMcGobo explained why the Hub can’t just release it: the escrow only opens when the other chain burns the voucher, and that chain makes no blocks. In the other, Akash’s proposal 346 (voting until 2 November) starts a migration that ends with akashnet-2 halting 90 days after a later cutover. So I went through ibc-go (v10.7.0, the version Gaia v29.0.1 runs; akashnet-2 runs v10.5.0, and the transfer code I cite is the same there) to list what has to happen before the last block, because after it nobody",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/what-has-to-happen-to-ibc-tokens-before-a-cosmos-chain-halts-for-good/17510",
-          "subtypes": [
-            "TOKEN_BURN"
-          ],
-          "symbol": "ATOM",
-          "title": "What has to happen to IBC tokens before a Cosmos chain halts for good",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "EXCHANGE_LISTING",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:66625723bd535148c0011b",
-          "first_observed_utc": "2026-11-12T20:01:30Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-28T18:07:47Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:ac65ef44bea86318ea",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Another ATOM pair being delisted by Binance while ICF and Cosmos Labs do nothing. Since the ICF legally cannot hire any market makers (not sure if actually true because most projects do hire MMs perfectly fine), should the community do something using the community pool before ATOM gets completely delisted and goes to 0? 20 posts - 5 participants Read full topic",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/what-can-the-community-do-to-improve-the-liquidity-of-atom-on-exchanges/17514",
-          "subtypes": [
-            "CEX_LISTING"
-          ],
-          "symbol": "ATOM",
-          "title": "What can the community do to improve the liquidity of ATOM on exchanges?",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:cb86554445261dee6f16fe",
-          "first_observed_utc": "2026-11-12T20:01:30Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-28T19:02:51Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.cosmos.network",
-          "source_event_id": "research:7bd504a38afc621c75",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "You can’t expect ATOM’s price to rise significantly while inflation continues to dilute holders and new tokens keep entering the market. Lower inflation. Fewer new tokens. A well-designed burn mechanism. Stronger real demand. These are the changes Cosmos needs to restore confidence in ATOM. Technical upgrades are important, but if they don’t translate into real demand for ATOM, what is the point? Holding ATOM must become genuinely attractive. The token needs stronger utility, and the growth of the Cosmos ecosystem must finally translate into value for ATOM holders. Cosmos has the potential, but potential alone is not enough. We need concrete ",
-          "source_id": "cosmos_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.cosmos.network/t/atom-needs-a-tokenomics-overhaul-and-it-needs-it-now/17515",
-          "subtypes": [
-            "TOKEN_BURN",
-            "ECONOMIC_PARAMETER_CHANGE"
-          ],
-          "symbol": "ATOM",
-          "title": "ATOM needs a tokenomics overhaul, and it needs it now",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "GOVERNANCE",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 3794,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:13c25f27b1f2e26fe757ca",
-          "first_observed_utc": "2026-11-12T20:01:28Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-11-02T05:41:12Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "github.com",
-          "source_event_id": "research:d082ffc77496e0a54a",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Gaia v29.1.0-rc0 Release Notes 📝 Changelog Check out the changelog for a list of relevant changes or compare all changes from last release. Refer to the upgrading guide when migrating from v29.0.1 to v29.1.0 . 🚀 Highlights This is a state-breaking release that restores decoding of historical ParameterChangeProposal content, fixing governance proposal list, status-filtered, single-proposal and tally queries and state export ( #4199 ) This release bumps the following dependencies: Bump github.com/CosmWasm/wasmd from 0.60.9 to 0.60.10 ( #4201 ) Bump github.com/CosmWasm/wasmvm/v2 from 2.3.5 to 2.3.6 ( #4201 ) After confirming that the upgraded no",
-          "source_id": "cosmos_releases",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://github.com/cosmos/gaia/releases/tag/v29.1.0-rc0",
-          "subtypes": [
-            "PROPOSAL_VOTE"
-          ],
-          "symbol": "ATOM",
-          "title": "v29.1.0-rc0",
-          "token_price_mechanism_verified": false
-        }
-      ],
+      "event_coverage_status": "NO_MATERIAL_CANDIDATE_FOUND_NOT_PROOF_OF_NO_EVENT",
+      "events": [],
       "name": "Cosmos",
       "recent_24h": 0,
       "recent_72h": 0,
@@ -1696,41 +1028,13 @@
       "undated": 0
     },
     "4847": {
-      "candidate_count": 5,
+      "candidate_count": 1,
       "categories": {
-        "REGULATORY_LEGAL": 3,
-        "TOKENOMICS": 2
+        "TOKENOMICS": 1
       },
       "cmc_id": 4847,
       "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
       "events": [
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 4847,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:1bb16f6fb3fe650db98993",
-          "first_observed_utc": "2026-11-13T07:07:02Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-05-29T03:04:40Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.stacks.org",
-          "source_event_id": "research:0514caa7112410c8f6",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Just wanted to share a link roundup that I saw @shannon share elsewhere because it’s so freaking awesome! Start with the Bitcoin Magazine piece and go from there! Tyler Evans, Chief Investment Officer of Nakamoto and UTXO, described the model as a way to generate yield while preserving Bitcoin’s settlement and custody features. CoinMarketCap Business Insider Benzinga Trading View ADVFN Brave New Coin Meta Trader Crypto Briefing Yellow Other Tidbits Not To Be Missed: Bitcoin Staking Whitepaper drop and discussion (which The Defiant covered ) Updated Stacks Roadmap Hermetica’s 75 BTC Cap Filled: Another 25 BTC Filled in 24 hours Zest Makes Its ",
-          "source_id": "stacks_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.stacks.org/t/press-from-the-bitcoin-staking-announcement-with-utxo/18852",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "STX",
-          "title": "Press from the Bitcoin Staking announcement with UTXO",
-          "token_price_mechanism_verified": false
-        },
         {
           "category": "TOKENOMICS",
           "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
@@ -1756,87 +1060,6 @@
           ],
           "symbol": "STX",
           "title": "Introducing the Bitcoin Staking SIP v1 Draft",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 4847,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:e5f8fc65c014094b091baf",
-          "first_observed_utc": "2026-11-13T07:07:02Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-08-20T06:33:29Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.stacks.org",
-          "source_event_id": "research:f9eee682dd3c2ec5ba",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "I was diving deeper into sBTC sponsored transactions and became interested in the possibility of enabling a broader sponsorship market. I found some good discussions around this idea already, particularly the direction of leaving dynamic sponsorship markets to third-party infrastructure. What I realized, however, is that a meaningful sponsorship market may require a small but important improvement to the transaction flow: the ability for a user to atomically send funds to multiple recipients in a single sponsored transaction . This would allow a sponsored transaction to seamlessly settle the actual payment while also reimbursing the sponsor/o",
-          "source_id": "stacks_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.stacks.org/t/atomic-multi-recipient-settlement-for-sponsored-transactions/18952",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "STX",
-          "title": "Atomic Multi-Recipient Settlement for Sponsored Transactions",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 4847,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:fb24eb8b2ace6b52350909",
-          "first_observed_utc": "2026-11-13T07:07:02Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-09-14T15:32:23Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.stacks.org",
-          "source_event_id": "research:d88619646f5565fe9f",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Privara is a privacy-aware payment protocol for SIP-010 assets on Stacks. The present goal is intentionally narrow: allow someone to receive a payment without exposing their normal Stacks wallet as the onchain settlement destination. A sender can still pay using the recipient’s normal Stacks address. Privara resolves that recipient’s registered privacy keys and derives a fresh one-time address for the actual payment. The deployed system is live on Stacks mainnet and currently supports sBTC. Why Privara? Suppose Alice regularly pays Bob in sBTC. Without Privara: Alice → Bob's known wallet Alice → Bob's known wallet Alice → Bob's known wallet A",
-          "source_id": "stacks_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.stacks.org/t/privara-private-sip-010-payments-with-stealth-addresses-on-stacks/19001",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "STX",
-          "title": "Privara: Private SIP-010 Payments with Stealth Addresses on Stacks",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 4847,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:0b98f682ff9db0717f94b4",
-          "first_observed_utc": "2026-11-13T07:07:02Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-24T22:13:31Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.stacks.org",
-          "source_event_id": "research:72ddbeb8a871c94dae",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "https://tokengems.ai/ is a new project on Solana. It’s pretty simple. you can claim a token’s homepage if you control the wallet that minted it homepage lists all the token details people can post about the token on each feed Can someone build this for Stacks? What would be great is if the functionally of (now defunct) Vector.Fun could be included. That is to post any message about a token you need to pair that post with a trade (buy or sell) of the token. Removes a bunch of the spam2earn crowd immediately and encourages social trading. Even if we just had more data about tokens Stacks Explorer by Hiro that would be a good start. Hats off to ",
-          "source_id": "stacks_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.stacks.org/t/can-someone-build-tokengems-meets-vector-fun-for-stacks/19084",
-          "subtypes": [
-            "SUPPLY_ISSUANCE"
-          ],
-          "symbol": "STX",
-          "title": "Can someone build TokenGems meets Vector.Fun for Stacks?",
           "token_price_mechanism_verified": false
         }
       ],
@@ -1967,10 +1190,9 @@
       "undated": 0
     },
     "6636": {
-      "candidate_count": 3,
+      "candidate_count": 1,
       "categories": {
-        "SECURITY_INCIDENT": 1,
-        "TOKENOMICS": 2
+        "TOKENOMICS": 1
       },
       "cmc_id": 6636,
       "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
@@ -2001,60 +1223,6 @@
           "symbol": "DOT",
           "title": "XCM Incident Review: What happened and what we learned",
           "token_price_mechanism_verified": false
-        },
-        {
-          "category": "SECURITY_INCIDENT",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 6636,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:bd9cfddd12745c306e4080",
-          "first_observed_utc": "2026-11-12T20:01:30Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-11-02T22:05:01Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.polkadot.network",
-          "source_event_id": "research:ba731c36929a063d5a",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Between 24 and 26 October 2026, a bug in the XCM executor on Polkadot Asset Hub was used to reduce the recorded issuance of dotUSD without changing underlying account balances. The recorded issuance is expected to equal the sum of all account balances. By reducing the recorded issuance without changing any account’s balance, the attacker broke this assumption within the protocol. This discrepancy affected pricing in the Hub’s DOT/dotUSD pool on the decentralised exchange and enabled trades at an artificial exchange rate. The estimated loss was approximately $1.381 million in DOT value. At the time of the attack, the Polkadot Treasury was the ",
-          "source_id": "polkadot_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.polkadot.network/t/xcm-incident-review-what-happened-and-what-we-learned/19207",
-          "subtypes": [
-            "FUNDS_OR_SERVICE_COMPROMISE"
-          ],
-          "symbol": "DOT",
-          "title": "XCM Incident Review: What happened and what we learned",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 6636,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:2d652582021012f551df53",
-          "first_observed_utc": "2026-11-12T20:01:30Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-11-03T04:46:35Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "forum.polkadot.network",
-          "source_event_id": "research:48cab8d4138efd858d",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "The regression test the Fellowship added for the dotUSD incident fits on one screen. Alice holds 1,000 dotUSD and no DOT. She sends one WithdrawAsset for her dotUSD plus 1 DOT. dotUSD sorts first and gets withdrawn, the DOT withdrawal fails, the instruction errors. Before the fix, her balance came back and the supply didn’t. Parity’s incident review went up yesterday ( review ) and explains it at a high level. I wanted to see both halves in code, the supply that drifted and the pool that priced it, so I read the fix in polkadot-sdk and that test ( tests.rs at 7b27d43 ). All of it is fixed and public, and I’m only looking at the code here, not",
-          "source_id": "polkadot_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://forum.polkadot.network/t/how-a-dropped-xcm-credit-lowered-dotusd-supply-and-why-the-pool-priced-it/19209",
-          "subtypes": [
-            "SUPPLY_ISSUANCE"
-          ],
-          "symbol": "DOT",
-          "title": "How a dropped XCM credit lowered dotUSD supply, and why the pool priced it",
-          "token_price_mechanism_verified": false
         }
       ],
       "name": "Polkadot",
@@ -2064,42 +1232,14 @@
       "undated": 0
     },
     "7083": {
-      "candidate_count": 15,
+      "candidate_count": 14,
       "categories": {
         "GOVERNANCE": 8,
-        "REGULATORY_LEGAL": 1,
         "TOKENOMICS": 6
       },
       "cmc_id": 7083,
       "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
       "events": [
-        {
-          "category": "REGULATORY_LEGAL",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 7083,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:5e484471693b3db45cda38",
-          "first_observed_utc": "2026-11-12T20:05:48Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-04-08T22:57:31Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "gov.uniswap.org",
-          "source_event_id": "research:6af6e5649d42a26cd4",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "Proposal Summary This proposal formally requests that Stable be recognized as a canonical chain within the Uniswap V3 deployment framework. The intent is to acknowledge the already-deployed Uniswap V3 contract suite on Stable, with Stable Swap ( swap.stable.xyz ) serving as a standalone, actively maintained frontend that routes trades through this deployment. By doing so, the Uniswap DAO would extend canonical coverage to a USDT-native, high-throughput Layer 1 purpose-built for stablecoin payments, while requiring no additional technical work beyond updating the canonical deployments registry. Proposal Stakeholders Proposer : Protofire / webs",
-          "source_id": "uniswap_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://gov.uniswap.org/t/rfc-stable-application-for-canonical-uniswap-v3-deployment/26080",
-          "subtypes": [
-            "ENFORCEMENT_OR_COURT"
-          ],
-          "symbol": "UNI",
-          "title": "[RFC] Stable Application for Canonical Uniswap V3 Deployment",
-          "token_price_mechanism_verified": false
-        },
         {
           "category": "TOKENOMICS",
           "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
@@ -2398,6 +1538,33 @@
           "symbol": "UNI",
           "title": "[Executed] [Temp Check] Protocol Fee Expansion: Robinhood Chain",
           "token_price_mechanism_verified": false
+        },
+        {
+          "category": "GOVERNANCE",
+          "claim_assertion_status": "HYPOTHESIS_OR_PROPOSAL",
+          "cmc_id": 7083,
+          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
+          "event_id": "MC:90c6928106ffbdf372cdb3",
+          "first_observed_utc": "2026-11-13T22:40:56Z",
+          "independent_corroboration": "NOT_ESTABLISHED",
+          "onchain_transaction_verified": false,
+          "publication_utc": "2026-09-10T17:01:43Z",
+          "publication_window": "OLDER",
+          "reason": "Material event keyword context; requires claim-specific human/AI review",
+          "source_domain": "gov.uniswap.org",
+          "source_event_id": "research:bbda61a4dbe43d544d",
+          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
+          "source_excerpt": "Executed onchain. This proposal passed and was executed as Proposal #101 on Oct 5, 2026. Snapshot vote: link . TL;DR DUNI owns the three Gauntlet-curated Morpho Vaults V2 behind Uniswap Earn: uniUSDC, uniUSDT and uniETH, all on Ethereum mainnet. Gauntlet has upgraded its signing infrastructure and needs to swap out some wallets configured in the Sentinel role on vault deployment. setIsSentinel , the function used to adjust addresses granted the Sentinel role, is owner-gated and the Owner is Uniswap governance’s mainnet Timelock. Background Uniswap Labs launched Uniswap Earn in July 2026. Consistent with past Uniswap Labs-originated protocol l",
+          "source_id": "uniswap_governance",
+          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
+          "source_plane": "research",
+          "source_url": "https://gov.uniswap.org/t/executed-temp-check-rotate-sentinel-addresses-on-the-duni-owned-uniswap-earn-vaults/26281",
+          "subtypes": [
+            "PROPOSAL_VOTE"
+          ],
+          "symbol": "UNI",
+          "title": "[Executed] [Temp Check] Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+          "token_price_mechanism_verified": false
         }
       ],
       "name": "Uniswap",
@@ -2551,68 +1718,13 @@
       "undated": 0
     },
     "8000": {
-      "candidate_count": 5,
+      "candidate_count": 2,
       "categories": {
-        "GOVERNANCE": 2,
-        "TOKENOMICS": 3
+        "TOKENOMICS": 2
       },
       "cmc_id": 8000,
       "event_coverage_status": "MATERIAL_CANDIDATE_UNVERIFIED",
       "events": [
-        {
-          "category": "TOKENOMICS",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 8000,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:5af6457f2ff67f9262451b",
-          "first_observed_utc": "2026-11-13T07:07:04Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-09-04T16:44:34Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "research.lido.fi",
-          "source_event_id": "research:1fbc51273aafa8d076",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "The biggest problem with LDO right now is not the product, not TVL, but value accrual. stETH is successful, and protocol revenue is stable, but none of that translates into LDO value. In the long run, this will cause Lido to be overtaken by protocols that are more willing to share value with token holders. I believe Lido DAO must think not only about protocol growth, but also about the future of LDO itself. If there were some form of value accrual — even if only a portion of protocol revenue were used for buybacks or incentives — many community members would be willing to stay long-term and contribute their time and skills. Talent, not capita",
-          "source_id": "lido_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://research.lido.fi/t/discussion-on-ldo-value-accrual-and-long-term-future-inviting-community-suggestions/11858",
-          "subtypes": [
-            "TOKEN_BURN"
-          ],
-          "symbol": "LDO",
-          "title": "Discussion on LDO Value Accrual and Long-Term Future — Inviting Community Suggestions",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "GOVERNANCE",
-          "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
-          "cmc_id": 8000,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:191a0b67e313580522dd33",
-          "first_observed_utc": "2026-11-13T07:07:04Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-09-08T07:35:17Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "research.lido.fi",
-          "source_event_id": "research:dc980f3482bcfdb495",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "TL;DR The Lido Alliance BORG Foundation (“Lido Alliance BORG”) proposes the appointment of Leeward Supervisors Limited (“Leeward”) as its new Supervisor. Leeward already serves as Supervisor of the Lido Labs Foundation and, in that capacity, has developed a strong understanding of the organisational structure of the entities operating adjacent to the Lido DAO and their respective roles and functions. Subject to community feedback, the appointment will be submitted for approval by LDO holders via Snapshot vote in the next voting slot. If approved, the appointment will be implemented by the board in accordance with Lido Alliance BORG’s governin",
-          "source_id": "lido_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://research.lido.fi/t/lido-alliance-proposes-leeward-as-a-new-supervisor/11875",
-          "subtypes": [
-            "PROPOSAL_VOTE"
-          ],
-          "symbol": "LDO",
-          "title": "Lido Alliance proposes Leeward as a new Supervisor",
-          "token_price_mechanism_verified": false
-        },
         {
           "category": "TOKENOMICS",
           "claim_assertion_status": "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED",
@@ -2665,33 +1777,6 @@
           ],
           "symbol": "LDO",
           "title": "NEST: tying the buyback threshold to the approved budget",
-          "token_price_mechanism_verified": false
-        },
-        {
-          "category": "GOVERNANCE",
-          "claim_assertion_status": "HYPOTHESIS_OR_PROPOSAL",
-          "cmc_id": 8000,
-          "coin_mapping_status": "PROJECT_SOURCE_ASSOCIATED",
-          "event_id": "MC:ba2347f8da645cf2972d2a",
-          "first_observed_utc": "2026-11-13T07:07:04Z",
-          "independent_corroboration": "NOT_ESTABLISHED",
-          "onchain_transaction_verified": false,
-          "publication_utc": "2026-10-27T04:14:45Z",
-          "publication_window": "OLDER",
-          "reason": "Material event keyword context; requires claim-specific human/AI review",
-          "source_domain": "research.lido.fi",
-          "source_event_id": "research:bbefe42abc3422d92c",
-          "source_evidence_status": "SOURCE_TEXT_CANDIDATE_NOT_FACT_CHECKED",
-          "source_excerpt": "1. Executive Summary Following the community proposal ( https://research.lido.fi/t/mandating-a-2-year-financial-audit-demand-for-product-r-d-and-payroll-transparency/ ) published on the Lido Governance Forum on October 13, 2026, the Core Team and Finance Workgroup were issued a 14-day proposal to deliver an itemized financial report for the 2024–2026 operational period. Due to the internal team’s failure to provide the requested financial reporting detailing the exact incubation costs, development expenditures, and the overall return on investment (ROI) of new initiatives, this Snapshot vote formally mandates the Lido DAO to bypass internal c",
-          "source_id": "lido_governance",
-          "source_origin": "PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION",
-          "source_plane": "research",
-          "source_url": "https://research.lido.fi/t/funding-and-mandating-an-independent-web3-financial-audit-r-d-expenditures/12154",
-          "subtypes": [
-            "PROPOSAL_VOTE"
-          ],
-          "symbol": "LDO",
-          "title": "Funding and Mandating an Independent Web3 Financial Audit & R&D Expenditures",
           "token_price_mechanism_verified": false
         }
       ],
@@ -2747,15 +1832,12 @@
     "ONCHAIN_FLOW"
   ],
   "coins_per_category": {
-    "EXCHANGE_LISTING": 1,
-    "GOVERNANCE": 5,
-    "REGULATORY_LEGAL": 6,
-    "SECURITY_INCIDENT": 3,
-    "TOKENOMICS": 9
+    "GOVERNANCE": 2,
+    "TOKENOMICS": 7
   },
-  "coins_with_any_material_event_candidate": 12,
-  "coins_with_material_candidate_published_last_24h": 1,
-  "coins_with_material_candidate_published_last_72h": 1,
+  "coins_with_any_material_event_candidate": 8,
+  "coins_with_material_candidate_published_last_24h": 0,
+  "coins_with_material_candidate_published_last_72h": 0,
   "coins_with_no_event_candidate": [
     {
       "cmc_id": 1,
@@ -2784,6 +1866,10 @@
     {
       "cmc_id": 512,
       "symbol": "XLM"
+    },
+    {
+      "cmc_id": 1027,
+      "symbol": "ETH"
     },
     {
       "cmc_id": 1321,
@@ -2856,6 +1942,10 @@
     {
       "cmc_id": 3773,
       "symbol": "FET"
+    },
+    {
+      "cmc_id": 3794,
+      "symbol": "ATOM"
     },
     {
       "cmc_id": 3897,
@@ -2990,6 +2080,10 @@
       "symbol": "BONK"
     },
     {
+      "cmc_id": 23149,
+      "symbol": "SEI"
+    },
+    {
       "cmc_id": 24478,
       "symbol": "PEPE"
     },
@@ -3040,6 +2134,10 @@
     {
       "cmc_id": 32196,
       "symbol": "HYPE"
+    },
+    {
+      "cmc_id": 33038,
+      "symbol": "SKY"
     },
     {
       "cmc_id": 33251,
@@ -3110,7 +2208,7 @@
       "symbol": "LIT"
     }
   ],
-  "cutoff_utc": "2026-11-14T18:36:31Z",
+  "cutoff_utc": "2026-11-14T18:38:22Z",
   "limitations": [
     "All categories are source-backed claims, not independent event verification.",
     "Sitemap lastmod is never a publication date.",
@@ -3120,19 +2218,25 @@
     "Historical cutoff and source-first-observed timestamps must not be backdated."
   ],
   "rejections": {
-    "ASSET_IDENTITY_INSUFFICIENT": 138,
+    "ASSET_IDENTITY_INSUFFICIENT": 137,
     "MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE": 18,
-    "NO_MATERIAL_EVENT_CLAUSE": 836,
+    "NOT_A_NAMED_GOVERNANCE_DECISION_OR_PROPOSAL": 6,
+    "NO_EXPLICIT_LEGAL_REGULATOR_ACTION_IN_HEADLINE": 11,
+    "NO_INCIDENT_IN_TITLE_SECURITY_ENGINEERING_ONLY": 4,
+    "NO_LISTING_OR_DELISTING_IN_TITLE": 1,
+    "NO_MATERIAL_EVENT_CLAUSE": 839,
     "NO_SUBSTANTIVE_TEXT": 10118,
     "OTHER_ENTITY_SECURITY_OR_REGULATORY_EVENT": 5,
     "OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER": 4,
     "PRICE_OR_BOT_NOISE": 10,
-    "PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT": 22,
-    "TOKENOMICS_COMMENTARY_NOT_REPORTED_SUPPLY_CHANGE": 3
+    "PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT": 23,
+    "TOKENOMICS_CLAIM_CONCERNS_OTHER_ASSET_OR_BACKGROUND": 8,
+    "TOKENOMICS_COMMENTARY_NOT_REPORTED_SUPPLY_CHANGE": 3,
+    "TOKEN_ECONOMIC_OPINION_NOT_ACTION": 3
   },
   "research_purpose": "EVENT_DISCOVERY_NOT_PREDICTED_ALPHA",
   "schema_version": "cmc100-material-claim-triage-v1",
-  "shortlisted_source_rows": 55,
-  "source_coin_mappings_with_event_candidate": 52,
-  "source_events_with_coin_link_scanned": 10392
+  "shortlisted_source_rows": 22,
+  "source_coin_mappings_with_event_candidate": 19,
+  "source_events_with_coin_link_scanned": 10395
 }
