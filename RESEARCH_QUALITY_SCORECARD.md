@@ -5,7 +5,56 @@ Reviewed: 2026-11-14T19:13:41Z. Project repository `SnakU4/crypto-market-data`.
 qualitative judgment informed by live source audits, not statistically
 calibrated predictive quality or independently verified crypto alpha.
 
-## Frozen rubric and current assessment
+## Subsequent evidence-first quality audit — 2026-11-14T19:39:37Z
+
+**Revised human assessment: 6.6/10; target 9.0/10 NOT achieved.**
+Same six criteria and original weights; this is not a model/return backtest.
+
+| Dimension | Weight | Prior | Now | Actual reason |
+|---|---:|---:|---:|---|
+| Research breadth | 20% | 8.5 | 8.5 | Many source families but still 23 coins without substantive individual news/activity |
+| Original-source quality | 20% | 5.7 | 6.1 | 14 manually reviewed original publisher documents; two paired first-party operator corroborations, NEXO and AERO |
+| Factual depth | 25% | 4.1 | 4.7 | Individual substantive article/source context rose from 63 to 77 coins, with source-specific numbers and unresolved token-effect cautions |
+| Freshness and point in time | 15% | 8.2 | 8.2 | Preserve author day only separately from exact timestamps; no fabricated intraday dates |
+| Novelty and deduplication | 10% | 4.1 | 4.7 | Novel primary claims including a contradictory BGB old/new Morph contract statement; not proven predictive alpha |
+| Measurement / robustness | 10% | 8.2 | 8.4 | 9/9 offline suites passed, corrections versioned, prior first-observed source version retained |
+
+Weighted score: **8.5×20% + 6.1×20% + 4.7×25% +
+8.2×15% + 4.7×10% + 8.4×10% = 6.635 → 6.6/10**.
+The individual rubric scores are judgments; only raw metrics are measured.
+
+Audit evidence:
+- **77/100** coins have substantive individual news/project-event context,
+  versus **63/100** before this intervention; **23/100** still lack it.
+- Across the unmodified full corpus, substantial text share is **20.47%**
+  (still low, 9,204 COIN_RESEARCH leads contain no substantial additional text).
+- **14 original-source reviews** individually attributed by exact CMC ID,
+  project name and issuer/publisher domain, in
+  `docs/intelligence/primary_web_review_evidence.json`. Two have separate
+  primary-actor corroboration of the event occurrence; neither confirms
+  price effects or current on-chain supply.
+- Publisher correction versioning: original BGB source dated Feb 4, not Feb 2.
+  The same issuer notice inconsistently labels the 0x389... contract as
+  "new" and later "old". The corrected review has separate first-observed
+  time; original mistaken review remains in append-only superseded history
+  for historical PIT replay, not as current documentation.
+- The free news search index produced **0 qualified original articles**
+  in 14 per-coin searches: search success is NOT research success.
+- **9/9 offline test suites PASSED** on the existing production workflow.
+- Independently verified token-price catalysts **remain 0**; no refreshed
+  evidence-first 24h ranking performance test has been established.
+- **PARTIAL_RESEARCH** remains the correct gate.
+
+This 6.6/10 score is *not* a claim that significant enough qualitative
+progress has occurred to run this as a live trading model. Improving from
+6.6 to 9 requires broad ORIGINAL and timely event discovery for the
+remaining 23 plus source cross-examination and quantitative trade mechanisms
+on the existing 77; there is no credible automatic substitute for that
+research work using headline counts.
+
+---
+
+## Earlier baseline rubric assessment
 
 | Criterion | Weight | Prior (before this work) | Current | Specific observations |
 |---|---:|---:|---:|---|
