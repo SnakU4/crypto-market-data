@@ -1162,8 +1162,35 @@
       "targeted_project_primary_context": null
     },
     {
-      "candidate_event_count": 126,
+      "candidate_event_count": 129,
       "candidate_events_NOT_VERIFIED": [
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "*This proposal is part of the protocol fee rollout, following proposals [#93](https://vote.uniswapfoundation.org/proposals/93), [#94](https://vote.uniswapfoundation.org/proposals/94), [#95](https://vote.uniswapfoundation.org/proposals/95), [#96](https://vote.uniswapfoundation.org/proposals/96), [#99](https://vote.uniswapfoundation.org/proposals/99), and [#100](https://vote.uniswapfoundation.org/proposals/100). It uses the expedited governance process [approved](https://gov.uniswap.org/t/unification-proposal/25881#p-57882-protocol-fee-rollout-4) in UNIfication, where fee parameter update proposals can bypass the RFC stage and go directly to a five-day Snapshot followed by an onchain vote.* Since protocol fees went live on Ethereum mainnet in late December last year, the rollout has extended to eleven additional chains: Arbitrum, Base, OP M",
+          "id": "SN:2284c89238369a4a8963",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-18T14:41:53Z",
+          "title": "Protocol Fee Expansion: Arc",
+          "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xe1ac3254ff43d5d780fc6ae1f13a0c027c2ef138fadb316198d3ed814a154b7e"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## **TL;DR** * DUNI owns the three Gauntlet-curated Morpho Vaults V2 behind Uniswap Earn: uniUSDC, uniUSDT and uniETH, all on Ethereum mainnet. * Gauntlet has upgraded its signing infrastructure and needs to swap out some wallets configured in the Sentinel role on vault deployment. * `setIsSentinel`, the function used to adjust addresses granted the Sentinel role, is owner-gated and the Owner is Uniswap governance’s mainnet Timelock. ## **Background** Uniswap Labs launched Uniswap Earn in July 2026. Consistent with past Uniswap Labs-originated protocol launches, the ownership roles on the smart contracts that power Uniswap Earn were assigned to Uniswap Governance. In Earn, a user deposits USDC, USDT or ETH in the Uniswap app, the deposit flows into a Morpho Vaults V2 instance, and Gauntlet curates the allocation. In the run up to launch, ",
+          "id": "SN:47e61c95c9620d605726",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-18T14:45:51Z",
+          "title": "Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+          "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xa11332c5c326f34fd4d252853378f0041c4baf6a92094a2dbe91ac5c6ad855d9"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## Summary GFX Labs/Oku Trade proposes deploying Uniswap V4 on four EVM-compatible networks: **Sei, Etherlink, Pharos, and 0G**. These deployments expand V4's footprint, generate protocol fees across new chains, and give hook developers new environments to build on. With Morpho deployed on these networks, the addition of V4 provides a playground for unique financial applications to be developed. V3 is deployed on all chains and acts as the main liquidity hub for the networks. No treasury spend is requested — GFX Labs covers all costs. --- ## Background Since 2022, GFX Labs has deployed Uniswap V3 to 30+ EVM chains through Oku Trade, funding and executing the majority of deployments independently. With Oku's V4 interface complete, we are positioned to continue this expansion. This proposal covers four chains where the community, liquidity ",
+          "id": "SN:d04ee51fb20936988d7c",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-07-21T23:15:24Z",
+          "title": "[Temp Check] - Four for V4",
+          "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x5ae3426216321df66a67eb677874b725f80e51888ad2da72b382b21669c554ee"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "Executed onchain. This proposal passed and was executed as Proposal #100 (Part 1 of 2) on Jul 27, 2026. Snapshot vote: link . Summary This proposal continues the protocol fee rollout approved in UNIfication, following proposals #93 , #94 , #95 , and #96 . It uses the expedited governance process where fee parameter update proposals go directly to a five-day Snapshot followed by an onchain vote. Protocol fees are now live across all v2 and v3 pools on 11 chains - Ethereum, Arbitrum, Base, Celo, OP Mainnet, Soneium, X Layer, Worldchain, Zora, BNB Chain, and Polygon. Last month, the protocol set a record burning 186,000 UNI in one day . Below we introduce a system for v4 protocol fees and propose to activate it on a subset of v4 pools on these same chains. Implementation Details v4’s hook architecture requires a different approach to fee activation than v2 or v3. v2 pools have a single LP fee tier and are charged a static fee. v3 has several LP fee tiers, each charged a static fee. Hooks ",
@@ -1226,33 +1253,6 @@
           "published_utc": "2026-11-13T19:53:24Z",
           "title": "About the Archive category",
           "url": "https://gov.uniswap.org/t/about-the-archive-category/26347"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "test updates ( #932 ) * fix fork tests * allow fork cheatcodes * pr feedback yee * woohoo --------- Co-authored-by: Alice Henshaw <henshawalice@gmail.com> Co-authored-by: saucepoint <saucepoint@protonmail.com> Co-authored-by: dianakocsis <diana.kocsis@uniswap.org>",
-          "id": "research:47a0ecb006af176a86",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2025-01-23T19:00:03Z",
-          "title": "Uniswap Protocol v4",
-          "url": "https://github.com/Uniswap/v4-core/releases/tag/v4.0.0"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Executed onchain. This proposal passed and was executed as Proposal #102 on Oct 5, 2026. Snapshot vote: link . This proposal is part of the protocol fee rollout, following proposals #93 , #94 , #95 , #96 , #99 , and #100 . It uses the expedited governance process approved in UNIfication, where fee parameter update proposals can bypass the RFC stage and go directly to a five-day Snapshot followed by an onchain vote. Since protocol fees went live on Ethereum mainnet in late December last year, the rollout has extended to eleven additional chains: Arbitrum, Base, OP Mainnet, Worldchain, X Layer, Soneium, Zora, Celo, BNB Chain, Polygon, and Robinhood Chain. The burn system is working as designed, with fees accumulating in TokenJars across chains. From there, searchers claim them in exchange for burning UNI by bridging it back to mainnet and sending it to the burn address. Arc is a Layer 1 built by Circle for the world’s financial markets, real-time money movement, and agentic economic acti",
-          "id": "research:615f42d9ff7aa763fc",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-09-18T14:39:50Z",
-          "title": "[Executed] [Temp Check] Protocol Fee Expansion: Arc",
-          "url": "https://gov.uniswap.org/t/executed-temp-check-protocol-fee-expansion-arc/26287"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "This is a procedural inspection request to the Uniswap Foundation, in its capacity as the funder-of-record of the $15.5M Uniswap Labs bug bounty program operated by Cantina (docs.cantina.xyz). I am a security researcher Voltgzer0 . I submitted a Critical-severity finding to the Uniswap Labs bounty on 2026-06-05 (finding #784 , ContinuousClearingAuction). The finding was rejected the same day by the client representative acting in the Cantina interface. I filed a dispute the same day. That dispute has been sitting in the Cantina platform for 29 days without any Step-4 triage activity, without any assigned reviewer, and without any response. I am not asking the Foundation to adjudicate technical merits. I am asking the Foundation, on the record, to inspect a specific structural question: Does Cantina’s published mediation process, as it is currently operating for the Uniswap Labs bounty, satisfy the standard the Foundation was contemplating when the $15.5M program was authorized via UNIf",
-          "id": "research:69fd70f7bed74e242f",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-07-04T21:38:30Z",
-          "title": "Foundation inspection request — Cantina bounty mediation policy enforcement (finding #784, 29-day stalled dispute)",
-          "url": "https://gov.uniswap.org/t/foundation-inspection-request-cantina-bounty-mediation-policy-enforcement-finding-784-29-day-stalled-dispute/26160"
         }
       ],
       "cmc100_weight": 0.18,
@@ -1592,8 +1592,17 @@
       "targeted_project_primary_context": null
     },
     {
-      "candidate_event_count": 42,
+      "candidate_event_count": 43,
       "candidate_events_NOT_VERIFIED": [
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "![](https://i.imgur.com/oAri1Sw.png) ## **TL;DR** The Kitchen proposes raising the LP share of swap fees to 88% on PancakeSwap v3 and Infinity across all 11 supported chains, up from around two-thirds on most pools today, with v2 unchanged; the remaining 12% protocol fee goes to the Treasury, and its non-stablecoin portion will still be used to buy back CAKE. The change rolls out chain by chain, in an order that protects CAKE burns, and completes as CAKE reaches the 20% supply reduction target set in Tokenomics 3.0. Along the way, effective CAKE emissions step down by ~69%, from 22,500 to 7,000 CAKE per day, with those 7,000 CAKE going to the Pantry, our ecosystem growth fund. ## **What changes** Every v3 fee tier and Infinity pool moves to an 88/12 split on all 11 chains: BNB Chain, Ethereum, Arbitrum, Base, Solana, Robinhood, Monad, Arc",
+          "id": "SN:4239176f8618433e7495",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-21T07:52:22Z",
+          "title": "The Flip: Liquidity Should Get Paid More, The Kitchen proposes raising the LP fee share to 88%",
+          "url": "https://snapshot.box/#/s:cakevote.eth/proposal/0x177e9b0ea5955a01ea832dd36cf3ad7bcbbb24c14d6e7e74656b736fc57ce251"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "PlayToEarn, a leading Web3 games data aggregator, ranked the ten most popular PlayToEarn games on August 6. Pancake Protectors, using the CAKE token, is at the top of the list, and Axie Infinity is a distant second. NANITE is third, followed by The Sandbox and Illuvium. The top 10 are Celeros, Chibi Clash, Lumiterra, IN, […] The post CAKE Soars as Pancake Protectors Tops List of Play2Earn Games appeared first on BanklessTimes .",
@@ -1674,15 +1683,6 @@
           "published_utc": "2026-11-10T13:00:02Z",
           "title": "The DeFi community on X is insane - X",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PSWlFZU9uQktfZGM3a01ma0lUeGFBZUlNby1TazNxM1FhZk5uR0hFUW5RYXNCczl2bGpmLTR6WlhjMXNIR19PRFJLazc0UXBvU3AtU2g5X0JxSWltZVhBLWJB?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "bStocks is the #1 Tokenized Equities Offering by AUM - now at $1.5B. • Exposure to some of the world’s biggest companies • Start From $5 • Trade 24/7 And there’s more to come. X",
-          "id": "expanded:54e40e8bcec5568da0",
-          "identity_status": "SEARCH_OR_TEXT_CANDIDATE_NOT_VERIFIED",
-          "published_utc": "2026-11-10T13:02:07Z",
-          "title": "bStocks is the #1 Tokenized Equities Offering by AUM - now at $1.5B. • Exposure to some of the world’s biggest companies • Start From $5 • Trade 24/7 And there’s more to come. - X",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wVkEwcTF6RHh6UkVqeTJTQkpsb3gyMWlpNVAxLW4wVVJaR19uN3h5Z05FbGY3akpYTzQzOVNlc0FoR3Rzd0cyNFFiV3MzN3pZbGpTSEZGQndZcW5GMjhLMk0xNlMwdw?oc=5"
         }
       ],
       "cmc100_weight": 0.03,
@@ -2154,8 +2154,80 @@
       "targeted_project_primary_context": null
     },
     {
-      "candidate_event_count": 314,
+      "candidate_event_count": 322,
       "candidate_events_NOT_VERIFIED": [
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Onboard mWIN (Midas / Wellington Management) to Aave Horizon **Author:** AaveLabs **Date:** 2026-10-22 *** ## Summary This ARFC proposes onboarding mWIN, a tokenised multi-sector actively managed fixed income portfolio managed by Wellington Management and issued by Midas, as collateral on the Aave Horizon instance. mWIN provides institutional-grade exposure to an actively managed, fixed income portfolio optimized for yield, liquidity and low volatility. Borrowers on Horizon can utilize mWIN as highly liquid, yield-bearing collateral to execute leveraged carry (looping) strategies, supported by a multi-tiered redemption architecture. mWIN is already live on mainnet with $15M in TVL just a few days after launch, showing strong demand from borrowers and LPs. --- ## Motivation Horizon exists to give holders of tokenised real",
+          "id": "SN:01ccb04adefd1a67a105",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-22T15:28:15Z",
+          "title": "[ARFC] Onboard mWIN (Midas / Wellington Management) to Aave Horizon",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0xdbf52c6d05122bc161b68f1fbc067050753cbe17559fa8daead55cb6e91a4faf"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Permissioned GSM - USAT Aave V4 Avalanche **Author:** TokenLogic **Date:** 2026-10-15 *** # Summary TokenLogic proposes a Permissioned GHO Stability Module (GSM) that allows approved counterparties to exchange eligible assets for GHO and vice versa. The module would retain the existing GSM functionality while introducing participant-level access controls. The first application would support USAT on Avalanche. Under this arrangement, USAT remains supplied to Aave V4 while the GSM holds waCoreUSAT, the receipt token representing the supplied USAT. The proposal includes the funding and configuration needed to launch this instance. # Motivation Existing GSMs allow users to exchange supported assets for GHO within governance-defined limits. However, some institutional arrangements require restricting access to approved counte",
+          "id": "SN:204afb1abf998c1308ff",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-11-14T08:25:48Z",
+          "title": "[ARFC] Permissioned GSM - USAT Aave V4 Avalanche",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0x3a61c64d6f7d0546d76c8b7d93d29becf262a30240109c4ea9fa8d067ad6c2e2"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Aave V4 Deployment on Tempo **Author:** Tempo **Date:** 2026-10-27 *** ## **Summary** This ARFC proposes deploying Aave Protocol V4 on Tempo Mainnet. ## **Motivation** Tempo is a Layer 1 blockchain built for payments. It was incubated by Stripe and Paradigm and is developed in partnership with fintechs and large enterprises including DoorDash, Deel, Shopify and MoneyGram. Tempo is designed for stablecoin use cases including cross-border payments, remittances, embedded finance, payroll and treasury management. Tempo Mainnet launched on March 18, 2026 and uses chain ID 4217. The network has no native gas token. Transaction fees are paid in USD-denominated stablecoins, with pathUSD used as the default fee token when no other token is specified. Stablecoins on Tempo are issued under the TIP-20 token standard, and the protoco",
+          "id": "SN:62502b82d9c3aac6faf9",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-27T12:11:33Z",
+          "title": "[ARFC] Aave V4 Deployment on Tempo",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0x9510b6815b892919bfa6a838f5b1d49b05f77fb1ee53614256c8c90b656446bc"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Extend HyperLend's Friendly Fork Recognition to Elysium (Aave v3.7) **Author:** HyperLend Team **Date:** 2026-11-11 *** ## **Summary** This proposal seeks Aave DAO recognition of a new HyperLend deployment as a friendly fork of Aave, on Elysium, Kinetiq's Layer 2 for the Hyperliquid ecosystem. The deployment will use the Aave v3.7 codebase and will consist only of Aave pools. HyperLend will share **50% of all revenue** generated by the Elysium deployment with the Aave DAO. The remaining 50% will be used to buy back HyperLend's token, HPL. Block Analitica will continue to serve as risk manager. ## **Motivation** ### **HyperLend's track record** In early 2025, the Aave DAO recognized HyperLend as a friendly fork on HyperEVM ([TEMP CHECK](https://governance.aave.com/t/temp-check-recognize-hyperlend-as-a-friendly-fork/20969)",
+          "id": "SN:827544435ecce2c91241",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-11-11T18:20:54Z",
+          "title": "[ARFC] Extend HyperLend's Friendly Fork Recognition to Elysium (Aave v3.7)",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0xefca6aa727e1bef4183c0427510a8091c522aec1eaf4b98d911aed577d9595ef"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "--- title: [ARFC] SVR Expansion: Next Phase of Multi-Network Expansion author: @TokenLogic created: 2026-07-16 --- # Summary This analysis evaluates the historical performance of Aave's existing SVR deployments, identifies the most promising candidates for future SVR integrations, and highlights opportunities to improve the performance of existing deployments. Since launching on Ethereum in 2025 and subsequently expanding to Base and Arbitrum, SVR has processed approximately $877.6M of liquidation volume, generating more than $21.3M in gross revenue, of which approximately $13.9M has accrued directly to the Aave DAO. Historical results demonstrate that recapture rates are influenced by differences in the underlying MEV supply chain, the auction architecture, and the distribution of liquidation sizes. As a result, Base and Arbitrum have ac",
+          "id": "SN:b6c86a0f43f5ae9eb8c6",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-20T08:59:34Z",
+          "title": "[ARFC] SVR Expansion: Next Phase of Multi-Network",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0x8d58b2adeea86e86b5d204f5d5c90534fc5a5e71bca9efdf7b5912ce0888630f"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Onboard Native BTC as Collateral to Aave V4 via Babylon Trustless Bitcoin Vaults **Author:** Babylon Labs **Date:** 2026-11-5 --- ## Simple Summary This proposal requests the activation of native BTC as collateral on Aave V4 via the Trustless Bitcoin Vaults (TBV) protocol. The integration deploys two new Aave V4 Spokes, the Babylon Spoke and the BTC Vault Swap Spoke, and lists native BTC as the sole collateral asset of the Babylon Spoke. The first use case is borrowing stablecoins against native BTC. Risk parameters for both Spokes will be provided by Aave's risk service providers. In TBV, a depositor locks BTC in a Taproot UTXO on Bitcoin Network. Redemption is governed by on-chain rules (e.g., the depositor repaid their loan) and settles directly to a Bitcoin UTXO controlled by the redeeming party. The deposited BTC is",
+          "id": "SN:c5949d3096009505801e",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-11-05T14:03:21Z",
+          "title": "[ARFC] Onboard Native BTC as Collateral to Aave V4 via Babylon Trustless Bitcoin Vaults",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0x83f578d707966014cd4ef7c7972f4af89c14964970f3f7088c688c07a6d915c0"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Onboard PAXGy to Aave V4 Global Dollar Hub **Author:** AaveLabs **Date:** 2026-10-19 *** ## Summary This proposal seeks to onboard PAXGy to the Global Dollar Hub on the Aave V4 Ethereum instance. Final asset configuration will be determined by the Risk Service Providers. ## Motivation PAXGy is a vault share token issued by Paxos Labs. Holders deposit PAXG into the vault and receive PAXGy in return. The vault is designed to generate a return on the deposited PAXG and to pass that return to holders by letting each PAXGy share redeem for a growing amount of PAXG over time. Onboarding PAXGy to the Global Dollar Hub would be aligned with the DAO's long-term objectives in several ways: - It extends the Global Dollar Hub's existing gold exposure through PAXG into a yield-bearing form, giving users a way to earn a return on gold",
+          "id": "SN:d325246fcf1c1ed971a2",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-19T18:24:58Z",
+          "title": "[ARFC] Onboard PAXGy to Aave V4 Global Dollar Hub",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0xf987dd5aed6586169b232af7691e2cbb268cf61e2845bf6a04a83b60a5404bd8"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Title:** [ARFC] Aave V3.8 **Author:** AaveLabs **Date:** 2026-10-27 *** ## Summary This proposal seeks to upgrade Aave V3 to V3.8, a non-invasive and very measured release focused on security. The changes it introduces are quite minor, but we consider them worth applying to make the system more robust and resilient going forward. It includes the following changes: - A reentrancy guard on Pool operations during external callbacks. Securing Aave V3 remains a top priority, and additional security reviews are being planned. Further defense-in-depth improvements may be proposed in future upgrades. ## Motivation Aave V3.8 aims to make the system more robust and predictable. Gas costs are no longer the concern they once were, and recent developments such as transient storage allow the protocol to be strengthened with little downside in efficie",
+          "id": "SN:e70be3ebdfe3ad7a94d5",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-27T12:34:43Z",
+          "title": "[ARFC] Aave V3.8",
+          "url": "https://snapshot.box/#/s:aavedao.eth/proposal/0xe425ad8fc8cf631c358427d1cd37beb0de963230b547c77ac02c754e63bbebae"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V4 reserves. Aave V4 Ethereum: Increase the add cap for USDC on the Core Hub Tokenization Spoke from 1M to 2M. Increase the draw cap for USDC on the Core Hub Main Spoke from 40M to 50M. Increase the draw cap for USDT on the Core Hub Main Spoke from 20M to 30M. Increase the draw cap for USDG on the Global Dollar Hub USDG Maple Spoke from 46.4M to 55M. Aave V4 Arc: Increase the draw cap for USDC on the Core Hub USDC Maple Spoke from 41.6M to 50M. Cap Utilization The chart shows add cap utilization (left) and draw cap utilization (right) for Aave V4 reserves at or above 50% of either cap, split by hub. The draw cap panel excludes cross-hub credit lines, which are draw-only legs through which a spoke borrows from a hub against collateral supplied on another hub. Source: LlamaRisk, November 4, 2026 USDC (Core Hub) As of November 4",
@@ -2173,78 +2245,6 @@
           "published_utc": "2026-11-13T12:19:38Z",
           "title": "[Direct-to-AIP] Ethena E-Mode Consolidation on Aave V3",
           "url": "https://governance.aave.com/t/direct-to-aip-ethena-e-mode-consolidation-on-aave-v3/26304"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Overview MetaMask is the world's leading self-custodial wallet, serving over 100 million users globally since 2016. As part of Consensys, the leading Ethereum software company founded by Ethereum co-founder Joseph Lubin, MetaMask operates as the primary gateway for millions to access Web3 and decentralized finance. As part of its strategy to make DeFi more accessible to everyday users, MetaMask selected Aave as its DeFi lending partner to power Stablecoin Earn, a feature that lets users earn yield directly inside their wallet. By integrating Aave's decentralized lending infrastructure, MetaMask gives users simple access to institutional-grade",
-          "id": "research:0a81db7b382881a16c",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2025-07-31T00:00:00Z",
-          "title": "MetaMask",
-          "url": "https://aave.com/blog/metamask"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Early access to the Aave mobile app starts today, August 26. A limited group of users are receiving Ghost Passes, which are invites that grant a friend immediate access to Aave App by skipping the waitlist entirely. Early Access on iOS How Ghost Passes Work Open Aave App and check the activity section to see how many Ghost Passes you have. If you've received one, you'll also be notified by email or push notification. If you've received a Ghost Pass, follow the instructions in the app, pick a friend to send it to, and let them know they now have access. Who Gets Them We're sending Ghost Passes out in several batches. The first batch went to us",
-          "id": "research:0cfe79e3abb00ff30f",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-08-26T00:00:00Z",
-          "title": "Introducing Aave App Ghost Passes",
-          "url": "https://aave.com/blog/introducing-aave-app-ghost-passes"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Aave Labs has acquired the team and technology behind Avon, one of the leading teams working on fixed-rate lending onchain. Avon built fixed-rate and floating-rate lending markets and an onchain order book for onchain lending.",
-          "id": "research:12a0f5469b683e6d86",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-11-06T00:00:00Z",
-          "title": "Aave Labs Acquires Avon",
-          "url": "https://aave.com/blog/avon-acquisition"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "title: [Direct-to-AIP] November 2026 - Funding Update author: @TokenLogic created: 2026-11-13 Summary This publication presents the November Funding Update, consisting of the following key activities: Acquire GHO to support the runway; Consolidate assets held on other networks onto Ethereum; Expand the MainnetSwapSteward; Deposit the ETH held by the Collector into Aave; Recover Merkl rewards held by the GSMs on Plasma and Monad; Bug bounty payment; and, Create and update Allowances to support Operations. Motivation This publication addresses near-term operational requirements, consolidates asset holdings across networks, and expands the MainnetSwapSteward to support the runway. The MainnetSwapSteward and Aave Finance Committee (AFC) will continue executing a rolling GHO acquisition strategy to maintain adequate runway and preserve sufficient budget to fund ongoing growth initiatives. Asset Consolidation The GHO held by the Collectors on Plasma, Monad, and Arbitrum, around 1.18M, will b",
-          "id": "research:134458f2f5fe1d4bba",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-11-13T14:05:46Z",
-          "title": "[Direct-to-AIP] November 2026 - Funding Update",
-          "url": "https://governance.aave.com/t/direct-to-aip-november-2026-funding-update/26312"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "1.17.0 (2022-12-28) Features add additional flashloan scenario ( 8888093 ) add unit test for reserve configuration ( 49d0f4e ) bump to beta version ( 348ce20 ) enable and disable flashloans ( bb62572 ) remove borrow enabled requirement ( 8b9221b ) switch bit used for flashloan enabled ( 748818f ) updated price oracle sentinel interface ( 0457e71 ) updates and tests ( 8d12d79 ) Bug Fixes Add license to L2Pool contract ( #765 ) ( 56fd7ba ) add validation to simpleFlashLoan ( bf652c2 ) Avoid emitting events when balanceIncrease is zero ( #745 ) ( 43f34c9 ) Capitalize license name of contracts ( fba69f0 ) CEI to fix reentrancy risk with reentrant tokens (eg ERC777) ( #704 ) ( 7fbdc6e ) check revert msg and event emission ( 284b492 ) Complete interfaces of IReserveInterestRateStrategy and IPoolDataProvider ( #766 ) ( a00dda8 ) Fix condition of full liquidation of collateral ( #753 ) ( 56bcf5d ) Fix docs param in burnScaled ( 6b504d4 ) Fix param of IAToken function ( 1cb9ba1 ) Fix test of in",
-          "id": "research:14996bd913eebcb55b",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2022-12-28T16:05:42Z",
-          "title": "v1.17.0",
-          "url": "https://github.com/aave/aave-v3-core/releases/tag/v1.17.0"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "1.17.2 (2023-01-31) Bug Fixes expose error list and types at npm package ( #809 ) ( 0334bf2 )",
-          "id": "research:18163aa2544fe7979a",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2023-01-31T14:54:50Z",
-          "title": "v1.17.2",
-          "url": "https://github.com/aave/aave-v3-core/releases/tag/v1.17.2"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Summary This post requests the release of a bounty payment for one valid submission received through the Aave bug bounty process, together with the corresponding Immunefi platform fee. Motivation A valid submission was received through the Aave Bug Bounty process. It has been validated and is ready for payout. Specification We recommend processing these payments as part of the next funding update. The requested transfers are: $1,000 to 0x0DDE46b923eB74F1860727914f179e82b9eE47B9 $100 to 0x7119f398b6C06095c6E8964C1f58e7C1BAa79E18 (immunefi.eth). This is the fee corresponding to 10% of the $1,000 bounty. The total requested amount is $1,100. This follows the same payout path used in prior bug bounty payout requests, most recently in October 2026 . Next Steps We will coordinate with TokenLogic on the inclusion of these payouts. Disclaimer Aave Labs is sharing this request as a service provider to the Aave DAO, as part of its approved scope of work in support of DAO operations. 1 post - 1 p",
-          "id": "research:190496510d1f7f3cef",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-11-13T15:16:18Z",
-          "title": "Aave Labs. Request for Bounty Payout - November 2026",
-          "url": "https://governance.aave.com/t/aave-labs-request-for-bounty-payout-november-2026/26313"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Summary This thread will be used for technical maintenance updates across Aave deployments, to keep maintenance activity visible, structured, and easy for the DAO to track. It covers maintenance updates from November 2026 onward and is open to any DAO Service Provider responsible for a maintenance item. Context The Aave ecosystem spans multiple products, versions, and networks. Maintenance tasks are periodically required to keep this infrastructure consistent, secure, and aligned with the approved architecture. Maintenance updates prior to November 2026 are recorded in the previous maintenance thread , which established a clear and transparent format for this type of change. That thread remains the reference for historical updates. From November 2026 onward, maintenance updates will be posted here, so the DAO has a single place to review what is changing, why it is needed, and how execution is happening. Scope This thread is intended for updates that are technical, limited in scope, an",
-          "id": "research:1974984fe240f24258",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-11-13T10:58:38Z",
-          "title": "Technical Maintenance Proposals",
-          "url": "https://governance.aave.com/t/technical-maintenance-proposals/26300"
         }
       ],
       "cmc100_weight": 0.08,
@@ -2969,8 +2969,53 @@
       "targeted_project_primary_context": null
     },
     {
-      "candidate_event_count": 46,
+      "candidate_event_count": 51,
       "candidate_events_NOT_VERIFIED": [
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "I am putting forward a comprehensive proposal for community discussion and subsequent Snapshot voting. The goal is to aggressively optimize the DAO’s operational expenditures and realign our token support mechanisms with current market realities. 1. Independent Financial Audit Proposal: Commission a full, external financial audit of all Lido DAO expenses and grant distributions for the 2025–2026 fiscal periods.Execution: Engage an independent, reputable Web3 auditing firm to identify inefficiencies, redundant outlays, and hidden costs. 2. Operational Downsizing (Lido Labs) Proposal: Implement a 50% reduction in workforce across Lido Labs. Rationale: In light of shifting market shares and intense competition in the institutional staking sector, our current burn rate is unsustainable. This restructuring will instantly lower our ongoing OpEx",
+          "id": "SN:76a6ad9d9e4a9d49ef5d",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-21T13:39:07Z",
+          "title": "Proposal for Comprehensive Expense Optimization and NEST/stETH Buyback Parameter Restructuring",
+          "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x517a6972a1b5ac20b4237b83a794f1ec4230ebe2cd35c293d6c03dafee40980f"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "### Summary This proposal requests Lido DAO to authorize a contingent, capped market-making mandate for LDO on centralized exchanges (CEXs), to reduce the risk of LDO trading-pair degradation or delisting due to insufficient liquidity. The authorization covers two funding caps from the Lido DAO Treasury, in addition to the approved EGG budget ([EGG-2026](https://research.lido.fi/t/ecosystem-grants-grequest-egg-a-budget-request-framework-in-the-service-of-goose/6053)). - Up to the lower of $1,500,000 in LDO equivalent or 7,500,000 LDO, as a recallable facility for market-making inventory. - Up to 480,000 USDC for fixed market-maker retainers and directly related costs; to be disbursed at the start of each quarter via Easy Track. No funds may be drawn unless [the Lido Growth Committee](https://research.lido.fi/t/rationalizing-liquidity-obse",
+          "id": "SN:87cd03f3c1fbf747b4d4",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-14T13:36:10Z",
+          "title": "Authorize a Contingent LDO CEX Liquidity Market-Making Mandate",
+          "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x71b50a792e4606e593ff4502b1753aa3fb894a0bf994d6a5f1d42cee9c94a594"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "### TL;DR This vote seeks Lido DAO approval for the appointment of [Leeward Supervisors Limited (\"Leeward\")](https://leeward.ky) as Supervisor of [Lido Alliance BORG Foundation (\"Lido Alliance BORG\")](https://research.lido.fi/t/organize-the-lido-alliance-program-as-a-lido-dao-adjacent-borg/8173). Leeward is a Cayman Islands governance, compliance and fiduciary services firm specialising in Web3 and digital assets, and the current Supervisor of Lido Labs Foundation. Through that role, it is already familiar with the structure and functions of the entities operating adjacent to Lido DAO. ### Background Lido Alliance BORG is a Cayman Islands foundation company established to support the purposes assigned to it under its governing documents as approved by Lido DAO. It has no members or beneficiaries, and its business and affairs are managed b",
+          "id": "SN:9ebd39e713c79b4a272f",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-14T13:34:40Z",
+          "title": "Lido Alliance BORG Foundation Update: Appointment of Leeward Supervisors Limited as Supervisor",
+          "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x5753c2a012a1733420aa771b7cc8f36912010e277153be5f0281e2196cb0f3a5"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## TL;DR This vote seeks Lido DAO approval for the appointment of Bryce Howarth as a director of [Lido Alliance BORG Foundation](https://research.lido.fi/t/organize-the-lido-alliance-program-as-a-lido-dao-adjacent-borg/8173) (“Lido Alliance BORG”). Bryce is a professional independent director at [Horizons Global](https://www.horizonsglobal.io/). He is a Chartered Accountant with extensive experience providing directorship, governance, compliance and operational support to protocol and foundation companies. ## Background Lido Alliance BORG is a Cayman Islands foundation company established to support the purposes assigned to it under its governing documents as approved by Lido DAO. It has no members or beneficiaries, and its business and affairs are managed by or under the control of its board of directors. It is funded through [the Ecosys",
+          "id": "SN:cfd4dd3e9a51b64c7108",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-07-31T10:03:08Z",
+          "title": "Lido Alliance BORG Update: Appointment of Bryce Howarth as a New Director",
+          "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x4271b19b72c22db46f601fda70b8c228f752c318d7a3bf11ada93671201add2e"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "### Summary This proposal seeks approval to adopt an updated mandate for [the Community Staking Module Committee (CSMC)](https://docs.lido.fi/multisigs/committees#29-community-staking-module-committee), which oversees [operational responsibilities](https://research.lido.fi/t/community-staking-module-committee/8333) for both 0x01 and 0x02 [Community Staking Modules (CSM).](https://docs.lido.fi/staking-modules/contracts/CSModule) The principal change is to extend the circumstances in which the CSMC may apply the existing General Delayed Penalty mechanism beyond MEV stealing, to include additional penalties associated with validator slashing and other incidents that may adversely affect the protocol. By doing so, the proposal does not introduce a new penalty mechanism, but rather expands the authorized uses of the existing mechanism. ### Bac",
+          "id": "SN:d4eabc110e8e57357411",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-11-13T13:10:04Z",
+          "title": "Expand the CSMC Mandate to Cover Additional Penalty Cases",
+          "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x2abd5c6c05b74a847f64967ca553f55a96bfe6ce01a34e6bd7887b98538e415c"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "1. Identification Myrmidon Staking is a Danish non-custodial staking and blockchain infrastructure provider serving retail and institutional clients. We provide staking services across Ethereum, Cardano and Concordium , alongside managed validator infrastructure and blockchain APIs. We are applying for stVaults Professional Operator status to support the growth of our Pooled Ethereum Staking product, built on Lido V3 stVaults . Ethereum Experience: Operating Ethereum validators since 2023 , with approximately 1,200 ETH staked across our validators at peak . Slashing Record: Zero slashing incidents throughout our Ethereum operations. Infrastructure Development: Completed a comprehensive revamp of our infrastructure setup in 2026 . Legal Entity: MYRMIDON ApS, Denmark - CVR 43423843 . Contact: support@myrmidonstaking.com 2. Business Case Myrmidon Staking brings Lido V3 stVaults to a broader audience through an accessible pooled staking product, combining a simple user interface with profe",
@@ -3015,51 +3060,6 @@
           "published_utc": "2026-09-14T19:51:56Z",
           "title": "Proposal for Comprehensive Expense Optimization and NEST/stETH Buyback Parameter Restructuring",
           "url": "https://research.lido.fi/t/proposal-for-comprehensive-expense-optimization-and-nest-steth-buyback-parameter-restructuring/11921"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "The biggest problem with LDO right now is not the product, not TVL, but value accrual. stETH is successful, and protocol revenue is stable, but none of that translates into LDO value. In the long run, this will cause Lido to be overtaken by protocols that are more willing to share value with token holders. I believe Lido DAO must think not only about protocol growth, but also about the future of LDO itself. If there were some form of value accrual — even if only a portion of protocol revenue were used for buybacks or incentives — many community members would be willing to stay long-term and contribute their time and skills. Talent, not capital, is the scarcest resource. Moreover, LDO does not have to be just a governance token. It can complement stETH in many ways. For example, on-chain credit cards, collateralized lending, payment scenarios — LDO could become a functional asset within the ecosystem, not just voting power. If these directions develop, LDO’s value would naturally increa",
-          "id": "research:1fbc51273aafa8d076",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-09-04T16:44:34Z",
-          "title": "Discussion on LDO Value Accrual and Long-Term Future — Inviting Community Suggestions",
-          "url": "https://research.lido.fi/t/discussion-on-ldo-value-accrual-and-long-term-future-inviting-community-suggestions/11858"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "TL;DR Lido Oracle 8.0.6 adds a temporary cap of 500 exit requests per Validators Exit Bus Oracle (VEBO) report. If the exit queue demand is larger, the rest is reported in the next frames (~5 hours each). This is an oracle-side change only - no contract or protocol changes. No action is required from anyone except the VEBO oracle committee members - they need to update to the new release. Background After the VEBO v3 upgrade, each exit request in submitReportData costs about 26.5k gas. At the same time, EIP-7825 (Fusaka) limits the gas of a single transaction to 2^24 = 16,777,216. In practice this means a report with ~600 exit requests may not fit into a single transaction by gas. The oracle daemon clamps the gas of every transaction it sends. Without a cap on the report size, a large exit report (for example, during a spike of withdrawal demand) could need more gas than one transaction is allowed to use. In that case the pre-flight check fails and the daemon cannot submit the report a",
-          "id": "research:2fc8478375831c10ba",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-08-31T16:43:44Z",
-          "title": "Capping the number of exit requests in a single VEBO oracle report",
-          "url": "https://research.lido.fi/t/capping-the-number-of-exit-requests-in-a-single-vebo-oracle-report/11840"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Status: Resolved Incident Date: August 7-8, 2026 Duration: Approximately 21 hours 36 minutes (August 8, 00:04 UTC - 21:40 UTC) Service recovery began: August 8, 2026, 05:40 UTC Published: September 20, 2026 Executive Summary On August 7-8, 2026, our Lido validator infrastructure hosted in the latitude data center (LON2) experienced a major outage. The incident was triggered by planned upstream facility maintenance at the latitude data center. During the maintenance window, the A power distribution line of the main power distribution system was isolated for electrical engineering work. The PDU supplying power to high-density validator cabinets experienced a circuit breaker trip under single-line operation, causing multiple validator servers to lose power. This incident exposed several critical issues: Lack of direct feedback from the data center - When making decisions at 00:30 UTC, the team did not receive real-time updates on incident handling progress from latitude, leading to decisi",
-          "id": "research:39dd9d57ff7f21bb3c",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-09-20T09:54:45Z",
-          "title": "[Post-Mortem] Stakefish Lido Validator Connectivity Loss - August 7-8, 2026",
-          "url": "https://research.lido.fi/t/post-mortem-stakefish-lido-validator-connectivity-loss-august-7-8-2026/11942"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Audits 03-2026 Certora Lido V3 Security Assessment Fix Review 03-2026 MixBytes Lido V3 Security Audit What's Changed fix: forbid partial withdrawals for unhealthy vaults by @folkyatina in #1727 fix: redundant max liability shares check by @dry914 in #1673 fix: forbid partial withdrawals in jail by @folkyatina in #1743 fix: add safe cast for reported values by @folkyatina in #1755 refactor: optimize partial withdrawal check in VaultHub by @folkyatina in #1731 ci: fix state-mate paths and env vars by @tamtamchik in #1775 chore: remove mock upgrade in tests by @dry914 in #1770 chore: replace GateSeals with CircuitBreaker on hoodi by @failingtwice in #1776 Full Changelog : v3.0.1...v3.0.2",
-          "id": "research:3de25bf85747e78f1c",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-04-23T15:51:43Z",
-          "title": "v3.0.2",
-          "url": "https://github.com/lidofinance/core/releases/tag/v3.0.2"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "⚠️ Not ready for production usage ⚠️ WIP protocol implementation for the future Lido V3.1 upgrade What's Changed feat: MaxEB initial deposits by @Amuhar in #1412 feat: staking router 3.0 consolidation by @mkurayan in #1431 feat: Staking Router 3.0 by @Amuhar in #1436 feat(SRv3): accounting by @eddort in #1445 feat: set withdrawalCredentials02 in migration_v4 by @Amuhar in #1456 feat: top up merkle proofs & predeposits by @Amuhar in #1616 feat: SRv3 pull model by @Amuhar in #1635 feat(SRv3): consolidation by @eddort in #1639 feat: SR3 FastLane, report-dependent deposit pause, resurrected MinFirstAllocLib, remove STAS & DepositTracker by @krogla in #1644 feat: top up debug event by @Amuhar in #1659 feat: add module maxEB getter by @krogla in #1668 feat(SRv3): AO sanity checks by @eddort in #1681 feat: align getProcessingState interface by @mkurayan in #1684 feat: replace FastLane with buffered ether allocation by @Psirex in #1690 feat: track only pending batches in the consolidation bus ",
-          "id": "research:476db09e20d7efcb2f",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-07-24T15:47:28Z",
-          "title": "v3.1.0-rc.1 (Hoodi testnet)",
-          "url": "https://github.com/lidofinance/core/releases/tag/v3.1.0-rc.1"
         }
       ],
       "cmc100_weight": 0.01,
@@ -5632,8 +5632,80 @@
       "targeted_project_primary_context": null
     },
     {
-      "candidate_event_count": 119,
+      "candidate_event_count": 127,
       "candidate_events_NOT_VERIFIED": [
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "**Authors:** Binance **Proposal Type:** Constitutional AIP # Abstract This proposal asks the ArbitrumDAO to approve the release of the 8,425.997 ETH and 74,559,805.2 ARB currently immobilized on Arbitrum One. The funds were frozen by the Arbitrum Security Council as part of a wider ecosystem effort to halt the theft of funds due to the exploit of Binance’s hot wallet. The released funds will be returned to Binance, from whose wallet they were stolen, and applied as described under “Use of Funds” to help make affected Binance users whole. # Motivation On 29th October 2026, the Arbitrum Security Council froze 8,425.997 ETH and 74,559,805.2 ARB held by the exploiter on Arbitrum One and moved the funds to 0x0000000000000000000000000000000000000DA0. This action by the Security Council, which was acting in a true security emergency situation, w",
+          "id": "SN:1010a11c9b2dadc10f95",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-11-09T14:10:50Z",
+          "title": "[Constitutional] AIP: Approve Release of Frozen ETH and ARB",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x83774601c51c3d35a5247d19dcef0651cde49aafa72e5eaf6f3f263411441e17"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## Abstract This AIP proposes a L1 voting system that allows ArbitrumDAO proposals to be created, voted on, queued, and executed from Ethereum L1. Voting power is derived from ARB delegations proven against confirmed Arbitrum assertions. Approved actions would be routed through a new L1 timelock to the existing upgrade executors. The system is intended as a last-resort recovery path if L2 governance is broken and the Security Council is unable to act. It does not replace normal L2 governance or modify the Security Council’s authority. ## Motivation A simultaneous failure of L2 governance and the Security Council could prevent the DAO from repairing its governance contracts. L2 governance could become unavailable because of a contract defect. Active delegates would still exist, but the DAO would have no independent path to authorize a repa",
+          "id": "SN:1eb68a41d68cd564cea4",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-15T19:51:32Z",
+          "title": "[Constitutional] AIP: Establish an L1 Voting Recovery System",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x8b670b4e3d960905dcd91be58e9588c3aa2449822cc761e2324fe7a70e5a7fdc"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "# Abstract The following case from the [Watchdog Program](https://alt.gov.arbitrum.foundation/proposal/28485587559812799913134094629469849411398475232393607771326861344548198896843?govId=eip155:42161:0x789fc99093b09ad01c34dc7251d0c89ce743e5a4) has been deemed to constitute high-severity misuse. Accordingly, the Watchdog Committee is proposing to ban this project from the ArbitrumDAO: - [Good Entry](https://forum.arbitrum.foundation/t/good-entry-final-stip-round-1/16763) # Rationale To strengthen oversight of grant allocations by the DAO and reduce misuse, the ArbitrumDAO approved the [Watchdog Program](https://alt.gov.arbitrum.foundation/proposal/28485587559812799913134094629469849411398475232393607771326861344548198896843?govId=eip155:42161:0x789fc99093b09ad01c34dc7251d0c89ce743e5a4) to reward verifiable reports of misused funds. As of S",
+          "id": "SN:4a4c77b35bef3f49af0a",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-10T21:20:22Z",
+          "title": "Banning projects identified in the high-severity Watchdog Program cases - Good Entry",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x472fb3b40d3df9b1a65de03b85e4867a76f7b1ec014e2d69f347256b0d08184c"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "# Abstract The following case from the [Watchdog Program](https://alt.gov.arbitrum.foundation/proposal/28485587559812799913134094629469849411398475232393607771326861344548198896843?govId=eip155:42161:0x789fc99093b09ad01c34dc7251d0c89ce743e5a4) has been deemed to constitute high-severity misuse. Accordingly, the Watchdog Committee is proposing to ban this project from the ArbitrumDAO: - [Limitless](https://forum.arbitrum.foundation/t/limitless-ltipp-application-final/22049) # Rationale To strengthen oversight of grant allocations by the DAO and reduce misuse, the ArbitrumDAO approved the [Watchdog Program](https://alt.gov.arbitrum.foundation/proposal/28485587559812799913134094629469849411398475232393607771326861344548198896843?govId=eip155:42161:0x789fc99093b09ad01c34dc7251d0c89ce743e5a4) to reward verifiable reports of misused funds. As o",
+          "id": "SN:98ee5ff1b0212aa8537b",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-09-10T21:17:53Z",
+          "title": "Banning projects identified in the high-severity Watchdog Program cases - Limitless",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x57e83d4df2139ff67626852cf2693146318492cc973ba5084a2a2625e78578a9"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## Non-Constitutional ## Edits made on October 13th, 2026 - Included the consolidation of PGA fees accrued to the ADG - Changed the destination address for funds owed to the ADG to the official ADG address (0x6A075E9a02eef6978DD66cB63DE430a8c0C419E9) # Summary - Entropy proposes transferring 1,700 ETH accrued from Sequencer, Timeboost, and PGA revenue from the DAO’s treasury to the Arbitrum Developer Guild & the TM Portfolio - In line with the passed proposals to [adopt Timeboost](https://forum.arbitrum.foundation/t/aip-timeboost-nova-fee-sweep/28247) and [adopt Priority Gas Auctions](https://forum.arbitrum.foundation/t/constitutional-aip-transition-arbitrum-one-ordering-policy-to-priority-gas-auctions-pga/30942) (PGA), 3% of ETH revenue derived through the transaction ordering mechanisms is to be deposited with the Arbitrum Developer Gui",
+          "id": "SN:aae364077a1802020dd0",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-15T19:54:55Z",
+          "title": "Transfer 1,700 ETH from the Treasury to the Arbitrum Developer Guild & ATMC’s ETH Treasury Strategies",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xe4e1011484f2c499a39d0ebce83ae2d402e8e8d61a56c336e3ceb09ecc1e5776"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## Abstract This proposal updates the `parentGasFloorPerToken` and `perBatchGasCharge` parameters on Arbitrum One and Arbitrum Nova in response to Ethereum’s Glamsterdam upgrade. Glamsterdam changes the Ethereum gas costs associated with posting Arbitrum chain batches. Without corresponding parameter updates, the L1 fee paid by Arbitrum One and Nova users may no longer accurately reflect the cost of posting batches to Ethereum. The proposal authorizes targeted updates to the live parameters through the ArbOwner precompile. It does not introduce an ArbOS software upgrade or change the underlying L1-pricing algorithm. ## Motivation Arbitrum’s L1-pricing system estimates Ethereum gas cost of each batch, then uses that estimate to set the L1 fee paid by Arbitrum users and the amount the batch poster is paid back. Two parameters feed into this",
+          "id": "SN:ae8b6061d23128f4bafd",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-15T19:46:23Z",
+          "title": "[CONSTITUTIONAL] AIP: Update Arbitrum One and Nova L1-Pricing Parameters for Ethereum Glamsterdam",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x6bb55945d25b6a5ffe8469533b6c4953d27e0fd79e74ce1b5711eea9a3c47f4c"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "### Non-Constitutional | Proposed by Entropy Advisors, developed jointly with Offchain Labs, the Arbitrum Foundation, and OpCo # Abstract Arbitrum has [partnered](https://x.com/arbitrum/status/2107456046809879037?s=20) with Paxos by joining the Global Dollar Network (GDN), giving builders an ecosystem-aligned dollar with committed liquidity, incentives, and integration support behind it from day one. This proposal asks the DAO to back a coordinated effort across the Arbitrum Aligned Entities (AAEs) to grow USDG adoption, so that incentives, grants, and partnerships compound in one direction: toward builders first, and back to the DAO over the long term. The DAO becomes the steward of USDG's growth on Arbitrum and the recipient of the economic value that growth creates. To make USDG growth a credible and well-resourced effort, this proposa",
+          "id": "SN:b7a1b074d1c40af0ae34",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-15T19:57:57Z",
+          "title": "Adopting USDG as a Core Strategic Initiative for the ArbitrumDAO",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x2281f0e25992b203f0318542f74cd4ebd4d61625383c09e11839807834857906"
+        },
+        {
+          "claim_status": "OFFCHAIN_PROPOSAL_STATE_NOT_VERIFIED_ONCHAIN_EXECUTION",
+          "excerpt": "## Abstract This Constitutional AIP proposes to resume Stylus contract activations on Arbitrum One following the Security Council’s pause of new activations: [Security Council Emergency Action – 2/10/2026](https://forum.arbitrum.foundation/t/security-council-emergency-action-2-10-2026/31530). This proposal authorizes a new Stylus Activation Contract and delegates to the Arbitrum Foundation the right to authorize the activation of Stylus contracts that have passed a limited security audit performed by an Arbitrum Security Program auditor (explained in further detail below) and that focuses on whether the code threatens the stability (and security) of the Arbitrum network. The ArbitrumDAO can change or revoke this delegation via a constitutional vote at any time. Importantly, all existing and activated Stylus smart contracts are not impacte",
+          "id": "SN:ccb02328852e0e768a81",
+          "identity_status": "PINNED_SNAPSHOT_SPACE_AND_PROJECT_NAME_MATCH",
+          "published_utc": "2026-10-29T20:30:11Z",
+          "title": "[Constitutional] AIP: Stylus Activation Contract",
+          "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xbb3a36f5149d731c9fd11c150634b9bf90f95e73b8ec85e88cd5541149c6a8b6"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "Since the DVP upgrade, ArbitrumDAO’s quorum is set as a share of delegated voting power: 50% for constitutional and 40% for non-constitutional proposals. This stopped token unlocks from pushing quorum up, but it moved the problem rather than solving it. Every delegated ARB that never votes now raises quorum without adding turnout, so incentives that reward delegation without checking whether that voting power is actually used can make quorum harder to reach. ABSTAIN votes count toward quorum and can carry thin proposals over the line, a large holder can delegate and stay silent to stall decisions, and lowering quorum again would make attacks cheaper. One possible answer is a neutral participation pool. The DAO funds it per epoch in advance, never per proposal, so nobody can buy turnout for their own vote. It pays only for votes actually cast: the same for FOR and AGAINST, less for ABSTAIN, with a cap per address. Rewards are computed from onchain VoteCast events and published as a Merk",
@@ -5651,78 +5723,6 @@
           "published_utc": "2026-10-02T22:53:11Z",
           "title": "Arbitrum Nitro v3.12.0",
           "url": "https://github.com/OffchainLabs/nitro/releases/tag/v3.12.0"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Hi everyone, My name is Shay, and I’m currently working on my final project for a blockchain course, focusing on how decentralized Arbitrum really is in practice. I’ve been reading about BoLD and found it fascinating that validation on Arbitrum One is now permissionless, with the Arbitrum Foundation stepping in as the first active proposer. There’s one thing I couldn’t find a clear answer to, and I’d really appreciate hearing from people who are closer to it: are there actually independent parties running BoLD validators today? And if someone outside the Foundation wanted to take on the proposer role, what would that realistically involve? Also, as part of my research on Arbitrum’s decentralization, I came across the Security Council’s emergency action following the KelpDAO exploit earlier this year, and it’s been on my mind ever since. On one hand, it seems like exactly the kind of situation the Council was designed for. On the other hand, I keep wondering whether it sets a precedent ",
-          "id": "research:090d270181607f3be7",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-10-14T17:21:40Z",
-          "title": "reaserch questions - blockchain course, focusing on how decentralized Arbitrum really is in practice",
-          "url": "https://forum.arbitrum.foundation/t/reaserch-questions-blockchain-course-focusing-on-how-decentralized-arbitrum-really-is-in-practice/31590"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "LG Electronics is piloting an onchain advertising network on Arbitrum. Developed by the company's Blockchain Research Lab, the project tests whether advertising performance can be recorded in a form that the people who rely on it can check. The work is aimed at one of digital advertising's oldest complaints - the industry counts everything and lets almost nobody check the count. Impressions, clicks and conversions are measured inside closed systems; settlement arrives weeks later through processes neither advertiser nor publisher can inspect; and disputes come down to contracts and audits. WARC forecasts global advertising spend at $1.3 trillion in 2026, a scale at which the gap between what is reported and what can be proven decides where budgets go and who gets paid. Pressure of that kind is pushing markets toward the programmable economy - rules that execute in software and results that can be verified. LG's own diagnosis has three parts. The first is ad fraud. Advertising is bought",
-          "id": "research:0d0c2f096022de10ed",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-06-12T19:10:51Z",
-          "title": "LG Electronics Pilots Onchain Advertising Network on Arbitrum",
-          "url": "https://blog.arbitrum.io/lg-electronics-pilot/"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Following approval through Arbitrum governance , the ArbOS Elara upgrade is now live on the Arbitrum Platform, bringing new capabilities to dedicated blockchains and important improvements to Arbitrum One . New for dedicated blockchains: Protocol-level compliance filtering Customizable priority fees Alternative data API New on Arbitrum One: More efficient base fee tuning process 4x increase to Stylus smart contract capacity Watch the overview video Protocol-level compliance filtering for dedicated blockchains If the next generation of financial markets are going to interact with the programmable economy, they will need infrastructure that can adapt to their rules, users, and operating environments. We provide new protocol-level compliance filtering as policies that can be defined by the chain owner. Policies can be applied at the sequencer and state transition function layer to filter transactions before execution. The chain owner also receives records of filtered transactions via API ",
-          "id": "research:1124da5a82768ecacf",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-08-20T17:31:09Z",
-          "title": "ArbOS Elara: Compliance Filtering, Priority Fee Support",
-          "url": "https://blog.arbitrum.io/arbos-elara/"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "The Arbitrum Developer Guild was first introduced in January 2024 alongside the Arbitrum Expansion Program. We have published the first version of the Guild’s specification and it is available in the Arbitrum Foundation’s documentation. The Guild is an invite-only and merit-based program facilitated by the Arbitrum Foundation. Membership is assessed based on demonstrated proof of work on the core Arbitrum Protocol or other high-impact technical contributions to the ecosystem. Members must also demonstrate strong alignment with Arbitrum such that their company’s success substantially depends on Arbitrum winning. The Guild is currently funded through 2% of Net Protocol Revenue from Arbitrum Chains alongside 3% of the Priority Gas Auctions (PGA) and the Sequencer Fast Feed proceeds from Arbitrum One. There are more than 30 Arbitrum Chains who are already contributing to the Guild. Each member will receive an allocated percentage of the funding on a regular cadence. This funding is intende",
-          "id": "research:178636bdaf0f1bec6f",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-10-23T13:52:34Z",
-          "title": "Launching the Arbitrum Developer Guild",
-          "url": "https://forum.arbitrum.foundation/t/launching-the-arbitrum-developer-guild/31604"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Creating a seamless user experience that allows users to smoothly interact with your product is one of the greatest challenges when building blockchain applications. Users can drop off at wallet creation, get stuck finding gas, abandon flows during approvals, or get confused by how to send transactions from one chain to another. That’s where ZeroDev comes in. As part of the full-stack product suite developed by Offchain , ZeroDev provides businesses like EdgeX , Glider , and Ethereal one place to build, launch and scale programmable accounts. SPONSORED By signing up with the code ARBZERODEV , teams building on Arbitrum can access 3 free months of the ZeroDev Growth Plan until the offer expires on August 22, 2026 . Claim Offer Instead of asking your users to manage seed phrases, gas tokens, and transaction approvals, ZeroDev developed a key set of features to help builders reduce that complexity: Smart Accounts Replace seed phrases, repeated signing, and rigid EOA flows with recoverable",
-          "id": "research:1f190bb4286b0cb737",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-07-27T15:16:52Z",
-          "title": "How ZeroDev Simplifies Wallet, Gas, and Cross-Chain Friction",
-          "url": "https://blog.arbitrum.io/zerodev/"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "[CONSTITUTIONAL] AIP: Update Arbitrum One and Nova L1-Pricing Parameters for Ethereum Glamsterdam Abstract This proposal updates the parentGasFloorPerToken and perBatchGasCharge parameters on Arbitrum One and Arbitrum Nova in response to Ethereum’s Glamsterdam upgrade. Glamsterdam changes the Ethereum gas costs associated with posting Arbitrum chain batches. Without corresponding parameter updates, the L1 fee paid by Arbitrum One and Nova users may no longer accurately reflect the cost of posting batches to Ethereum. The proposal authorizes targeted updates to the live parameters through the ArbOwner precompile. It does not introduce an ArbOS software upgrade or change the underlying L1-pricing algorithm. Motivation Arbitrum’s L1-pricing system estimates Ethereum gas cost of each batch, then uses that estimate to set the L1 fee paid by Arbitrum users and the amount the batch poster is paid back. Two parameters feed into this estimate: parentGasFloorPerToken , which mirrors Ethereum’s m",
-          "id": "research:1f2822fdb0005daebe",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-10-07T19:30:39Z",
-          "title": "[CONSTITUTIONAL] AIP: Update Arbitrum One and Nova L1-Pricing Parameters for Ethereum Glamsterdam",
-          "url": "https://forum.arbitrum.foundation/t/constitutional-aip-update-arbitrum-one-and-nova-l1-pricing-parameters-for-ethereum-glamsterdam/31555"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "This release is available as a Docker Image on Docker Hub at offchainlabs/nitro-node:v3.11.2-3599aca This Docker image specifies default flags in its entrypoint which should be replicated if you're overriding the entrypoint: /usr/local/bin/nitro --validation.wasm.allowed-wasm-module-roots /home/user/nitro-legacy/machines,/home/user/target/machines\\ If you're running a validator without a split validation server (this will be true of most validators), you should instead use the image offchainlabs/nitro-node:v3.11.2-3599aca-validator which has the extra script /usr/local/bin/split-val-entry.sh as the entrypoint. v3.11.2 - 2026-06-30 Configuration Add --node.dangerous.always-fallback-to-parent-chain-da to support retiring chains off AnyTrust. [commit] Add --execution.transaction-filtering.address-filter.s3.preallocate-memory (default true) to preallocate and commit the hash-list memory at startup, engaging only when s3.max-file-size-mb is set. [commit] Added Added consensus-v61 to dockerf",
-          "id": "research:22d78880448152b271",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-07-06T19:47:28Z",
-          "title": "Arbitrum Nitro v3.11.2",
-          "url": "https://github.com/OffchainLabs/nitro/releases/tag/v3.11.2"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Upcoming On-chain Proposals 1. Adopting USDG as a Core Strategic Initiative for the ArbitrumDAO With Arbitrum joining the Global Dollar Network (resulting in the USDG being live on Arbitrum), Entropy proposes a coordinated effort across the Arbitrum Aligned Entities to grow USDG adoption, so that the DAO becomes the steward of USDG’s growth on Arbitrum and the recipient of the associated economic value. Accordingly, this proposal seeks approval to: Bolster the DRIP budget with an additional 100M ARB from the DAO treasury, adjust the season structure, broaden the program’s permitted activities, and extend its timeline Enable the ATMC to deploy assets in support of USDG growth, under the existing OAT oversight and AF custody Route AEP fees, net of the 20% allocated to the Arbitrum Developer Guild, to the TM Portfolio, and authorize the ATMC to convert them into USDG Confirm the USDG initiative as a Special Project under Entropy’s existing Year 2-3 scope of work Voting starts on October 2",
-          "id": "research:25040cb097803cdde0",
-          "identity_status": "CURATED_PROJECT_SOURCE_ASSOCIATION_NOT_TOKEN_EFFECT",
-          "published_utc": "2026-10-27T13:49:28Z",
-          "title": "27 October, 2026 - Roundup of Active/Upcoming Votes",
-          "url": "https://forum.arbitrum.foundation/t/27-october-2026-roundup-of-active-upcoming-votes/31622"
         }
       ],
       "cmc100_weight": 0.05,
