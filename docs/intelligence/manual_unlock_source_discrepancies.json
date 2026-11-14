@@ -1,0 +1,106 @@
+{
+  "schema_version": "cmc100-manual-crosssource-discrepancies-v1",
+  "observation_utc": "2026-11-14T19:09:59Z",
+  "status": "SOURCE_DATE_AND_ALLOCATION_CONFLICTS_REQUIRE_ORIGINAL_DOCUMENT_REVIEW",
+  "not_an_automated_event_feed": true,
+  "no_price_causality_asserted": true,
+  "findings": [
+    {
+      "cmc_id": 11841,
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "category": "TOKENOMICS",
+      "event": "Scheduled team and investor token vesting cliff",
+      "conservative_status": "SOURCE_REPORTED_FUTURE_UNLOCK_NOT_ONCHAIN_VERIFIED",
+      "source_comparison": [
+        {
+          "url": "https://defillama.com/unlocks/arbitrum-foundation",
+          "provider": "DefiLlama",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "Nov 15, 2026 00:29 UTC, 92.65m ARB; estimated USD value $12.72m and 1.34% of circulating float; cliff portions 56.13m team/advisors and 36.52m investors",
+          "claim_type": "PUBLISHED_SOURCE_SCHEDULE"
+        },
+        {
+          "url": "https://www.coingecko.com/en/coins/arbitrum",
+          "provider": "CoinGecko",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "Nov 16, 2026 listed for 92.65m ARB; 0.93% of total supply, with similar team/investor split",
+          "claim_type": "PUBLISHED_SOURCE_SCHEDULE"
+        },
+        {
+          "url": "https://www.vylos.io/unlocks/arbitrum",
+          "provider": "VYLOS",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "Nov 15, 2026, about 92.6m ARB; amount and date broadly similar to DefiLlama",
+          "claim_type": "PUBLISHED_SOURCE_SCHEDULE"
+        }
+      ],
+      "confirmed_commonality": "At least three public tokenomics trackers indicate an upcoming roughly 92.6m ARB cliff for team/advisor/investor categories.",
+      "unresolved_discrepancies": [
+        "Nov 15 versus Nov 16 scheduling and UTC/local date conventions",
+        "Circulating-float share vs total-supply denominator; USD values fluctuate with spot price",
+        "Actual on-chain release, exchange transfers, and realized sales not observed or independently established"
+      ],
+      "research_next": [
+        "Identify issuer foundation vesting schedule primary source or vesting contracts",
+        "Verify unlock transaction or contract-emitted release after execution",
+        "Separate vesting unlock from market-sale hypothesis"
+      ],
+      "independent_primary_confirmation_of_event_execution": false,
+      "trade_signal": false
+    },
+    {
+      "cmc_id": 26997,
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "category": "TOKENOMICS",
+      "event": "Scheduled monthly partner/contributor token releases",
+      "conservative_status": "MATERIAL_CROSS_PROVIDER_SCHEDULE_DISAGREEMENT_NOT_RESOLVED",
+      "source_comparison": [
+        {
+          "url": "https://defillama.com/unlocks/layerzero",
+          "provider": "DefiLlama",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "Nov 19, 2026 16:02 UTC, 23.63m ZRO, approximately $35.03m at observed prices; 13m strategic partner plus 10.63m contributor allocation",
+          "claim_type": "PUBLISHED_SOURCE_SCHEDULE"
+        },
+        {
+          "url": "https://app.tokenomics.com/tokenomics/layerzero/unlocks",
+          "provider": "Tokenomics.com",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "Nov 20, 2026, 31.25m ZRO and approximately $49m at observed prices",
+          "claim_type": "PUBLISHED_SOURCE_SCHEDULE"
+        },
+        {
+          "url": "https://app.blockworks.com/projects/layerzero/token-unlocks",
+          "provider": "Blockworks Intel",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "Nov 20, 2026, 25.71m ZRO, including strategic partners, contributors and repurchased tokens",
+          "claim_type": "PUBLISHED_SOURCE_SCHEDULE"
+        },
+        {
+          "url": "https://www.layerzero.org/blog/the-zro-token",
+          "provider": "LayerZero issuer",
+          "observed_utc": "2026-11-14T19:09:59Z",
+          "claim": "The foundation publicly describes repurchases/relocks and distinguishes unlocked tokens from tokens actually sold; published schedule and realized sales can diverge",
+          "claim_type": "ISSUER_CONTEXT_NOT_EXACT_CLIFF_EXECUTION"
+        }
+      ],
+      "confirmed_commonality": "Multiple independent public schedules describe a significant monthly ZRO unlock in the Nov 19-20, 2026 window.",
+      "unresolved_discrepancies": [
+        "One-day difference in unlock dates",
+        "Reported quantities 23.63m, 25.71m and 31.25m ZRO",
+        "Possible differences in treatment of reacquired/relocked allocations",
+        "No verified transaction or realization of market sell pressure"
+      ],
+      "research_next": [
+        "Reconcile the foundation's revised May/June 2026 allocation disclosures with each vendor's unlock model",
+        "Obtain the exact vesting contract or issuer-defined allocation ledger",
+        "Determine UTC unlock block and observed tokens released before any pricing inference"
+      ],
+      "independent_primary_confirmation_of_event_execution": false,
+      "trade_signal": false
+    }
+  ],
+  "methodology": "Human-reviewed comparison of source-reported schedule statements made visible 14 November 2026; no source was independently re-audited on-chain. The source disagreement is a research finding, not a proven event or trading opportunity."
+}
