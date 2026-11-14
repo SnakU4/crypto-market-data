@@ -102,9 +102,11 @@ def collect(root,assets,profiles,events,cutoff,network=False,
           if has_additional_information(e.get("title"),e.get("excerpt"))}
     rich.update(x["candidate_cmc_ids"][0] for x in cached)
     selected=[];skips=collections.Counter();seen=set();quarantined=[]
-    for asset in assets:
+    # Undercovered article context first, then already-covered projects:
+    # older technical releases must not suppress discovery of current
+    # primary tokenomics/security/governance articles for that asset.
+    for asset in sorted(assets,key=lambda a:(int(a["cmc_id"]) in rich,int(a["cmc_id"]))):
         cid=int(asset["cmc_id"])
-        if cid in rich:continue
         profile=profiles.get(str(cid)) or {}
         links=(profile.get("primary_links_unverified") or {})
         urls=links.get("website") or links.get("homepage") or []
