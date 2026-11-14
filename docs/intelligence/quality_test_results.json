@@ -1,14 +1,14 @@
 {
-  "failed_suites": 4,
-  "passed_suites": 3,
-  "run_utc": "2026-11-14T19:06:27Z",
+  "failed_suites": 0,
+  "passed_suites": 7,
+  "run_utc": "2026-11-14T19:11:03Z",
   "schema_version": "cmc100-manual-quality-tests-v1",
-  "status": "REQUIRES_FIX",
+  "status": "PASSED",
   "suite_count": 7,
   "suites": [
     {
-      "log_tail": "======================================================================\nFAIL: test_cmc_id_and_name_not_ticker_only (test_gdelt_primary_news.Tests.test_cmc_id_and_name_not_ticker_only)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/runner/work/crypto-market-data/crypto-market-data/tests/test_gdelt_primary_news.py\", line 72, in test_cmc_id_and_name_not_ticker_only\n    self.assertIsNone(r)\nAssertionError: {'id': 'GD:bb9100c8f7edbffe019204', 'source_plane': 'gdelt_direct_publisher', 'source_id': 'GDELT_DISCOVERY_35509', 'source_family': 'DIRECT_PUBLISHER_BODY_WITH_GDELT_INDEX_DISCOVERY', 'url': 'https://example.org/crypto/uniswap-governance-vote', 'title': 'VVV ticker new airdrop', 'excerpt': 'Uniswap governance members opened a public vote on a possible protocol fee allocation parameter change. The report describes the governing organization, the DAO proposal status, the affected pool fee mechanism, the network participants, objections raised by several delegates and a suggested implementation schedule. This is a source report only, not proof of an executed onchain vote.', 'scope': 'ASSET_CANDIDATE', 'candidate_cmc_ids': [35509], 'context_origin': 'PUBLIC_ORIGINAL_ARTICLE_EXTRACTED_WITH_ROBOTS', 'published_utc': None, 'first_observed_utc': '2026-11-14T19:06:27Z', 'index_seen_utc': '2026-11-14T17:30:00Z', 'index_seen_is_not_publication_time': True, 'priority': 49, 'themes': [], 'claim_status': 'PUBLISHER_TEXT_NOT_INDEPENDENT_FACT_VERIFICATION', 'identity_status': 'CMC_ID_NAME_AND_SOURCE_TEXT_POSITIVE_MATCH', 'provenance_ids': ['GD:bb9100c8f7edbffe019204'], 'gdelt_attribution': 'https://www.gdeltproject.org/', 'source_date_note': 'AUTHOR_PUBLICATION_TIMESTAMP_UNKNOWN_UNLESS_INDEPENDENTLY_ESTABLISHED'} is not None\n\n======================================================================\nFAIL: test_substantive_direct_publisher_no_fabricated_publication (test_gdelt_primary_news.Tests.test_substantive_direct_publisher_no_fabricated_publication)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/runner/work/crypto-market-data/crypto-market-data/tests/test_gdelt_primary_news.py\", line 41, in test_substantive_direct_publisher_no_fabricated_publication\n    self.assertEqual(len(replay),1)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 5 tests in 0.026s\n\nFAILED (failures=2)",
-      "status": "FAILED",
+      "log_tail": "----------------------------------------------------------------------\nRan 5 tests in 0.012s\n\nOK",
+      "status": "PASSED",
       "suite": "test_gdelt_primary_news.py"
     },
     {
@@ -17,27 +17,27 @@
       "suite": "test_event_evidence_dossiers.py"
     },
     {
-      "log_tail": "======================================================================\nFAIL: test_onchain_requires_quantified_claim_not_verified_transaction (test_material_event_intelligence.Cases.test_onchain_requires_quantified_claim_not_verified_transaction)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/runner/work/crypto-market-data/crypto-market-data/tests/test_material_event_intelligence.py\", line 102, in test_onchain_requires_quantified_claim_not_verified_transaction\n    self.assertEqual(len(got),1)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 13 tests in 0.028s\n\nFAILED (failures=1)",
-      "status": "FAILED",
+      "log_tail": "----------------------------------------------------------------------\nRan 13 tests in 0.021s\n\nOK",
+      "status": "PASSED",
       "suite": "test_material_event_intelligence.py"
     },
     {
-      "log_tail": "----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK",
+      "log_tail": "----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK",
       "status": "PASSED",
       "suite": "test_snapshot_governance_sources.py"
     },
     {
-      "log_tail": "======================================================================\nFAIL: test_unrelated_headline_is_not_coin_news (test_coin_primary_feed_research.SourceTests.test_unrelated_headline_is_not_coin_news)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/runner/work/crypto-market-data/crypto-market-data/tests/test_coin_primary_feed_research.py\", line 57, in test_unrelated_headline_is_not_coin_news\n    self.assertEqual(a[\"coins_with_new_source_excerpts\"],0)\nAssertionError: 1 != 0\n\n----------------------------------------------------------------------\nRan 4 tests in 0.031s\n\nFAILED (failures=1)",
-      "status": "FAILED",
+      "log_tail": "----------------------------------------------------------------------\nRan 4 tests in 0.024s\n\nOK",
+      "status": "PASSED",
       "suite": "test_coin_primary_feed_research.py"
     },
     {
-      "log_tail": "======================================================================\nERROR: test_bounded_real_publisher_release_and_persistent_replay (test_coin_repository_releases.ReleaseEvidenceTests.test_bounded_real_publisher_release_and_persistent_replay)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/runner/work/crypto-market-data/crypto-market-data/tests/test_coin_repository_releases.py\", line 51, in test_bounded_real_publisher_release_and_persistent_replay\n    older,_,_=mod.collect(tmp,[ASSET],PROFILE,NOW-dt.timedelta(days=4),\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: collect() missing 1 required positional argument: 'cutoff'\n\n======================================================================\nERROR: test_reject_wrong_repo_and_undated_headline_only (test_coin_repository_releases.ReleaseEvidenceTests.test_reject_wrong_repo_and_undated_headline_only)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/runner/work/crypto-market-data/crypto-market-data/tests/test_coin_repository_releases.py\", line 99, in test_reject_wrong_repo_and_undated_headline_only\n    events,_,audit=mod.collect(tmp,[ASSET],PROFILE,NOW,network=True,\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: collect() missing 1 required positional argument: 'cutoff'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.015s\n\nFAILED (errors=2)",
-      "status": "FAILED",
+      "log_tail": "----------------------------------------------------------------------\nRan 4 tests in 0.012s\n\nOK",
+      "status": "PASSED",
       "suite": "test_coin_repository_releases.py"
     },
     {
-      "log_tail": "----------------------------------------------------------------------\nRan 4 tests in 0.020s\n\nOK",
+      "log_tail": "----------------------------------------------------------------------\nRan 4 tests in 0.018s\n\nOK",
       "status": "PASSED",
       "suite": "test_coin_project_sitemap_news.py"
     }
