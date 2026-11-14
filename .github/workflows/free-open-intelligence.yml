@@ -100,6 +100,8 @@ jobs:
           gdelt=json.loads((p/"gdelt_original_articles.json").read_text())
           assert gdelt["schema_version"]=="gdelt-original-articles-v1"
           assert gdelt["GDELT_index_seendate_not_publication_date"]
+          unit=json.loads((p/"quality_test_results.json").read_text())
+          assert unit["status"]=="PASSED",unit["suites"]
           assert c["gdelt_original_publisher_discovery_audit"]["no_paid_api_or_authentication"]
           assert len(followups["cases"])==100
           assert followups["investigation_performed_by_queue"]==0
@@ -169,6 +171,7 @@ jobs:
             docs/intelligence/material_event_candidates.json
             docs/intelligence/event_evidence_dossiers.json
             docs/intelligence/gdelt_original_articles.json
+            docs/intelligence/quality_test_results.json
             docs/intelligence/snapshot_governance_events.json
             docs/intelligence/material_event_research_queue.json
 
@@ -196,6 +199,7 @@ jobs:
             docs/intelligence/material_event_candidates.json \
             docs/intelligence/event_evidence_dossiers.json \
             docs/intelligence/gdelt_original_articles.json \
+            docs/intelligence/quality_test_results.json \
             docs/intelligence/snapshot_governance_events.json \
             docs/intelligence/material_event_research_queue.json \
             docs/intelligence/knowledge_index.json
