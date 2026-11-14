@@ -39,9 +39,24 @@ def collect(root,assets,profiles,events,cutoff,network=False,max_coins=12,
             get=None):
     root=pathlib.Path(root)
     path=root/HISTORY
-    try: past=json.loads(path.read_text(encoding="utf8")).get("domains",{})
-    except (ValueError,OSError,TypeError):past={}
+    try: history=json.loads(path.read_text(encoding="utf8"))
+    except (ValueError,OSError,TypeError):history={}
+    past=history.get("domains") or {}
     if not isinstance(past,dict):past={}
+    assets_by_cmc_id={int(a["cmc_id"]):a for a in assets}
+    cached=[]
+    for e in history.get("events") or []:
+        if not isinstance(e,dict):continue
+        ids=e.get("candidate_cmc_ids") or []
+        observed=when(e.get("first_observed_utc"))
+        published=when(e.get("published_utc"))
+        if not ids or ids[0] not in assets_by_cmc_id or not observed:
+            continue
+        if observed>cutoff or (published and published>cutoff):
+            continue
+        if published and published<cutoff-dt.timedelta(days=120):
+            continue
+        cached.append(e)
     try:
         from primary_source_discovery import retrieve,inspect_feed_links
         from research_collector import parse_feed
@@ -57,9 +72,9 @@ def collect(root,assets,profiles,events,cutoff,network=False,max_coins=12,
         for cid in (e.get("candidate_cmc_ids") or [])}
     selected=[];seen_domains=set();skipped=collections.Counter()
     quarantine=[]
-    for asset in assets:
+    # Cover older technical-news coins too; prioritize real content gaps.
+    for asset in sorted(assets,key=lambda a:(int(a["cmc_id"]) in already_rich,int(a["cmc_id"]))):
         cid=int(asset["cmc_id"])
-        if cid in already_rich:continue
         item=profiles.get(str(cid)) or {}
         links=item.get("primary_links_unverified") or {}
         websites=links.get("website") or links.get("homepage") or []
@@ -152,8 +167,13 @@ def collect(root,assets,profiles,events,cutoff,network=False,max_coins=12,
                 source_audit.append(audit)
                 past[domain]={"attempted_utc":stamp(dt.datetime.now(UTC)),
                     "substantive_items":audit["substantive_items"]}
+    # Preserve original feed evidence across runs with observed-at PIT guards.
+    combined={x["id"]:x for x in cached+out}
+    retained=list(combined.values())[-400:]
     # Auditable but bounded source candidates; never show false 100% coverage.
     audit={"project_domains_attempted":len(selected) if network else 0,
+        "cached_substantive_source_items_reused":len(cached),
+        "persisted_substantive_source_items":len(retained),
         "coins_with_new_source_excerpts":len({x["candidate_cmc_ids"][0] for x in out}),
         "new_substantive_source_excerpts":len(out),"skipped":dict(skipped),
         "by_project":source_audit,"not_independent_primary_claims":True,
@@ -162,4 +182,4 @@ def collect(root,assets,profiles,events,cutoff,network=False,max_coins=12,
         "only_public_advertised_or_standard_feed_candidates":True}
     past={k:v for k,v in past.items() if isinstance(v,dict) and
           when(v.get("attempted_utc")) and dt.timedelta(0)<=dt.datetime.now(UTC)-when(v["attempted_utc"])<=dt.timedelta(days=35)}
-    return out,{"domains":past,"cooldown_hours":72},audit
+    return retained,{"domains":past,"events":retained,"cooldown_hours":72},audit
