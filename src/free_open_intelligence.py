@@ -685,6 +685,16 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
         network=bool(network and live_collection),max_domains=26)
     if sitemap_events:
         events=deduplicate(events+sitemap_events)
+    # Independent publisher URL discovery without opaque Google News IDs.
+    # GDELT is only an index. Only actual fetched body text becomes context;
+    # index 'seendate' is never asserted as author publication time.
+    try:from gdelt_primary_news import collect as collect_gdelt_articles
+    except ImportError:from src.gdelt_primary_news import collect as collect_gdelt_articles
+    gdelt_events,gdelt_history,gdelt_audit=collect_gdelt_articles(
+        root,assets,cutoff,events=events,
+        network=bool(network and live_collection),max_coins=8)
+    if gdelt_events:
+        events=deduplicate(events+gdelt_events)
     # Feed-provided descriptions and newly retrieved publisher text are BOTH
     # first-class research context. Previously the latter was exported but
     # never fed back into coin/global/sector dossiers or the quality metric.
@@ -1158,6 +1168,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
           "cumulative_linked_repository_release_events":len(repo_events),
           "snapshot_public_governance_proposals":len(snapshot_events),
           "project_sitemap_substantive_article_items":len(sitemap_events),
+          "gdelt_original_publisher_article_items":len(gdelt_events),
           "manual_verified_source_annotations_loaded":manual_status["eligible"],
           "adjacent_full_event_rows":len(adjacent.get("events") or []),
           "adjacent_read_index_event_rows":int(ds.get("read_index_leads") or adjacent_source["records"]),
@@ -1222,6 +1233,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
       "coin_linked_repository_release_audit":repo_audit,
       "public_snapshot_governance_audit":snapshot_audit,
       "coin_project_sitemap_article_audit":sitemap_audit,
+      "gdelt_original_publisher_discovery_audit":gdelt_audit,
       "event_evidence_dossier_audit":event_dossiers["metrics"],
       "material_event_triage":{
           "coins_with_any_material_event_candidate":material_events["coins_with_any_material_event_candidate"],
@@ -1289,6 +1301,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
        "news_event_coverage_file":"docs/intelligence/news_event_coverage.json",
        "material_event_candidates_file":"docs/intelligence/material_event_candidates.json",
        "event_evidence_dossiers_file":"docs/intelligence/event_evidence_dossiers.json",
+       "gdelt_direct_publisher_file":"docs/intelligence/gdelt_original_articles.json",
        "snapshot_governance_file":"docs/intelligence/snapshot_governance_events.json",
        "material_event_research_queue_file":"docs/intelligence/material_event_research_queue.json",
        "knowledge_file":"docs/intelligence/knowledge_index.json",
@@ -1335,6 +1348,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
     write(out/"news_event_coverage.json",news_coverage)
     write(out/"material_event_candidates.json",material_events)
     write(out/"event_evidence_dossiers.json",event_dossiers)
+    write(out/"gdelt_original_articles.json",gdelt_history)
     write(out/"snapshot_governance_events.json",snapshot_cache)
     write(out/"material_event_research_queue.json",material_queue)
     export=out/"export";export.mkdir(parents=True,exist_ok=True)
@@ -1378,6 +1392,7 @@ def main():
            "docs/intelligence/news_event_coverage.json",
            "docs/intelligence/material_event_candidates.json",
            "docs/intelligence/event_evidence_dossiers.json",
+           "docs/intelligence/gdelt_original_articles.json",
            "docs/intelligence/snapshot_governance_events.json",
            "docs/intelligence/material_event_research_queue.json"],
            cwd=ROOT,check=True,timeout=15)
