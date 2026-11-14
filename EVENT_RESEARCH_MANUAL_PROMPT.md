@@ -10,7 +10,8 @@ Upload the most recent GitHub Actions artifact
 `CMC100-Free-Open-Intelligence-Evidence`, or supply its contents:
 `manifest.json`, `news_event_coverage.json`, `material_event_candidates.json`,
 `material_event_research_queue.json`, `snapshot_governance_events.json`,
-`coverage_audit.json`, `deep_research_queue.json`, five `coin_batches/*.json`
+`manual_unlock_source_discrepancies.json`,
+`event_evidence_dossiers.json`, `coverage_audit.json`, `deep_research_queue.json`, five `coin_batches/*.json`
 files and `publisher_excerpts.json`. Use `manifest.cutoff_utc` as the known
 reference point. Verify all 100 CMC IDs against the official `docs/latest.json`
 snapshot; do not remap on ticker alone.
@@ -28,7 +29,10 @@ unverified source claims in `material_event_candidates.json`. Do not confuse
 another project's exploit/legal case with a direct event for the named coin.
 For Snapshot, a closed off-chain vote is not on-chain execution. For on-chain
 flows, require real transaction IDs, block records or independently verifiable
-contract/address evidence.
+contract/address evidence. Begin with the ARB/ZRO discrepancies in
+`manual_unlock_source_discrepancies.json`: different provider schedules are
+not corroboration of execution, so identify which exact allocations, UTC
+vesting times, contracts and actual movements the issuer validates.
 1. Work outward, not from a fixed list. For each undercovered coin, search
    independently for first-party project release notes, protocol/consensus
    upgrades, governance votes and proposals, vesting/token-unlock schedules,
