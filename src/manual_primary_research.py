@@ -65,6 +65,10 @@ def collect(root,assets,cutoff,live=False):
     new=0
     if live:
         now=dt.datetime.now(UTC)
+        # The caller's initial cutoff is a few microseconds older than this
+        # actual first observation. Admit the source on THIS live run; the
+        # pipeline freezes its final PIT cutoff only after collection.
+        cutoff=max(cutoff,now)
         for i,row in enumerate(input_doc.get("findings") or []):
             why=validate_record(row,ids)
             if why:
