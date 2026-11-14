@@ -95,7 +95,7 @@ def candidate_asset_identity(event,asset):
     mapped=(event.get("source_project_mapping")=="EXPLICIT_CURATED_PUBLISHER_TO_CMC_COIN"
             and event.get("project_mapped_cmc_id")==cid
             or event.get("source_plane") in {
-                "linked_project_repository","direct_project_feed","direct_project_sitemap"
+                "linked_project_repository","direct_project_feed","direct_project_sitemap","snapshot_governance"
             })
     if mapped:return "PROJECT_SOURCE_ASSOCIATED"
     title=norm(event.get("title"))
@@ -132,7 +132,7 @@ def direct_event_subject(category,event,asset,patterns,title,body):
         return False,"OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER"
     owned=(owner==cid or
            event.get("source_plane") in ("linked_project_repository",
-              "direct_project_feed","direct_project_sitemap"))
+              "direct_project_feed","direct_project_sitemap","snapshot_governance"))
     title_matches=any(p.search(title) for _,p in patterns)
     name=norm(asset.get("name"))
     name=re.sub(r"\s*(?:\[(?:New|Old)\]|\((?:prev\.|previously)[^)]*\))\s*$",
@@ -172,7 +172,7 @@ def direct_event_subject(category,event,asset,patterns,title,body):
             r"unauthori[sz]ed|security\s+(?:incident|breach|vulnerabilit)|"
             r"cyberattack|attack)\b",title,re.I):
             return False,"NO_INCIDENT_IN_TITLE_SECURITY_ENGINEERING_ONLY"
-    if category=="GOVERNANCE":
+    if category=="GOVERNANCE" and event.get("source_plane")!="snapshot_governance":
         if SOFTWARE.search(title) or not re.search(
             r"\b(?:vote|voting|proposal|referendum|governance|"
             r"executed|approved|rejected|defeated|AIP|RFC|"
@@ -263,6 +263,8 @@ def classify(event,asset,cutoff,check_depth=None):
     found=[];subject_rejections=[]
     for category,patterns in COMPILED.items():
         matched=[sub for sub,pat in patterns if pat.search(combined)]
+        if category=="GOVERNANCE" and event.get("source_plane")=="snapshot_governance" and event.get("snapshot_proposal_id"):
+            matched.append("SOURCE_DOCUMENTED_SNAPSHOT_OFFCHAIN_PROPOSAL")
         if not matched:continue
         is_direct,reason=direct_event_subject(category,event,asset,patterns,title,body)
         if not is_direct:
@@ -293,7 +295,9 @@ def classify(event,asset,cutoff,check_depth=None):
                         r"\b(?:proposed|proposal|consultation|vote opened|voting begins)\b",
                         title+" "+body[:180],re.I))
                   else "PUBLISHER_ASSERTION_NOT_INDEPENDENTLY_VERIFIED")
-        if (event.get("project_mapped_cmc_id")==int(asset["cmc_id"])
+        if event.get("source_plane")=="snapshot_governance":
+            origin="SNAPSHOT_DIRECT_OFFCHAIN_GOVERNANCE_RECORD_NOT_ONCHAIN_EXECUTION"
+        elif (event.get("project_mapped_cmc_id")==int(asset["cmc_id"])
             or event.get("source_plane")=="linked_project_repository"):
             origin="PROJECT_TECHNICAL_SOURCE_NOT_TOKEN_VERIFICATION"
         elif event.get("source_plane") in ("direct_project_feed","direct_project_sitemap"):
