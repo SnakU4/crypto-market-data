@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Read explicitly reviewed primary publications into the CMC100 event pipeline.
+
+This is a MANUAL ChatGPT/browser verification bridge, not an LLM call in CI.
+It checks only publisher/asset association and records what was *published*;
+no independent assertion verification, event execution or token-price impact.
+A day-only source date never becomes a made-up 00:00 UTC publication time.
+First observed is set on the first live GitHub ingestion and persisted.
+"""
+from __future__ import annotations
+import datetime as dt
+import hashlib
+import json
+import pathlib
+import re
+import urllib.parse
+
+UTC=dt.timezone.utc
+INPUT="docs/intelligence/manual_primary_publication_reviews.json"
+HISTORY="docs/intelligence/primary_web_review_evidence.json"
+DOMAINS={1659:{"forum.gnosis.io"},26997:{"layerzero.network"},
+         21159:{"ondo.finance"},6538:{"news.curve.finance"},
+         2011:{"tezos.com"},9481:{"investor.pendle.finance"}}
+
+def stamp(t):
+    return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")
+
+def parsed(t):
+    try:
+        x=dt.datetime.fromisoformat(str(t or "").replace("Z","+00:00"))
+        return x.astimezone(UTC) if x.tzinfo else None
+    except (ValueError,TypeError,OverflowError):return None
+
+def validate_record(row,assets):
+    if not isinstance(row,dict):return "NOT_OBJECT"
+    try:cid=int(row["cmc_id"])
+    except (KeyError,ValueError,TypeError):return "UNKNOWN_CMC_ID"
+    asset=assets.get(cid)
+    if not asset or (row.get("symbol"),row.get("name"))!=(asset.get("symbol"),asset.get("name")):
+        return "EXACT_CMC_ID_NAME_SYMBOL_MISMATCH"
+    u=urllib.parse.urlsplit(str(row.get("source_url") or ""))
+    if u.scheme!="https" or (u.hostname or "").lower() not in DOMAINS.get(cid,set()):
+        return "NOT_PINNED_ORIGINAL_PUBLISHER"
+    date=row.get("publisher_date_only")
+    if not isinstance(date,str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}",date):
+        return "NO_EXPLICIT_SOURCE_CALENDAR_DATE"
+    try:dt.date.fromisoformat(date)
+    except ValueError:return "INVALID_SOURCE_CALENDAR_DATE"
+    body=str(row.get("original_source_summary") or "")
+    if len(body)<200 or len(body.split())<35:return "NOT_SUBSTANTIVE_DOCUMENT_REVIEW"
+    if not isinstance(row.get("facts_as_source_assertions"),list) or not row["facts_as_source_assertions"]:
+        return "NO_SOURCE_ATTRIBUTED_DETAILS"
+    return None
+
+def collect(root,assets,cutoff,live=False):
+    root=pathlib.Path(root)
+    try:input_doc=json.loads((root/INPUT).read_text(encoding="utf-8"))
+    except (OSError,ValueError,TypeError):input_doc={}
+    try:past=json.loads((root/HISTORY).read_text(encoding="utf-8"))
+    except (OSError,ValueError,TypeError):past={}
+    old=past.get("events") or []
+    indexed={e["id"]:e for e in old if isinstance(e,dict) and e.get("id")}
+    ids={int(a["cmc_id"]):a for a in assets}
+    rejected={}
+    new=0
+    if live:
+        now=dt.datetime.now(UTC)
+        for i,row in enumerate(input_doc.get("findings") or []):
+            why=validate_record(row,ids)
+            if why:
+                rejected[str(i)]=why
+                continue
+            source_day=dt.date.fromisoformat(row["publisher_date_only"])
+            # Date-only cannot establish publication before an intra-day
+            # cutoff. Admit on live ingestion only if calendar date is <= now.
+            if source_day>now.date():
+                rejected[str(i)]="SOURCE_CALENDAR_DATE_IN_FUTURE"
+                continue
+            cid=int(row["cmc_id"])
+            url=row["source_url"]
+            key="MW:"+hashlib.sha256((str(cid)+":"+url).encode()).hexdigest()[:20]
+            if key in indexed:continue
+            indexed[key]={
+                "id":key,"title":str(row["title"])[:230],"url":url,
+                "excerpt":row["original_source_summary"][:850],
+                "source_plane":"manual_original_research",
+                "source_id":"PUBLICATION_REVIEW_"+str(cid),
+                "source_family":row.get("kind","PUBLISHER_DOCUMENT"),
+                "context_origin":"ORIGINAL_SOURCE_MANUALLY_READ_PUBLIC_WEB",
+                "scope":"ASSET_CANDIDATE","candidate_cmc_ids":[cid],
+                "source_project_mapping":"EXPLICIT_CURATED_PUBLISHER_TO_CMC_COIN",
+                "project_mapped_cmc_id":cid,
+                "source_project_mapping_status":"PUBLISHER_ASSOCIATION_NOT_TOKEN_CAUSALITY",
+                "identity_status":"MANUAL_PUBLICATION_SOURCE_EXACT_CMC_ASSET",
+                "published_utc":None,
+                "publisher_calendar_date":row["publisher_date_only"],
+                "publication_time_status":"SOURCE_DAY_ONLY_NO_PRECISE_UTC_TIME",
+                "first_observed_utc":stamp(now),
+                "source_assertions_not_independently_verified":row["facts_as_source_assertions"],
+                "primary_review_claim_status":row.get("claim_status"),
+                "claim_status":"ORIGINAL_PUBLISHER_PUBLICATION_NOT_INDEPENDENT_FACT_CONFIRMATION",
+                "priority":65,"themes":[],"provenance_ids":[key]
+            }
+            new+=1
+    retained=[]
+    for e in indexed.values():
+        observed=parsed(e.get("first_observed_utc"))
+        if observed and observed<=cutoff:
+            retained.append(e)
+    retained.sort(key=lambda e:e.get("first_observed_utc") or "")
+    audit={
+        "source_type":"REVIEWED_ORIGINAL_PUBLISHER_DOCUMENTS",
+        "original_publications_new":new,
+        "original_publications_available_at_cutoff":len(retained),
+        "coin_count_with_reviewed_original_publication":len({e["candidate_cmc_ids"][0] for e in retained}),
+        "date_only_never_promoted_to_timestamp":True,
+        "source_text_not_independent_claim_verification":True,
+        "source_identity_rejections":rejected,
+        "CI_uses_no_LLM_or_paid_api":True
+    }
+    return retained,{"schema_version":"reviewed-original-publications-v1",
+                     "events":list(indexed.values()),
+                     "date_only_is_not_published_utc":True},audit
