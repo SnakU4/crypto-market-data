@@ -48,6 +48,21 @@ jobs:
         run: |
           python src/free_open_intelligence.py --network --max-followups 20 --max-articles 80
 
+      - name: Generate independent-claim verification queue (fail closed)
+        run: |
+          python -m unittest discover -s tests -p 'test_event_verification_gate.py' -v
+          python src/event_verification_gate.py
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("docs/intelligence/event_verification_gate.json")
+          r=json.loads(p.read_text())
+          assert r["counts"]["coins_screened"] == 100
+          assert r["counts"]["independently_verified_event_occurrences"] == 0
+          assert r["acceptance"]["research_9_out_of_10_certified"] is False
+          assert len(r["coverage"]) == 100
+          print("Verification queue OK:",r["counts"])
+          PY
+
       - name: Audit 100 coins, complete inputs and real research coverage
         run: |
           python - <<'PY'
