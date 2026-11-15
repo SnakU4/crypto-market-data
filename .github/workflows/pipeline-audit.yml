@@ -1,0 +1,86 @@
+name: CMC100 Pipeline Healthcheck (sequential full-run)
+on:
+  push:
+    paths:
+      - '.github/workflows/pipeline-audit.yml'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: cmc100-full-workflow-healthcheck
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - name: Dispatch every retained workflow sequentially and verify final result
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -uo pipefail
+          workflows=(
+            quality-tests.yml
+            snapshot.yml
+            research.yml
+            adjacent-discovery.yml
+            expanded-discovery.yml
+            crypto-evidence-engine.yml
+            free-open-intelligence.yml
+            research-pack.yml
+          )
+          ok=0
+          bad=0
+          echo '| Workflow | Result | Run |' >> "$GITHUB_STEP_SUMMARY"
+          echo '| --- | --- | --- |' >> "$GITHUB_STEP_SUMMARY"
+          for wf in "${workflows[@]}"; do
+            echo "::group::Testing $wf"
+            prior=$(gh run list --workflow "$wf" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0' 2>/dev/null || echo 0)
+            echo "Dispatching $wf; previous manual run $prior"
+            if ! gh workflow run "$wf" --ref main; then
+              echo "| $wf | DISPATCH_FAILED | - |" >> "$GITHUB_STEP_SUMMARY"
+              bad=$((bad+1))
+              echo "::endgroup::"
+              continue
+            fi
+            run_id=""
+            for k in $(seq 1 30); do
+              candidate=$(gh run list --workflow "$wf" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0' 2>/dev/null || echo 0)
+              if [[ "$candidate" != "0" && "$candidate" != "$prior" ]]; then
+                run_id="$candidate"
+                break
+              fi
+              sleep 10
+            done
+            if [[ -z "$run_id" ]]; then
+              echo "| $wf | RUN_NOT_OBSERVED | - |" >> "$GITHUB_STEP_SUMMARY"
+              bad=$((bad+1))
+              echo "::endgroup::"
+              continue
+            fi
+            conclusion=""
+            state=""
+            for k in $(seq 1 160); do
+              row=$(gh run view "$run_id" --json status,conclusion --jq '[.status,.conclusion] | @tsv' 2>/dev/null || true)
+              state=$(echo "$row" | cut -f1)
+              conclusion=$(echo "$row" | cut -f2)
+              if [[ "$state" == "completed" ]]; then break; fi
+              sleep 15
+            done
+            url="https://github.com/$GH_REPO/actions/runs/$run_id"
+            if [[ "$state" == "completed" && "$conclusion" == "success" ]]; then
+              echo "| $wf | PASS | $url |" >> "$GITHUB_STEP_SUMMARY"
+              ok=$((ok+1))
+            else
+              echo "| $wf | ${conclusion:-TIMEOUT_OR_UNKNOWN} | $url |" >> "$GITHUB_STEP_SUMMARY"
+              bad=$((bad+1))
+            fi
+            echo "Workflow $wf: ${conclusion:-unknown} | $url"
+            echo "::endgroup::"
+          done
+          echo "TOTAL: $ok passed; $bad failed." >> "$GITHUB_STEP_SUMMARY"
+          echo "TOTAL: $ok passed; $bad failed."
+          test "$bad" -eq 0
