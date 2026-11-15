@@ -222,6 +222,7 @@ jobs:
             docs/intelligence/manual_unlock_source_discrepancies.json
             docs/intelligence/snapshot_governance_events.json
             docs/intelligence/material_event_research_queue.json
+            docs/intelligence/event_verification_gate.json
 
       - name: Publish concise reusable research output to public GitHub
         shell: bash
@@ -252,6 +253,7 @@ jobs:
             docs/intelligence/quality_test_results.json \
             docs/intelligence/snapshot_governance_events.json \
             docs/intelligence/material_event_research_queue.json \
+            docs/intelligence/event_verification_gate.json \
             docs/intelligence/knowledge_index.json
           if ! git diff --cached --quiet; then
             git commit -m "Update free global, cross-sector and 100-coin intelligence $(date -u +%Y-%m-%dT%H:%MZ)"
