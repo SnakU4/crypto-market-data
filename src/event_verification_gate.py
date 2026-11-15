@@ -151,7 +151,7 @@ def build(ledger, cutoff):
             "independently_verified_event_occurrences": 0,
             "coins_with_independently_verified_events": 0,
             "coins_with_no_candidate_in_input": sum(x["candidates_screened"] == 0 for x in coverage),
-            "candidates_with_substantive_excerpt": sum("INSUFFICIENT_SOURCE_CONTEXT" not in x["blockers"] for x in rows),
+            "candidates_with_excerpt_ge_160_chars_not_quality_verified": sum("INSUFFICIENT_SOURCE_CONTEXT" not in x["blockers"] for x in rows),
             "claim_level_secondary_sources_independently_checked": 0,
         },
         "acceptance": {
