@@ -124,6 +124,21 @@ class DiscoveryTests(unittest.TestCase):
                 if ident.startswith('bluesky_'):return {'posts':[]}
                 if ident.startswith('github_'):return []
                 return {'articles':[]} if kind=='json' else b'<rss><channel/></rss>'
+        # A dated fixture from 2026-11-06 ages out of the seven-day read index.
+        # Keep the deduplication regression stable as the calendar advances;
+        # retain the separate far-future rejection fixture unchanged.
+        fresh=d.utcnow()-dt.timedelta(days=1)
+        stamp=fresh.strftime('%a, %d %b %Y %H:%M:%S GMT')
+        gdelt_stamp=fresh.strftime('%Y%m%dT%H%M%SZ')
+        original_get=Mock.get
+        def fresh_get(self,ident,kind,target):
+            out=original_get(self,ident,kind,target)
+            if ident=='google_theme_QUANTUM_SECURITY':
+                return out.replace(b'Fri, 06 Nov 2026 10:00:00 GMT',stamp.encode())
+            if ident=='gdelt_theme_QUANTUM_SECURITY':
+                out['articles'][0]['seendate']=gdelt_stamp
+            return out
+        Mock.get=fresh_get
         m=Mock();result=d.consolidate(self.market(),m,workers=2)
         self.assertEqual(result['status']['official_cmc100_verified'],100)
         self.assertEqual(result['status']['successful_transport'],len(m.calls))
