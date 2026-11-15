@@ -1,5 +1,10 @@
 name: Stage 1 Evidence Regression Tests
 on:
+  push:
+    paths:
+      - 'src/event_verification_gate.py'
+      - 'tests/test_event_verification_gate.py'
+      - '.github/workflows/quality-tests.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,6 +25,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_crypto_evidence_engine.py' -v
           python -m unittest discover -s tests -p 'test_evidence_intelligence.py' -v
           python -m unittest discover -s tests -p 'test_event_sources.py' -v
+          python -m unittest discover -s tests -p 'test_event_verification_gate.py' -v
           python -m unittest discover -s tests -p 'test_research_collector.py' -v
           python -m unittest discover -s tests -p 'test_free_open_intelligence.py' -v
           python -m unittest discover -s tests -p 'test_coin_context_sources.py' -v
