@@ -772,7 +772,7 @@ def build(root=ROOT,out=None,cutoff=None,network=False,max_followups=22,max_arti
         detail=article_by_id.get(e["id"])
         if detail:
             e["excerpt"]=detail["source_excerpt"]
-            e["context_origin"]=detail["content_origin"]
+            e["context_origin"]=detail.get("content_origin") or "CACHED_DIRECT_PUBLISHER_PUBLIC_ARTICLE"
             e["article_text_attribution"]=detail["url"]
             e["article_text_verification"]=detail["verification"]
     features={int(x["cmc_id"]):x for x in research.get("coins") or []}
