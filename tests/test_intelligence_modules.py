@@ -11,10 +11,10 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "src"))
-from src import intelligence_config as config
-from src import intelligence_pit as pit
-from src import intelligence_events as events
-from src import intelligence_discovery as discovery
+from src.intelligence import config
+from src.intelligence import pit
+from src.intelligence import events
+from src.intelligence import discovery
 
 CUTOFF = dt.datetime(2026, 11, 12, 5, tzinfo=dt.timezone.utc)
 OBS = "2026-11-12T04:30:00Z"
@@ -121,10 +121,10 @@ class IntelligenceModulesTests(unittest.TestCase):
         self.assertEqual(len(deduped[0]["provenance_ids"]), 2)
 
     def test_source_configuration_and_direct_imports(self):
-        import intelligence_config as direct_config
-        import intelligence_pit as direct_pit
-        import intelligence_events as direct_events
-        import intelligence_discovery as direct_discovery
+        from intelligence import config as direct_config
+        from intelligence import pit as direct_pit
+        from intelligence import events as direct_events
+        from intelligence import discovery as direct_discovery
         self.assertEqual(config.SOURCE_PROJECT_CONTEXT, direct_config.SOURCE_PROJECT_CONTEXT)
         self.assertEqual(config.DENY_EXCHANGE, direct_config.DENY_EXCHANGE)
         self.assertIn((3155, "QNT-USDT-SWAP"), config.DENY_EXCHANGE)
