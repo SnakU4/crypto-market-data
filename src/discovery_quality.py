@@ -199,7 +199,7 @@ def robots_permit(url, cache=None):
             rules[key] = rp if allowed else None
     return allowed
 
-def extract_article(url, opener=None, robots_check=robots_permit):
+def extract_article(url, opener=None, robots_check=robots_permit, *, body_only=False, max_chars=1600):
     """Bounded HTML extraction; never intentionally bypass robots or paywalls."""
     if not public_dns(url) or urllib.parse.urlsplit(url).hostname in ("news.google.com", "news.google.co.uk"):
         return None
@@ -212,6 +212,8 @@ def extract_article(url, opener=None, robots_check=robots_permit):
             final_url = response.geturl()
             if not public_dns(final_url):
                 return None
+            if body_only and urllib.parse.urlsplit(final_url).hostname != urllib.parse.urlsplit(url).hostname:
+                return None
             mime = response.headers.get("Content-Type", "").lower()
             if "text/html" not in mime:
                 return None
@@ -223,8 +225,8 @@ def extract_article(url, opener=None, robots_check=robots_permit):
         article = normalized(" ".join(parser.parts))
         main = normalized(" ".join(parser.main_parts))
         meta = normalized(" ".join(parser.meta))
-        candidate = article if len(article) >= 200 else (main if len(main) >= 200 else meta)
-        return candidate[:1600] if len(candidate) >= MIN_ADDITIONAL else None
+        candidate = article if len(article) >= 200 else (main if len(main) >= 200 else ('' if body_only else meta))
+        return candidate[:min(max_chars, 12000)] if len(candidate) >= MIN_ADDITIONAL else None
     except (OSError, ValueError, UnicodeError, TimeoutError):
         return None
 
