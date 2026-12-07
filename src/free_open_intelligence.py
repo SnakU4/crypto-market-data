@@ -16,15 +16,15 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT="docs/intelligence"
 UTC=dt.timezone.utc
 if __package__:
-    from .intelligence_config import STOP, QNT_ID, DENY_EXCHANGE, SOURCE_PROJECT_CONTEXT, UA
-    from .intelligence_pit import iso, parse_time, read, write, digest, archive, load_full_research_events, is_before, usable_json
-    from .intelligence_events import clip, ref, priority, event_doc, load_manual_findings, deduplicate
-    from .intelligence_discovery import keyword_pairs, research_tasks, second_hop_tasks, adaptive_fetch
+    from .intelligence.config import STOP, QNT_ID, DENY_EXCHANGE, SOURCE_PROJECT_CONTEXT, UA
+    from .intelligence.pit import iso, parse_time, read, write, digest, archive, load_full_research_events, is_before, usable_json
+    from .intelligence.events import clip, ref, priority, event_doc, load_manual_findings, deduplicate
+    from .intelligence.discovery import keyword_pairs, research_tasks, second_hop_tasks, adaptive_fetch
 else:
-    from intelligence_config import STOP, QNT_ID, DENY_EXCHANGE, SOURCE_PROJECT_CONTEXT, UA
-    from intelligence_pit import iso, parse_time, read, write, digest, archive, load_full_research_events, is_before, usable_json
-    from intelligence_events import clip, ref, priority, event_doc, load_manual_findings, deduplicate
-    from intelligence_discovery import keyword_pairs, research_tasks, second_hop_tasks, adaptive_fetch
+    from intelligence.config import STOP, QNT_ID, DENY_EXCHANGE, SOURCE_PROJECT_CONTEXT, UA
+    from intelligence.pit import iso, parse_time, read, write, digest, archive, load_full_research_events, is_before, usable_json
+    from intelligence.events import clip, ref, priority, event_doc, load_manual_findings, deduplicate
+    from intelligence.discovery import keyword_pairs, research_tasks, second_hop_tasks, adaptive_fetch
 
 def publisher_excerpt_useful(title,text):
     """Reject obvious generic web-UI noise masquerading as article substance."""
