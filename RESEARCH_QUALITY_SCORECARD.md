@@ -146,3 +146,23 @@ missing. Preserve this comparison when evaluating future improvements.
 - FET Korean exchange termination notices located at Bithumb, Digital X and Coinone; original body probes all failed. No event execution asserted. The manual research pass was partial, not 100/100 independently reviewed.
 
 **PARTIAL_RESEARCH** remains correct. The gate's existing targets (70% substantive fraction and 90% verified material claims) are far from met. Against the 13,990 replay lead denominator, reaching 70% would require at least 7,141 additional substantive existing leads at fixed denominator. This is not a new calibrated score or trading recommendation.
+
+
+## 2026-12-07 – semantic evidence research rebuild
+
+**Qualitative reassessment: 6.7/10; 9.0/10 not demonstrated.** Original six weights and full-corpus denominators unchanged.
+
+The normal workflow now generates the snapshot-bound semantic research workbench. It separates actual search attempts, original body reads, excerpt screening, and independent claim corroboration. The first immutable review batch contains all 31 candidate rows, including five multi-category overlaps, and 24 targeted asset search records. Eight assets have body reads (three retained from earlier same-day acquisition, five read in this session); no asset has all six source families attempted. Candidate excerpt screens are not full original-body reviews or independent verification. Four historical original-source event findings are appended, not backdated; SUN mechanism documentation is retained only as a review observation and not promoted into the news corpus.
+
+[Validation run 47923243713](https://github.com/SnakU4/crypto-market-data/actions/runs/47923243713): 204 offline tests passed, actual frozen-snapshot workbench validation passed, identical-input no-network replay passed. Replay at 2026-12-07T21:22:11Z: 2,653/13,991 (18.96%) -> 2,657/13,995 (18.99%), asset coverage 79 -> 83, recent seven-day coverage 28 -> 28, independent candidate confirmation 0 -> 0. Baseline includes the earlier same-day intervention; these are controlled replay results, not a new production capture. All 31 original candidate rows preserved; 26 distinct asset/source pairs. All six source-family attempts for all assets and independent exact-claim verification remain incomplete.
+
+| Criterion | Weight | Judgment | Reason |
+| --- | ---: | ---: | --- |
+| Breadth | 20% | 8.5 | 83 assets with substantive context in replay; 17 gaps |
+| Source quality | 20% | 6.1 | Four additional original historical documents, no new independent claim confirmation |
+| Depth | 25% | 4.5 | Only 18.99% of full corpus substantive; no material depth breakthrough |
+| Freshness / PIT | 15% | 8.6 | Strict snapshot and review time separation; fresh coverage unchanged |
+| Novelty / redundancy | 10% | 4.7 | Actual row-level semantic classification and overlap audit; no inferred novelty premium |
+| Robustness | 10% | 8.8 | 204 tests, exact identity and snapshot validation, same-capture replay |
+
+Weighted 6.685, rounded 6.7. Qualitative judgments, not calibrated model performance. **PARTIAL_RESEARCH** remains. Production live workflow containing the new workbench has not yet been run; the frozen-input workbench has been executed and validated in CI. No automated price or return claim.
