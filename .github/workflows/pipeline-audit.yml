@@ -1,9 +1,14 @@
-name: CMC100 Pipeline Healthcheck (sequential full-run)
+name: 02 - Update Research and System Healthcheck
 on:
-  push:
-    paths:
-      - '.github/workflows/pipeline-audit.yml'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Operation
+        type: choice
+        options:
+          - research
+          - full-healthcheck
+        default: research
 permissions:
   actions: write
   contents: read
@@ -19,19 +24,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          MODE: ${{ inputs.mode }}
         shell: bash
         run: |
           set -uo pipefail
-          workflows=(
-            quality-tests.yml
-            snapshot.yml
-            research.yml
-            adjacent-discovery.yml
-            expanded-discovery.yml
-            crypto-evidence-engine.yml
-            free-open-intelligence.yml
-            research-pack.yml
-          )
+          if [[ "$MODE" == "full-healthcheck" ]]; then
+            workflows=(quality-tests.yml snapshot.yml research.yml adjacent-discovery.yml expanded-discovery.yml crypto-evidence-engine.yml free-open-intelligence.yml)
+          else
+            workflows=(research.yml adjacent-discovery.yml expanded-discovery.yml crypto-evidence-engine.yml free-open-intelligence.yml)
+          fi
+          # V8 pack already follows successful structured engine runs; do not dispatch it twice.
           ok=0
           bad=0
           echo '| Workflow | Result | Run |' >> "$GITHUB_STEP_SUMMARY"
@@ -44,7 +46,7 @@ jobs:
               echo "| $wf | DISPATCH_FAILED | - |" >> "$GITHUB_STEP_SUMMARY"
               bad=$((bad+1))
               echo "::endgroup::"
-              continue
+              exit 1
             fi
             run_id=""
             for k in $(seq 1 30); do
@@ -59,7 +61,7 @@ jobs:
               echo "| $wf | RUN_NOT_OBSERVED | - |" >> "$GITHUB_STEP_SUMMARY"
               bad=$((bad+1))
               echo "::endgroup::"
-              continue
+              exit 1
             fi
             conclusion=""
             state=""
@@ -79,6 +81,7 @@ jobs:
               bad=$((bad+1))
             fi
             echo "Workflow $wf: ${conclusion:-unknown} | $url"
+            if [[ "$bad" -gt 0 ]]; then exit 1; fi
             echo "::endgroup::"
           done
           echo "TOTAL: $ok passed; $bad failed." >> "$GITHUB_STEP_SUMMARY"

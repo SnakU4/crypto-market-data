@@ -4,6 +4,8 @@
 
 ## Which workflow should I run?
 
+**Three operational entry points:** Market Snapshot (market only), Update Research and System Healthcheck (choose `research` for sequential research or `full-healthcheck` for tests plus market and research), and Stage 1 Regression Tests (offline only). The remaining workflows are internal scheduled components and should not be manually dispatched during an orchestration run. The orchestrator dispatches main-branch workflows; do not run it from a development branch. The separate V8 export is triggered automatically after successful structured collection.
+
 Open [Actions](https://github.com/SnakU4/crypto-market-data/actions). For a complete manual refresh, use the following dependency-oriented order, waiting for each run to finish. Scheduled runs already exist; do not start duplicates.
 
 | Order | Workflow | Purpose |
@@ -16,7 +18,7 @@ Open [Actions](https://github.com/SnakU4/crypto-market-data/actions). For a comp
 | 6 | [Free Open Intelligence](.github/workflows/free-open-intelligence.yml) | Integrated research, dossiers and quality audit |
 | Optional | [V8 Research Evidence Pack](.github/workflows/research-pack.yml) | Separate evidence export; also triggered after successful structured engine run |
 | Tests only | [Stage 1 Regression Tests](.github/workflows/quality-tests.yml) | Offline technical tests |
-| Maintenance only | [Pipeline Healthcheck](.github/workflows/pipeline-audit.yml) | Dispatches eight workflows sequentially; avoid routine use |
+| Main research entry point | [Update Research and System Healthcheck](.github/workflows/pipeline-audit.yml) | Sequential research; optional full healthcheck |
 
 For research integration alone, run Free Open Intelligence only if upstream captures are sufficiently fresh. Do not run the full healthcheck just to refresh research.
 
