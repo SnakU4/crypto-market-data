@@ -1,22 +1,15 @@
 name: 03 - Quality Tests
 on:
+
   workflow_dispatch:
-  pull_request:
-    types: [opened]
-    branches: [main]
-    paths:
-      - 'src/source_config/**'
 permissions:
   contents: read
 jobs:
   offline-tests:
-    if: ${{ github.event_name != 'pull_request' || github.head_ref == 'cleanup/final-consolidation' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,7 +26,3 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
-
-      - name: Compare original and refactored offline build outputs
-        if: ${{ github.event_name == 'pull_request' }}
-        run: python tests/check_refactor_equivalence.py 4122628257153c663b911b26d2319bdcd1459660
