@@ -1,89 +1,529 @@
-name: 02 - Update Research and System Healthcheck
+name: 02 - Update Research
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: Operation
+        description: Full research refresh or an individual stage
         type: choice
+        default: research
         options:
           - research
-          - full-healthcheck
-        default: research
+          - wide
+          - adjacent
+          - expanded
+          - structured
+          - intelligence
+          - pack
+  schedule:
+    - cron: '19 17,21,22,23 * * *'
+    - cron: '13 0,6,12,18 * * *'
+    - cron: '18 11,23 * * *'
+    - cron: '42 11,23 * * *'
+    - cron: '45 05,17 * * *'
+    - cron: '05 12,0 * * *'
 permissions:
-  actions: write
-  contents: read
-concurrency:
-  group: cmc100-full-workflow-healthcheck
-  cancel-in-progress: false
+  contents: write
 jobs:
-  verify:
+  wide:
+    name: CMC100 Wide Research Capture
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'wide' || (inputs.mode == 'research'))) || (github.event_name == 'schedule' && (github.event.schedule == '19 17,21,22,23 * * *'))) }}
+    concurrency:
+      group: cmc100-research-capture
+      cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 40
     steps:
-      - name: Dispatch every retained workflow sequentially and verify final result
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          MODE: ${{ inputs.mode }}
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate collector syntax (full offline tests are manually triggered)
+        run: python -m py_compile src/research_collector.py
+      - name: Collect open public sources; keep all failures in audit
+        run: python src/research_collector.py --max-workers 5
+      - name: Commit research snapshots and append-only observed histories
+        if: always()
         shell: bash
         run: |
-          set -uo pipefail
-          if [[ "$MODE" == "full-healthcheck" ]]; then
-            workflows=(quality-tests.yml snapshot.yml research.yml adjacent-discovery.yml expanded-discovery.yml crypto-evidence-engine.yml free-open-intelligence.yml)
-          else
-            workflows=(research.yml adjacent-discovery.yml expanded-discovery.yml crypto-evidence-engine.yml free-open-intelligence.yml)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/research/
+          if ! git diff --cached --quiet; then
+            git commit -m "Public research observation $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
-          # V8 pack already follows successful structured engine runs; do not dispatch it twice.
-          ok=0
-          bad=0
-          echo '| Workflow | Result | Run |' >> "$GITHUB_STEP_SUMMARY"
-          echo '| --- | --- | --- |' >> "$GITHUB_STEP_SUMMARY"
-          for wf in "${workflows[@]}"; do
-            echo "::group::Testing $wf"
-            prior=$(gh run list --workflow "$wf" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0' 2>/dev/null || echo 0)
-            echo "Dispatching $wf; previous manual run $prior"
-            if ! gh workflow run "$wf" --ref main; then
-              echo "| $wf | DISPATCH_FAILED | - |" >> "$GITHUB_STEP_SUMMARY"
-              bad=$((bad+1))
-              echo "::endgroup::"
-              exit 1
-            fi
-            run_id=""
-            for k in $(seq 1 30); do
-              candidate=$(gh run list --workflow "$wf" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0' 2>/dev/null || echo 0)
-              if [[ "$candidate" != "0" && "$candidate" != "$prior" ]]; then
-                run_id="$candidate"
-                break
-              fi
-              sleep 10
-            done
-            if [[ -z "$run_id" ]]; then
-              echo "| $wf | RUN_NOT_OBSERVED | - |" >> "$GITHUB_STEP_SUMMARY"
-              bad=$((bad+1))
-              echo "::endgroup::"
-              exit 1
-            fi
-            conclusion=""
-            state=""
-            for k in $(seq 1 160); do
-              row=$(gh run view "$run_id" --json status,conclusion --jq '[.status,.conclusion] | @tsv' 2>/dev/null || true)
-              state=$(echo "$row" | cut -f1)
-              conclusion=$(echo "$row" | cut -f2)
-              if [[ "$state" == "completed" ]]; then break; fi
-              sleep 15
-            done
-            url="https://github.com/$GH_REPO/actions/runs/$run_id"
-            if [[ "$state" == "completed" && "$conclusion" == "success" ]]; then
-              echo "| $wf | PASS | $url |" >> "$GITHUB_STEP_SUMMARY"
-              ok=$((ok+1))
-            else
-              echo "| $wf | ${conclusion:-TIMEOUT_OR_UNKNOWN} | $url |" >> "$GITHUB_STEP_SUMMARY"
-              bad=$((bad+1))
-            fi
-            echo "Workflow $wf: ${conclusion:-unknown} | $url"
-            if [[ "$bad" -gt 0 ]]; then exit 1; fi
-            echo "::endgroup::"
-          done
-          echo "TOTAL: $ok passed; $bad failed." >> "$GITHUB_STEP_SUMMARY"
-          echo "TOTAL: $ok passed; $bad failed."
-          test "$bad" -eq 0
+  adjacent:
+    name: Cross-Sector Crypto Discovery
+    needs: wide
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'adjacent' || (inputs.mode == 'research' && needs.wide.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '13 0,6,12,18 * * *'))) }}
+    concurrency:
+      group: cmc100-cross-sector-discovery
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test discovery logic
+        run: python -m unittest discover -s tests -p 'test_adjacent_discovery.py' -v
+      - name: Collect technical, social and cross-sector public research leads
+        run: python src/adjacent_discovery.py
+      - name: Commit independent PIT research observations
+        if: success()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/discovery/
+          if ! git diff --cached --quiet; then
+            git commit -m "Cross-sector research $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+  expanded:
+    name: CMC100 Expanded Evidence Discovery
+    needs: adjacent
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'expanded' || (inputs.mode == 'research' && needs.adjacent.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '18 11,23 * * *'))) }}
+    concurrency:
+      group: cmc100-expanded-evidence
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test evidence collection, article resolution, quality and archiving
+        run: |
+          python -m unittest discover -s tests -p 'test_*discovery*.py' -v
+          python -m unittest discover -s tests -p 'test_structured_evidence.py' -v
+      - name: Gather public CMC100 and adjacent-industry evidence
+        env:
+          DISCOVERY_WORKERS: '5'
+          DISCOVERY_ARTICLE_BUDGET: '320'
+          DISCOVERY_RESOLUTION_BUDGET: '0'
+        run: python src/expanded_discovery.py
+      - name: Publish compressed full archive and audit
+        if: success()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/expanded_discovery/
+          if ! git diff --cached --quiet; then
+            git commit -m "Broad evidence $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+  structured:
+    name: Crypto Evidence Engine - Structured Sources
+    needs: expanded
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'structured' || (inputs.mode == 'research' && needs.expanded.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '42 11,23 * * *'))) }}
+    concurrency:
+      group: crypto-structured-evidence
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline engine tests
+        run: |
+          python -m compileall -q src/crypto_evidence_engine.py src/evidence_extensions.py src/evidence_intelligence.py tests/test_crypto_evidence_engine.py tests/test_evidence_intelligence.py tests/test_event_sources.py
+          python -m unittest discover -s tests -p 'test_crypto_evidence_engine.py' -v
+          python -m unittest discover -s tests -p 'test_evidence_intelligence.py' -v
+          python -m unittest discover -s tests -p 'test_event_sources.py' -v
+      - name: Fetch public structured evidence
+        run: python src/crypto_evidence_engine.py
+      - name: Verify complete archive, provenance and unified acceptance report
+        run: |
+          python - <<'PY'
+          import gzip, hashlib, json, pathlib
+          root=pathlib.Path('.')
+          out=root/'docs'/'evidence_engine'
+          meta=json.loads((out/'status.json').read_text())
+          archive=root/meta['archive_path']
+          assert archive.exists() and archive.suffix=='.gz'
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==meta['archive_sha256']
+          with gzip.open(archive,'rt',encoding='utf8') as inp:
+              count=sum(1 for line in inp if json.loads(line))
+          assert count==meta['records']
+          report=json.loads((out/'integrated_quality_report.json').read_text())
+          events=json.loads((out/'event_candidates.json').read_text())
+          deltas=json.loads((out/'delta_candidates.json').read_text())
+          assert report['certified_9_out_of_10']==meta['stage1_9_of_10_verified']
+          assert report['anchored_cmc100_asset_count']<=100
+          assert events['total_event_candidates']==meta['event_candidates_total']
+          assert deltas['capture_utc']==meta['capture_utc']
+          assert len(meta['source_audit'])==meta['configured_sources']
+          print('VERIFIED PIT ARCHIVE',count,'records;',
+                'sources',meta['successful_sources'],'/',meta['configured_sources'],
+                'quality diagnostic',report['diagnostic_score_out_of_10'],
+                '9/10 certified',report['certified_9_out_of_10'])
+          PY
+      - name: Publish independent immutable snapshots
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/evidence_engine/
+          if ! git diff --cached --quiet; then
+            git commit -m "Structured evidence $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+  intelligence:
+    name: CMC100 Free Open Intelligence – Broad Discovery
+    needs: structured
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'intelligence' || (inputs.mode == 'research' && needs.structured.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '45 05,17 * * *'))) }}
+    concurrency:
+      group: cmc100-free-open-intelligence
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify production code syntax; optional offline tests run manually
+        run: |
+          python -m compileall -q src
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "src")
+          import free_open_intelligence
+          import coin_primary_feed_research
+          import coin_project_sitemap_news
+          import coin_repository_releases
+          import material_event_intelligence
+          import snapshot_governance_sources
+          import event_evidence_dossiers
+          import gdelt_primary_news
+          import free_crypto_original_articles
+          import manual_primary_research
+          print("All production research modules imported successfully")
+          PY
+
+      - name: Integrate all research planes and EXECUTE bounded free follow-up searches
+        run: |
+          python src/free_open_intelligence.py --network --max-followups 20 --max-articles 80
+
+      - name: Generate independent-claim verification queue (fail closed)
+        run: |
+          python -m unittest discover -s tests -p 'test_event_verification_gate.py' -v
+          python src/event_verification_gate.py
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("docs/intelligence/event_verification_gate.json")
+          r=json.loads(p.read_text())
+          assert r["counts"]["coins_screened"] == 100
+          assert r["counts"]["independently_verified_event_occurrences"] == 0
+          assert r["acceptance"]["research_9_out_of_10_certified"] is False
+          assert len(r["coverage"]) == 100
+          print("Verification queue OK:",r["counts"])
+          PY
+
+      - name: Audit 100 coins, complete inputs and real research coverage
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib
+          p=pathlib.Path("docs/intelligence")
+          m=json.loads((p/"manifest.json").read_text())
+          c=json.loads((p/"coverage_audit.json").read_text())
+          assert m["no_paid_api_used"] is True and m["llm_calls"]==0
+          assert m["all_100_verified"] is True
+          assert len(m["coin_batch_files"])==5
+          assert all(v["verified"] for v in m["archives"].values())
+          assert len(c["source_planes_integrated"])==5
+          assert c["adjacent_discovery_source"]["mode"]=="FULL_ARCHIVE"
+          assert c["adaptive_search_hops_executed"] in (1,2)
+          assert c["per_coin"]["perp_markets_unquarantined"] <= 77
+          assert "substantive_source_excerpt_leads" in c["evidence_counts"]
+          assert m["source_backed_project_profile_file"]=="docs/intelligence/coin_profiles.json"
+          assert m["original_issuer_project_context_file"]=="docs/intelligence/primary_coin_context.json"
+          primary=json.loads((p/"primary_coin_context.json").read_text())
+          assert primary["audit"]["mapped_projects"] >= 15
+          assert all(row["source_kind"] in ("ISSUER_DOCUMENTATION","EXCHANGE_ANNOUNCEMENT_NOT_ISSUER")
+                     for row in primary["profiles"].values())
+          assert c["per_coin"]["coins_missing_substantive_project_background_combined"] + c["per_coin"]["coins_with_substantive_project_background_combined"] == 100
+          profiles=json.loads((p/"coin_profiles.json").read_text())
+          assert profiles["audit"]["assets"] == 100
+          assert len(profiles["audit"]["profile_gaps"]) + profiles["audit"]["substantive_project_profiles"] == 100
+          assert c["per_coin"]["source_backed_substantive_project_background"] == profiles["audit"]["substantive_project_profiles"]
+          assert c["research_quality_gate"]["project_background_not_fresh_catalyst"] is True
+          assert (c["per_coin"]["coins_with_substantive_coin_specific_context"] +
+                  c["per_coin"]["coins_missing_substantive_coin_specific_context"]) == 100
+          assert c["research_quality_gate"]["all_100_coins_have_substantive_source_linked_context"] == (
+                  c["per_coin"]["coins_missing_substantive_coin_specific_context"] == 0)
+          assert c["evidence_counts"]["manual_high_context_selection_count"] > 0
+          assert c["research_quality_gate"]["raw_all_leads_denominator_unchanged"]
+          assert m["source_probe_history_file"]=="docs/intelligence/source_probe_history.json"
+          assert m["article_attempt_history_file"]=="docs/intelligence/article_attempt_history.json"
+          assert (p/"article_attempt_history.json").is_file()
+          assert m["google_news_resolution_history_file"] == "docs/intelligence/google_news_resolution_history.json"
+          assert (p/"google_news_resolution_history.json").is_file()
+          assert c["safe_google_news_to_publisher_audit"]["no_unofficial_decode"] is True
+          assert m["coin_project_feed_probe_history_file"]=="docs/intelligence/coin_feed_probe_history.json"
+          assert (p/"coin_feed_probe_history.json").is_file()
+          assert c["direct_coin_project_feed_discovery_audit"]["not_independent_primary_claims"]
+          assert m["coin_repository_release_history_file"]=="docs/intelligence/coin_repository_releases.json"
+          assert m["news_event_coverage_file"]=="docs/intelligence/news_event_coverage.json"
+          release_cache=json.loads((p/"coin_repository_releases.json").read_text())
+          assert release_cache["schema_version"]=="cmc100-linked-release-events-v1"
+          assert c["coin_linked_repository_release_audit"]["no_verified_token_catalysts_claimed"]
+          news=json.loads((p/"news_event_coverage.json").read_text())
+          assert len(news["coins"])==100
+          assert news["measurement_semantics"].startswith("PROJECT_RELEASE_IS_NOT_TOKEN_PRICE_CATALYST")
+          assert m["coin_project_sitemap_history_file"]=="docs/intelligence/coin_project_sitemap_history.json"
+          assert c["coin_project_sitemap_article_audit"]["sitemap_lastmod_is_not_article_publication_time"]
+          assert (p/"coin_project_sitemap_history.json").exists()
+          assert m["material_event_candidates_file"]=="docs/intelligence/material_event_candidates.json"
+          assert m["material_event_research_queue_file"]=="docs/intelligence/material_event_research_queue.json"
+          material=json.loads((p/"material_event_candidates.json").read_text())
+          followups=json.loads((p/"material_event_research_queue.json").read_text())
+          assert material["all_100_coins_checked"] and len(material["by_coin"])==100
+          assert len(material["candidate_categories"])==6
+          dossiers=json.loads((p/"event_evidence_dossiers.json").read_text())
+          assert dossiers["full_100_coin_dossiers"] and len(dossiers["coins"])==100
+          assert dossiers["metrics"]["independently_verified_event_claims"]==0
+          assert m["event_evidence_dossiers_file"]=="docs/intelligence/event_evidence_dossiers.json"
+          assert m["manual_original_publication_file"]=="docs/intelligence/primary_web_review_evidence.json"
+          manual=json.loads((p/"primary_web_review_evidence.json").read_text())
+          assert manual["schema_version"]=="reviewed-original-publications-v1"
+          assert manual["date_only_is_not_published_utc"]
+          assert c["manual_primary_publication_review_audit"]["source_text_not_independent_claim_verification"]
+          assert m["original_publisher_news_file"]=="docs/intelligence/coin_original_article_deepening.json"
+          expanded=json.loads((p/"coin_original_article_deepening.json").read_text())
+          assert expanded["schema_version"]=="free-index-to-original-publisher-v1"
+          assert expanded["original_url_only_substantive_news"]
+          assert c["original_news_publisher_deepening_audit"]["new_original_publisher_substantive_articles"]>=0
+          assert m["gdelt_direct_publisher_file"]=="docs/intelligence/gdelt_original_articles.json"
+          gdelt=json.loads((p/"gdelt_original_articles.json").read_text())
+          assert gdelt["schema_version"]=="gdelt-original-articles-v1"
+          assert gdelt["GDELT_index_seendate_not_publication_date"]
+          unit=json.loads((p/"quality_test_results.json").read_text())
+          assert unit["status"]=="PASSED",unit["suites"]
+          assert c["gdelt_original_publisher_discovery_audit"]["no_paid_api_or_authentication"]
+          assert m["manual_source_discrepancy_file"]=="docs/intelligence/manual_unlock_source_discrepancies.json"
+          assert (p/"manual_unlock_source_discrepancies.json").is_file()
+          assert c["cross_source_schedule_discrepancy_audit"]["independently_verified_token_movements"]==0
+          assert c["cross_source_schedule_discrepancy_audit"]["source_conflicts_are_not_trading_signals"]
+          assert len(followups["cases"])==100
+          assert followups["investigation_performed_by_queue"]==0
+          assert c["material_event_triage"]["verified_market_catalysts"]==0
+          assert m["snapshot_governance_file"]=="docs/intelligence/snapshot_governance_events.json"
+          snap=json.loads((p/"snapshot_governance_events.json").read_text())
+          assert snap["schema_version"]=="cmc100-snapshot-proposal-source-v1"
+          assert snap["no_trade_or_execution_claim"]
+          assert c["public_snapshot_governance_audit"]["offchain_proposal_is_not_onchain_execution"]
+          assert c["research_quality_gate"]["technical_source_integration"]=="PASSED"
+          assert c["research_quality_gate"]["independently_primary_verified_claims"]==0
+          assert c["research_quality_gate"]["material_research_status"] in ("PARTIAL_RESEARCH","REQUIRES_INDEPENDENT_SEMANTIC_VALIDATION")
+          ids=[]
+          for name in m["coin_batch_files"]:
+              co=json.loads(pathlib.Path(name).read_text())["coins"]
+              assert len(co)==20
+              ids += [int(x["cmc_id"]) for x in co]
+          assert len(ids)==100 and len(set(ids))==100
+          assert c["evidence_counts"]["engine_rows"]>0
+          assert c["evidence_counts"]["expanded_rows"]>0
+          assert c["evidence_counts"]["research_event_rows"]>0
+          assert c["evidence_counts"]["adjacent_full_event_rows"]>0
+          assert c["evidence_counts"]["canonical_research_leads"]>0
+          tasks=json.loads((p/"research_tasks.json").read_text())["tasks"]
+          assert len(tasks)>0, "No emergent or anomaly follow-up planning"
+          assert all(t["status"] in {"QUERIED","FAILED"} for t in tasks)
+          raw=p/"export/evidence_index.jsonl"
+          assert hashlib.sha256(raw.read_bytes()).hexdigest()==m["full_evidence_sha256"]
+          assert sum(1 for _ in raw.open())==m["full_evidence_count"]
+          # QNT instrument is excluded from quantitative data pending a verified product identity.
+          qnt=next(x for n in m["coin_batch_files"] for x in
+                   json.loads(pathlib.Path(n).read_text())["coins"] if x["cmc_id"]==3155)
+          assert qnt["perp_market"] is None and qnt["perp_identity_status"]=="QUARANTINED"
+          print("FREE OPEN INTELLIGENCE ACCEPTED:",m["full_evidence_count"],
+                "canonical+adaptive leads; adaptive status",[
+                (x["status"],x["results"]) for x in tasks])
+          PY
+
+      - name: Upload complete combined evidence index – available for manual ChatGPT research
+        uses: actions/upload-artifact@v4
+        with:
+          name: CMC100-Free-Open-Intelligence-Evidence
+          retention-days: 7
+          compression-level: 6
+          path: |
+            docs/intelligence/export/
+            docs/intelligence/manifest.json
+            docs/intelligence/coverage_audit.json
+            docs/intelligence/coin_profiles.json
+            docs/intelligence/primary_coin_context.json
+            docs/intelligence/global_intelligence.json
+            docs/intelligence/sector_intelligence.json
+            docs/intelligence/coin_batches/
+            docs/intelligence/research_tasks.json
+            docs/intelligence/open_discovery.json
+            docs/intelligence/publisher_excerpts.json
+            docs/intelligence/deep_research_queue.json
+            docs/intelligence/source_registry_proposals.json
+            docs/intelligence/discovered_public_feeds.json
+            docs/intelligence/source_probe_history.json
+            docs/intelligence/article_attempt_history.json
+            docs/intelligence/google_news_resolution_history.json
+            docs/intelligence/coin_feed_probe_history.json
+            docs/intelligence/coin_repository_releases.json
+            docs/intelligence/coin_project_sitemap_history.json
+            docs/intelligence/news_event_coverage.json
+            docs/intelligence/material_event_candidates.json
+            docs/intelligence/event_evidence_dossiers.json
+            docs/intelligence/gdelt_original_articles.json
+            docs/intelligence/coin_original_article_deepening.json
+            docs/intelligence/primary_web_review_evidence.json
+            docs/intelligence/quality_test_results.json
+            docs/intelligence/manual_unlock_source_discrepancies.json
+            docs/intelligence/snapshot_governance_events.json
+            docs/intelligence/material_event_research_queue.json
+            docs/intelligence/event_verification_gate.json
+
+      - name: Publish concise reusable research output to public GitHub
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/intelligence/manifest.json docs/intelligence/coverage_audit.json \
+            docs/intelligence/coin_profiles.json \
+            docs/intelligence/primary_coin_context.json \
+            docs/intelligence/global_intelligence.json docs/intelligence/sector_intelligence.json \
+            docs/intelligence/coin_batches docs/intelligence/open_discovery.json \
+            docs/intelligence/research_tasks.json docs/intelligence/publisher_excerpts.json \
+            docs/intelligence/deep_research_queue.json \
+            docs/intelligence/source_registry_proposals.json \
+            docs/intelligence/discovered_public_feeds.json \
+            docs/intelligence/source_probe_history.json \
+            docs/intelligence/article_attempt_history.json \
+            docs/intelligence/google_news_resolution_history.json \
+            docs/intelligence/coin_feed_probe_history.json \
+            docs/intelligence/coin_repository_releases.json \
+            docs/intelligence/coin_project_sitemap_history.json \
+            docs/intelligence/news_event_coverage.json \
+            docs/intelligence/material_event_candidates.json \
+            docs/intelligence/event_evidence_dossiers.json \
+            docs/intelligence/gdelt_original_articles.json \
+            docs/intelligence/coin_original_article_deepening.json \
+            docs/intelligence/primary_web_review_evidence.json \
+            docs/intelligence/quality_test_results.json \
+            docs/intelligence/snapshot_governance_events.json \
+            docs/intelligence/material_event_research_queue.json \
+            docs/intelligence/event_verification_gate.json \
+            docs/intelligence/knowledge_index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update free global, cross-sector and 100-coin intelligence $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+  pack:
+    name: CMC100 V8 Research Evidence Pack
+    needs: [structured, intelligence]
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'pack' || (inputs.mode == 'structured' && needs.structured.result == 'success') || (inputs.mode == 'research' && needs.intelligence.result == 'success' && needs.structured.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '05 12,0 * * *' || (github.event.schedule == '42 11,23 * * *' && needs.structured.result == 'success')))) }}
+    concurrency:
+      group: cmc100-research-pack
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: V8 pack regression tests
+        run: |
+          python -m compileall -q src/build_research_pack.py tests/test_build_research_pack.py
+          python -m unittest discover -s tests -p 'test_build_research_pack.py' -v
+      - name: Parse both complete immutable archives and build V8 pack
+        run: python src/build_research_pack.py
+      - name: Strict end-to-end acceptance
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          root=pathlib.Path('docs/research_pack')
+          manifest=json.loads((root/'manifest.json').read_text())
+          assert manifest['coin_cards']==100
+          assert len(manifest['coin_batches'])==5
+          assert manifest['sha_verified_archives']['engine']['verified']
+          assert manifest['sha_verified_archives']['discovery']['verified']
+          ids=[]
+          for item in manifest['coin_batches']:
+              p=pathlib.Path(item['path'])
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256']
+              coins=json.loads(p.read_text())['coins']
+              assert len(coins)==20
+              ids.extend(int(c['cmc_id']) for c in coins)
+          assert len(ids)==100 and len(set(ids))==100
+          structured=manifest['pit_record_filter']['engine']['asof_eligible']
+          parts=manifest['structured_partition']
+          assert sum(parts.values())==structured
+          for domain in ('structured','discovery'):
+              item=manifest['full_text_export_for_actions_artifact'][domain]
+              p=root/'export'/(domain+'_complete.jsonl')
+              assert p.is_file()
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256']
+              assert sum(1 for _ in p.open())==item['count']
+          assert manifest['verified_9_out_of_10'] is False
+          assert manifest['context_handoff']['front_layer_bytes'] < 340000, 'LLM attention budget too large'
+          coverage=json.loads((root/'coverage_matrix.json').read_text())
+          assert coverage['counts']['coins']==100
+          assert all(x['verified_new_24h_primary_catalysts_by_builder']==0 for x in coverage['assets'])
+          item=manifest['full_text_export_for_actions_artifact']['coin_deep_dive']
+          deep=root/'export'/'coin_deep_dive_complete.jsonl'
+          assert deep.exists()
+          assert hashlib.sha256(deep.read_bytes()).hexdigest()==item['sha256']
+          assert sum(1 for _ in deep.open())==100
+          assert not manifest['context_handoff']['front_layer_is_full_raw_evidence']
+          print('V8 ACCEPTED: 100 coins; complete raw archives SHA-verified; '
+                +str(structured)+' structured rows; '
+                +str(manifest['pit_record_filter']['discovery']['asof_eligible'])
+                +' discovery rows; no false verification claims')
+          PY
+      - name: Upload complete plain-text archives for manual research audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: CMC100-V8-Full-Evidence-Pack
+          retention-days: 14
+          compression-level: 6
+          path: |
+            docs/research_pack/manifest.json
+            docs/research_pack/coin_batches/
+            docs/research_pack/global_context.json
+            docs/research_pack/coverage_matrix.json
+            docs/research_pack/research_queue.json
+            docs/research_pack/export/
+      - name: Publish LLM-readable compact research pack
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/research_pack/manifest.json docs/research_pack/coin_batches/ docs/research_pack/global_context.json docs/research_pack/research_queue.json docs/research_pack/coverage_matrix.json
+          if ! git diff --cached --quiet; then
+            git commit -m "V8 research pack $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

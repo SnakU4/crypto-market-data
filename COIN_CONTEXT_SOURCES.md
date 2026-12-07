@@ -58,14 +58,14 @@ The dataset explicitly preserves their separate status labels.
 
 ## Run and publication
 
-The scheduled `CMC100 Free Open Intelligence – Broad Discovery` workflow
+The scheduled `intelligence` job in `02 - Update Research`
 calls `src/free_open_intelligence.py --network` and publishes profile data,
 per-coin dossiers and quality audit. Existing scheduled execution stays in
 place. No new push-triggered workflow, paid API, token, proprietary data or
 automated LLM calls were added.
 
 Run the offline unit tests manually through the **workflow_dispatch-only**
-`Stage 1 Evidence Regression Tests` workflow. No push-trigger test workflow
+`03 - Quality Tests` workflow. No push-trigger test workflow
 was introduced.
 
 ## Coin-specific article enrichment from opaque Google News links

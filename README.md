@@ -4,23 +4,28 @@
 
 ## Which workflow should I run?
 
-**Three operational entry points:** Market Snapshot (market only), Update Research and System Healthcheck (choose `research` for sequential research or `full-healthcheck` for tests plus market and research), and Stage 1 Regression Tests (offline only). The remaining workflows are internal scheduled components and should not be manually dispatched during an orchestration run. The orchestrator dispatches main-branch workflows; do not run it from a development branch. The separate V8 export is triggered automatically after successful structured collection.
-
-Open [Actions](https://github.com/SnakU4/crypto-market-data/actions). For a complete manual refresh, use the following dependency-oriented order, waiting for each run to finish. Scheduled runs already exist; do not start duplicates.
+Open [Actions](https://github.com/SnakU4/crypto-market-data/actions). There are three maintained workflow definitions:
 
 | Order | Workflow | Purpose |
 | --- | --- | --- |
-| 1 | [Market Snapshot](.github/workflows/snapshot.yml) | Official universe and market data |
-| 2 | [Wide Research Capture](.github/workflows/research.yml) | Broad public research |
-| 3 | [Cross-Sector Crypto Discovery](.github/workflows/adjacent-discovery.yml) | Adjacent sectors |
-| 4 | [Expanded Evidence Discovery](.github/workflows/expanded-discovery.yml) | Coin-specific discovery |
-| 5 | [Structured Sources](.github/workflows/crypto-evidence-engine.yml) | Structured evidence |
-| 6 | [Free Open Intelligence](.github/workflows/free-open-intelligence.yml) | Integrated research, dossiers and quality audit |
-| Optional | [V8 Research Evidence Pack](.github/workflows/research-pack.yml) | Separate evidence export; also triggered after successful structured engine run |
-| Tests only | [Stage 1 Regression Tests](.github/workflows/quality-tests.yml) | Offline technical tests |
-| Main research entry point | [Update Research and System Healthcheck](.github/workflows/pipeline-audit.yml) | Sequential research; optional full healthcheck |
+| 1 | [01 - Update Market Data](.github/workflows/snapshot.yml) | Official universe and market data |
+| 2 | [02 - Update Research](.github/workflows/pipeline-audit.yml) | Select `research` for all six stages, or an individual stage |
+| 3 | [03 - Quality Tests](.github/workflows/quality-tests.yml) | Offline tests only; does not collect data |
 
-For research integration alone, run Free Open Intelligence only if upstream captures are sufficiently fresh. Do not run the full healthcheck just to refresh research.
+For a complete manual refresh, run 01, wait for success, then run 02 with its default mode `research`. Use 03 for technical regression testing. Do not start overlapping manual and scheduled refreshes. Production collection is restricted to the main branch in 02.
+
+### Internal research stages
+
+| Mode / job | Purpose | Existing automatic UTC schedule |
+| --- | --- | --- |
+| wide | Broad public sources | 17:19, 21:19, 22:19, 23:19 |
+| adjacent | Cross-sector research | 00:13, 06:13, 12:13, 18:13 |
+| expanded | Coin-specific discovery | 11:18, 23:18 |
+| structured | Structured evidence | 11:42, 23:42 |
+| intelligence | Integrated research and quality audit | 05:45, 17:45 |
+| pack | V8 evidence export | After successful structured collection; fallback 00:05, 12:05 |
+
+The full manual mode runs these jobs in order, and skips downstream jobs if a required predecessor fails. Individual modes are for targeted recovery and use existing upstream data; check freshness first. The scheduled runs retain their independent timing. Each stage checks out current main and retains its original concurrency group, capture logic and acceptance checks. No new push triggers are configured. The old healthcheck's cross-workflow dispatch loop has been removed. Historical workflow definitions remain available in Git history.
 
 ## Read these outputs first
 

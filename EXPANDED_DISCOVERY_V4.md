@@ -12,7 +12,7 @@
 
 ## Operational checks
 
-- Run **CMC100 Expanded Evidence Discovery** with `workflow_dispatch` or inspect the next scheduled run.
+- Run **02 - Update Research** with mode `expanded` or inspect its next scheduled expanded job.
 - Verify the GitHub Actions test step; the workflow runs `test_*discovery*.py`.
 - Inspect `docs/expanded_discovery/status.json` → `information_quality`, `new_urls_by_source_family`, `incremental_new_url_leads`, `incremental_new_urls_with_substantive_context`.
 - Inspect `docs/expanded_discovery/daily_metrics.json`: compare subsequent run totals; **do not** count the baseline day as a daily acquisition rate.
