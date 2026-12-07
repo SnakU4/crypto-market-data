@@ -20,9 +20,10 @@ if __package__:
 else:
     from source_config.identity import STRUCTURED_QUERY_SPACES as SPACES
 
-CISA_URL="https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
-DEFILLAMA_URL="https://api.llama.fi/protocols"
-SNAPSHOT_URL="https://hub.snapshot.org/graphql"
+if __package__:
+    from .source_config.endpoints import STRUCTURED_CISA_URL as CISA_URL, STRUCTURED_DEFILLAMA_URL as DEFILLAMA_URL, STRUCTURED_SNAPSHOT_URL as SNAPSHOT_URL
+else:
+    from source_config.endpoints import STRUCTURED_CISA_URL as CISA_URL, STRUCTURED_DEFILLAMA_URL as DEFILLAMA_URL, STRUCTURED_SNAPSHOT_URL as SNAPSHOT_URL
 MAX_JSON=9_000_000
 
 
