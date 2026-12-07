@@ -62,3 +62,128 @@ VERIFIED_PROVIDER_ALIASES = {
 }
 
 
+
+# CMC #28298 BEAM is the gaming/Beam Network asset, while BeamMW/beam is
+# the unrelated Mimblewimble Beam chain sharing its name and ticker.
+REPOSITORY_QUARANTINE={
+    (28298,"beammw/beam"):"OTHER_PROJECT_BEAM_MIMBLEWIMBLE_NOT_CMC28298_GAMING"
+}
+
+
+MULTI_ASSET_PUBLISHERS={"binance.com","kucoin.com","bitfinex.com",
+    "bitget.com","okx.com","okex.com","gate.io","coinbase.com","paxos.com"}
+# The CMC100 #28298 gaming BEAM is not the older Beam Mimblewimble chain.
+PROJECT_WEBSITE_QUARANTINE={(28298,"beam.mw")}
+
+
+EXCLUDED_WEBSITES={(28298,"beam.mw")}
+
+
+# Project/CMC identities corroborated by official governance documents and
+# public Snapshot space references. Runtime checks compare space.id and name.
+SNAPSHOT_PROJECT_SPACES={
+  7083:("UNI","uniswapgovernance.eth","uniswap"),
+  8000:("LDO","lido-snapshot.eth","lido"),
+  11841:("ARB","arbitrumfoundation.eth","arbitrum"),
+  7278:("AAVE","aavedao.eth","aave"),
+  7186:("CAKE","cakevote.eth","pancake"),
+  34104:("MORPHO","morpho.eth","morpho")
+}
+
+
+STRUCTURED_QUERY_SPACES=("aave.eth","uniswapgovernance.eth","ens.eth","arbitrumfoundation.eth",
+        "opcollective.eth","lido-snapshot.eth","stgdao.eth","balancer.eth")
+
+
+QNT_ID=3155
+# Explicit quarantine prompted by primary-documentation conflict identified during V8.2 audit.
+# It is deliberately *not* interpreted as evidence for any other product mapping.
+DENY_EXCHANGE={(QNT_ID,"QNT-USDT-SWAP"):"QNT instrument identity disputed: Quant vs Quantinuum; no crypto instrument metrics until independently verified"}
+
+# Curated PROJECT-context hints, never proof of token economics or price impact.
+# Source ID belongs to a known project repository or governance forum; verify
+# each relationship before treating it as a direct token catalyst.
+SOURCE_PROJECT_CONTEXT={
+    "aave_blog":"AAVE",
+    "aave_governance":"AAVE",
+    "aave_v3_releases":"AAVE",
+    "algorand_releases":"ALGO",
+    "arbitrum_blog":"ARB",
+    "arbitrum_governance":"ARB",
+    "arbitrum_releases":"ARB",
+    "arweave_releases":"AR",
+    "axelar_releases":"AXL",
+    "bnb_chain_releases":"BNB",
+    "btc_core_notices":"BTC",
+    "btc_core_releases":"BTC",
+    "cardano_node_releases":"ADA",
+    "celestia_releases":"TIA",
+    "celo_releases":"CELO",
+    "compound_releases":"COMP",
+    "cosmos_blog":"ATOM",
+    "cosmos_governance":"ATOM",
+    "cosmos_releases":"ATOM",
+    "cronos_releases":"CRO",
+    "doge_releases":"DOGE",
+    "eigenlayer_releases":"EIGEN",
+    "ens_releases":"ENS",
+    "eth_consensus_releases":"ETH",
+    "eth_geth_releases":"ETH",
+    "ethereum_blog":"ETH",
+    "ethereum_governance":"ETH",
+    "filecoin_releases":"FIL",
+    "flare_releases":"FLR",
+    "frax_releases":"FRAX",
+    "graph_releases":"GRT",
+    "hedera_releases":"HBAR",
+    "helium_releases":"HNT",
+    "icp_releases":"ICP",
+    "injective_releases":"INJ",
+    "iota_releases":"IOTA",
+    "jupiter_releases":"JUP",
+    "kaspa_releases":"KAS",
+    "lido_governance":"LDO",
+    "lido_releases":"LDO",
+    "litecoin_releases":"LTC",
+    "maker_governance":"SKY",
+    "monero_releases":"XMR",
+    "near_releases":"NEAR",
+    "ondo_releases":"ONDO",
+    "op_stack_releases":"OP",
+    "optimism_blog":"OP",
+    "optimism_governance":"OP",
+    "optimism_releases":"OP",
+    "osmosis_releases":"OSMO",
+    "pancake_releases":"CAKE",
+    "polkadot_blog":"DOT",
+    "polkadot_governance":"DOT",
+    "polkadot_releases":"DOT",
+    "polygon_bor_releases":"POL",
+    "polygon_core_releases":"POL",
+    "polygon_heimdall_releases":"POL",
+    "pyth_releases":"PYTH",
+    "radix_releases":"XRD",
+    "sei_releases":"SEI",
+    "sky_governance":"SKY",
+    "sol_agave_releases":"SOL",
+    "solana_blog":"SOL",
+    "solana_firedancer_releases":"SOL",
+    "stacks_core_releases":"STX",
+    "stacks_governance":"STX",
+    "stellar_releases":"XLM",
+    "synthetix_releases":"SNX",
+    "tezos_releases":"XTZ",
+    "ton_releases":"TON",
+    "tron_releases":"TRX",
+    "uniswap_blog":"UNI",
+    "uniswap_governance":"UNI",
+    "uniswap_v3_releases":"UNI",
+    "uniswap_v4_releases":"UNI",
+    "vechain_releases":"VET",
+    "xrp_releases":"XRP",
+    "zcash_governance":"ZEC",
+    "zcash_releases":"ZEC",
+    "zilliqa_releases":"ZIL",
+    "zksync_releases":"ZK",
+}
+
