@@ -25,23 +25,10 @@ PAPRIKA = "https://api.coinpaprika.com/v1"
 GECKO = "https://api.coingecko.com/api/v3"
 CACHE_PATH = "docs/intelligence/coin_profiles.json"
 PROFILES_MAX_AGE_HOURS = 72
-# Narrow, manually corroborated ticker/name aliases. Every mapping still requires
-# the published provider ID, expected name, and exact ticker to match. These
-# are not heuristic aliases and MUST NEVER be inferred for arbitrary tickers.
-# Public corroboration: Bitfinex LEO issuer, minepi.com PI, midnight.network
-# NIGHT supply and CoinPaprika night-midnight2 (not unrelated night-midnight),
-# CoinPaprika's community meme listing for 币安人生.
-VERIFIED_PROVIDER_ALIASES = {
-    ("coinpaprika",3957): ("leo-leo-token","LEO Token"),
-    ("coingecko",3957): ("leo-token","LEO Token"),
-    ("coingecko",35697): ("pi-network","Pi Network"),
-    ("coinpaprika",35697): ("pi2-pi-network","Pi Network"),
-    ("coinpaprika",39064): ("night-midnight2","Midnight"),
-    ("coinpaprika",38590): ("bianrensheng-bianrensheng","币安人生 (BinanceLife)"),
-    ("coingecko",38590): ("bianrensheng","币安人生 (BinanceLife)"),
-    ("coingecko",39064): ("midnight-3","Midnight")
-}
-
+if __package__:
+    from .source_config.identity import VERIFIED_PROVIDER_ALIASES
+else:
+    from source_config.identity import VERIFIED_PROVIDER_ALIASES
 
 def stamp(t):
     return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
