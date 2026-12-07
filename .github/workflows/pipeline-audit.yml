@@ -441,7 +441,7 @@ jobs:
   pack:
     name: CMC100 V8 Research Evidence Pack
     needs: [structured, intelligence]
-    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'pack' || (inputs.mode == 'research' && needs.intelligence.result == 'success' && needs.structured.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '05 12,0 * * *' || (github.event.schedule == '42 11,23 * * *' && needs.structured.result == 'success')))) }}
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'pack' || (inputs.mode == 'structured' && needs.structured.result == 'success') || (inputs.mode == 'research' && needs.intelligence.result == 'success' && needs.structured.result == 'success'))) || (github.event_name == 'schedule' && (github.event.schedule == '05 12,0 * * *' || (github.event.schedule == '42 11,23 * * *' && needs.structured.result == 'success')))) }}
     concurrency:
       group: cmc100-research-pack
       cancel-in-progress: false
