@@ -131,8 +131,12 @@ def build(root,cutoff=None):
     cutoff=cutoff or dt.datetime.now(UTC)
     if not data_time or cutoff<data_time:
         raise ValueError("review cutoff precedes source snapshot")
+    market=read(root/"docs/latest.json")
+    market_assets={str(a["cmc_id"]):a for a in market["assets"]}
+    if len(market["assets"])!=100 or len(market_assets)!=100 or parse(market.get("snapshot_completed_utc"))!=parse(manifest["source_snapshots"]["market"]):
+        raise ValueError("market snapshot does not match research inputs")
     assets=ledger["by_coin"]
-    if len(assets)!=100 or set(assets)!=set(news["coins"]):
+    if len(assets)!=100 or set(assets)!=set(news["coins"]) or set(assets)!=set(market_assets):
         raise ValueError("100 exact CMC IDs required across source ledgers")
     if parse(ledger.get("cutoff_utc"))!=data_time or parse(gate.get("asof_utc"))!=data_time:
         raise ValueError("source snapshot mismatch")
@@ -142,6 +146,8 @@ def build(root,cutoff=None):
             raise ValueError("asset identity mismatch")
         if (asset.get("symbol"),asset.get("name"))!=(news["coins"][key].get("symbol"),news["coins"][key].get("name")):
             raise ValueError("name or ticker mismatch")
+        if (asset.get("symbol"),asset.get("name"))!=(market_assets[key].get("symbol"),market_assets[key].get("name")):
+            raise ValueError("market asset identity mismatch")
         for raw in asset.get("events",[]):
             if raw.get("cmc_id")!=asset["cmc_id"] or not raw.get("event_id") or raw["event_id"] in candidates:
                 raise ValueError("duplicate or mismatched claim")
@@ -225,7 +231,7 @@ def build(root,cutoff=None):
     return {"schema_version":"cmc100-semantic-workbench-v1",
         "source_cutoff_utc":iso(data_time),"review_cutoff_utc":iso(cutoff),
         "source_fingerprints":{"manifest":digest(manifest),"candidate_ledger":digest(ledger),
-            "coverage_audit":digest(audit),"news_coverage":digest(news)},
+            "coverage_audit":digest(audit),"news_coverage":digest(news),"market_snapshot":digest(market)},
         "counts":counts,"rejected_reviews":dict(rejects),
         "original_metrics":{"canonical_leads":audit["evidence_counts"]["canonical_research_leads"],
             "substantive_leads":audit["evidence_counts"]["substantive_source_excerpt_leads"],
