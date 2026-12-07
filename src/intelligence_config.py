@@ -1,5 +1,6 @@
 """Research matching hints and explicit identity quarantine; not verified token catalysts."""
 
+UA="CMC100-Free-Open-Intelligence/1.0 public research"
 STOP=set("""about after again ahead also among been before being bitcoin blockchain breaking
 could crypto cryptocurrency cryptocurrencies despite during finally first from have
 inside into latest market markets more news over price prices since their there these
