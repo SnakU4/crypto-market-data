@@ -1,15 +1,22 @@
 name: 03 - Quality Tests
 on:
-
   workflow_dispatch:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths:
+      - 'src/semantic_research.py'
 permissions:
   contents: read
 jobs:
   offline-tests:
+    if: ${{ github.event_name != 'pull_request' || github.head_ref == 'research/evidence-first-rebuild' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -26,3 +33,60 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
+
+      - name: Validate actual semantic workbench against frozen production snapshot
+        if: ${{ github.event_name == 'pull_request' }}
+        run: |
+          python src/semantic_research.py --review-cutoff 2026-12-07T21:22:11Z --out /tmp/semantic_research_workbench.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          w=json.loads(Path('/tmp/semantic_research_workbench.json').read_text())
+          assert len(w['assets'])==100 and len(w['claims'])==31
+          assert w['counts']['candidate_rows_screened']==31
+          assert w['counts']['assets_with_any_documented_search']==24
+          assert w['counts']['assets_with_original_or_operator_body_read']==8
+          assert w['counts']['candidate_rows_reviewer_corroborated']==0
+          assert w['counts']['distinct_asset_source_pairs']==26
+          assert w['counts']['planned_search_tasks']==600
+          assert not w['rejected_reviews'], w['rejected_reviews']
+          assert w['original_metrics']['original_candidate_denominator']==31
+          assert w['research_quality_status']=='PARTIAL_RESEARCH'
+          print('SEMANTIC_ACTUAL_COUNTS',json.dumps(w['counts'],ensure_ascii=False))
+          PY
+      - name: Compare original and enriched evidence corpus on identical raw captures
+        if: ${{ github.event_name == 'pull_request' }}
+        run: |
+          git worktree add --detach /tmp/cmc-baseline 1dfa0d1b215e06b2bd15d1b9201ac8faa1e3bf13
+          python /tmp/cmc-baseline/src/free_open_intelligence.py --root /tmp/cmc-baseline --out /tmp/cmc-before --cutoff 2026-12-07T21:22:11Z > /tmp/cmc-before.log
+          python src/free_open_intelligence.py --root "$PWD" --out /tmp/cmc-after --cutoff 2026-12-07T21:22:11Z > /tmp/cmc-after.log
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          def metrics(root):
+              p=Path(root)
+              d=json.loads((p/'coverage_audit.json').read_text())
+              n=json.loads((p/'news_event_coverage.json').read_text())
+              return dict(canonical=d['evidence_counts']['canonical_research_leads'],
+                          substantive=d['evidence_counts']['substantive_source_excerpt_leads'],
+                          share=d['research_quality_gate']['substantive_context_share'],
+                          coins=n['coins_with_any_substantive_source_item'],
+                          recent=n['coins_with_substantive_published_item_7d'],
+                          missing=[x['symbol'] for x in n['coins_without_substantive_article_or_event_text']],
+                          independent=d['event_evidence_dossier_audit']['independently_verified_event_claims'],
+                          gate=d['research_quality_gate']['material_research_status'])
+          a,b=metrics('/tmp/cmc-before'),metrics('/tmp/cmc-after')
+          assert b['canonical']>=a['canonical'] and b['substantive']>=a['substantive']
+          assert b['gate']=='PARTIAL_RESEARCH'
+          print('SEMANTIC_REPLAY_DELTA',json.dumps({'baseline':a,'enriched':b},ensure_ascii=False))
+          Path('/tmp/semantic-replay-delta.json').write_text(json.dumps({'baseline':a,'enriched':b},ensure_ascii=False))
+          PY
+      - name: Preserve workbench and measured replay outputs
+        if: ${{ github.event_name == 'pull_request' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: semantic-research-validation
+          path: |
+            /tmp/semantic_research_workbench.json
+            /tmp/semantic-replay-delta.json
+          retention-days: 7
