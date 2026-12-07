@@ -13,15 +13,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run all Stage-1 unit tests without network calls
+      - name: Run complete repository regression suite and audit manual inputs
         run: |
           python -m compileall -q src tests
-          python -m unittest discover -s tests -p 'test_*discovery*.py' -v
-          python -m unittest discover -s tests -p 'test_structured_evidence.py' -v
-          python -m unittest discover -s tests -p 'test_crypto_evidence_engine.py' -v
-          python -m unittest discover -s tests -p 'test_evidence_intelligence.py' -v
-          python -m unittest discover -s tests -p 'test_event_sources.py' -v
-          python -m unittest discover -s tests -p 'test_event_verification_gate.py' -v
+          python -m unittest discover -s tests -v
           python - <<'PY'
           import json,pathlib
           p=pathlib.Path('docs/intelligence/manual_inputs/findings.jsonl')
@@ -31,13 +26,3 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
-          python -m unittest discover -s tests -p 'test_research_collector.py' -v
-          python -m unittest discover -s tests -p 'test_free_open_intelligence.py' -v
-          python -m unittest discover -s tests -p 'test_coin_context_sources.py' -v
-          python -m unittest discover -s tests -p 'test_targeted_primary_context.py' -v
-          python -m unittest discover -s tests -p 'test_coin_news_resolution.py' -v
-          python -m unittest discover -s tests -p 'test_coin_primary_feed_research.py' -v
-          python -m unittest discover -s tests -p 'test_coin_repository_releases.py' -v
-          python -m unittest discover -s tests -p 'test_coin_project_sitemap_news.py' -v
-          python -m unittest discover -s tests -p 'test_material_event_intelligence.py' -v
-          python -m unittest discover -s tests -p 'test_snapshot_governance_sources.py' -v
