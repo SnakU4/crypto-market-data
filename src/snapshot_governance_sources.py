@@ -18,16 +18,11 @@ import urllib.request
 UTC=dt.timezone.utc
 CACHE="docs/intelligence/snapshot_governance_events.json"
 API="https://hub.snapshot.org/graphql"
-# Project/CMC identities corroborated by official governance documents and
-# public Snapshot space references. Runtime checks compare space.id and name.
-SPACES={
-  7083:("UNI","uniswapgovernance.eth","uniswap"),
-  8000:("LDO","lido-snapshot.eth","lido"),
-  11841:("ARB","arbitrumfoundation.eth","arbitrum"),
-  7278:("AAVE","aavedao.eth","aave"),
-  7186:("CAKE","cakevote.eth","pancake"),
-  34104:("MORPHO","morpho.eth","morpho")
-}
+if __package__:
+    from .source_config.identity import SNAPSHOT_PROJECT_SPACES as SPACES
+else:
+    from source_config.identity import SNAPSHOT_PROJECT_SPACES as SPACES
+
 QUERY="""query($space:String!,$created:Int!) {
  proposals(first:8,skip:0,where:{space:$space,created_gte:$created},
            orderBy:"created",orderDirection:desc){
