@@ -1,3 +1,59 @@
+# CMC100 Research Lab
+
+**Start here — operational guide (2026-12-07).** Research quality is not certified 9/10. Technical test success is not event verification. Check actual capture timestamps; do not assume the published data is current.
+
+## Which workflow should I run?
+
+Open [Actions](https://github.com/SnakU4/crypto-market-data/actions). For a complete manual refresh, use the following dependency-oriented order, waiting for each run to finish. Scheduled runs already exist; do not start duplicates.
+
+| Order | Workflow | Purpose |
+| --- | --- | --- |
+| 1 | [Market Snapshot](.github/workflows/snapshot.yml) | Official universe and market data |
+| 2 | [Wide Research Capture](.github/workflows/research.yml) | Broad public research |
+| 3 | [Cross-Sector Crypto Discovery](.github/workflows/adjacent-discovery.yml) | Adjacent sectors |
+| 4 | [Expanded Evidence Discovery](.github/workflows/expanded-discovery.yml) | Coin-specific discovery |
+| 5 | [Structured Sources](.github/workflows/crypto-evidence-engine.yml) | Structured evidence |
+| 6 | [Free Open Intelligence](.github/workflows/free-open-intelligence.yml) | Integrated research, dossiers and quality audit |
+| Optional | [V8 Research Evidence Pack](.github/workflows/research-pack.yml) | Separate evidence export; also triggered after successful structured engine run |
+| Tests only | [Stage 1 Regression Tests](.github/workflows/quality-tests.yml) | Offline technical tests |
+| Maintenance only | [Pipeline Healthcheck](.github/workflows/pipeline-audit.yml) | Dispatches eight workflows sequentially; avoid routine use |
+
+For research integration alone, run Free Open Intelligence only if upstream captures are sufficiently fresh. Do not run the full healthcheck just to refresh research.
+
+## Read these outputs first
+
+| File | Meaning |
+| --- | --- |
+| [Market status](docs/status.json) | Market capture status |
+| [Market data](docs/latest.json) | Official universe and market features |
+| [Intelligence manifest](docs/intelligence/manifest.json) | Research entry point and file references |
+| [Coverage audit](docs/intelligence/coverage_audit.json) | Source coverage, gaps and quality |
+| [Material event candidates](docs/intelligence/material_event_candidates.json) | Unverified claims for investigation |
+| [Evidence dossiers](docs/intelligence/event_evidence_dossiers.json) | Evidence per coin |
+| [Verification gate](docs/intelligence/event_verification_gate.json) | Independent verification status |
+| [Offline test results](docs/intelligence/quality_test_results.json) | Technical test results only |
+
+## Repository map
+
+- `src/`: implementation; `tests/`: regression tests.
+- `.github/workflows/`: automation definitions.
+- `docs/intelligence/`: integrated research outputs and source histories.
+- `docs/research_pack/`: separate V8 export.
+- `docs/research/`, `docs/discovery/`, `docs/expanded_discovery/`: upstream research and discovery data.
+- `docs/archive/`: historical market snapshots. Preserve all archives, raw evidence, hashes and PIT boundaries.
+- [Expanded discovery design](EXPANDED_DISCOVERY_V4.md) and [coin context sources](COIN_CONTEXT_SOURCES.md): component documentation.
+
+## Research acceptance
+
+Keep the original rubric: breadth 20%, source quality 20%, depth 25%, freshness/PIT 15%, novelty/redundancy 10%, measurability/robustness 10%. No paid APIs or LLM calls. Do not change denominators or promote candidates to verified events without evidence. Retain PARTIAL_RESEARCH while verification is incomplete.
+
+## Historical collector documentation
+
+The following original v0.2 documentation is retained for provenance. Its setup instructions and status statements are historical, not the current operating guide.
+
+<details>
+<summary>Original collector README (5 November 2026)</summary>
+
 # CMC100 Forward Lab – kostenloser Marktdaten-Collector v0.2
 
 **Stand:** 5. November 2026. **Status: implementiert und mit künstlichen Testdaten geprüft, aber noch nicht live gegen die externen APIs getestet oder auf GitHub veröffentlicht.** Keine API-Schlüssel, keine OpenAI-API-Aufrufe, keine Orders, kein Echtgeldhandel.
@@ -63,3 +119,6 @@ Der zweite Befehl erfordert öffentlichen Netzwerkzugang. In dieser ChatGPT-Lauf
 - DefiLlama API: https://github.com/DefiLlama/api-docs/blob/main/llms-free.txt
 - GitHub Actions Zeitplanung: https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule
 - Pages Deployment: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+
+</details>
