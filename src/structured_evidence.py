@@ -15,8 +15,11 @@ import urllib.request
 
 USER_AGENT="CMC100-Evidence-Research/5.0 (+https://github.com/SnakU4/crypto-market-data)"
 UTC=dt.timezone.utc
-SPACES=("aave.eth","uniswapgovernance.eth","ens.eth","arbitrumfoundation.eth",
-        "opcollective.eth","lido-snapshot.eth","stgdao.eth","balancer.eth")
+if __package__:
+    from .source_config.identity import STRUCTURED_QUERY_SPACES as SPACES
+else:
+    from source_config.identity import STRUCTURED_QUERY_SPACES as SPACES
+
 CISA_URL="https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
 DEFILLAMA_URL="https://api.llama.fi/protocols"
 SNAPSHOT_URL="https://hub.snapshot.org/graphql"
