@@ -21,7 +21,11 @@ UTC=dt.timezone.utc
 HISTORY="docs/intelligence/coin_project_sitemap_history.json"
 ARTICLE_PATH=re.compile(r"/(blog|news|insights|announcements|updates|articles|posts|press|research)/",re.I)
 BAD_PATH=re.compile(r"/(category|tag|author|page|search|feed|archive)/",re.I)
-EXCLUDED_WEBSITES={(28298,"beam.mw")}
+if __package__:
+    from .source_config.identity import EXCLUDED_WEBSITES
+else:
+    from source_config.identity import EXCLUDED_WEBSITES
+
 MAX_SITEMAP_BYTES=600_000
 
 def stamp(t):

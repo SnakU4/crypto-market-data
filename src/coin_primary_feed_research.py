@@ -25,10 +25,10 @@ GENERIC_PROJECT_ANNOUNCEMENT_TITLE=re.compile(
     r"\b(?:release|upgrade|migration|validator|protocol|network|"
     r"governance|vote|roadmap|maintenance|security|update|launch|"
     r"announcement|deployment|proposal|tokenomics)\b",re.I)
-MULTI_ASSET_PUBLISHERS={"binance.com","kucoin.com","bitfinex.com",
-    "bitget.com","okx.com","okex.com","gate.io","coinbase.com","paxos.com"}
-# The CMC100 #28298 gaming BEAM is not the older Beam Mimblewimble chain.
-PROJECT_WEBSITE_QUARANTINE={(28298,"beam.mw")}
+if __package__:
+    from .source_config.identity import MULTI_ASSET_PUBLISHERS, PROJECT_WEBSITE_QUARANTINE
+else:
+    from source_config.identity import MULTI_ASSET_PUBLISHERS, PROJECT_WEBSITE_QUARANTINE
 
 def stamp(t):
     return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")

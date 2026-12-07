@@ -22,11 +22,10 @@ import urllib.error
 UTC=dt.timezone.utc
 HISTORY="docs/intelligence/coin_repository_releases.json"
 MAX_AGE_DAYS=120
-# CMC #28298 BEAM is the gaming/Beam Network asset, while BeamMW/beam is
-# the unrelated Mimblewimble Beam chain sharing its name and ticker.
-REPOSITORY_QUARANTINE={
-    (28298,"beammw/beam"):"OTHER_PROJECT_BEAM_MIMBLEWIMBLE_NOT_CMC28298_GAMING"
-}
+if __package__:
+    from .source_config.identity import REPOSITORY_QUARANTINE
+else:
+    from source_config.identity import REPOSITORY_QUARANTINE
 
 def stamp(value):
     return value.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")

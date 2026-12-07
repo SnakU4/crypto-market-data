@@ -26,12 +26,10 @@ import urllib.request
 from typing import Any
 
 UTC=dt.timezone.utc
-CMC_BASE="https://pro-api.coinmarketcap.com/public-api"
-FAPI_BASE="https://fapi.binance.com"
-BYBIT_BASE="https://api.bybit.com"
-OKX_BASE="https://www.okx.com"
-COINGECKO_GLOBAL="https://api.coingecko.com/api/v3/global"
-DEFILLAMA_CHAINS="https://api.llama.fi/v2/chains"
+if __package__:
+    from .source_config.endpoints import MARKET_CMC_BASE as CMC_BASE, MARKET_FAPI_BASE as FAPI_BASE, MARKET_BYBIT_BASE as BYBIT_BASE, MARKET_OKX_BASE as OKX_BASE, MARKET_COINGECKO_GLOBAL as COINGECKO_GLOBAL, MARKET_DEFILLAMA_CHAINS as DEFILLAMA_CHAINS
+else:
+    from source_config.endpoints import MARKET_CMC_BASE as CMC_BASE, MARKET_FAPI_BASE as FAPI_BASE, MARKET_BYBIT_BASE as BYBIT_BASE, MARKET_OKX_BASE as OKX_BASE, MARKET_COINGECKO_GLOBAL as COINGECKO_GLOBAL, MARKET_DEFILLAMA_CHAINS as DEFILLAMA_CHAINS
 USER_AGENT="CMC100-Forward-Forecast-Research/0.4 (public endpoints; contact via GitHub repository)"
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DOCS=ROOT/"docs"
