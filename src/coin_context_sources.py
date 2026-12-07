@@ -21,8 +21,10 @@ import urllib.request
 
 UTC = dt.timezone.utc
 USER_AGENT = "CMC100-Coin-Context/1.0 (public research; github.com/SnakU4/crypto-market-data)"
-PAPRIKA = "https://api.coinpaprika.com/v1"
-GECKO = "https://api.coingecko.com/api/v3"
+if __package__:
+    from .source_config.endpoints import PROFILE_PAPRIKA as PAPRIKA, PROFILE_GECKO as GECKO
+else:
+    from source_config.endpoints import PROFILE_PAPRIKA as PAPRIKA, PROFILE_GECKO as GECKO
 CACHE_PATH = "docs/intelligence/coin_profiles.json"
 PROFILES_MAX_AGE_HOURS = 72
 if __package__:
