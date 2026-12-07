@@ -78,7 +78,8 @@ def source_read_ok(source,reviewed):
             and observed is not None and observed<=reviewed
             and bool(str(source.get("publisher") or "").strip())
             and bool(str(source.get("exact_claim_evidence") or "").strip())
-            and len(str(source.get("document_sha256") or ""))==64)
+            and len(str(source.get("document_sha256") or ""))==64
+            and all(ch in "0123456789abcdef" for ch in str(source.get("document_sha256") or "")))
 
 
 def validate_decision(review,candidate,cutoff):
@@ -87,7 +88,7 @@ def validate_decision(review,candidate,cutoff):
     observed=parse(candidate.get("first_observed_utc"))
     if not reviewed or not observed or reviewed<observed or reviewed>cutoff:
         return "PIT_REVIEW_NOT_ELIGIBLE"
-    if (review.get("candidate_fingerprint")!=candidate_fingerprint(candidate)
+    if (digest(review.get("candidate_snapshot"))!=candidate_fingerprint(candidate)
             or review.get("cmc_id")!=candidate.get("cmc_id")
             or review.get("event_id")!=candidate.get("event_id")):
         return "CANDIDATE_CHANGED"
@@ -147,7 +148,7 @@ def build(root,cutoff=None):
             candidates[raw["event_id"]]=raw
     if len(candidates)!=gate["counts"]["candidate_claims"]:
         raise ValueError("original candidate denominator changed")
-    reviews={}; rejects=collections.Counter(); batch_ids=set()
+    reviews={}; searches=collections.defaultdict(list); rejects=collections.Counter(); batch_ids=set()
     for path in sorted((base/"manual_inputs/semantic_reviews").glob("*.json")):
         batch=read(path)
         if batch.get("schema_version")!="cmc100-semantic-review-batch-v1":
@@ -165,6 +166,22 @@ def build(root,cutoff=None):
             previous=reviews.get(review["event_id"])
             if not previous or parse(previous["reviewed_utc"])<parse(review["reviewed_utc"]):
                 reviews[review["event_id"]]=review
+        for search in batch.get("asset_searches",[]):
+            key=str(search.get("cmc_id"))
+            asset=assets.get(key)
+            observed=parse(search.get("observed_utc"))
+            if not asset or (search.get("name"),search.get("symbol"))!=(asset.get("name"),asset.get("symbol")):
+                rejects["SEARCH_IDENTITY_MISMATCH"]+=1; continue
+            if not observed or observed<data_time or observed>cutoff:
+                rejects["SEARCH_OUTSIDE_REVIEW_WINDOW"]+=1; continue
+            if (search.get("family") not in FAMILIES or not str(search.get("query") or "").strip()
+                or search.get("status") not in {"BODY_READ","INDEX_ONLY","ACCESS_LIMITED","NO_QUALIFYING_RESULT"}
+                or not str(search.get("finding") or "").strip()):
+                rejects["INCOMPLETE_SEARCH_RECORD"]+=1; continue
+            if search["status"]=="BODY_READ" and (not public_url(search.get("url")) or
+                    not str(search.get("uncertainty") or "").strip()):
+                rejects["MISSING_BODY_PROVENANCE"]+=1; continue
+            searches[key].append(search)
     groups=collections.Counter((e["cmc_id"],e["source_url"]) for e in candidates.values())
     result_rows=[]; tasks=[]
     for key,asset in assets.items():
@@ -172,10 +189,14 @@ def build(root,cutoff=None):
         ids=[e["event_id"] for e in asset.get("events",[])]
         status="MISSING_SUBSTANTIVE_CONTEXT" if not n["substantive_mapped_source_items"] else (
             "NO_FRESH_7D_CONTEXT" if n["no_fresh_7d_evidence_observed"] else "RECENT_SOURCE_CONTEXT")
+        actual=searches[key]
+        families={x["family"] for x in actual}
+        completed_families={x["family"] for x in actual if x["status"] in {"BODY_READ","NO_QUALIFYING_RESULT"}}
         tasks.append({"cmc_id":cid,"name":asset["name"],"symbol":asset["symbol"],
             "automatic_source_context":status,"raw_candidate_ids":ids,
             "excerpt_screened_candidates":sum(i in reviews for i in ids),
-            "source_search_status":"NOT_YET_INDEPENDENTLY_RESEARCHED",
+            "source_search_status":"ALL_FAMILIES_REVIEWED_NOT_EVENT_ABSENCE_PROOF" if completed_families==set(FAMILIES) else ("PARTIAL_SOURCE_SEARCH" if actual else "NOT_YET_INDEPENDENTLY_RESEARCHED"),
+            "actual_searches":actual,"searched_families":sorted(families),
             "queries":[{"family":family,"query":f'"{asset["name"]}" "{asset["symbol"]}" {words}',
                         "status":"PLANNED_NOT_EXECUTED"} for family,words in FAMILIES.items()],
             "prior_substantive_source_items":n["substantive_mapped_source_items"],
@@ -197,7 +218,9 @@ def build(root,cutoff=None):
         "candidate_rows_screened":len(reviewed),
         "candidate_rows_original_body_reviewed":sum(r["level"]!="EXCERPT_SCREEN" for r in reviewed),
         "candidate_rows_reviewer_corroborated":sum(r["disposition"]=="CORROBORATED_OCCURRENCE" for r in reviewed),
-        "assets_with_complete_independent_search":0,
+        "assets_with_any_documented_search":sum(bool(t["actual_searches"]) for t in tasks),
+        "assets_with_original_or_operator_body_read":sum(any(s["status"]=="BODY_READ" for s in t["actual_searches"]) for t in tasks),
+        "assets_with_complete_independent_search":sum(t["source_search_status"]=="ALL_FAMILIES_REVIEWED_NOT_EVENT_ABSENCE_PROOF" for t in tasks),
         "planned_search_tasks":sum(len(t["queries"]) for t in tasks),
         "dispositions":dict(collections.Counter(r["disposition"] for r in reviewed))}
     return {"schema_version":"cmc100-semantic-workbench-v1",
