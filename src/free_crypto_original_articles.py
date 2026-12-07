@@ -20,7 +20,10 @@ import urllib.parse
 import urllib.request
 
 UTC=dt.timezone.utc
-API="https://cryptocurrency.cv/api/search"
+if __package__:
+    from .source_config.endpoints import ORIGINAL_NEWS_API as API
+else:
+    from source_config.endpoints import ORIGINAL_NEWS_API as API
 CACHE="docs/intelligence/coin_original_article_deepening.json"
 MAX_BYTES=380_000
 MAX_SEARCH=14
