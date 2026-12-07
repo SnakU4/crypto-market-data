@@ -1,6 +1,6 @@
 # Source module map
 
-The code currently uses a flat Python module layout. Do not move modules into packages without a verified import migration: scripts are invoked as `python src/<module>.py`, several modules use dual direct-script/`src.*` import paths, and several resolve the repository root with `Path(__file__).resolve().parents[1]`. Moving them blindly changes input/output locations and can corrupt the PIT contract.
+Production entry points remain at their original paths. Free Open Intelligence has an internal `intelligence/` package for the extracted configuration, PIT, event and adaptive-search helpers. Other modules still use the flat layout. Scripts are invoked as `python src/<module>.py`, several modules use dual direct-script/`src.*` import paths, and several resolve the repository root with `Path(__file__).resolve().parents[1]`. Do not move remaining modules without import and path tests.
 
 ## Production entry points
 
@@ -16,6 +16,17 @@ The code currently uses a flat Python module layout. Do not move modules into pa
 | [build_research_pack.py](build_research_pack.py) | Separate V8 evidence export | `docs/research_pack/` |
 
 All eight are used by the retained workflows. The following inspected modules support these production entry points; the map records their roles, not a claim that every dynamic import has been exhaustively resolved.
+
+## Internal Free Open Intelligence package
+
+| Module | Responsibility |
+| --- | --- |
+| [intelligence/config.py](intelligence/config.py) | Original research stop words, project-source hints, explicit QNT quarantine and user agent |
+| [intelligence/pit.py](intelligence/pit.py) | UTC timestamps, JSON I/O, SHA-checked archives and full research batches |
+| [intelligence/events.py](intelligence/events.py) | Lead normalization, manual findings, provenance-preserving deduplication |
+| [intelligence/discovery.py](intelligence/discovery.py) | Deterministic research tasks and bounded public RSS follow-ups |
+
+The original function bodies and configuration values are unchanged. `free_open_intelligence.py` imports and re-exports all extracted names, supporting direct script execution and `src.free_open_intelligence` imports. The build, publisher-enrichment logic, CLI, input/output paths and existing acceptance checks remain at the original entry point. The new [offline module tests](../tests/test_intelligence_modules.py) cover PIT, archive integrity, manual annotations, deduplication, package imports and mocked RSS. A complete repository regression run remains required before production acceptance.
 
 ## Shared collection and quality logic
 
@@ -56,11 +67,11 @@ All eight are used by the retained workflows. The following inspected modules su
 - Free Open Intelligence imports the coin-specific modules and material-event/dossier logic; some imports are local inside functions.
 - Primary-source discovery reuses feed parsing from `research_collector` and safe retrieval from `discovery_quality`; the project-feed module uses both plus URL resolution.
 - Source catalogs are embedded in `research_collector.SOURCE_CATALOG`, `adjacent_discovery.STATIC_FEEDS/GITHUB_RELEASE_REPOS`, `expanded_discovery.PROJECT_PRIMARY_FEEDS/COMMUNITY_FEEDS/ADDITIONAL_FEEDS`, `crypto_evidence_engine.SOURCES` and `evidence_extensions`.
-- Identity and source overrides include `free_open_intelligence.SOURCE_PROJECT_CONTEXT/DENY_EXCHANGE`, `coin_context_sources.VERIFIED_PROVIDER_ALIASES`, and `targeted_primary_context.REGISTRY`. Do not merge these distinct semantics into one ticker map.
+- Identity and source overrides include `intelligence/config.py` (`SOURCE_PROJECT_CONTEXT`, `DENY_EXCHANGE`), `coin_context_sources.VERIFIED_PROVIDER_ALIASES`, and `targeted_primary_context.REGISTRY`. Do not merge these distinct semantics into one ticker map.
 - Runtime schedules and the expanded-discovery budgets live in [the consolidated workflow](../.github/workflows/pipeline-audit.yml). Data-driven source histories and manual inputs stay in `docs/intelligence/`.
 
 ## Safe future refactoring
 
 First establish a green full offline regression baseline and a complete tracked-file inventory, then isolate pure helpers and move them into packages with import/path tests. Preserve every original source registry entry and compare normalized outputs for identical inputs. Do not change data paths, archive hashes, CMC identity semantics, the quality rubric or PIT boundaries as part of structural cleanup.
 
-This inventory covers 26 inspected Python modules. A full checkout is required to identify untracked-by-search files and prove that there are no unused modules. No production Python files were deleted, moved, or changed in this documentation cleanup.
+The original inventory covered 26 inspected Python modules. Four helper modules are now grouped in the intelligence package (plus its initializer). A full checkout is still required to identify files not indexed by search and establish whether any remaining modules are unused. No existing production entry point or data path has been deleted.
