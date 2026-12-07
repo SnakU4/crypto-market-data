@@ -27,10 +27,15 @@ For a complete manual refresh, run 01, wait for success, then run 02 with its de
 
 The full manual mode runs these jobs in order, and skips downstream jobs if a required predecessor fails. Individual modes are for targeted recovery and use existing upstream data; check freshness first. The scheduled runs retain their independent timing. Each stage checks out current main and retains its original concurrency group, capture logic and acceptance checks. No new push triggers are configured. The old healthcheck's cross-workflow dispatch loop has been removed. Historical workflow definitions remain available in Git history.
 
+## Research operating model
+
+The raw collectors provide reproducible inputs, not completed research. The normal research workflow now also publishes a snapshot-bound semantic workbench with all 100 exact asset identities, every original candidate, source-specific follow-up questions and actual review outcomes. Manual ChatGPT research is the semantic layer: read original source bodies, independently adjudicate exact claims, append real observations and preserve unresolved gaps. Do not start another collection merely to manufacture more leads.
+
 ## Read these outputs first
 
 | File | Meaning |
 | --- | --- |
+| [Semantic research workbench](docs/intelligence/semantic_research_workbench.json) | First entry point after next normal run: actual review vs planned search, pinned to raw snapshot |
 | [Market status](docs/status.json) | Market capture status |
 | [Market data](docs/latest.json) | Official universe and market features |
 | [Intelligence manifest](docs/intelligence/manifest.json) | Research entry point and file references |
@@ -58,7 +63,8 @@ Keep the original rubric: breadth 20%, source quality 20%, depth 25%, freshness/
 
 ## Research instructions and quality reference
 
-- [Manual ChatGPT research prompt](EVENT_RESEARCH_MANUAL_PROMPT.md): current evidence-first research procedure.
+- [Manual ChatGPT research procedure](EVENT_RESEARCH_MANUAL_PROMPT.md): current end-to-end semantic review protocol and append-only evidence contract.
+- [Initial actual review batch](docs/intelligence/manual_inputs/semantic_reviews/20261207T212211Z.json): 31 candidate excerpt screens and 24 targeted gap-search records.
 - [Original six-criterion scorecard](RESEARCH_QUALITY_SCORECARD.md): historical 6.6/10 qualitative assessment (14 November 2026), not a newly measured score.
 - [Component and historical documentation](docs/documentation/README.md): includes the original collector v0.2 setup and earlier research designs.
 
