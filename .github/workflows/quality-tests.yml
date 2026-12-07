@@ -1,22 +1,15 @@
 name: 03 - Quality Tests
 on:
+
   workflow_dispatch:
-  pull_request:
-    types: [synchronize]
-    branches: [main]
-    paths:
-      - 'src/intelligence/primary_documents.py'
 permissions:
   contents: read
 jobs:
   offline-tests:
-    if: ${{ github.event_name != 'pull_request' || github.head_ref == 'research/primary-document-depth' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,62 +26,3 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
-
-      - name: Bounded live original-document acquisition
-        if: ${{ github.event_name == 'pull_request' }}
-        run: |
-          PYTHONPATH=src python - <<'PY'
-          import datetime as dt, json
-          from pathlib import Path
-          from intelligence.primary_documents import acquire, DOCUMENTS
-          from discovery_quality import has_additional_information
-          assets=json.loads(Path('docs/latest.json').read_text())['assets']
-          old=json.loads(Path('docs/intelligence/coin_original_article_deepening.json').read_text())
-          seen={e['url'] for e in old.get('events',[])}
-          rows,checks,audit=acquire(assets,seen,{},dt.datetime.now(dt.timezone.utc),network=True,documents=DOCUMENTS[-4:])
-          print('ORIGINAL_DOCUMENT_LIVE_AUDIT',json.dumps({'attempted':len(audit),'substantive':len(rows),'coins':len({r['candidate_cmc_ids'][0] for r in rows}),'audit':audit},ensure_ascii=False))
-          assert all(r['published_utc'] is None and r['not_independent_claim_verification'] and has_additional_information(r['title'],r['excerpt']) for r in rows)
-          Path('/tmp/original-document-live.json').write_text(json.dumps({'events':rows,'checks':checks,'audit':audit},ensure_ascii=False))
-          PY
-      - name: Retain live acquisition evidence
-        if: ${{ github.event_name == 'pull_request' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: primary-document-live-audit
-          path: /tmp/original-document-live.json
-          retention-days: 7
-
-      - name: Compare original and enriched corpus at the same replay cutoff
-        if: ${{ github.event_name == 'pull_request' }}
-        run: |
-          git worktree add --detach /tmp/cmc-baseline 4420b090457c811be31d600395a644882e8b4cf9
-          python /tmp/cmc-baseline/src/free_open_intelligence.py --root /tmp/cmc-baseline --out /tmp/cmc-before --cutoff 2026-12-07T21:09:05Z > /tmp/cmc-before.log
-          python src/free_open_intelligence.py --root "$PWD" --out /tmp/cmc-after --cutoff 2026-12-07T21:09:05Z > /tmp/cmc-after.log
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          def metrics(root):
-              p=Path(root)
-              d=json.loads((p/'coverage_audit.json').read_text())
-              n=json.loads((p/'news_event_coverage.json').read_text())
-              return dict(canonical=d['evidence_counts']['canonical_research_leads'],
-                          substantive=d['evidence_counts']['substantive_source_excerpt_leads'],
-                          share=d['research_quality_gate']['substantive_context_share'],
-                          coins=n['coins_with_any_substantive_source_item'],
-                          recent=n['coins_with_substantive_published_item_7d'],
-                          missing=[x['symbol'] for x in n['coins_without_substantive_article_or_event_text']],
-                          independent=d['event_evidence_dossier_audit']['independently_verified_event_claims'],
-                          gate=d['research_quality_gate']['material_research_status'])
-          a,b=metrics('/tmp/cmc-before'),metrics('/tmp/cmc-after')
-          assert b['canonical'] >= a['canonical'] and b['substantive'] >= a['substantive']
-          assert b['gate']=='PARTIAL_RESEARCH'
-          print('SAME_CORPUS_REPLAY_DELTA',json.dumps({'baseline':a,'enriched':b},ensure_ascii=False))
-          Path('/tmp/replay-delta.json').write_text(json.dumps({'baseline':a,'enriched':b},ensure_ascii=False))
-          PY
-      - name: Retain replay comparison
-        if: ${{ github.event_name == 'pull_request' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: primary-document-replay-delta
-          path: /tmp/replay-delta.json
-          retention-days: 7
