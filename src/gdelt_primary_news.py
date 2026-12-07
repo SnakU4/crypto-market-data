@@ -21,7 +21,10 @@ import urllib.request
 
 UTC=dt.timezone.utc
 PATH="docs/intelligence/gdelt_original_articles.json"
-API="https://api.gdeltproject.org/api/v2/doc/doc"
+if __package__:
+    from .source_config.endpoints import GDELT_API as API
+else:
+    from source_config.endpoints import GDELT_API as API
 MAX_BYTES=520_000
 MAX_PUBLISHER_PAGES=3
 INVALID_NEWS=re.compile(r"\b(?:price prediction|technical analysis|rsi|"
