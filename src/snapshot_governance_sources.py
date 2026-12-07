@@ -17,7 +17,10 @@ import urllib.request
 
 UTC=dt.timezone.utc
 CACHE="docs/intelligence/snapshot_governance_events.json"
-API="https://hub.snapshot.org/graphql"
+if __package__:
+    from .source_config.endpoints import GOVERNANCE_API as API
+else:
+    from source_config.endpoints import GOVERNANCE_API as API
 if __package__:
     from .source_config.identity import SNAPSHOT_PROJECT_SPACES as SPACES
 else:
