@@ -191,11 +191,10 @@ def build(root,cutoff=None):
             "NO_FRESH_7D_CONTEXT" if n["no_fresh_7d_evidence_observed"] else "RECENT_SOURCE_CONTEXT")
         actual=searches[key]
         families={x["family"] for x in actual}
-        completed_families={x["family"] for x in actual if x["status"] in {"BODY_READ","NO_QUALIFYING_RESULT"}}
         tasks.append({"cmc_id":cid,"name":asset["name"],"symbol":asset["symbol"],
             "automatic_source_context":status,"raw_candidate_ids":ids,
-            "excerpt_screened_candidates":sum(i in reviews for i in ids),
-            "source_search_status":"ALL_FAMILIES_REVIEWED_NOT_EVENT_ABSENCE_PROOF" if completed_families==set(FAMILIES) else ("PARTIAL_SOURCE_SEARCH" if actual else "NOT_YET_INDEPENDENTLY_RESEARCHED"),
+            "screened_candidates":sum(i in reviews for i in ids),
+            "source_search_status":"ALL_SIX_FAMILIES_ATTEMPTED_NOT_COMPLETION_CERTIFICATION" if families==set(FAMILIES) else ("PARTIAL_SOURCE_SEARCH" if actual else "NOT_YET_INDEPENDENTLY_RESEARCHED"),
             "actual_searches":actual,"searched_families":sorted(families),
             "queries":[{"family":family,"query":f'"{asset["name"]}" "{asset["symbol"]}" {words}',
                         "status":"PLANNED_NOT_EXECUTED"} for family,words in FAMILIES.items()],
@@ -220,7 +219,7 @@ def build(root,cutoff=None):
         "candidate_rows_reviewer_corroborated":sum(r["disposition"]=="CORROBORATED_OCCURRENCE" for r in reviewed),
         "assets_with_any_documented_search":sum(bool(t["actual_searches"]) for t in tasks),
         "assets_with_original_or_operator_body_read":sum(any(s["status"]=="BODY_READ" for s in t["actual_searches"]) for t in tasks),
-        "assets_with_complete_independent_search":sum(t["source_search_status"]=="ALL_FAMILIES_REVIEWED_NOT_EVENT_ABSENCE_PROOF" for t in tasks),
+        "assets_with_all_six_families_attempted":sum(t["source_search_status"]=="ALL_SIX_FAMILIES_ATTEMPTED_NOT_COMPLETION_CERTIFICATION" for t in tasks),
         "planned_search_tasks":sum(len(t["queries"]) for t in tasks),
         "dispositions":dict(collections.Counter(r["disposition"] for r in reviewed))}
     return {"schema_version":"cmc100-semantic-workbench-v1",
