@@ -241,6 +241,24 @@ jobs:
           print("Verification queue OK:",r["counts"])
           PY
 
+      - name: Build snapshot-bound semantic research workbench
+        run: |
+          python src/semantic_research.py
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("docs/intelligence")
+          w=json.loads((p/"semantic_research_workbench.json").read_text())
+          c=json.loads((p/"coverage_audit.json").read_text())
+          g=json.loads((p/"event_verification_gate.json").read_text())
+          assert len(w["assets"])==100
+          assert w["counts"]["raw_candidate_rows"]==g["counts"]["candidate_claims"]
+          assert w["original_metrics"]["substantive_leads"]==c["evidence_counts"]["substantive_source_excerpt_leads"]
+          assert w["original_metrics"]["canonical_leads"]==c["evidence_counts"]["canonical_research_leads"]
+          assert w["research_quality_status"]=="PARTIAL_RESEARCH"
+          assert w["research_9_out_of_10_certified"] is False
+          print("Semantic workbench validated; plans are not completed research.")
+          PY
+
       - name: Audit 100 coins, complete inputs and real research coverage
         run: |
           python - <<'PY'
@@ -401,6 +419,8 @@ jobs:
             docs/intelligence/snapshot_governance_events.json
             docs/intelligence/material_event_research_queue.json
             docs/intelligence/event_verification_gate.json
+            docs/intelligence/semantic_research_workbench.json
+            docs/intelligence/manual_inputs/semantic_reviews/
 
       - name: Publish concise reusable research output to public GitHub
         shell: bash
@@ -432,6 +452,7 @@ jobs:
             docs/intelligence/snapshot_governance_events.json \
             docs/intelligence/material_event_research_queue.json \
             docs/intelligence/event_verification_gate.json \
+            docs/intelligence/semantic_research_workbench.json \
             docs/intelligence/knowledge_index.json
           if ! git diff --cached --quiet; then
             git commit -m "Update free global, cross-sector and 100-coin intelligence $(date -u +%Y-%m-%dT%H:%MZ)"
