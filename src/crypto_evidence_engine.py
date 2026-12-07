@@ -31,21 +31,10 @@ MAX_RESPONSE_BYTES=12_000_000
 HEADERS={"User-Agent":"CMC100-Evidence-Engine/1.0 (+https://github.com/SnakU4/crypto-market-data)",
          "Accept":"application/json"}
 
-SOURCES=(
-    {"key":"defillama_chains","family":"ONCHAIN_AGGREGATE_PROXY",
-     "url":"https://api.llama.fi/v2/chains","max_bytes":2_500_000},
-    {"key":"defillama_stablecoins","family":"STABLECOIN_SUPPLY",
-     "url":"https://stablecoins.llama.fi/stablecoinchains","max_bytes":2_500_000},
-    {"key":"kraken_futures_tickers","family":"DERIVATIVES_MARKET",
-     "url":"https://futures.kraken.com/derivatives/api/v3/tickers","max_bytes":5_000_000},
-    {"key":"bybit_linear_tickers","family":"DERIVATIVES_MARKET","enabled":False,
-     "disable_reason":"GITHUB_ACTIONS_HTTP_403_PREVIOUS_LIVE_RUN",
-     "url":"https://api.bybit.com/v5/market/tickers?category=linear","max_bytes":5_000_000},
-    {"key":"bybit_instruments","family":"DERIVATIVES_INSTRUMENTS","enabled":False,
-     "disable_reason":"GITHUB_ACTIONS_HTTP_403_PREVIOUS_LIVE_RUN",
-     "url":"https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000","max_bytes":5_000_000},
-) + EXTRA_SOURCES
-
+if __package__:
+    from .source_config.structured import SOURCES
+else:
+    from source_config.structured import SOURCES
 
 def iso(x):return x.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00","Z")
 def number(value):
