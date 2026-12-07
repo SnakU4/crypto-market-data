@@ -21,12 +21,31 @@ All eight are used by the retained workflows. The following inspected modules su
 
 | Module | Responsibility |
 | --- | --- |
-| [intelligence/config.py](intelligence/config.py) | Original research stop words, project-source hints, explicit QNT quarantine and user agent |
+| [intelligence/config.py](intelligence/config.py) | Research stop words, user agent and compatibility exports for identity configuration |
 | [intelligence/pit.py](intelligence/pit.py) | UTC timestamps, JSON I/O, SHA-checked archives and full research batches |
-| [intelligence/events.py](intelligence/events.py) | Lead normalization, manual findings, provenance-preserving deduplication |
-| [intelligence/discovery.py](intelligence/discovery.py) | Deterministic research tasks and bounded public RSS follow-ups |
+| [intelligence/inputs.py](intelligence/inputs.py) | Validate the five input planes and their PIT boundaries |
+| [intelligence/events.py](intelligence/events.py) | Lead normalization, manual findings and provenance-preserving deduplication |
+| [intelligence/discovery.py](intelligence/discovery.py) | Deterministic research tasks and bounded RSS follow-ups |
+| [intelligence/publisher.py](intelligence/publisher.py) | Bounded original-publisher selection and excerpt acquisition |
+| [intelligence/cards.py](intelligence/cards.py) | Asset cards, structured evidence partition and identity quarantine |
+| [intelligence/audit.py](intelligence/audit.py) | News coverage, manual selection, context fingerprints and full-corpus quality metrics |
 
-The original function bodies and configuration values are unchanged. `free_open_intelligence.py` imports and re-exports all extracted names, supporting direct script execution and `src.free_open_intelligence` imports. The build, publisher-enrichment logic, CLI, input/output paths and existing acceptance checks remain at the original entry point. The new [offline module tests](../tests/test_intelligence_modules.py) cover PIT, archive integrity, manual annotations, deduplication, package imports and mocked RSS. A complete repository regression run remains required before production acceptance.
+The original production entry point `free_open_intelligence.py` remains stable. It coordinates the collection and output steps and re-exports its prior public functions. Existing PIT input/output paths and acceptance gates are unchanged.
+
+## Central source configuration
+
+The [source_config/](source_config/) package owns the static provider and identity registers. It deliberately keeps differing meanings, provenance IDs and collection scopes separate; duplicate URLs across collectors are not automatically deleted.
+
+| File | Content |
+| --- | --- |
+| [wide.py](source_config/wide.py) | Wide source catalog, event terms and ambiguous tickers |
+| [adjacent.py](source_config/adjacent.py) | Cross-sector themes, feeds and repository lists |
+| [expanded.py](source_config/expanded.py) | Query lenses, project/community feeds and access gaps |
+| [structured.py](source_config/structured.py) | Base and extended structured-source catalogs |
+| [identity.py](source_config/identity.py) | Exact curated CMC mappings, provider aliases, governance scopes and quarantine records |
+| [endpoints.py](source_config/endpoints.py) | Public provider URLs by consuming module |
+
+Existing module-level names are re-exported for compatibility. Source IDs, URLs, source ordering, scope distinctions and all original values are preserved. Runtime budgets, cache paths, endpoint-specific request logic and parsing remain with their consumers; schedules remain in the workflows.
 
 ## Shared collection and quality logic
 
@@ -60,18 +79,16 @@ The original function bodies and configuration values are unchanged. `free_open_
 - [event_evidence_dossiers.py](event_evidence_dossiers.py): dated source-specific dossiers; candidate presence is not independent verification.
 - [event_verification_gate.py](event_verification_gate.py): fail-closed claim verification and explicit research limitations.
 
-## Dependency and configuration ownership
+## Dependencies and regression checks
 
-- Expanded discovery uses `discovery_quality`, `structured_evidence`, `evidence_scorecard`.
-- Structured evidence engine uses `evidence_extensions`, `evidence_intelligence`.
-- Free Open Intelligence imports the coin-specific modules and material-event/dossier logic; some imports are local inside functions.
-- Primary-source discovery reuses feed parsing from `research_collector` and safe retrieval from `discovery_quality`; the project-feed module uses both plus URL resolution.
-- Source catalogs are embedded in `research_collector.SOURCE_CATALOG`, `adjacent_discovery.STATIC_FEEDS/GITHUB_RELEASE_REPOS`, `expanded_discovery.PROJECT_PRIMARY_FEEDS/COMMUNITY_FEEDS/ADDITIONAL_FEEDS`, `crypto_evidence_engine.SOURCES` and `evidence_extensions`.
-- Identity and source overrides include `intelligence/config.py` (`SOURCE_PROJECT_CONTEXT`, `DENY_EXCHANGE`), `coin_context_sources.VERIFIED_PROVIDER_ALIASES`, and `targeted_primary_context.REGISTRY`. Do not merge these distinct semantics into one ticker map.
-- Runtime schedules and the expanded-discovery budgets live in [the consolidated workflow](../.github/workflows/pipeline-audit.yml). Data-driven source histories and manual inputs stay in `docs/intelligence/`.
+- Expanded discovery uses the shared retrieval, structured evidence and scorecard helpers.
+- The structured engine uses extension parsers and identity/delta logic.
+- The integration entry point imports the coin-specific source collectors and material-event/dossier logic.
+- Source registers and provider endpoints live in `source_config/`; collectors retain their own execution and parsing.
+- Test the complete repository with `python -m unittest discover -s tests -v`.
+- [Consolidation regressions](../tests/test_consolidated_architecture.py) check imports, configuration identity, quarantine semantics and audit denominators.
+- [Offline equivalence check](../tests/check_refactor_equivalence.py) compares manifests, coverage and every generated fixture output byte-for-byte against a locally available baseline revision.
 
-## Safe future refactoring
+## Maintenance boundary
 
-First establish a green full offline regression baseline and a complete tracked-file inventory, then isolate pure helpers and move them into packages with import/path tests. Preserve every original source registry entry and compare normalized outputs for identical inputs. Do not change data paths, archive hashes, CMC identity semantics, the quality rubric or PIT boundaries as part of structural cleanup.
-
-The original inventory covered 26 inspected Python modules. Four helper modules are now grouped in the intelligence package (plus its initializer). A full checkout is still required to identify files not indexed by search and establish whether any remaining modules are unused. No existing production entry point or data path has been deleted.
+Keep stable production entry points and data paths. Do not remove collectors solely because they share source URLs: their provenance, timing and schemas differ. Physical movement of remaining independent entry points is not needed for normal operation. A full checkout is required to prove that there are no other unused tracked files. Retain the six-criterion scorecard and PARTIAL_RESEARCH until the original evidence requirements are met.
