@@ -192,7 +192,16 @@ def collect(root,assets,events,cutoff,network=False,max_coins=MAX_SEARCH,
         if len(chosen)>=max_coins:break
     seen_urls={e["url"] for e in prior}
     new=[];audit=[];blocked=False;recently=0;attempted_pages=0
-    if network:
+    if __package__:
+        from .intelligence.primary_documents import acquire
+    else:
+        from intelligence.primary_documents import acquire
+    direct_new,direct_checks,direct_audit=acquire(
+        assets,seen_urls,past.get("primary_document_checks"),cutoff,network=network)
+    index_pause=parse(past.get("index_endpoint_pause_utc"))
+    index_404=0
+    index_unavailable=False
+    if network and (not index_pause or current-index_pause>=dt.timedelta(hours=24)):
         for a in chosen:
             if audit:sleep(1.5)
             rows,status=index_fetcher(query(a))
@@ -202,6 +211,14 @@ def collect(root,assets,events,cutoff,network=False,max_coins=MAX_SEARCH,
             if status in ("HTTP_429","HTTP_403","HTTP_401"):
                 blocked=True
                 audit_row["stopped_all_index_queries"]=True
+            if status=="HTTP_404":
+                index_404+=1
+            else:
+                index_404=0
+            if index_404>=2:
+                index_unavailable=True
+                index_pause=dt.datetime.now(UTC)
+                audit_row["endpoint_circuit_open"]=True
             reasons=collections.Counter()
             if status=="OK":
                 for row in rows:
@@ -229,8 +246,8 @@ def collect(root,assets,events,cutoff,network=False,max_coins=MAX_SEARCH,
                                      "last_status":status,
                                      "substantive":audit_row["publisher_substantive"]}
             audit.append(audit_row)
-            if blocked:break
-    total={e["id"]:e for e in prior+new}
+            if blocked or index_unavailable:break
+    total={e["id"]:e for e in prior+new+direct_new}
     stored=list(total.values())[-1200:]
     # Keep checks made *during* this run: using the timestamp recorded at
     # function entry silently deleted every fresh attempt a few seconds later,
@@ -241,6 +258,8 @@ def collect(root,assets,events,cutoff,network=False,max_coins=MAX_SEARCH,
            dt.timedelta(seconds=-2)<=retention_now-t<=dt.timedelta(days=65)}
     doc={"schema_version":"free-index-to-original-publisher-v1",
          "events":stored,"checks":checks,
+         "primary_document_checks":direct_checks,
+         "index_endpoint_pause_utc":iso(index_pause) if index_pause else None,
          "index_name":"cryptocurrency.cv",
          "index_url":"https://cryptocurrency.cv",
          "original_url_only_substantive_news":True,
@@ -252,6 +271,12 @@ def collect(root,assets,events,cutoff,network=False,max_coins=MAX_SEARCH,
              "cached_original_publisher_articles":len(prior),
              "coins_with_new_original_article":len({x["candidate_cmc_ids"][0] for x in new}),
              "source_index_rate_limited":blocked,
+             "source_index_endpoint_unavailable":index_unavailable,
+             "source_index_endpoint_pause_active":bool(index_pause and current-index_pause<dt.timedelta(hours=24)),
+             "pinned_document_pages_attempted":len(direct_audit),
+             "pinned_document_substantive":len(direct_new),
+             "pinned_document_new_coins":len({x["candidate_cmc_ids"][0] for x in direct_new}),
+             "pinned_document_audit":direct_audit,
              "by_coin":audit,
              "failed_index_queries":sum(x["index_status"]!="OK" for x in audit),
              "no_content_is_not_no_news":True}
