@@ -1,0 +1,60 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261208T180254Z_gate_scope_adjudication",
+  "source_cutoff_utc": "2026-12-08T05:30:08Z",
+  "review_scope": "One explicit scope adjudication using existing independently reviewed evidence; no new observation or source body read",
+  "claim_reviews": [
+    {
+      "event_id": "MC:dd6df7adc5212cbff83e9a",
+      "cmc_id": 3794,
+      "candidate_snapshot": {
+        "event_id": "MC:dd6df7adc5212cbff83e9a",
+        "cmc_id": 3794,
+        "category": "TOKENOMICS",
+        "title": "[Proposal] [DRAFT] Update the blocks_per_year Parameter (Tokenomics workstream, 1 of 4)",
+        "source_url": "https://forum.cosmos.network/t/proposal-draft-update-the-blocks-per-year-parameter-tokenomics-workstream-1-of-4/17664",
+        "source_excerpt": "Type: Parameter Change, x/mint Authors : Cosmos Labs & Cosmos Labs Korea NOTE: The proposed value of 5,542,000 is based on block-time measurements from August 30, 2026. The value will be recalculated using recent block data before on-chain submission to account for changes in network block cadence. STATUS: The proposal is up in the forum for discussion and will move on-chain as soon as feedback and discussions settle. Summary This is Tokenomics Proposal 1 of 4, the first in the sequence set out in The Hub’s Governance Roadmap: Tokenomics and Product Direction . It corrects an existing parameter and does not change policy. The other proposals ",
+        "publication_utc": "2026-11-30T18:42:02Z",
+        "first_observed_utc": "2026-12-07T20:50:41Z"
+      },
+      "reviewed_utc": "2026-12-08T18:02:54Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "The original author proposed recalibrating blocks_per_year and explicitly reserved recalculation of 5,542,000. The separate Valopers chain index links the same draft and shows a submitted 5,600,000 ballot, ID 1063, still voting. The confirmed occurrence is the proposal to recalibrate; the two values refer to distinct stages.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "url": "https://forum.cosmos.network/t/proposal-draft-update-the-blocks-per-year-parameter-tokenomics-workstream-1-of-4/17664",
+          "publisher": "forum.cosmos.network",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-08T12:48:01.733Z",
+          "document_sha256": "57a1014fefbb144601b2238f434ba968c5685921ea92e1f22559958cb219ac6e",
+          "exact_claim_evidence": "The original author proposed recalibrating blocks_per_year and explicitly reserved recalculation of 5,542,000. The separate Valopers chain index links the same draft and shows a submitted 5,600,000 ballot, ID 1063, still voting. The confirmed occurrence is the proposal to recalibrate; the two values refer to distinct stages.",
+          "hash_basis": "Complete numbered public reader rendition, UTF-8 lines in numeric order separated by LF, without line labels or trailing LF. Not origin HTTP bytes."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "Valopers Cosmos Hub explorer",
+          "url": "https://cosmos.valopers.com/proposals/1063",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-08T12:48:01.733Z",
+          "document_sha256": "1ea1096c7230324b11434bf18c8f91253744dd466f4f16a616bd281b9a57c9bf",
+          "exact_claim_evidence": "The indexed chain ballot 1063 links the draft and displays its voting state, revised parameter value and proposal metadata.",
+          "hash_basis": "Complete numbered public reader rendition, UTF-8 lines in numeric order separated by LF, without line labels or trailing LF. Not origin HTTP bytes."
+        }
+      ],
+      "asserts_execution": false,
+      "uncertainty": "No enactment or vote result asserted. Live vote shares are mutable; direct REST confirmation was unavailable.",
+      "exact_confirmed_claim": "A concrete Cosmos Hub proposal to revise the blocks_per_year mint calibration existed and progressed from discussion to ballot 1063.",
+      "independence_rationale": "The author forum supplies the originating intention and draft. Valopers independently indexes on-chain proposal identity, voting status and payload. The repeated explanatory text is not counted as confirmation.",
+      "economic_mechanism": "At a fixed annual provision, increasing assumed blocks per year reduces the mint amount per block if adopted.",
+      "unresolved_contradiction": false,
+      "previous_review_utc": "2026-12-08T12:48:01.733Z",
+      "gate_scope": "PROPOSAL_OCCURRENCE",
+      "gate_matches_material_claim": true,
+      "gate_scope_rationale": "The frozen candidate explicitly asserts a DRAFT proposal to recalibrate blocks_per_year and states the preliminary value will be recomputed. The independently indexed ballot 1063 corroborates occurrence of this proposal; its revised value is not a contradiction of the draft. This closes only the existence/submission of the proposal, not passage, implementation, the exact future parameter or issuance effect. Existing body-read timestamps and hashes unchanged; this is a later scope adjudication, not a new source read."
+    }
+  ],
+  "asset_searches": []
+}
