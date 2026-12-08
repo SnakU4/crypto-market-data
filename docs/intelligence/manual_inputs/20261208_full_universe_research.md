@@ -64,3 +64,42 @@ Die letzten beiden Spalten stammen aus einem Replay des exportierten vollständi
 Gewichtete Fachbeurteilung **7,375 → 7,4/10**. Bei fixem angereichertem Nenner fehlen 5.136 substanzielle Zeilen bis 70 %. Das ursprüngliche Gate verlangt für 90 % mindestens 30 von 33 und steht bei null. Die unabhängige Bestätigung der Existenz eines Antrags ist separat ausgewiesen. Der Validator hat keinen Eintrag dieses neuen Batches verworfen. Sieben bereits zuvor nicht PIT-fähige Kandidatenprüfungen und 24 historische Suchbeobachtungen außerhalb des aktuellen Snapshotfensters bleiben ausgeschlossen.
 
 [Originales Raster](../../../RESEARCH_QUALITY_SCORECARD.md) · [Maschinenlesbarer Replay und Validierung](20261208_full_universe_metrics.json)
+
+## Abendliche Vertiefung am 8. Dezember 2026
+
+Die Fortsetzung verwendete denselben eingefrorenen Export mit SHA-256 `80d1d6270f2b8200fa24f084068301ed9c4c07417487580629fd6e4c679269df`, dieselben 6.993 kanonischen Produktionszeilen, dieselben 100 CMC-IDs und den PIT-Replaystichtag 18:27:24 UTC. 27 neue Finding-Zeilen wurden nach Produktionsstichtag 17:13:11 UTC beobachtet. Daher sind **0/27** beim Produktionsstichtag zulässig. Keine frühere Zeile wurde verändert.
+
+| Kennzahl | Vorher, identischer Review-Stichtag | Nachher | Veränderung |
+|---|---:|---:|---:|
+| Kanonische Zeilen | 6.994 | 7.021 | +27 |
+| Substanzielle Zeilen | 2.804 | 2.831 | +27 |
+| Substanzanteil | 40,0915 % | 40,3219 % | +0,2304 Prozentpunkte |
+| Coins mit substanziellem Kontext | 100 | 100 | 0 |
+| Coins mit exakt datiertem Kontext in 24 h / 72 h / 7 Tagen | 17 / 27 / 32 | 18 / 28 / 36 | +1 / +1 / +4 |
+| Bestehende flache Zeilen, die substanziell wurden | — | **0 von 6.994** | 0 |
+| Kandidatenzeilen mit unabhängiger Reviewer-Prüfung | 1 | 20 | +19 |
+| Vom retrospektiven Gate erkannte Vorgänge | 3 | 8 | +5 |
+| Neue Validator-Verwerfungen | — | **0** | — |
+
+Die 20 externen Prüfungen umfassen Kategorien, daher entsprechen sie nicht 20 eindeutigen Vorgängen. Beide PancakeSwap-Kandidatenzeilen betreffen denselben Snapshot-Vorschlag. Das Produktionsgate bleibt am Quellenstichtag unverändert. Im Replay am späteren Review-Stichtag steigt die Zahl der anerkannten Vorgänge von drei auf acht. Bestätigt wurden eng gefasste Vorschlags-, Abstimmungs- und Ausführungsbeobachtungen, nicht Folgewirkungen in allen Netzwerken oder Marktpreise.
+
+Die Chain-Abgleiche bestätigen für BNB die im Foundation-Post genannte Transaktion, einen erfolgreichen BSC-Receipt und 1.646.196,441 nativ übertragene BNB an eine Dead-Adresse. Das Ethereum-Transferlog der ausgewiesenen 1.987.321,243152 GT nennt dagegen einen normalen Empfänger, dessen dauerhafte Unzugänglichkeit ungeklärt bleibt. Im UNI-Vorgang 97 weisen acht Transferlogs netto 12.500.001,188970410000000001 UNI an den Governance-Timelock aus, nachdem zwei Zwischenbewegungen ausgeschlossen wurden. Für die UNI-Vorgänge 96 und 98–101 wurden Portalhash und Governor-Ausführungslog im selben Block abgeglichen. Die einzelnen Receipt-Abfragen waren nicht verfügbar. Damit ist jeweils der protokollierte Governance-Schritt belegt, nicht eine Wirkung auf Gebühren, andere Chains oder Preise.
+
+Die Cronos-REST-Abfrage zeigt Proposal 38 am 3. Dezember eingereicht und am beobachteten Block 33.230.984 in der Abstimmungsphase. Der am 8. Dezember aktualisierte offene ADR-008-Entwurf weist auf rund 4,5 Milliarden CRO Differenz zwischen 45,5 Milliarden gesperrtem Reservebestand und 50 Milliarden geplanter Vernichtung hin. Vorgesehen ist eine Vorfinanzierung. Abstimmung, Finanzierung und spätere Burns sind getrennte Schritte. Weitere Prüfungen konkretisieren den Aave/Sentora-Entwurf mit einer offenen Frage zur PRIME-Liquidierbarkeit, den Sky-Spell, Pyths ausgewiesene ARR und die Aptos-Stablecoinreihe. Diese Betriebs-, Governance- und Bestandsangaben belegen keine Token-Cashflows.
+
+68 von 93 protokollierten Suchergebnissen waren Indexspuren. 24 Quellenkörper wurden gelesen, verteilt über 16 Assets. Die 72 Assets mit einem zielgerichteten Suchprotokoll durchliefen nicht jeweils alle sechs Quellenfamilien. Die Recherche ergänzt die frühere Abdeckung. Sie ist keine neue vollständige Universumsprüfung.
+
+### Bewertung nach dem unveränderten Raster
+
+| Dimension | Gewicht | Vorher | Jetzt | Begründung |
+|---|---:|---:|---:|---|
+| Recherchebreite | 20 % | 9,3 | 9,3 | Frühere Bewertung beibehalten. In der Abendrunde gab es keine neue vollständige Sechs-Familien-Prüfung pro Asset. |
+| Originalquellenqualität | 20 % | 7,2 | 7,8 | Externe Vergleiche und Primär-/Chain-Dokumente stützen 20 Kandidatenzeilen. Ein Teil der Bestätigung deckt nur Ankündigung oder Ballot ab. |
+| Faktische Tiefe | 25 % | 5,1 | 5,4 | Mengen, Adressen, Parameter und Gegenbelege sind konkreter. Der volle Nenner bleibt bei 40,32 % substantiellen Texten. Keine bestehende flache Zeile wurde substanziell. |
+| Aktualität und PIT | 15 % | 8,6 | 8,7 | Exakt datierter 7-Tage-Kontext steigt im gleichen Review-Replay von 32 auf 36 Coins. Bei Produktionsstichtag sind 0 neue Quellen zulässig. |
+| Neuheit und Redundanz | 10 % | 6,1 | 6,6 | Neue Abstimmungs- und Transaktionsabgleiche, Aptos-Zeitreihe und Paxos-Reservenabgleich. Historische Meldungen erhöhen den Aktualitätszähler nicht. |
+| Messbarkeit und Robustheit | 10 % | 9,0 | 9,1 | Gleicher Exporthash und PIT-Replay, keine neue Validator-Verwerfung. Auswahl und inhaltliche Reviewerurteile sind keine unabhängige Audit-Stichprobe. |
+
+Der gewichtete Fachscore ist **7,72/10, gerundet 7,7/10**. Er bleibt eine qualitative Beurteilung anhand des unveränderten Rasters. 9,0 ist nicht erreicht. Das 70%-Korpusziel und die Kandidatenschwelle sind nicht erfüllt. Die zusätzlichen Zeilen erhöhen den Anteil substantieller Texte, adressieren aber keine einzige flache Bestandszeile. Die gezielten Prüfungen sind selektiv und lassen wesentliche Lücken bei aktuellen Ereignisbelegen offen. Der Status bleibt **PARTIAL_RESEARCH**. Eine Handelsprognose wurde nicht erstellt.
+
+[Abendlicher Replay- und Gate-Vergleich](20261208_evening_deepening_metrics.json) · [Reviewerbatch](semantic_reviews/20261208_evening_deepening.json) · [Archivierte Chain-Antworten](20261208_evening_deepening_chain.json)
