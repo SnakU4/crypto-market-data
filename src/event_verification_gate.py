@@ -7,6 +7,8 @@ PIT-aware research queue. Candidate source text NEVER verifies its own claim.
 from __future__ import annotations
 
 import argparse
+import base64
+import gzip
 import datetime as dt
 import hashlib
 import json
@@ -231,7 +233,34 @@ def load_chain_observations(base):
         or evidence.get("artifact_id")!=16161441675
         or evidence.get("artifact_zip_sha256")!="023ee0de1a59d6597f24f20b606e50dcda063d37520ee6f39fc0ed3968ca3398"):
         raise ValueError("Unrecognized chain evidence provenance")
-    return tuple(evidence.get("tron",[]))
+    raw_path=base/"manual_inputs/20261208_chain_gap_raw.json.gz.b64"
+    if not raw_path.exists():
+        return ()  # extract alone is insufficient to promote a claim
+    raw=gzip.decompress(base64.b64decode(raw_path.read_text(encoding="utf-8").strip(),validate=True))
+    expected="7ac26c781ebb99717c6004efec8e3be406adbd9cdba3c12d6b6462d15ac3fa22"
+    if hashlib.sha256(raw).hexdigest()!=expected or evidence.get("artifact_chain_file_sha256")!=expected:
+        raise ValueError("Stored raw RPC artifact SHA mismatch")
+    original=json.loads(raw)
+    verified=[]
+    for r in evidence.get("tron",[]):
+        matches=[x for x in original.get("tron",[]) if x.get("hash")==r.get("hash")]
+        if len(matches)!=1:
+            continue
+        x=matches[0]
+        response=x.get("response") or {}
+        log={"address":r.get("contract"),"topics":r.get("topics"),"data":r.get("data")}
+        if (x.get("exact_match") is True
+                and x.get("symbol")==r.get("symbol")
+                and x.get("url")==r.get("endpoint")
+                and x.get("observed_utc")==r.get("observed_utc")
+                and x.get("response_sha256")==r.get("response_sha256")
+                and response.get("id")==r.get("hash")
+                and response.get("blockNumber")==r.get("blockNumber")
+                and response.get("blockTimeStamp")==r.get("blockTimeStamp")
+                and response.get("receipt",{}).get("result")==r.get("receipt_result")
+                and log in response.get("log",[]) and log in x.get("matching_logs",[])):
+            verified.append({**r,"raw_artifact_member_sha256":expected})
+    return tuple(verified)
 
 def transfer_matches(event, r, cutoff):
     pin=TRON_PINS.get(event.get("cmc_id"))
@@ -242,6 +271,8 @@ def transfer_matches(event, r, cutoff):
     if event.get("category")!="TOKENOMICS" or event.get("symbol")!=pin["symbol"]:
         return False
     if not all(r.get(k)==pin[k] for k in ("symbol","hash","contract","amount")):
+        return False
+    if r.get("raw_artifact_member_sha256")!="7ac26c781ebb99717c6004efec8e3be406adbd9cdba3c12d6b6462d15ac3fa22":
         return False
     if r.get("hash") not in str(event.get("source_excerpt") or ""):
         return False
