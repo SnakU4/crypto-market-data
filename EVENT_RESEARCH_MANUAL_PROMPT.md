@@ -94,3 +94,42 @@ reviewer assessments. Neither technical tests nor excerpt screening proves
 **No paid APIs, automated LLM API calls, credentials, access workarounds, or
 automatic trade recommendations.** Use ordinary ChatGPT web research for
 semantic work. If the source or tool is unavailable, state that explicitly.
+
+
+## Follow-up rounds: target missing evidence, not search counts
+
+The full-universe review on 8 December has already attempted all six source
+families for all 100 assets. Preserve that historical review. For subsequent
+rounds, use the latest workbench and prior full-universe report to prioritize
+(1) current unresolved high-impact exact candidate claims and contradictory
+sources, (2) coins lacking a substantive publication in seven days, and
+(3) existing shallow leads for which a matching original document can actually
+be read. Do not repeat 600 generic searches merely to achieve a coverage count.
+Locate timestamped regulator, project, exchange or chain records, distinguish
+publication from event and observation time, and record unsuccessful attempts.
+A current lack of material events is not itself a data failure; do not promote
+routine status messages, historical material or search snippets to manufacture
+freshness. Preserve the full unfiltered original denominator.
+
+The occurrence gate now consumes validated external review records at its own
+cutoff. A corroborated non-execution review may explicitly adjudicate the
+material claim with `gate_matches_material_claim: true`, `gate_scope`
+(`PROPOSAL_OCCURRENCE`, `FILING_OCCURRENCE`, `ANNOUNCEMENT_OCCURRENCE` or
+`DECISION_OCCURRENCE`), and a specific `gate_scope_rationale` explaining why
+the corroborated claim matches the exact original candidate. These are reviewer
+attestations, not automatic fact checks. A narrower corroboration, unresolved
+contradiction, execution assertion or missing scope must remain unverified.
+The archived BTT/JST transfer evidence is validated against exact candidate
+fingerprints and hash-checked raw RPC artifact bytes; it confirms transfer
+logs only, not buyback funding, ordinal, supply or token-price effects.
+Other execution claims, including UNI downstream effects, require further
+specific evidence and supported validation before gate promotion.
+
+Default gate evaluation is at the manifest source cutoff. An explicitly later
+review cutoff is for a separate retrospective audit only:
+`python src/event_verification_gate.py --verification-cutoff <UTC> --out <separate-path>`.
+Never overwrite the production gate with a later-cutoff report. Historical
+and current snapshots must remain separate. The original 70% full-corpus
+substantive threshold, 90% candidate verification threshold and all six
+scorecard weights remain unchanged. Do not infer a 9/10 score from technical
+integration or a source-count delta.
