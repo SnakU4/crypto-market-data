@@ -1,0 +1,35 @@
+{
+  "schema_version": "cmc100-frozen-corpus-gap-audit-v1",
+  "source_commit": "fc7c9f457a2e9a0329ab5fde7ac4ceffe96371c8",
+  "source_cutoff_utc": "2026-12-08T05:30:08Z",
+  "artifact": {
+    "workflow_run": 47994076813,
+    "artifact_id": 16139021109,
+    "full_evidence_index_sha256": "7b148071089adc6749e6fbc84ee6aa7cc54722330f61dc5c0f19ad2f40f219",
+    "sha256_matched_manifest": true,
+    "rows": 11177,
+    "adaptive_rows": 223
+  },
+  "canonical": {
+    "rows": 10954,
+    "substantive": 2518,
+    "google_news_hosts": 7747,
+    "direct_or_other_hosts": 3207,
+    "google_title_suffix_counts": {
+      "X": 2615,
+      "Reddit": 1424,
+      "UNKNOWN_NO_DASH_SUFFIX": 1963
+    },
+    "exact_normalized_headline_matches_to_direct_rows_with_excerpt_ge_180_chars": 64
+  },
+  "original_acceptance": {
+    "target_substantive_fraction": 0.7,
+    "required_substantive_at_fixed_original_denominator": 7668,
+    "additional_existing_rows_requiring_substantive_context": 5150,
+    "target_verified_material_claim_fraction": 0.9,
+    "original_candidate_rows": 33,
+    "original_verified_occurrences": 0
+  },
+  "method": "Downloaded full Actions evidence index, SHA-256 verified against artifact manifest. Canonical baseline is all rows except 223 adaptive follow-ups, matching original coverage audit exactly. Host parsed from URL. Publisher counts are literal title suffix labels, not authoritative publisher identity. Exact normalized headline match strips publisher suffix, applies Unicode NFKC, casefold and non-word separation, compares with direct title and excerpt length >=180. These matches are leads, not verified equivalence or necessarily substantive by the original classifier. No rows dropped from original denominator.",
+  "limits": "A large fraction of shallow Google News entries are social posts, generic queries and syndicated content. X/Reddit is not intrinsically non-substantive; no assumption that all are worthless. The audit does not count matching or dropping duplicates as independent evidence and does not claim exhaustive external investigation. Original weights and thresholds unchanged."
+}
