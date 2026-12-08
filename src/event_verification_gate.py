@@ -181,13 +181,17 @@ def apply_review(card, event, selected):
     card["verification_status"]="REVIEWER_CORROBORATED_SCOPE_NOT_GATE_CERTIFIED"
     if (r.get("gate_matches_material_claim") is not True
             or not str(r.get("gate_scope_rationale") or "").strip()
-            or scope!="PROPOSAL_OCCURRENCE"
+            or scope not in {"PROPOSAL_OCCURRENCE","FILING_OCCURRENCE","ANNOUNCEMENT_OCCURRENCE","DECISION_OCCURRENCE"}
             or r.get("asserts_execution") is not False):
         return
     title=str(event.get("title") or "").casefold()
-    if not any(x in title for x in ("proposal","draft","rfc","arfc","aip","mip","proposes")):
+    scope_words={"PROPOSAL_OCCURRENCE":("proposal","draft","rfc","arfc","aip","mip","proposes"),
+                 "FILING_OCCURRENCE":("filing","filed","application","registration"),
+                 "ANNOUNCEMENT_OCCURRENCE":("announc","notice","schedules","scheduled"),
+                 "DECISION_OCCURRENCE":("decision","approved","rejected","vote result","resolution")}
+    if not any(x in title for x in scope_words[scope]):
         return
-    if any(x in title for x in ("[executed]","completed burn","execution completed","[defeated]")):
+    if any(x in title for x in ("[executed]","completed burn","execution completed","transfer completed","burned","executed","trading activation","launch completed")):
         return
     card["verification_status"]="INDEPENDENTLY_REVIEWED_OCCURRENCE"
     card["confirmed_scope"]=scope
@@ -203,11 +207,13 @@ TRON_TRANSFER="ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 TRON_PINS={
     16086: {
         "symbol":"BTT","event_id":"MC:05fb2ada35296f282958af",
+        "candidate_sha256":"7ec7b351a09dd1ffbbf506e789d8d26703215747b2c1f27a1cf2a3ba925e0e47",
         "url":"https://www.bittorrent.com/btt/btt-docs/BitTorrent_%28BTT%29_White_Paper_2026_Oct_EN.pdf#page=26",
         "hash":"4d9596617780e329bbd4e644ee0dffd780ec4cf3749f324d03eb98157eb04ae5",
         "contract":"032017411f4663b317fe77c257d28d5cd1b26e3d","amount":"21621611510729.6"},
     5488: {
         "symbol":"JST","event_id":"MC:7e7f809fa5c24cd7c2b622",
+        "candidate_sha256":"12017bbeaefda4c87d68d49becfa6c233b7cf23d30fc7ffa619cd91263e98d28",
         "url":"https://support.justlend.org/hc/en-us/articles/63334976912025-Announcement-on-Completion-of-the-5th-JST-Buyback-and-Burn",
         "hash":"0cb7d79bd0511ed98b061edb586bf36a868cb510158071ca6fbe3dc56ff86f93",
         "contract":"18fd0626daf3af02389aef3ed87db9c33f638ffa","amount":"170723144"},
@@ -230,6 +236,8 @@ def load_chain_observations(base):
 def transfer_matches(event, r, cutoff):
     pin=TRON_PINS.get(event.get("cmc_id"))
     if not pin or event.get("event_id")!=pin["event_id"] or event.get("source_url")!=pin["url"]:
+        return False
+    if candidate_fingerprint(event)!=pin["candidate_sha256"]:
         return False
     if event.get("category")!="TOKENOMICS" or event.get("symbol")!=pin["symbol"]:
         return False
@@ -257,7 +265,7 @@ def transfer_matches(event, r, cutoff):
 
 def apply_chain_observations(card,event,observations,cutoff):
     matches=[r for r in observations if transfer_matches(event,r,cutoff)]
-    if not matches:
+    if not matches or any(r!=matches[0] for r in matches[1:]):
         return
     # This proves the matching transfer log in the retained RPC extract,
     # not token supply reduction, funding, burn ordinal or price impact.
