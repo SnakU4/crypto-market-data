@@ -166,3 +166,24 @@ The normal workflow now generates the snapshot-bound semantic research workbench
 | Robustness | 10% | 8.8 | 204 tests, exact identity and snapshot validation, same-capture replay |
 
 Weighted 6.685, rounded 6.7. Qualitative judgments, not calibrated model performance. **PARTIAL_RESEARCH** remains. Production live workflow containing the new workbench has not yet been run; the frozen-input workbench has been executed and validated in CI. No automated price or return claim.
+
+
+## 2026-12-08 – targeted evidence-gap closure
+
+**Qualitative reassessment: 7.0/10; 9.0/10 not demonstrated. PARTIAL_RESEARCH remains.** Original six weights and full-corpus denominators unchanged.
+
+- Frozen production source index (artifact 16139021109, run 47994076813): 10,954 canonical rows, 2,518 substantive (22.99%); 7,747 Google News aggregator rows in expanded/adjacent, zero substantive in those groups. Full artifact SHA checked. Title suffixes identify 2,615 X and 1,424 Reddit rows; this is a suffix classification, not a judgment of every source. Only 64 exact normalized title matches to direct rows with excerpts of at least 180 characters; not presumed independent confirmations. See docs/intelligence/manual_inputs/20261208_frozen_corpus_gap_audit.json. At fixed denominator 5,150 more substantive rows are necessary for the 70% threshold. Removing existing rows to improve the ratio is prohibited.
+- Added 15 actual original-source findings across 13 assets, total 30 preserved findings; appended 17 targeted follow-up searches. All new observation times are after the production cutoff, not backdated.
+- [Validation run 48047576834](https://github.com/SnakU4/crypto-market-data/actions/runs/48047576834): 204 offline tests passed. Identical frozen capture replay at 11:08:27 UTC: substantive context 85 -> 97 assets; 2,509/10,954 (22.90%) -> 2,524/10,969 (23.01%). Recent seven-day coverage 29 -> 29. Remaining RAY, SPX, ASTER gaps: mechanism without dated event, ambiguous identity, or no original source respectively. Workbench: 33/33 candidate excerpt screens, 28 distinct asset-source pairs, 5 overlaps, 23 assets with actual documented searches, 20 with body reads, zero assets with all six source families attempted. Legacy independent candidate count remains 0/33; 30 of 33 would be required for 90%. New verified historical events are not inserted into this denominator.
+- Read-only TRON RPC independently returned successful BTT and JST contract Transfer logs to zero address, exact documented token amounts (21,621,611,510,729.6 BTT and 170,723,144 JST, respectively, 18 decimals). Public Ethereum endpoint returned governor state 7 for UNI proposals 96–101 at finalized block 0x195a7cb, consistent with reported execution state; second endpoint failed and exact UNI/GT receipts could not be verified. No downstream contract effects, actual circulating-supply reduction beyond the transfer evidence, or price effect claimed. See docs/intelligence/manual_inputs/20261208_chain_gap_evidence.json for extracted evidence and errors. Artifact ZIP hash and decoded amounts checked locally. These are scoped observations, not strict candidate-dossier verification.
+
+| Criterion | Weight | Judgment | Reason |
+| --- | ---: | ---: | --- |
+| Breadth | 20% | 9.0 | 97 assets with substantive context in replay; comprehensive independent searches not completed |
+| Source quality | 20% | 6.8 | Original documents and two exact historical transfer confirmations; candidate gate still zero |
+| Depth | 25% | 4.7 | Full corpus only 23.01% substantive |
+| Freshness / PIT | 15% | 8.6 | Strict cutoff preserved, 29 assets with recent dated context unchanged |
+| Novelty / redundancy | 10% | 5.0 | Entire frozen corpus diagnosed, all candidate rows screened, overlap preserved |
+| Robustness | 10% | 9.0 | 204 tests, controlled replay, raw RPC artifact inspected; second endpoint and receipts unresolved |
+
+Weighted 7.025 rounded to 7.0. Qualitative judgments only. No new production run; enriched replay and manual findings after production cutoff remain distinct. The binding gap is original-source acquisition and independent exact-claim adjudication, not more pipeline modules.
