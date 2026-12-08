@@ -235,7 +235,23 @@ jobs:
           p=pathlib.Path("docs/intelligence/event_verification_gate.json")
           r=json.loads(p.read_text())
           assert r["counts"]["coins_screened"] == 100
-          assert r["counts"]["independently_verified_event_occurrences"] == 0
+          from datetime import datetime
+          rows=r["priority_queue"]
+          verified=[x for x in rows if x["verification_status"] in {"INDEPENDENTLY_REVIEWED_OCCURRENCE","MATCHED_STORED_CHAIN_TRANSFER"}]
+          assert len(rows)==r["counts"]["candidate_claims"]
+          assert len(verified)==r["counts"]["independently_verified_event_occurrences"]
+          assert r["asof_utc"]==r["verification_cutoff_utc"]
+          assert r["acceptance"]["target_verified_material_claims_fraction"]==0.9
+          assert r["acceptance"]["target_substantive_source_fraction"]==0.7
+          assert all(x["point_in_time_eligible"] and x.get("confirmed_scope") for x in verified)
+          assert not any(x["token_price_effect_verified"] for x in rows)
+          assert all(not x["event_execution_verified"] or x["verification_status"]=="MATCHED_STORED_CHAIN_TRANSFER" for x in rows)
+          cutoff=datetime.fromisoformat(r["asof_utc"])
+          for x in verified:
+              if x["verification_status"]=="INDEPENDENTLY_REVIEWED_OCCURRENCE":
+                  assert datetime.fromisoformat(x["review_evidence"]["reviewed_utc"])<=cutoff
+              else:
+                  assert all(datetime.fromisoformat(y["observed_utc"])<=cutoff for y in x["chain_observations"])
           assert r["acceptance"]["research_9_out_of_10_certified"] is False
           assert len(r["coverage"]) == 100
           print("Verification queue OK:",r["counts"])
