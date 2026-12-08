@@ -1,15 +1,22 @@
 name: 03 - Quality Tests
 on:
-
   workflow_dispatch:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths:
+      - 'src/event_verification_gate.py'
 permissions:
   contents: read
 jobs:
   offline-tests:
+    if: ${{ github.event_name != 'pull_request' || github.head_ref == 'research/verified-evidence-integration' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -26,3 +33,64 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
+
+      - name: Validate original and latest candidate ledgers with unchanged PIT boundaries
+        if: ${{ github.event_name == 'pull_request' }}
+        run: |
+          git worktree add --detach /tmp/cmc-frozen fc7c9f457a2e9a0329ab5fde7ac4ceffe96371c8
+          git worktree add --detach /tmp/cmc-current ce3b01c9b2ced92621d49650f9640a4a33053d72
+          for root in /tmp/cmc-frozen /tmp/cmc-current; do
+            mkdir -p "$root/docs/intelligence/manual_inputs/semantic_reviews"
+            cp docs/intelligence/manual_inputs/semantic_reviews/*.json "$root/docs/intelligence/manual_inputs/semantic_reviews/"
+            cp docs/intelligence/manual_inputs/20261208_chain_gap_evidence.json docs/intelligence/manual_inputs/20261208_chain_gap_raw.json.gz.b64 "$root/docs/intelligence/manual_inputs/"
+          done
+          python src/event_verification_gate.py --root /tmp/cmc-frozen --out /tmp/frozen-pit.json
+          python src/event_verification_gate.py --root /tmp/cmc-frozen --verification-cutoff 2026-12-08T18:02:54Z --out /tmp/frozen-reviewed.json
+          python src/event_verification_gate.py --root /tmp/cmc-current --out /tmp/current-pit.json
+          python src/event_verification_gate.py --root /tmp/cmc-current --verification-cutoff 2026-12-08T18:02:54Z --out /tmp/current-reviewed.json
+          python - <<'PY'
+          import json,pathlib
+          names=["frozen-pit","frozen-reviewed","current-pit","current-reviewed"]
+          expected=[(33,0),(33,1),(41,2),(41,3)]
+          results={}
+          for name,(denom,num) in zip(names,expected):
+              g=json.loads(pathlib.Path("/tmp/"+name+".json").read_text())
+              c=g["counts"]
+              verified=[r for r in g["priority_queue"] if r["verification_status"] in {"INDEPENDENTLY_REVIEWED_OCCURRENCE","MATCHED_STORED_CHAIN_TRANSFER"}]
+              assert c["candidate_claims"]==denom, (name,c)
+              assert c["independently_verified_event_occurrences"]==num==len(verified),(name,c,[(r["title"],r["verification_status"]) for r in verified])
+              assert c["coins_screened"]==100
+              assert not g["acceptance"]["research_9_out_of_10_certified"]
+              assert g["acceptance"]["target_verified_material_claims_fraction"]==0.9
+              assert g["acceptance"]["target_substantive_source_fraction"]==0.7
+              assert all(r["point_in_time_eligible"] for r in verified)
+              assert not any(r["token_price_effect_verified"] for r in g["priority_queue"])
+              assert not any(r["cmc_id"]==7083 for r in verified)
+              results[name]={"counts":c,"source_cutoff":g["asof_utc"],"verification_cutoff":g["verification_cutoff_utc"],"verified":[{k:r[k] for k in ("event_id","cmc_id","confirmed_scope","confirmed_claim","verification_basis","event_execution_verified")} for r in verified]}
+          print("VERIFICATION_INTEGRATION_RESULTS",json.dumps(results,ensure_ascii=False))
+          pathlib.Path("/tmp/verification-integration-results.json").write_text(json.dumps(results,indent=2))
+          PY
+          cp /tmp/current-pit.json /tmp/cmc-current/docs/intelligence/event_verification_gate.json
+          python src/semantic_research.py --root /tmp/cmc-current --review-cutoff 2026-12-08T18:02:54Z --out /tmp/current-workbench.json
+          python - <<'PY'
+          import json,pathlib
+          w=json.loads(pathlib.Path("/tmp/current-workbench.json").read_text())
+          assert w["original_metrics"]["independently_verified_event_occurrences"]==2
+          assert w["original_metrics"]["original_candidate_denominator"]==41
+          assert w["research_quality_status"]=="PARTIAL_RESEARCH"
+          assert w["original_metrics"]["verification_cutoff_utc"]==w["source_cutoff_utc"]
+          print("WORKBENCH_INTEGRATION_OK")
+          PY
+      - name: Preserve verification integration audit
+        if: ${{ github.event_name == 'pull_request' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-evidence-integration
+          path: |
+            /tmp/frozen-pit.json
+            /tmp/frozen-reviewed.json
+            /tmp/current-pit.json
+            /tmp/current-reviewed.json
+            /tmp/current-workbench.json
+            /tmp/verification-integration-results.json
+          retention-days: 7
