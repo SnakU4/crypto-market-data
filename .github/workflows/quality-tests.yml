@@ -1,22 +1,15 @@
 name: 03 - Quality Tests
 on:
+
   workflow_dispatch:
-  pull_request:
-    types: [opened]
-    branches: [main]
-    paths:
-      - 'docs/intelligence/manual_inputs/20261208_frozen_corpus_gap_audit.json'
 permissions:
   contents: read
 jobs:
   offline-tests:
-    if: ${{ github.event_name != 'pull_request' || github.head_ref == 'research/evidence-gap-closure-20261208' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 25
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,150 +26,3 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
-
-      - name: Validate full fixed-capture enrichment and actual research ledger
-        if: ${{ github.event_name == 'pull_request' }}
-        run: |
-          git worktree add --detach /tmp/cmc-frozen fc7c9f457a2e9a0329ab5fde7ac4ceffe96371c8
-          git show c8c2fe1e6536ea89f18ac5a1f989817917a432dd:docs/intelligence/manual_inputs/findings.jsonl > /tmp/cmc-frozen/docs/intelligence/manual_inputs/findings.jsonl
-          python /tmp/cmc-frozen/src/free_open_intelligence.py --root /tmp/cmc-frozen --out /tmp/cmc-before --cutoff 2026-12-08T11:08:27Z > /tmp/cmc-before.log
-          cp docs/intelligence/manual_inputs/findings.jsonl /tmp/cmc-frozen/docs/intelligence/manual_inputs/findings.jsonl
-          cp docs/intelligence/manual_inputs/semantic_reviews/*.json /tmp/cmc-frozen/docs/intelligence/manual_inputs/semantic_reviews/
-          python /tmp/cmc-frozen/src/free_open_intelligence.py --root /tmp/cmc-frozen --out /tmp/cmc-after --cutoff 2026-12-08T11:08:27Z > /tmp/cmc-after.log
-          python /tmp/cmc-frozen/src/semantic_research.py --root /tmp/cmc-frozen --review-cutoff 2026-12-08T11:08:27Z --out /tmp/gap-workbench.json
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          def metrics(root):
-              p=Path(root)
-              d=json.loads((p/'coverage_audit.json').read_text())
-              n=json.loads((p/'news_event_coverage.json').read_text())
-              return dict(canonical=d['evidence_counts']['canonical_research_leads'],
-                          substantive=d['evidence_counts']['substantive_source_excerpt_leads'],
-                          share=d['research_quality_gate']['substantive_context_share'],
-                          coins=n['coins_with_any_substantive_source_item'],
-                          recent=n['coins_with_substantive_published_item_7d'],
-                          missing=[x['symbol'] for x in n['coins_without_substantive_article_or_event_text']],
-                          independent=d['event_evidence_dossier_audit']['independently_verified_event_claims'],
-                          gate=d['research_quality_gate']['material_research_status'])
-          a,b=metrics('/tmp/cmc-before'),metrics('/tmp/cmc-after')
-          assert b['canonical']>=a['canonical'] and b['substantive']>=a['substantive']
-          assert b['gate']=='PARTIAL_RESEARCH'
-          w=json.loads(Path('/tmp/gap-workbench.json').read_text())
-          assert w['counts']['raw_candidate_rows']==33
-          assert w['counts']['candidate_rows_screened']==33
-          result={'baseline':a,'enriched':b,'workbench_counts':w['counts'],'rejected_reviews':w['rejected_reviews']}
-          print('FIXED_CAPTURE_GAP_DELTA',json.dumps(result,ensure_ascii=False))
-          Path('/tmp/gap-delta.json').write_text(json.dumps(result,ensure_ascii=False))
-          PY
-      - name: Independently read exact public blockchain state and receipts
-        if: ${{ github.event_name == 'pull_request' }}
-        run: |
-          python - <<'PY'
-          import json,urllib.request,datetime as dt,hashlib,concurrent.futures
-          from decimal import Decimal
-          from pathlib import Path
-          from time import sleep
-          GOV='0x408ed6354d4973f66138c91495f2f2fcbd8724c3'
-          EVENT='0x712ae1383f79ac853f8d882153778e0260ef8f03b504e2866e0593e04d2b291f'
-          TRANSFER='ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef'
-          GT='0xe66747a101bff2dba3697199dcce5b743b454759'
-          GT_BURN='2b8f8d19f5ba3bec5b44deded3818a427895f308'
-          txs={99:'0x3a7421abc334d82f7da81512c182ac9c75d80007554b3c99cf3cc12b0758e176',
-              100:'0xa8ea4b2d438c82462ada1e24ed265d617963c667d4dcca3a67f94e1073cc5a3d',
-              'GT':'0x4d0e1a6c996f1e9720a1b87f9d12999eee65f0ee83c7f61456fc5992b03cb5e2'}
-          endpoints=['https://ethereum-rpc.publicnode.com','https://eth.llamarpc.com']
-          def now():return dt.datetime.now(dt.timezone.utc).isoformat()
-          def post(url,payload):
-              req=urllib.request.Request(url,json.dumps(payload).encode(),{'Content-Type':'application/json','User-Agent':'CMC100Research/1.0'},method='POST')
-              with urllib.request.urlopen(req,timeout=8) as r:
-                  raw=r.read(1500001)
-              if len(raw)>1500000:raise ValueError('oversized response')
-              return json.loads(raw),hashlib.sha256(raw).hexdigest()
-          def rpc(url,method,params):
-              response,sha=post(url,{'jsonrpc':'2.0','id':1,'method':method,'params':params})
-              if 'error' in response:raise ValueError(str(response['error'])[:250])
-              return {'method':method,'params':params,'result':response.get('result'),'response_sha256':sha,'observed_utc':now()}
-          def ethereum(url):
-              report={'endpoint':url,'states':{},'receipts':{},'errors':[]}
-              try:
-                  chain=rpc(url,'eth_chainId',[])
-                  if int(chain['result'],16)!=1:raise ValueError('not Ethereum mainnet')
-                  block=rpc(url,'eth_getBlockByNumber',['finalized',False])
-                  b=block['result']
-                  if not b or int(b['timestamp'],16)>dt.datetime.now(dt.timezone.utc).timestamp():raise ValueError('invalid block')
-                  report.update(chain=chain,block={'number':b['number'],'hash':b['hash'],'timestamp':b['timestamp'],'response_sha256':block['response_sha256']})
-                  for n in range(96,102):
-                      try:
-                          a=rpc(url,'eth_call',[{'to':GOV,'data':'0x3e4f49e6'+format(n,'064x')},b['number']])
-                          v=int(a['result'],16)
-                          report['states'][str(n)]={**a,'state_number':v,'executed_state_7':v==7}
-                      except Exception as e:report['errors'].append({'proposal':n,'error':str(e)[:250]})
-                      sleep(.25)
-                  for n,tx in txs.items():
-                      try:
-                          a=rpc(url,'eth_getTransactionReceipt',[tx]);r=a['result']
-                          if not r or r.get('transactionHash','').lower()!=tx.lower() or int(r.get('status','0x0'),16)!=1 or int(r['blockNumber'],16)>int(b['number'],16):raise ValueError('missing/mismatched/nonfinal receipt')
-                          matching=[]
-                          for log in r.get('logs',[]):
-                              topics=log.get('topics',[])
-                              if not topics or log.get('removed'):continue
-                              if n=='GT':
-                                  if log.get('address','').lower()==GT and topics[0].lower()=='0x'+TRANSFER and len(topics)==3 and topics[2][-40:].lower()==GT_BURN and int(log['data'],16)==int(Decimal('1987321.243152')*10**18):matching.append(log)
-                              elif log.get('address','').lower()==GOV and topics[0].lower()==EVENT:
-                                  v=topics[1] if len(topics)==2 else log.get('data')
-                                  if v and int(v,16)==n:matching.append(log)
-                          report['receipts'][str(n)]={**a,'matching_logs':matching,'exact_match':bool(matching)}
-                      except Exception as e:report['errors'].append({'tx':tx,'error':str(e)[:250]})
-                      sleep(.25)
-              except Exception as e:report['errors'].append({'endpoint_error':str(e)[:250]})
-              return report
-          alphabet='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz'
-          def tron_hex(s):
-              x=0
-              for a in s:x=x*58+alphabet.index(a)
-              raw=x.to_bytes(25,'big')
-              if hashlib.sha256(hashlib.sha256(raw[:-4]).digest()).digest()[:4]!=raw[-4:]:raise ValueError('base58 checksum mismatch')
-              return raw[1:21].hex()
-          tron_specs=[
-              ('BTT','4d9596617780e329bbd4e644ee0dffd780ec4cf3749f324d03eb98157eb04ae5','TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4','21621611510729.6'),
-              ('JST','0cb7d79bd0511ed98b061edb586bf36a868cb510158071ca6fbe3dc56ff86f93','TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9','170723144')]
-          def tron():
-              url='https://api.trongrid.io/wallet/gettransactioninfobyid'
-              out=[]
-              for sym,tx,token,amount in tron_specs:
-                  row={'symbol':sym,'url':url,'hash':tx,'exact_match':False}
-                  try:
-                      r,sha=post(url,{'value':tx})
-                      row.update(response=r,response_sha256=sha,observed_utc=now())
-                      dest=tron_hex('T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb')
-                      tok=tron_hex(token)
-                      matching=[]
-                      if r.get('id','').lower()==tx and r.get('receipt',{}).get('result')=='SUCCESS' and r.get('blockTimeStamp',0)<=dt.datetime.now(dt.timezone.utc).timestamp()*1000:
-                          for l in r.get('log',[]):
-                              ts=l.get('topics',[])
-                              if l.get('address','').lower().removeprefix('41')==tok and len(ts)==3 and ts[0].lower()==TRANSFER and ts[2][-40:].lower()==dest and int(l['data'],16)==int(Decimal(amount)*10**18):
-                                  matching.append(l)
-                      row.update(matching_logs=matching,exact_match=bool(matching))
-                  except Exception as e:row['error']=str(e)[:250]
-                  out.append(row)
-                  sleep(.5)
-              return out
-          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
-              eth_f=[ex.submit(ethereum,u) for u in endpoints]
-              tr_f=ex.submit(tron)
-              eth=[f.result() for f in eth_f];tr=tr_f.result()
-          result={'eth':eth,'tron':tr,'completed_utc':now(),'scope':'Read-only exact state and receipt checks. No execution of transactions or inferred downstream effects.'}
-          Path('/tmp/chain-gap-evidence.json').write_text(json.dumps(result,indent=2))
-          print('CHAIN_GAP_AUDIT',json.dumps({'ethereum':[{'endpoint':r['endpoint'],'states':{k:v['state_number'] for k,v in r['states'].items()},'receipt_matches':{k:v['exact_match'] for k,v in r['receipts'].items()},'errors':r['errors']} for r in eth],'tron':[{'symbol':r['symbol'],'exact_match':r['exact_match'],'error':r.get('error')} for r in tr]},ensure_ascii=False))
-          PY
-      - name: Preserve audited results and raw chain receipts
-        if: ${{ github.event_name == 'pull_request' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: gap-closure-evidence
-          path: |
-            /tmp/gap-delta.json
-            /tmp/gap-workbench.json
-            /tmp/chain-gap-evidence.json
-          retention-days: 7
