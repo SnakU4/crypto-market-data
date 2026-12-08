@@ -187,3 +187,56 @@ Weighted 6.685, rounded 6.7. Qualitative judgments, not calibrated model perform
 | Robustness | 10% | 9.0 | 204 tests, controlled replay, raw RPC artifact inspected; second endpoint and receipts unresolved |
 
 Weighted 7.025 rounded to 7.0. Qualitative judgments only. No new production run; enriched replay and manual findings after production cutoff remain distinct. The binding gap is original-source acquisition and independent exact-claim adjudication, not more pipeline modules.
+
+
+## 2026-12-08 – independent occurrence integration audit
+
+The last full research assessment is **7.375 → 7.4/10**, documented in
+[the frozen full-universe report](docs/intelligence/manual_inputs/20261208_full_universe_research.md).
+This is a qualitative assessment, not a new calibrated metric. No score increase is
+claimed for the integration below. The six weights and 70% / 90% acceptance
+thresholds are unchanged; **PARTIAL_RESEARCH** remains.
+
+[Read-only validation run 48126450142](https://github.com/SnakU4/crypto-market-data/actions/runs/48126450142):
+211 tests passed, including original frozen ledger and latest ledger replay,
+workbench integration and negative controls for time, source independence,
+candidate changes, contradictory reviews and invalid transfer logs.
+
+| Source ledger | Verification cutoff UTC | Original candidate rows | Exact scoped occurrence confirmations |
+| --- | --- | ---: | ---: |
+| 05:30:08 frozen | 05:30:08 | 33 | 0 |
+| 05:30:08 frozen | 18:02:54, retrospective only | 33 | 1 (ATOM proposal occurrence) |
+| 17:13:11 production | 17:13:11 | 41 | 2 (JST/BTT transfer logs) |
+| 17:13:11 production | 18:02:54, retrospective only | 41 | 3 (ATOM/JST/BTT) |
+
+The independent ATOM review already existed; the new later scope adjudication
+does not invent a new source read or backdate it. ATOM proposal existence is
+not adoption or changed emissions. BTT and JST raw RPC artifact member has
+been preserved losslessly and hash-checked against the downloaded Actions
+artifact. Exact candidate fingerprints, asset and token contract, transaction
+hash, successful receipt, zero-address destination and integer amounts match.
+Only those transfer occurrences are counted, not funding, supply reduction or
+price effects. UNI Governor state 7 remains partial evidence; downstream
+execution and balances are not independently validated. The automatic
+collector/dossier verification counters are still separate and unchanged.
+
+Targeted follow-up: BNB and GT explorer receipts, the direct CRO proposal
+explorer/REST response, and AAVE's original follow-up governance body could
+not be independently retrieved. No new confirmations were promoted from
+these searches. Kraken's public incident history provides a substantive,
+exactly timestamped TEL migration-completion update (December 4 at 21:32 UTC)
+and its support notice supplies the old/new Polygon contract identities.
+One new source annotation is appended at 18:09:23 UTC, after the above
+integration test; it is not included in the replay metrics. Same operator,
+not independent confirmation or a chain-wide execution check.
+
+Latest captured corpus (17:13:11): 2,803/6,993 substantive leads (40.08%),
+100/100 contextualized assets, 31/100 with dated seven-day context. Different
+capture and denominator from the full-universe replay (2,569/11,007; 30/100);
+not a controlled quality improvement. At fixed latest denominator the
+70% threshold still needs 2,093 more substantive existing rows; 90% of 41
+requires 37 verified candidate rows. The new implementation has a supported
+path for scoped non-execution external reviews and the two archived TRON
+receipts; other execution evidence types require validated proof, not a
+reviewer assertion alone. Broad original-source deepening and fresh material
+evidence for the 69 other assets remain unfinished.

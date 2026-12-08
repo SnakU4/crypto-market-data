@@ -233,7 +233,8 @@ def build(root,cutoff=None):
         "source_fingerprints":{"manifest":digest(manifest),"candidate_ledger":digest(ledger),
             "coverage_audit":digest(audit),"news_coverage":digest(news),"market_snapshot":digest(market)},
         "counts":counts,"rejected_reviews":dict(rejects),
-        "original_metrics":{"canonical_leads":audit["evidence_counts"]["canonical_research_leads"],
+        "original_metrics":{"verification_cutoff_utc":gate.get("verification_cutoff_utc",gate["asof_utc"]),
+            "canonical_leads":audit["evidence_counts"]["canonical_research_leads"],
             "substantive_leads":audit["evidence_counts"]["substantive_source_excerpt_leads"],
             "substantive_share":audit["research_quality_gate"]["substantive_context_share"],
             "independently_verified_event_occurrences":gate["counts"]["independently_verified_event_occurrences"],
@@ -242,7 +243,7 @@ def build(root,cutoff=None):
             "original_target_substantive_fraction":gate["acceptance"]["target_substantive_source_fraction"]},
         "original_weights":{"breadth":20,"source_quality":20,"depth":25,"freshness_pit":15,"novelty":10,"robustness":10},
         "research_quality_status":"PARTIAL_RESEARCH","research_9_out_of_10_certified":False,
-        "limits":"A reviewer assessment is not automatic independent fact validation. Excerpt screening, planned searches and missing news do not prove external investigation or event absence. No changes to legacy counters or forecasting.",
+        "limits":"A reviewer assessment is not automatic independent fact validation. Excerpt screening, planned searches and missing news do not prove external investigation or event absence. Occurrence gate imports only separately scoped exact candidate evidence at its own cutoff. Collector-only verification and price-effect claims remain distinct; forecasting unchanged.",
         "assets":tasks,"claims":result_rows}
 
 
