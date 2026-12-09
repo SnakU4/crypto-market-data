@@ -1,0 +1,127 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T120547Z_cake_the_flip_outcome_rollout",
+  "source_cutoff_utc": "2026-12-09T02:55:54Z",
+  "review_scope": "Targeted review of the high-priority PancakeSwap The Flip governance and tokenomics candidates. Verifies the Snapshot outcome and tests the announced fee/emission changes against official rollout reporting and independent on-chain observations.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:ba7ad8ffd1392a010677e0",
+      "cmc_id": 7186,
+      "candidate_snapshot": {
+        "event_id": "MC:ba7ad8ffd1392a010677e0",
+        "cmc_id": 7186,
+        "category": "GOVERNANCE",
+        "title": "The Flip: Liquidity Should Get Paid More, The Kitchen proposes raising the LP fee share to 88%",
+        "source_url": "https://snapshot.box/#/s:cakevote.eth/proposal/0x177e9b0ea5955a01ea832dd36cf3ad7bcbbb24c14d6e7e74656b736fc57ce251",
+        "source_excerpt": "PancakeSwap governance asked veCAKE holders to approve a higher LP fee share for v3 and Infinity pools and lower CAKE emissions.",
+        "publication_utc": "2026-10-21T07:52:22Z",
+        "first_observed_utc": "2026-12-09T02:55:18Z"
+      },
+      "reviewed_utc": "2026-12-09T12:05:47Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "PancakeSwap's own October 2026 Kitchen Report says the Snapshot vote closed in favor on Oct 24. BlockPinned independently reports the final vote as 3,037,343.96 CAKE For (70.92%) and 1,245,165.03 Against (29.08%) from 43 wallets, or 1.28% of CAKE outside the burn address. The large late For vote means the result should be reported together with the low participation and concentration; Snapshot is a tokenholder signal, not an on-chain execution. The forum proposal describes the 88/12 v3/Infinity fee split, stepwise emissions plan, and Pantry destination for the remaining emissions.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "PancakeSwap Kitchen Report — October 2026",
+          "url": "https://blog.pancakeswap.finance/articles/kitchen-report-october-2026",
+          "access_status": "SEARCH_RESULT_BODY",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "Official report search result says the governance vote on The Flip closed in favor on Oct 24; v3 and Infinity LPs will keep 88% of swap fees, remaining 12% goes to Treasury, and rollout is scheduled to begin in November."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "PancakeSwap Governance Forum",
+          "url": "https://forum.pancakeswap.finance/t/proposal-discussion-the-flip-liquidity-should-get-paid-more/1658",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "The proposal says 88% LP / 12% Treasury on v3 and Infinity across 11 chains, v2 unchanged, and planned emissions fall from 22,500 to 7,000 CAKE/day with the remainder directed to the Pantry. It states the fee split was proposed for community discussion before a Snapshot vote."
+        },
+        {
+          "role": "INDEPENDENT_ONCHAIN_RESEARCH",
+          "publisher": "BlockPinned Terminal — PancakeSwap",
+          "url": "https://terminal.blockpinned.com/en/cake/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "BlockPinned reports exact Snapshot tally and dates it closed Oct 24 08:07 UTC, says no minimum participation threshold, and notes one wallet supplied 70.30% of total For votes. It separately cites on-chain measurements of actual rollout and emissions."
+        }
+      ],
+      "exact_confirmed_claim": "The Flip passed PancakeSwap's Snapshot vote on Oct 24, 2026. The reported tally is 3,037,343.96 CAKE For (70.92%) and 1,245,165.03 Against (29.08%), cast by 43 wallets; total participation was 1.28% of CAKE outside the burn address, with one wallet representing 70.30% of For votes.",
+      "independence_rationale": "PancakeSwap's official October report confirms the vote passed and the planned rollout; BlockPinned independently reads the Snapshot outcome and on-chain fee configuration. The result is a governance approval, not proof that every deployment or emission change executed.",
+      "economic_mechanism": "The proposal shifts v3 and Infinity swap-fee allocation toward LPs (88%) and retains 12% for Treasury; v2 remains unchanged. It pairs that with staged reduction of CAKE emissions and a Pantry allocation. These are separate levers: the fee split changes protocol/LP value distribution, whereas emissions affect supply. The vote itself creates no cash flow, mint, burn, or direct claim for CAKE holders.",
+      "uncertainty": "Snapshot has no minimum participation level according to the reviewed analysis; one wallet supplied 70.30% of For votes. The precise final emissions implementation is treated separately from the approved proposal. No token-holder price effect is asserted.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "execution_reference": null,
+      "gate_matches_material_claim": true,
+      "gate_scope": "SNAPSHOT_VOTE_OUTCOME",
+      "gate_scope_rationale": "This review confirms the proposal passed and documents the tally/participation. It does not mark the fee split or emission reductions as fully implemented."
+    },
+    {
+      "event_id": "MC:4aadde2b3e187fbc1c6c72",
+      "cmc_id": 7186,
+      "candidate_snapshot": {
+        "event_id": "MC:4aadde2b3e187fbc1c6c72",
+        "cmc_id": 7186,
+        "category": "TOKENOMICS",
+        "title": "The Flip: Liquidity Should Get Paid More, The Kitchen proposes raising the LP fee share to 88%",
+        "source_url": "https://snapshot.box/#/s:cakevote.eth/proposal/0x177e9b0ea5955a01ea832dd36cf3ad7bcbbb24c14d6e7e74656b736fc57ce251",
+        "source_excerpt": "PancakeSwap The Flip proposes increasing v3/Infinity LP fee share to 88% and reducing CAKE emissions.",
+        "publication_utc": "2026-10-21T07:52:22Z",
+        "first_observed_utc": "2026-12-09T02:55:18Z"
+      },
+      "reviewed_utc": "2026-12-09T12:05:47Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "PARTIALLY_CORROBORATED",
+      "reason": "BlockPinned's on-chain research states that by Nov 17 the 12% Treasury protocol share had been activated on 1,582 Ethereum v3 pools and 957 Arbitrum v3 pools, and PancakeSwap had announced 9 of 10 non-BNB step-one networks switched; its checked set of 81 BNB Chain farm pools remained at 32–34%, so the BNB step was not observed then. The same review says the announced step-one emissions decrease had not appeared in on-chain emission parameters by Nov 17. A separate Nov 27 MasterChef v2 timelock change reduced gross farm emissions by an estimated 18.38%, but BlockPinned says the examined PancakeSwap posts did not firmly link it to The Flip; estimated CAKE reaching market from three pools fell 28.28%, not confirmed by outgoing transfers. Thus fee split rollout is partially evidenced, while the full multi-chain/BNB fee change and promised emissions target are not established.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "PancakeSwap Governance Forum",
+          "url": "https://forum.pancakeswap.finance/t/proposal-discussion-the-flip-liquidity-should-get-paid-more/1658",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "Proposal scope and planned rollout: 88/12 v3/Infinity fees, v2 unchanged, emissions staged to 11,000 and then 7,000 CAKE/day, with Pantry funds."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "PancakeSwap Kitchen Report — October 2026",
+          "url": "https://blog.pancakeswap.finance/articles/kitchen-report-october-2026",
+          "access_status": "SEARCH_RESULT_BODY",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "Official report confirms vote passed and says roll-out would begin in November, with chains moving one by one over approximately three months."
+        },
+        {
+          "role": "INDEPENDENT_ONCHAIN_RESEARCH",
+          "publisher": "BlockPinned Terminal — PancakeSwap",
+          "url": "https://terminal.blockpinned.com/en/cake/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "Dated Nov 17 on-chain measurements: 1,582 Ethereum and 957 Arbitrum pools had a 12% protocol fee; 9/10 step-one networks announced switched; 0/81 checked BNB farm pools at 12%. The source says emission parameters had not yet changed as of Nov 17."
+        },
+        {
+          "role": "INDEPENDENT_ONCHAIN_RESEARCH",
+          "publisher": "BlockPinned CAKE News",
+          "url": "https://terminal.blockpinned.com/en/news/token/cake/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:05:47Z",
+          "exact_claim_evidence": "On Nov 27 the MasterChef v2 timelock changed emission parameters; estimated gross farm emissions fell 18.38% and estimated allocations to three market-reaching pools fell 28.28%. BlockPinned explicitly says attribution to The Flip is unconfirmed and the estimated market flow is not yet confirmed from outgoing transfers."
+        }
+      ],
+      "exact_confirmed_claim": "By BlockPinned's dated Nov 17 measurements, the 88/12 fee configuration had reached 1,582 Ethereum and 957 Arbitrum v3 pools and PancakeSwap had announced 9/10 non-BNB step-one networks switched; the checked BNB Chain pools remained on the old fee share, and the planned step-one emission parameter decrease was not yet observed.",
+      "independence_rationale": "The protocol forum and October report establish the intended change; independent on-chain analysis measures actual pool parameters and timelock execution. The evidence dates are preserved; Nov 27 emission changes are not attributed to The Flip without a direct source link.",
+      "economic_mechanism": "The 88/12 split transfers a larger share of v3/Infinity swap fees to LPs and leaves 12% protocol revenue to Treasury; v2's 23% burn share remains intact. The proposal's emission cuts would lower CAKE creation, but they are a distinct implementation path. Treasury revenue used to buy back CAKE is not automatically a burn; the official report says non-stablecoin treasury share keeps buying back CAKE, without establishing burn of repurchased CAKE.",
+      "uncertainty": "The on-chain rollout measurements are dated Nov 17, not a Dec 9 direct chain query. The 9/10 status is based on PancakeSwap's rollout announcement. The separate Nov 27 emission change may have another cause; estimated market allocations have not been reconciled to outgoing token transfers. No full current configuration across 11 networks, total CAKE supply impact or price effect is independently verified.",
+      "unresolved_contradiction": true,
+      "asserts_execution": false,
+      "execution_reference": null,
+      "gate_matches_material_claim": true,
+      "gate_scope": "PARTIAL_FEE_SPLIT_ROLLOUT",
+      "gate_scope_rationale": "There is direct on-chain evidence of the fee-share change on Ethereum/Arbitrum and a dated report that 9/10 non-BNB networks switched. BNB remained unchanged in the checked set and the emission reduction was not yet attributed or fully observed. This is partial rollout evidence, not full implementation."
+    }
+  ],
+  "asset_searches": []
+}
