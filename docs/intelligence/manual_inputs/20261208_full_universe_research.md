@@ -114,3 +114,8 @@ Seit dem Abendbericht liegen zehn neue append-only Finding-Einträge in `finding
 Der aktuelle Default-Branch-Gate-Stand bleibt davon getrennt: 4 von 48 Kandidatenansprüchen sind als unabhängige exakte Vorkommnisse anerkannt; 17 Ansprüche haben eine sekundäre Quellenprüfung. 48 Kandidaten bleiben laut Gate excerpt-basiert und nicht qualitätsverifiziert. Die neuen manuellen Reviews sind inhaltlich nützlich, erfüllen aber nicht durchgängig die maschinenprüfbaren Quellen-Hash- und Gate-Zuordnungsfelder. Deshalb wird der Gate-Zähler nicht aus den Review-Bezeichnungen hochgerechnet.
 
 Das aktualisierte Scorecard-Urteil beträgt **7,8/10**, weiterhin `PARTIAL_RESEARCH`. Der neue Stand hebt nur Faktentiefe und Neuheit moderat an; der 70%-Korpustest und das 90%-Kandidaten-Gate sind nicht erreicht. Die vollständige Neubewertung und die getrennten Zähler stehen in [RESEARCH_QUALITY_SCORECARD.md](../../../RESEARCH_QUALITY_SCORECARD.md).
+
+
+### Retrospective source-capture follow-up after the workflow cutoff
+
+A new hash-backed review was added at [20261209T194810Z_arbitrum_proposal_source_capture.json](semantic_reviews/20261209T194810Z_arbitrum_proposal_source_capture.json). It confirms the specific Binance-authored proposal occurrence across the Foundation forum, a Tally-linked on-chain proposal/vote record and independent BlockPinned reporting. Hashes identify the exact extracted page-text captures. The forum, Snapshot and on-chain publication dates are kept distinct; vote passage and queueing are not treated as final delivery. The review time (19:48:10Z) is later than the run's gate cutoff, so the latest 4/48 count remains unchanged. It can only be evaluated at a later cutoff; no workflow was started.
