@@ -1,17 +1,11 @@
 name: 03 - Quality Tests
 on:
+
   workflow_dispatch:
-  pull_request:
-    types: [opened]
-    branches: [main]
-    paths:
-      - 'tests/experiments/mass_enrichment_benchmark.py'
 permissions:
   contents: read
-  actions: read
 jobs:
   offline-tests:
-    if: ${{ github.event_name != 'pull_request' || github.head_ref == 'research/mass-enrichment-benchmark-20261209' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -32,22 +26,3 @@ jobs:
           assert all(r['verification_note'] and r['first_observed_utc'] for r in events)
           print('Audited manual source annotations:',len(events))
           PY
-
-      - name: Download exact archived read-only source artifact
-        if: ${{ github.event_name == 'pull_request' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh run download 48216795788 --repo SnakU4/crypto-market-data --name CMC100-Free-Open-Intelligence-Evidence --dir /tmp/frozen-cmc-artifact
-          echo "04af003c55d78f95f83218d86c241c4f112e8c7b41d6bfb7227001f4e87e84f2  /tmp/frozen-cmc-artifact/export/evidence_index.jsonl" | sha256sum --check
-      - name: Execute representative 1000-row fixed-denominator enrichment test
-        if: ${{ github.event_name == 'pull_request' }}
-        run: |
-          python tests/experiments/mass_enrichment_benchmark.py --artifact /tmp/frozen-cmc-artifact --market docs/latest.json --out /tmp/mass-enrichment --network
-      - name: Preserve all 1000 individual outcomes and summary
-        if: ${{ github.event_name == 'pull_request' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: mass-enrichment-benchmark
-          path: /tmp/mass-enrichment/
-          retention-days: 7
