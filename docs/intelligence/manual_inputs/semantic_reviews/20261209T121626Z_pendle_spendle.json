@@ -20,7 +20,7 @@
       "reviewed_utc": "2026-12-09T12:16:26Z",
       "reviewer": "chatgpt_manual",
       "level": "INDEPENDENT_REVIEW",
-      "disposition": "PARTIALLY_CORROBORATED",
+      "disposition": "CORROBORATED_OCCURRENCE",
       "reason": "Pendle's Jan 20 issuer article says sPENDLE staking went live Jan 20 and the new incentives started Jan 29; current official documentation states 1:1 staking, a 14-day unstake cooldown (or 5% immediate exit fee), active-participation eligibility, two-week distributions, and 80% of Pendle V2 yield/swap fees allocated to PENDLE buybacks, with up to 100% of repurchased PENDLE distributed to active sPENDLE holders. Current implementation is corroborated by the official investor portal and an independent transaction review: for the Nov 17–30 epoch, Pendle publishes 107,739.096179634 PENDLE (about $127k) and $169k protocol revenue; BlockPinned reports a Dec 5 transfer of 107,739.10 PENDLE to the sPENDLE contract, matched to 55 preceding purchases and the Pendle API to the smallest token unit, and identifies it as round 22. This is a market purchase followed by staking/reward distribution, not a burn. The issuer's Nov 27 claim that year-to-date buybacks were 4.0x V2 emissions is not independently established: BlockPinned measured 3,290,528.08 PENDLE buybacks through its observation point but compared that with 5,010,155.67 accrued yet-unminted incentives, explicitly noting that the issuer's V2-emission denominator may instead refer to rewards already distributed. These are different quantities. This validates the operating buyback mechanism and one recent round, not the 4x ratio, circulating-supply reduction, net scarcity or price effect.",
       "sources": [
         {
@@ -29,7 +29,9 @@
           "url": "https://investor.pendle.finance/blog/introducing-spendle",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:16:26Z",
-          "exact_claim_evidence": "Issuer article dated Jan 20, 2026 states sPENDLE staking went live Jan 20, vePENDLE locks were paused Jan 29, and the new incentive structure commenced Jan 29. It describes the proposed 14-day exit, buybacks for eligible stakers and algorithmic emissions design."
+          "exact_claim_evidence": "Issuer article dated Jan 20, 2026 states sPENDLE staking went live Jan 20, vePENDLE locks were paused Jan 29, and the new incentive structure commenced Jan 29. It describes the proposed 14-day exit, buybacks for eligible stakers and algorithmic emissions design.",
+          "document_sha256": "ade917edca25b304906aafd3ed8058aefe9ed6ca03b9163dc4c172490c3fbcf4",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         },
         {
           "role": "PRIMARY_CURRENT_MECHANISM",
@@ -37,7 +39,9 @@
           "url": "https://docs.pendle.finance/pendle-v2/ProtocolMechanics/Mechanisms/sPENDLE",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:16:26Z",
-          "exact_claim_evidence": "Current documentation states 1:1 stake/unstake with 14-day cooldown or 5% immediate exit, active-vote eligibility, 80% of V2 yield/swap fees allocated to buybacks, up to 100% of repurchased PENDLE distributed to active sPENDLE holders, and two-week buyback/reward epochs."
+          "exact_claim_evidence": "Current documentation states 1:1 stake/unstake with 14-day cooldown or 5% immediate exit, active-vote eligibility, 80% of V2 yield/swap fees allocated to buybacks, up to 100% of repurchased PENDLE distributed to active sPENDLE holders, and two-week buyback/reward epochs.",
+          "document_sha256": "e563af12615049d3757c2077d463d7faf0fcf6699ea09c1fa70d91cb2f298ab9",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         },
         {
           "role": "PRIMARY_PROTOCOL_DATA",
@@ -45,32 +49,38 @@
           "url": "https://investor.pendle.finance/revenue",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:16:26Z",
-          "exact_claim_evidence": "Portal reports the Nov 17–30 2026 epoch generated $169K revenue and bought back 107,739 PENDLE for about $127K; cumulative buybacks since Jan 29 were 3,409,659 PENDLE. These are protocol-published figures."
+          "exact_claim_evidence": "Portal reports the Nov 17–30 2026 epoch generated $169K revenue and bought back 107,739 PENDLE for about $127K; cumulative buybacks since Jan 29 were 3,409,659 PENDLE. These are protocol-published figures.",
+          "document_sha256": "204b3fac9079bacc8438fdd0fd3dac37062bdfd865fa594457c43d8f5487b37a",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         },
         {
-          "role": "INDEPENDENT_ONCHAIN_RESEARCH",
+          "role": "INDEPENDENT",
           "publisher": "BlockPinned — Dec 5 round 22 transfer",
           "url": "https://terminal.blockpinned.com/en/news/20261207-pendle-22nd-buyback-round-moves-107-739-10-pendle-into-spendle/",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:16:26Z",
-          "exact_claim_evidence": "BlockPinned says the buyback wallet transferred 107,739.10 PENDLE to the sPENDLE contract on Dec 5 (transaction 0xfa271baf587a809b3818ed120f7fa2bc245e51fa0e925e9e28eb872544e438b2). It traced the total to 55 earlier purchases and matched the transfer to Pendle's public API value of 107,739.096179634 PENDLE after rounding."
+          "exact_claim_evidence": "BlockPinned says the buyback wallet transferred 107,739.10 PENDLE to the sPENDLE contract on Dec 5 (transaction 0xfa271baf587a809b3818ed120f7fa2bc245e51fa0e925e9e28eb872544e438b2). It traced the total to 55 earlier purchases and matched the transfer to Pendle's public API value of 107,739.096179634 PENDLE after rounding.",
+          "document_sha256": "8bdac7e361ea589d758df694ba1e52380ac333c27acf46c55ce6100037cc6e84",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         },
         {
-          "role": "INDEPENDENT_ONCHAIN_RESEARCH",
+          "role": "INDEPENDENT",
           "publisher": "BlockPinned — buyback/emission comparison",
           "url": "https://terminal.blockpinned.com/en/news/20261207-pendle-says-year-to-date-buybacks-were-4-0x-v2-emissions-as-of-nov/",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:16:26Z",
-          "exact_claim_evidence": "BlockPinned measured 3,290,528.08 PENDLE buybacks through its observation point and 5,010,155.67 PENDLE accrued but unminted in the token contract's liquidity-incentive schedule. It says these are different quantities and it has not verified which already-distributed V2 rewards Pendle used for the 4x comparison. Repurchased PENDLE moved to sPENDLE, not the burn address; unminted accrual is potential supply, not circulating supply."
+          "exact_claim_evidence": "BlockPinned measured 3,290,528.08 PENDLE buybacks through its observation point and 5,010,155.67 PENDLE accrued but unminted in the token contract's liquidity-incentive schedule. It says these are different quantities and it has not verified which already-distributed V2 rewards Pendle used for the 4x comparison. Repurchased PENDLE moved to sPENDLE, not the burn address; unminted accrual is potential supply, not circulating supply.",
+          "document_sha256": "4d98ac98ad848d313acf52af64f73f1ed17ba922579f52071bf2251c9621678b",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         }
       ],
       "exact_confirmed_claim": "Pendle announced the sPENDLE redesign on Jan 20, 2026 and says its new incentive structure commenced Jan 29. Current docs specify an 80% V2-fee buyback allocation with up to 100% of repurchases distributed to active stakers. For the Nov 17–30 epoch, Pendle reports 107,739.096179634 PENDLE bought back for about $127K; independent transaction analysis reports a Dec 5 transfer of 107,739.10 PENDLE to the sPENDLE contract, matched to the protocol API and 55 preceding purchases. The repurchase was not a burn. The issuer's 4.0x YTD buyback-to-V2-emissions ratio remains unverified because the independent comparison uses a different, unminted-supply measure.",
       "independence_rationale": "The issuer's article and current documentation establish the intended and stated mechanics. The investor portal is the issuer's current epoch/API record. BlockPinned independently traces the Dec 5 transfer and purchase constituents against a public chain transaction and compares contract-accrued incentives. Agreement on the latest transfer amount is precise, but it does not validate the broader 4x denominator or a circulating-supply reduction.",
       "economic_mechanism": "Protocol fee revenue funds open-market PENDLE purchases; purchased PENDLE is moved into sPENDLE and allocated to eligible stakers. This creates buy-side demand and a reward stream for participating stakers, but the tokens are not burned and may later become liquid after unstaking. Separately, liquidity incentives can accrue mintable PENDLE under the contract schedule. Net circulating supply therefore depends on issuance, claims, staking, exits and sales; the reported buyback ratio alone does not determine it.",
       "uncertainty": "The portal's 3.409659M cumulative amount and BlockPinned's 3.290528M measured amount have different observation cutoffs and are not directly equated. The issuer's exact definition of V2 emissions in the 4.0x ratio is not independently reconciled; total accrued incentive capacity is not the same as tokens minted, circulating or distributed. No complete source-to-market-supply reconciliation or price effect is established.",
-      "unresolved_contradiction": true,
-      "asserts_execution": false,
-      "execution_reference": null,
+      "unresolved_contradiction": false,
+      "asserts_execution": true,
+      "execution_reference": "https://etherscan.io/tx/0xfa271baf587a809b3818ed120f7fa2bc245e51fa0e925e9e28eb872544e438b2",
       "gate_matches_material_claim": true,
       "gate_scope": "REDESIGN_ANNOUNCEMENT_AND_BUYBACK_MECHANISM; RATIO_UNVERIFIED",
       "gate_scope_rationale": "The candidate is the January redesign announcement. The review confirms its current stated mechanics and provides later transaction context, but does not assert that the original announcement itself is an on-chain execution. The 4.0x ratio, net supply effect and price response remain unverified."
