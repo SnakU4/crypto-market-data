@@ -1,0 +1,152 @@
+{
+  "schema_version": "cmc100-fixed-corpus-mass-enrichment-benchmark-v1",
+  "source_commit": "bb2f2484c51fa2ed1594049b3258bf27fa129f84",
+  "source_cutoff_utc": "2026-12-09T02:55:54Z",
+  "source_run": 48216795788,
+  "source_artifact_id": 16243218740,
+  "source_export_sha256": "04af003c55d78f95f83218d86c241c4f112e8c7b41d6bfb7227001f4e87e84f2",
+  "source_export_rows": 14751,
+  "excluded_adaptive_rows": 196,
+  "canonical_rows": 14555,
+  "original_substantive_rows": 2918,
+  "flat_population": 11637,
+  "sample": {
+    "n": 1000,
+    "selection": "lowest SHA256(seed+evidence_id) across all originally non-substantive canonical rows, no replacement",
+    "seed": "cmc100-mass-enrichment-v1:",
+    "ordered_ids_sha256": "292239f65b5a2a6e622fb90f5622f18669f0c0657252102eb89456e0d3748175",
+    "google_rows": 941,
+    "direct_rows": 59,
+    "scope_counts": {
+      "ASSET_CANDIDATE": 854,
+      "SECTOR": 89,
+      "GLOBAL_UNRESOLVED": 57
+    },
+    "google_title_suffix_counts": {
+      "X": 310,
+      "Reddit": 164,
+      "UNKNOWN": 222
+    }
+  },
+  "validation": {
+    "run": 48237468376,
+    "job": 148076012626,
+    "artifact_id": 16253306608,
+    "artifact_zip_sha256": "3ae407dfb7747d854aaae37b945e8812fa4086d38399ba7bdf2ff28e1e49e441",
+    "rows_jsonl_sha256": "0d756f328cf5e701a18ba46678e56891c659f74a0b7bd5ca92dc6c29cf15ee0a",
+    "completed_utc": "2026-12-09T05:38:10.898406Z",
+    "unit_tests_passed": 211,
+    "manual_annotations_audited": 96,
+    "unique_sample_rows_checked": 1000
+  },
+  "automated_results": {
+    "status_counts": {
+      "OPAQUE_LINK_CIRCUIT_OPEN": 941,
+      "HTTP_429": 1,
+      "HTTP_403": 5,
+      "HTTP_404": 14,
+      "NO_SUBSTANTIVE_BODY": 4,
+      "HOST_CIRCUIT_OR_CAP": 15,
+      "BODY_SIZE_LIMIT": 9,
+      "NON_ARTICLE_IMAGE_URL": 4,
+      "TITLE_IDENTITY_NOT_CONFIRMED": 3,
+      "TITLE_IDENTITY_OR_DATE_MISMATCH": 1,
+      "STRICT_BODY_ENRICHMENT": 2,
+      "PUBLISHER_TIME_NOT_CONFIRMED": 1
+    },
+    "archive_exact_title_or_url_candidates": 13,
+    "automated_archive_success": 0,
+    "previous_google_resolution_attempts": 64,
+    "previous_google_resolution_successes": 0,
+    "recent_failed_resolutions_36h": 32,
+    "google_circuit_open": true,
+    "opaque_google_live_attempts": 0,
+    "direct_eligible_attempts": 40,
+    "release_api_attempts": 21,
+    "direct_html_attempts": 19,
+    "release_api_strict_pass": 2,
+    "direct_html_strict_pass": 0,
+    "strict_pass_rows": 2,
+    "strict_pass_rate": 0.002,
+    "success_ids": [
+      "research:7e05cbed2359d4f50a",
+      "research:812705c31d765828e0"
+    ],
+    "target_rows": 700,
+    "target_met": false,
+    "production_rows_changed": 0,
+    "new_leads": 0
+  },
+  "economic_audit": {
+    "automated_strict_successes_reviewed": 2,
+    "economically_substantive_new_findings_among_those": 0,
+    "findings": [
+      {
+        "id": "research:7e05cbed2359d4f50a",
+        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+        "finding": "Actual release API body provides changelog and download links. No specific economic, protocol or security change established by the returned text."
+      },
+      {
+        "id": "research:812705c31d765828e0",
+        "url": "https://github.com/radixdlt/babylon-node/releases/tag/v1.4.0.0-RC1",
+        "finding": "Actual release API body is licensing boilerplate. No specific release change or token relevance established."
+      }
+    ],
+    "limits": "Only the two automatically accepted rows are economically audited exhaustively. No population-level estimate of economically relevant rows."
+  },
+  "manual_followup": {
+    "same_sample_title_searches": 12,
+    "original_or_near_publisher_page_open_attempts": 8,
+    "full_target_bodies_from_these": 0,
+    "category_pages_opened_but_stale": 2,
+    "other_searches_without_matching_original_body": 2,
+    "examples": [
+      {
+        "id": "expanded:1a24ab62fba9022ce7",
+        "url": "https://www.cryptotimes.io/2026/12/08/avalanche-unveils-proof-of-concept-for-quantum-resistance/",
+        "result": "Indexed Avalanche headline mapped to CMC 3794 (ATOM), not AVAX. Original page inaccessible. Never promote this association."
+      },
+      {
+        "id": "expanded:530fa73ea6dee04f8e",
+        "url": "https://blockchainnews.azurewebsites.net/news/20261208-price-prediction-uni-392-tests-support-as-bearish-structure",
+        "result": "UNI price commentary has CMC IDs 6636 (DOT) and 7083 (UNI). Original page inaccessible; DOT association unsupported."
+      }
+    ],
+    "archive_candidate_review": {
+      "candidate_rows_reviewed": 13,
+      "manual_exact_same_publisher_body_links": 2,
+      "links": [
+        {
+          "id": "adjacent:9a36b8e7e2785d7a4c",
+          "matched_existing_id": "research:0f1c37319ad289af50",
+          "source_url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "original_publisher_body_opened_in_followup": true,
+          "source_publication_date": "2026-12-07",
+          "archived_feed_time": "2026-12-07T08:30:00Z",
+          "lead_feed_time": "2026-12-07T08:30:46Z",
+          "finding": "Same title, publisher and calendar day; 18 initiatives and a timetable for a permanent regime for tokenised securities by mid-2028. The archived direct source already contains substance. Missing alias was an automated false negative. Exact UTC not displayed on newly read page; do not claim new timestamp confirmation."
+        },
+        {
+          "id": "adjacent:6078f026ff0e72b995",
+          "matched_existing_id": "research:ab2794ba87a69d1fa9",
+          "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "archived_feed_time": "2026-12-08T19:45:07Z",
+          "lead_feed_time": "2026-12-08T19:45:07Z",
+          "finding": "Same title, publisher and feed timestamp, archived article body already available. Missing alias was an automated false negative. Not a new source read or independent information; no direct token effect."
+        }
+      ],
+      "remaining_candidates": "Feed summaries, cross-publisher syndication, different asset mapping or noisy text. Not counted as strict same original body matches."
+    },
+    "primary_source_contrast": {
+      "targeted_examples": [
+        "Next Technology Holding SEC original filing identified; body access failed",
+        "SBI Seturion original investment announcement located; HTML body access failed",
+        "Stacks original rollout page read but returned older July snapshot; cannot establish December status",
+        "Bank of England original December 7 release read, confirms primary source of existing archive pair"
+      ],
+      "new_strict_pass_added": 0,
+      "limit": "Targeted manual checks are not a second random sample and are not combined into the automatic 2/1000 result. BoE and TechCrunch matches are duplicate source links rather than newly discovered independent events."
+    }
+  },
+  "decision": "Do not scale opaque-headline mass enrichment as implemented. Original 70% full-corpus threshold, 90% candidate threshold, six weights and all raw data remain unchanged. The experiment is not a new quality-score audit and makes no claim of general impossibility. No paid external API, no credential workaround, no inaccessible source treated as read; built-in read-only GitHub token used only to retrieve repository-owned artifact."
+}
