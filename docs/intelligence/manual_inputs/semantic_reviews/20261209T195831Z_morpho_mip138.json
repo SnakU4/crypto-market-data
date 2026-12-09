@@ -1,0 +1,69 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T195831Z_morpho_mip138",
+  "source_cutoff_utc": "2026-12-09T19:28:56Z",
+  "review_scope": "Targeted review of the Morpho MIP 138 governance candidate. Confirms only the proposal occurrence and stated risk mechanism. Distinguishes the proposed parameter change from voting outcome and implementation.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:b8f6b8e5c4ea31c7341cde",
+      "cmc_id": 34104,
+      "candidate_snapshot": {
+        "event_id": "MC:b8f6b8e5c4ea31c7341cde",
+        "cmc_id": 34104,
+        "category": "GOVERNANCE",
+        "title": "MIP 138 - Enable a liquidation cursor of 0 on Morpho Midnight",
+        "source_url": "https://snapshot.box/#/s:morpho.eth/proposal/0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
+        "source_excerpt": "Proposal to enable a liquidation cursor of 0 on Morpho Midnight. Markets created with this cursor have a liquidation incentive factor (LIF) of 1: a liquidator repays debt and receives collateral of exactly the same value at the oracle price, no additional bonus. Morpho Blue is not affected.",
+        "publication_utc": "2026-12-08T09:02:26Z",
+        "first_observed_utc": "2026-12-09T19:28:40Z"
+      },
+      "reviewed_utc": "2026-12-09T19:58:31Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "The Morpho Association's Dec 5 forum post is the primary proposal record. It proposes enabling a zero liquidation cursor on Morpho Midnight, producing a liquidation incentive factor (LIF) of 1 and no liquidation bonus at the oracle price. The option is opt-in per market and fixed at market creation: existing markets retain cursor 0.3; future markets could choose 0 or 0.3. The proposal says zero cursor is intended for collateral that cannot be liquidated onchain and markets that do not rely on open liquidators; once enabled, the value cannot be disabled. Morpho's documentation says 0.3 is currently the enabled cursor on Midnight and governance can add values. AriB's separately maintained event calendar lists the MIP 138 voting window as opening Dec 8 at 10:00 UTC and closing Dec 11 at 10:00 UTC, with its last explicit verification against the official publisher at Dec 9 12:14 UTC. This review confirms the proposal and its described design only. It does not confirm the ballot result, parameter activation, any affected market, or a token-price effect. Public index tallies are not used because they are time-varying and disagree.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "Morpho Association — MIP 138 governance forum",
+          "url": "https://forum.morpho.org/t/mip-138-enable-a-liquidation-cursor-of-0-on-morpho-midnight/2551",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T19:56:20Z",
+          "exact_claim_evidence": "MorphoAssociation, December 5, 2026: We propose enabling a liquidation cursor of 0 on Morpho Midnight. Markets created with this cursor have a liquidation incentive factor (LIF) of 1: a liquidator repays debt and receives collateral of exactly the same value at the oracle price, no additional bonus. Morpho Blue is not affected. The only liquidation cursor enabled on Midnight today is 0.3. A cursor of 0 enables different use cases where the collateral cannot be liquidated onchain. This is opt-in. A market’s cursor is fixed at creation; existing markets keep 0.3, and new markets can choose 0 or 0.3. A cursor of 0 only suits markets that do not rely on open liquidations. Once enabled, a liquidation cursor cannot be disabled.",
+          "document_sha256": "baddb9aa67b245948c9796f0ddb09f7b2ff245adbb1b9baa172bd2ae3b34ab45",
+          "capture_representation": "SHA-256 of the exact evidence excerpt recorded here; the reader exposed body text, not raw HTML."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "AriB Research — Morpho governance event calendar",
+          "url": "https://calendar.aribresearch.com/event/60842d5beb",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T19:56:20Z",
+          "exact_claim_evidence": "AriB Research Event Calendar: MIP 138 - Enable a liquidation cursor of 0 on Morpho Midnight; scheduled close Fri 2026-12-11 10:00 UTC; status Scheduled; asset MORPHO; voting opened Tue 2026-12-08 10:00 UTC; state at last check: active; last verified against official publisher Wed 2026-12-09 12:14 UTC.",
+          "document_sha256": "7a2390f7617ee3f9b058de68aae0fd1a3d4719f05ba0753ad19e3cb272712bf6",
+          "capture_representation": "SHA-256 of the exact evidence excerpt recorded here; the reader exposed body text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Morpho documentation — What is Midnight?",
+          "url": "https://docs.morpho.org/learn/concepts/midnight/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T19:56:20Z",
+          "exact_claim_evidence": "Morpho documentation, What is Midnight?: Each collateral's LLTV and liquidation cursor used at market creation must be values enabled by Morpho governance. The enabled liquidation cursor is 0.3 (300000000000000000), which controls the maximum liquidation incentive. Liquidation cursor 0.3 and the LLTVs above are enabled on every chain where Midnight is deployed. Governance can add more values; check isLiquidationCursorEnabled on the relevant Midnight contract for the current status. A position can be liquidated if it becomes unhealthy, or if debt remains unpaid after maturity. In a liquidation, a liquidator repays part or all of the debt and receives collateral according to the market's liquidation rules.",
+          "document_sha256": "02f94b650ffdb841294f59e96b2b0f5df9fb322dd0ed893fd353100fa886bd2f",
+          "capture_representation": "SHA-256 of the exact evidence excerpt recorded here; the reader exposed body text, not raw HTML."
+        }
+      ],
+      "exact_confirmed_claim": "Morpho MIP 138 proposes enabling a zero liquidation cursor for Morpho Midnight. The proposal states this gives future opt-in markets a liquidation incentive factor of 1, with no liquidation bonus; existing markets remain at 0.3. Morpho documentation identifies 0.3 as the currently enabled value. An independent event calendar lists the vote as opening Dec 8 and closing Dec 11, 2026. No vote outcome, implementation, affected market, MORPHO cash flow or price effect is confirmed.",
+      "independence_rationale": "The Morpho forum is the original proposal record. The separate AriB Research event calendar independently tracks the proposal's voting window and states that it checked the schedule against the official publisher. Morpho documentation is a separate first-party technical reference for the currently enabled cursor and parameter constraints. The independent calendar corroborates event timing, not the proposal's economic claims or implementation.",
+      "economic_mechanism": "If approved and activated, a zero cursor would be an opt-in parameter for newly created Midnight markets. It removes the liquidation bonus, so an open third-party liquidator would receive collateral equal to repaid debt at the oracle price and have no bonus incentive. The proposal is therefore aimed at markets using external/offchain liquidation or repayment paths; it may be unsuitable where open onchain liquidations are needed. Existing markets remain unchanged. No direct MORPHO fee, burn, treasury receipt or token-holder cash flow is specified.",
+      "uncertainty": "The ballot result and any governance execution transaction were not checked or established. The independent calendar's last explicit source verification was Dec 9 12:14 UTC, so its status is not treated as a fresh live tally. Morpho's documentation describes the currently enabled cursor; the exact contract state was not queried. No claim is made about adoption, market creation, volume, revenue, token supply or price.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "gate_matches_material_claim": true,
+      "gate_scope": "PROPOSAL_OCCURRENCE",
+      "gate_scope_rationale": "The source candidate is the exact MIP 138 Snapshot proposal. This review confirms that the named Morpho proposal exists and documents its proposed parameter design. The title contains MIP and matches the gate's proposal-occurrence scope. The review does not certify the vote outcome or execution."
+    }
+  ],
+  "asset_searches": []
+}
