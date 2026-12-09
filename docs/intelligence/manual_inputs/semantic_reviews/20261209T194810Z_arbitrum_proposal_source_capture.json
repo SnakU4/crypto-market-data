@@ -1,0 +1,69 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T194810Z_arbitrum_proposal_source_capture",
+  "source_cutoff_utc": "2026-12-09T19:11:52Z",
+  "review_scope": "Retrospective source-capture audit of the existing Arbitrum frozen-assets proposal candidate. Confirms the specific proposal occurrence from the author forum post, its on-chain governance record, and independent reporting. Keeps the later vote outcome and any final asset delivery separate.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:b638864aa763134788bdd8",
+      "cmc_id": 11841,
+      "candidate_snapshot": {
+        "event_id": "MC:b638864aa763134788bdd8",
+        "cmc_id": 11841,
+        "category": "GOVERNANCE",
+        "title": "[Constitutional] AIP: Approve Release of Frozen ETH and ARB",
+        "source_url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x83774601c51c3d35a5247d19dcef0651cde49aafa72e5eaf6f3f263411441e17",
+        "source_excerpt": "Proposal asks to release 8,425.997 ETH and 74,559,805.2 ARB from frozen address to Binance recovery address, subject to governance and legal conditions.",
+        "publication_utc": "2026-11-09T14:10:50Z",
+        "first_observed_utc": "2026-12-09T02:55:18Z"
+      },
+      "reviewed_utc": "2026-12-09T19:48:10Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "The Arbitrum Foundation Forum post authored by Binance describes the same named AIP and exact requested balances, 8,425.997 ETH and 74,559,805.2 ARB. The Tally-linked proposals.app record independently identifies the same proposal title as published on-chain, and BlockPinned's separately authored analysis links the vote and queue state to the same recovery proposal. Lifecycle timestamps are not interchangeable: the forum discussion is dated Nov 5, the candidate Snapshot record is dated Nov 9, and the on-chain proposal page says it was published Nov 16. The Dec 4 vote passed and was queued, but the sources say execution steps and a legal-process condition remain. This review confirms proposal occurrence only; it does not assert release, transfer, sale, net supply change, or price effect.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "Arbitrum Foundation Forum (Binance-authored proposal)",
+          "url": "https://forum.arbitrum.foundation/t/constitutional-aip-approve-release-of-frozen-eth-and-arb/31655",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T19:48:10Z",
+          "document_sha256": "8eb4dfa08ddc8d50d488a7cfcebdaea4705d3d3d4d35b620500a1f56cd7f0a05",
+          "capture_method": "SHA-256 of exact page text returned by the browser open operation; extracted text capture, not raw HTML.",
+          "exact_claim_evidence": "Forum post is dated Nov 5, 2026; its abstract and specifications state the proposal asks to release 8,425.997 ETH and 74,559,805.2 ARB to Binance's recovery address. The proposal requires an on-chain governance process and makes submission/delivery conditional on legal-process status; it describes later waiting periods and final execution."
+        },
+        {
+          "role": "INDEPENDENT_ONCHAIN_INDEX",
+          "publisher": "Arbitrum proposals.app (Tally-linked vote record)",
+          "url": "https://arbitrum.proposals.app/fc628268-55c7-4da0-8425-34ecd6fd5f96/vote/1",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T19:48:10Z",
+          "document_sha256": "7ba3030e281caae4df2ee897d77b2fb275b2b73e0b654878329455b8ad7af5e9",
+          "capture_method": "SHA-256 of exact page text returned by the browser open operation; extracted text capture, not raw HTML.",
+          "exact_claim_evidence": "The page identifies the same titled Constitutional AIP, says it was published on-chain on Nov 16, 2026, and reports that the on-chain vote passed after ending Dec 4. It displays 178.9M For, 56.20 Against, 99.13 Abstain and 178.9M against a 150.0M quorum."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "BlockPinned",
+          "url": "https://terminal.blockpinned.com/en/news/20261204-bnb-arbitrumdao-approves-return-of-about-8-426-frozen-eth/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T19:48:10Z",
+          "document_sha256": "f971ef9b4b9fdd6cd9027ee4e3952223cd3fad0ea5f8d30e823a51c982fbd9b7",
+          "capture_method": "SHA-256 of exact page text returned by the browser open operation; extracted text capture, not raw HTML.",
+          "exact_claim_evidence": "BlockPinned's Dec 5 analysis identifies the same Arbitrum vote, reports 178,861,769.26 ARB For and 56.20 Against, says it was queued after voting, and reports that the frozen ETH and ARB remained at the source address in its Dec 5 reading. It distinguishes queueing from final execution and notes a legal condition."
+        }
+      ],
+      "exact_confirmed_claim": "The Binance-authored Arbitrum governance proposal to release 8,425.997 ETH and 74,559,805.2 ARB to a designated recovery address is a real proposal occurrence, documented in the Foundation forum, an on-chain governance interface and independent reporting. The later vote passed and was queued, but final delivery is not confirmed.",
+      "independence_rationale": "The forum post is the proposal author's source; the Tally-linked interface reports the on-chain proposal and vote record; BlockPinned is separately authored research citing the proposal queue transaction and forum. These sources identify the same titled proposal and distinguish the vote from subsequent execution. The forum and vote interface are not counted as two independent publishers by themselves; the separate BlockPinned report provides the independent publisher comparison.",
+      "economic_mechanism": "If the approved process is eventually executed, already-existing frozen ETH and ARB would move to Binance's designated recovery address. This is a change in custody/control, not new issuance or a DAO treasury allocation. No resale, distribution, net-supply change or token-price effect is established.",
+      "uncertainty": "This review is later than the latest workflow's 2026-12-09T19:11:52Z source cutoff, so it is retrospective and cannot change that workflow's default-cutoff count. The proposal has distinct forum, Snapshot and on-chain publication dates. The vote's passage and queueing do not establish the final transfer; legal clearance remains unresolved in the captured sources. Hashes identify the exact extracted text captures from the browser open operation, not raw HTML response bytes.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "execution_reference": null,
+      "gate_matches_material_claim": true,
+      "gate_scope": "PROPOSAL_OCCURRENCE",
+      "gate_scope_rationale": "The frozen material candidate is the specific AIP proposal to release the named amounts. The author forum, the on-chain governance interface and independent reporting identify that same proposal occurrence. This scope confirms only that the proposal existed; it does not promote the Dec 4 vote outcome, legal clearance, transfer, sale/distribution, net-supply change or price effect as completed."
+    }
+  ]
+}
