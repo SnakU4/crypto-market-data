@@ -1,0 +1,72 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T120044Z_arbitrum_frozen_assets_vote",
+  "source_cutoff_utc": "2026-12-09T02:55:54Z",
+  "review_scope": "Targeted independent review of the high-priority Arbitrum frozen-assets proposal. Verifies the on-chain vote outcome and separates approval, queueing, legal conditions, and final asset delivery.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:b638864aa763134788bdd8",
+      "cmc_id": 11841,
+      "candidate_snapshot": {
+        "event_id": "MC:b638864aa763134788bdd8",
+        "cmc_id": 11841,
+        "category": "GOVERNANCE",
+        "title": "[Constitutional] AIP: Approve Release of Frozen ETH and ARB",
+        "source_url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x83774601c51c3d35a5247d19dcef0651cde49aafa72e5eaf6f3f263411441e17",
+        "source_excerpt": "Proposal asks to release 8,425.997 ETH and 74,559,805.2 ARB from frozen address to Binance recovery address, subject to governance and legal conditions.",
+        "publication_utc": "2026-11-09T14:10:50Z",
+        "first_observed_utc": "2026-12-09T02:55:18Z"
+      },
+      "reviewed_utc": "2026-12-09T12:00:44Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "The Arbitrum proposals.app on-chain result page reports that the constitutional vote ended Dec 4 at 01:08 UTC and passed: 178,861,769 ARB For, 56.20 ARB Against, 99.13 ARB Abstain, exceeding the 150M ARB quorum. An independent report states that the proposal was queued on-chain at 01:09 UTC after the vote and that the assets remained at the frozen address in its Dec 5 reading. Arkham's indexed wallet view (crawled five days before this review) shows the frozen address holding 8.426K ETH and 74.56M ARB, with its latest indexed transfer Nov 30. The official proposal is explicit that approval is not delivery: applicable waiting periods and final execution remain, and delivery is barred while restraining legal process is in effect. Therefore only the on-chain vote outcome is corroborated; no release to Binance is asserted.",
+      "sources": [
+        {
+          "role": "PRIMARY_ONCHAIN_GOVERNANCE_VIEW",
+          "publisher": "Arbitrum Proposals.app (Tally-linked vote record)",
+          "url": "https://arbitrum.proposals.app/fc628268-55c7-4da0-8425-34ecd6fd5f96/vote/1",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:00:44Z",
+          "exact_claim_evidence": "Vote-results page states vote ended Dec 4 01:08 UTC and passed; For 178.9M, Against 56.20, Abstain 99.13; 178.9M of 150M quorum; 60% participation."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Arbitrum Foundation Forum",
+          "url": "https://forum.arbitrum.foundation/t/constitutional-aip-approve-release-of-frozen-eth-and-arb/31655",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:00:44Z",
+          "exact_claim_evidence": "The proposal identifies the frozen balance (8,425.997 ETH and 74,559,805.2 ARB), destination recovery address, three-step Inbox upgrade and transfer sequence, no new treasury allocation, and legal-process condition. It estimates about 18 days from vote close to the final payload, subject to legal proceedings; delivery cannot occur under an active restraining order."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "BlockPinned",
+          "url": "https://terminal.blockpinned.com/en/news/20261204-bnb-arbitrumdao-approves-return-of-about-8-426-frozen-eth/",
+          "access_status": "SEARCH_RESULT_BODY",
+          "observed_utc": "2026-12-09T12:00:44Z",
+          "exact_claim_evidence": "Report says the vote closed Dec 4 with 178,861,769.26 ARB For and 56.20 Against, was queued on-chain at 01:09 UTC, and the funds were still at the frozen address in its Dec 5 reading. It notes an execution delay and unresolved legal condition."
+        },
+        {
+          "role": "INDEPENDENT_CHAIN_ANALYTICS",
+          "publisher": "Arkham Intelligence",
+          "url": "https://arkm.com/explorer/address/0x0000000000000000000000000000000000000da0",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:00:44Z",
+          "exact_claim_evidence": "Page crawled five days before the review shows 8.426K ETH and 74.56M ARB at the frozen address and says latest indexed transfer was Nov 30, 2026. This is a dated analytics snapshot, not a live RPC receipt."
+        }
+      ],
+      "exact_confirmed_claim": "Arbitrum's on-chain vote to release 8,425.997 ETH and 74,559,805.2 ARB to Binance passed on Dec 4, 2026 with 178,861,769 ARB For, exceeding the 150M ARB quorum; public reporting says it was queued for execution at 01:09 UTC. Final asset delivery is not established by this vote.",
+      "independence_rationale": "The primary vote-result interface shows the on-chain tally and passing state. BlockPinned independently reports the queue timing and distinguishes queueing from release. Arkham's separate address analytics provides a dated holding snapshot. These sources support the vote/result and custody status within their stated capture windows, not the later final transaction.",
+      "economic_mechanism": "This is recovery of previously existing stolen assets, not new issuance or a DAO treasury allocation. If executed, ETH and ARB would move from an Arbitrum frozen address to Binance's designated recovery address, where the proposal says they are intended to cover losses and costs, including replenishing SAFU or treasury reserves. This may change asset control and market liquidity, but sale or redistribution is not demonstrated and no direct price effect is inferred.",
+      "uncertainty": "Final execution was not found. The official proposal makes delivery conditional on absence or resolution of restraining legal process and requires indemnification agreements; a court-related matter is referenced but its current status was not independently established. The Arkham page's holding snapshot was crawled several days before review, so it is not represented as a live balance query. The 56.20 ARB Against and 99.13 Abstain are the rendered vote amounts and not millions.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "execution_reference": null,
+      "gate_matches_material_claim": true,
+      "gate_scope": "ONCHAIN_VOTE_OUTCOME",
+      "gate_scope_rationale": "The reviewer confirms passage and reported queueing, not release of the assets. The source candidate is a proposal; exact vote outcome is a material state update. Final execution, asset transfer, legal clearance, subsequent sale/distribution and price effect remain unverified."
+    }
+  ],
+  "asset_searches": []
+}
