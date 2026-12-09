@@ -1,0 +1,59 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T114612Z_jst_q4_execution_status",
+  "source_cutoff_utc": "2026-12-09T02:55:54Z",
+  "review_scope": "Targeted independent status check of the unresolved JUST DAO JST buyback funding-policy candidate. Tests whether the announced Q4 2026 transition has public burn evidence as of the observation time; does not infer that no buyback occurred.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:eb4c98e8ccee7d95b4fc96",
+      "cmc_id": 5488,
+      "candidate_snapshot": {
+        "event_id": "MC:eb4c98e8ccee7d95b4fc96",
+        "cmc_id": 5488,
+        "category": "TOKENOMICS",
+        "title": "JUST DAO revises buyback funding policy",
+        "source_url": "https://support.just.network/hc/en-us/articles/63549329069593-Announcement-Upgrade-to-the-JST-Buyback-Burn-Mechanism",
+        "source_excerpt": "JUST DAO said an estimated $20.34m of surplus funds would be deployed in four installments beginning in Q4 2026, with repurchased JST burned on a scheduled basis.",
+        "publication_utc": null,
+        "first_observed_utc": "2026-12-08T11:08:27Z"
+      },
+      "reviewed_utc": "2026-12-09T11:46:12Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "UNRESOLVED",
+      "reason": "The official JUST announcement commits to four surplus-capital installments beginning in Q4 2026, but supplies no fixed installment dates or amounts. TRONSCAN's page snapshot updated 2026-12-09 07:49 UTC still listed 2026-10-16 as JST's latest burn and showed 170,723,144 JST, matching the publicly disclosed fifth burn. This provides no public evidence of a later Q4 burn by the observation time. Since JUST says burns are scheduled, this does not establish that no buyback took place; the buyback itself, treasury deployment, and post-Oct-16 JST transfers remain unverified.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "JUST Support",
+          "url": "https://support.just.network/hc/en-us/articles/63549329069593-Announcement-Upgrade-to-the-JST-Buyback-Burn-Mechanism",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T11:46:12Z",
+          "exact_claim_evidence": "The official policy says the estimated $20.34m surplus will be deployed in four installments beginning in Q4 2026; it separately says repurchased JST will be burned on a schedule and transaction hashes/dashboard updates will be published."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "TRONSCAN Token Burns",
+          "url": "https://tronscan.org/data/burn",
+          "access_status": "SEARCH_RESULT_SNAPSHOT_BODY_UNAVAILABLE",
+          "document_sha256": "81b6b497390cc9d0ba0639dc00758f43b65237edeb420969fbf029e32b3817cc",
+          "capture_representation": "Exact text of the TRONSCAN JST card returned in a web-search result, preserved below; the page itself could not be opened and no raw chain API response was retrieved.",
+          "observed_utc": "2026-12-09T11:46:12Z",
+          "exact_claim_evidence": "The indexed page states it was updated 2026-12-09 07:49 UTC, JST total burned 1,881,980,127, latest burn 2026-10-16, amount 170,723,144 JST.",
+          "captured_text": "TRONSCAN Token Burns JST card, captured from search result at 2026-12-09 07:49 UTC: page updated 2026-12-09 07:49 UTC; JST total burned 1,881,980,127 JST; latest burn 2026-10-16; latest burn amount 170,723,144 JST; page notes token burns are carried out by the respective projects. The page itself could not be opened by the retrieval tool, so this is a search-result rendering, not the underlying page or raw chain response."
+        }
+      ],
+      "exact_confirmed_claim": "As of TRONSCAN's 2026-12-09 07:49 UTC page snapshot, its JST burn index still listed 2026-10-16 and 170,723,144 JST as the latest burn; this is consistent with the fifth disclosed burn and shows no later Q4 burn in that index.",
+      "independence_rationale": "The official policy notice states the forward-looking commitment; TRONSCAN independently indexes burn activity across TRON tokens and provides a time-stamped latest-burn entry. The index is not evidence about unburned buybacks or treasury transfers.",
+      "economic_mechanism": "A confirmed buyback would represent cash deployed to acquire JST; a confirmed transfer to the zero address would reduce token supply. The observed burn index only covers the latter and cannot establish the former, the amount of unused treasury funds, or a price response.",
+      "uncertainty": "TRONSCAN's underlying page was inaccessible in this retrieval and its search-result rendering is the preserved evidence. Its total-burn number is 7,120 JST above JUST's published cumulative figure; reason unresolved. The latest-burn field does not rule out Q4 purchases awaiting a scheduled burn. No treasury address transfer review or independent financial statement was obtained.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "execution_reference": null,
+      "gate_matches_material_claim": false,
+      "gate_scope": "Q4_BURN_STATUS_SNAPSHOT",
+      "gate_scope_rationale": "This review does not corroborate execution of the announced Q4 buyback plan. It records only the independent burn index's latest listed JST burn date and amount; therefore the original policy candidate remains unresolved and no buyback, treasury deployment, total-supply effect, or price effect is asserted."
+    }
+  ],
+  "asset_searches": []
+}
