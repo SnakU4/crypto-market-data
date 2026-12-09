@@ -283,3 +283,41 @@ this opaque-headline recovery method without a successful new controlled
 trial. Existing-source linking and fact-level event research are separate
 tasks from discovery-lead enrichment. The 70% full-corpus and 90% candidate
 thresholds remain unmet.
+
+
+## 2026-12-09 – reconciliation of the reported 7.7 and post-review reassessment
+
+**Latest evidence-based qualitative score: 7.8/10. Target 9.0/10 is not achieved; status remains PARTIAL_RESEARCH.** The original six criteria, weights, full-corpus denominators and acceptance thresholds are unchanged. This is a human assessment, not a calibrated prediction or a claim of trading alpha.
+
+### Score reconciliation
+
+The 8 December evening report prints dimension scores of 9.3, 7.8, 5.4, 8.7, 6.6 and 9.1 against the original weights 20%, 20%, 25%, 15%, 10% and 10%. Those displayed values calculate to **7.645/10**, not 7.72/10. The older scorecard's 7.645 is reproducible from the displayed table; 7.7 in the prior chat was carried over from the report's inconsistent total. Using the displayed one-decimal component scores, 7.645 rounds to 7.6 at one decimal. The table does not disclose extra-precision component scores that would independently support 7.72.
+
+The post-review scores below apply modest changes only to depth and novelty. Source quality is held flat because the new manual reviews are not promoted into the current exact-occurrence gate and do not consistently carry captured-document hashes and explicit gate-scope fields.
+
+| Dimension | Weight | Previous displayed score | New score | Concrete new evidence | Remaining gap |
+|---|---:|---:|---:|---|---|
+| Research breadth | 20% | 9.3 | 9.3 | The 8 December full-universe session attempted all six source families for all 100 assets. The two latest Actions runs add a 100-card V8 pack and a current free-intelligence snapshot. | The current research round is targeted, not a new 100-asset six-family review. In the latest gate, 76 assets have no candidate in that ledger; this is not evidence that no event exists. |
+| Original-source quality | 20% | 7.8 | 7.8 | Ten new append-only findings are supported by reviewed issuer, governance, exchange, regulator or protocol records, with independent comparisons on several claims: PENDLE, INJ, ARB, CAKE, Lido, Morpho and Cosmos. | The latest gate recognizes 4/48 candidate occurrences (8.3%) and reports 17 claim-level secondary checks. All 48 excerpts remain not quality-verified by the gate. New review files do not consistently contain source-body hashes or the explicit gate-match fields required for promotion. |
+| Factual depth | 25% | 5.4 | 5.8 | The PENDLE review separates the 17–30 November $169K revenue epoch, 107,739 PENDLE buyback, staking reward path and unresolved 4.0x comparison; it does not call the buyback a burn. The INJ review compares one reported 21,375 INJ burn with estimated 344,117 issuance over 28 days and a dated SEC supply disclosure. ARB vote passage is separated from asset delivery; CAKE rollout is reported as partial. | These are selective deep dives. The fixed 8 December replay still had 0/6,994 pre-existing shallow rows deepened; its 40.32% substantive-text share is historical and is not a same-denominator measurement for the latest run. No market-price effect or net deflation is established. |
+| Freshness and point in time | 15% | 8.7 | 8.7 | The latest run reports 20/100 assets with a substantive published item in 24 hours and 35/100 in seven days. The V8 manifest preserves its source cutoff and reports archive hashes as verified. | The prior evening replay counted 36 assets in seven days, but the capture and denominator differ. No comparable same-snapshot increase is established; review time is not publication time. |
+| Novelty and deduplication | 10% | 6.6 | 6.9 | The new findings resolve event status and mechanisms that headlines blur: vote versus implementation, buyback versus burn, issuance versus burn, and proposal versus asset transfer. CAKE's two candidate categories are represented as one proposal occurrence, not two events. | The new reviews are selective and have no blinded false-positive/false-negative sample. The 4/48 verified-gate count remains low, and no causal price effect is shown. |
+| Measurement and reliability | 10% | 9.1 | 9.1 | The run-19 V8 artifact reports all available archives parsed, 100 coin cards and verified archive hashes; the run-21 artifact records 9/9 offline suites passing and a SHA-verified evidence export. | Run 21 completed only the broad free-intelligence job; five other jobs were skipped. Unit tests and archive integrity establish reproducibility, not factual truth. |
+
+**Weighted result:** 9.3×0.20 + 7.8×0.20 + 5.8×0.25 + 8.7×0.15 + 6.9×0.10 + 9.1×0.10 = **7.775/10 → 7.8/10**.
+
+### Workflow and evidence basis
+
+- [Run 48382922319](https://github.com/SnakU4/crypto-market-data/actions/runs/48382922319), manual dispatch, completed successfully. Its V8 evidence-pack artifact was 4,108,330 bytes. The artifact manifest reports 100 coin cards, 76 distinct CMC IDs anchored, both archives parsed and hash-verified, but explicitly says claim verification is partial and `verified_9_out_of_10=false`.
+- [Run 48386181324](https://github.com/SnakU4/crypto-market-data/actions/runs/48386181324), scheduled update, completed successfully. Only the free open-intelligence job ran; the other five jobs were skipped. Its 5,236,145-byte evidence artifact contains 14,710 indexed records. The artifact's 9/9 offline suites passed.
+- At the latest artifact cutoff, the event gate reports 48 candidate claims, 4 independently verified exact occurrences, 17 claim-level secondary checks, and 76 coins with no candidate in that ledger. Its `research_9_out_of_10_certified` flag is false. Four confirmed cases are CRO proposal occurrence, ATOM proposal occurrence, and scoped JST/BTT transfer observations; they do not prove downstream token or price effects.
+- The append-only manual files contain ten new findings across eleven claim-review rows (the two CAKE candidate rows concern one proposal). They add useful source-specific economic detail, but remain separate from the gate's four accepted occurrences.
+
+### Largest remaining quality gaps and next research priority
+
+1. The unchanged 70% full-corpus substantive-text threshold is not demonstrated for the latest run on a comparable original denominator. Do not combine the older 7,021-row replay with the latest 14,710-record evidence index.
+2. The latest 90% candidate-verification threshold would require at least 44 of 48 claims; only 4 are currently accepted. The main research bottleneck is claim-level source capture and exact occurrence matching, not more raw search leads.
+3. Review the most material unresolved buyback, governance and unlock claims against original source bodies and execution records; store the captured evidence/hash and explicit scope needed by the validator. Keep a proposal, a vote, an execution and a token-market effect as separate claims.
+4. Preserve unresolved quantities: issuer-reported aggregate INJ burns have not been independently rebuilt; PENDLE's 4.0x buyback/emissions ratio is unreconciled; no net-supply or price effect follows from either review.
+
+The highest-value next step is a focused, reproducible source-and-occurrence audit of the existing 48 claims, prioritizing those with a direct primary record or accessible transaction receipt. Do not start another workflow automatically. These constraints preclude a 9.0 score.
