@@ -1,362 +1,6 @@
 {
-  "capture_utc": "2026-12-09T02:37:53Z",
+  "capture_utc": "2026-12-09T19:11:52Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a4e7e8abb4a059e9953e3a18",
-      "excerpt": "We’ve been running a DeepBook V3 market-making bot on mainnet for a few months, and most of our production bugs traced back to one thing: misunderstanding what a BalanceManager balance actually means. Sharing the failure modes in case it saves someone the debugging: Locked ≠ free Open orders lock collateral — including DEEP committed to fees. Our manager held ~50 DEEP and still aborted on a 0.5 DEEP fee (MoveAbort code 3). Reading only the free balance while sizing orders either under-sizes forever or tries to spend committed funds. Fix: reconcile free + locked against your open order set, and either keep a ~3x fee buffer or pay fees in the pool coin (pay_with_deep = false). Settled fills never come back on their own Fills land in a separate settled bucket. NAV looks fine but deployable balance shrinks until you explicitly call withdraw_settled_amounts. Fix: we chain cancel_all → place_limit_order → withdraw_settled_amounts in a single PTB, so every rebalance recycles settled proceeds automatically. Wallet balance ≠ trading balance Funds live in the manager object, not your address. “Wallet has SUI” means nothing for order capacity. Funds stranded on satellite pools Stale orders on pools you no longer trade keep their collateral locked. Periodic cleanup = required ops. We wrote t",
-      "first_observed_utc": "2026-12-07T20:50:57Z",
-      "headline": "DeepBook V3: the BalanceManager balance states that broke our bot (and the fixes)",
-      "last_observed_utc": "2026-12-09T02:38:16Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-29T08:40:59Z",
-      "source_id": "sui_forum",
-      "source_ids": [
-        "sui_forum"
-      ],
-      "url": "https://forums.sui.io/t/deepbook-v3-the-balancemanager-balance-states-that-broke-our-bot-and-the-fixes/49535"
-    },
-    {
-      "cmc_ids": [
-        34104
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9a405167168d7dae424fff2a",
-      "excerpt": "Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition Introduction Goal of this update [X Layer] Spark Liquidity Layer: Add the spUSDC PAU Administered Agent as an allocator of the Spark Blue Chip USDC Morpho vault. The ALM Relayer Multisig remains an allocator. Required context The Spark Blue Chip USDC vault on X Layer was onboarded in the November 19, 2026 Spark spell with the ALM Relayer Multisig as its only allocator. The vault’s USDC is supplied by the X Layer spUSDC PAU, whose actors act through the spUSDC PAU Administered Agent. The Administered Agent and its actors are described in the same spell and in the October 8, 2026 Spark spell . The reason(s) behind this update The action adds the Administered Agent as a second allocator, so the Spark ALM planner can make allocator calls through the same contract its actors already use to operate the spUSDC PAU. The ALM Relayer Multisig stays an allocator, so allocator calls are not moved but can be made through both, and the current integration continues to work. This update does not remove the ALM Relayer Multisig, and no date is set for its removal. Timing of this update (in stages, if needed) Date Event Friday, November 27, 2026 Forum post of this Technical Scope. Monday, November 30 to Thursday, Decemb",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "Technical Scope: X Layer Spark Blue Chip USDC Morpho Vault Allocator Addition",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
-      "match_methods": {
-        "34104": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-28T22:09:18Z",
-      "source_id": "sky_governance",
-      "source_ids": [
-        "maker_governance",
-        "sky_governance"
-      ],
-      "url": "https://forum.skyeco.com/t/technical-scope-x-layer-spark-blue-chip-usdc-morpho-vault-allocator-addition/28525"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "674ffafc0bde0ee68296aa91",
-      "excerpt": "Technical Scope: X-Layer spUSDG Savings Vault Deployment Introduction Goal of this update [X-Layer] Spark Savings - Deploy Spark Savings USDG (spUSDG) on X-Layer with its own segregated Diamond PAU, holding X-Layer USDG only, with no integration outside spUSDG. Required context Governance route and execution No Spark spell executes this deployment. Every contract deployed here is new. Phoenix Labs deploys and configures each one, then hands every admin role to the X-Layer Spark Executor. No Sky capital is involved. Authority. An SPK poll in the sparkfi.eth Snapshot space adds spUSDG to the Spark Artifact as a Spark Savings v2 instance before deployment. Phoenix Labs then deploys it as the Artifact specifies (Pre-requirement 1). Nothing in Proposed actions is executed before the poll is approved. The spUSDG PAU Architecture. The spUSDG PAU is a second Diamond PAU on X-Layer, with its own ALM Proxy, Controller, Access Controls and Rate Limits. It is deployed from the X-Layer PAU factory at diamond-pau v1.16.0 and installs facets the X-Layer Spark Beacon already registers ( XLayer.sol#L26-L39 ). No balance or rate limit is shared with the spUSDC PAU. The one shared contract is the spUSDC PAU’s Administered Agent, which is the allocator on the spUSDG PAU and the setter on spUSDG, so ",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "Technical Scope: X-Layer spUSDG Savings Vault Deployment",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-28T21:15:09Z",
-      "source_id": "sky_governance",
-      "source_ids": [
-        "maker_governance",
-        "sky_governance"
-      ],
-      "url": "https://forum.skyeco.com/t/technical-scope-x-layer-spusdg-savings-vault-deployment/28523"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "926eb13d32e6921b77a90675",
-      "excerpt": "Hello Cosmos community, I’m developing AURUM, an independent experimental Layer 1 blockchain built with Cosmos SDK and CometBFT. Technical specifications: - Cosmos SDK v0.53.6 - CometBFT v0.38.21 - Proof of Stake - Maximum supply: 1,000,000 AUR - 25% transaction fee burn - Chain ID: aurum-devnet-4 Current status: - Four operational validators under a single operator - Public P2P gateway - Windows and Android wallets - Block explorer - Protocol v0.5 tested in a separate multi-validator environment, with deployment pending We are looking for: - Independent full node operators - Experienced Cosmos SDK developers - CometBFT infrastructure operators - Raspberry Pi and ARM64 enthusiasts - Future independent validators - Technical reviewers Our priority is to move beyond founder-controlled infrastructure and build a genuinely distributed network. Public source code and node installation documentation are currently in preparation. No ICO. No presale. No investment required. Devnet coins have no established monetary value. Community: X: Aurum (@AurumBlockchain) / X Telegram: Telegram: View @AurumBlockchainOfficial Technical feedback and constructive criticism are very welcome. 5 posts - 3 participants Read full topic",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "AURUM Blockchain — Seeking Independent Node Operators and Technical Contributors",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-28T18:08:00Z",
-      "source_id": "cosmos_governance",
-      "source_ids": [
-        "cosmos_governance"
-      ],
-      "url": "https://forum.cosmos.network/t/aurum-blockchain-seeking-independent-node-operators-and-technical-contributors/17640"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1ce89d41ed526e03d289aa1c",
-      "excerpt": "Following the November 2026 release , you may notice changes in how items appear on your dashboard. Home Assistant now standardizes naming conventions by automatically combining device and entity names for elements where a specific name was not previously set. This update affects unnamed cards, badges, and rows, which now display the device name followed by the entity name instead of relying on the friendly_name attribute. To understand how the system handles these updates, refer to the naming post . The system performs a migration for entities with custom names: If an entity name starts with the device name, the redundant device part is removed; for example, \"Coffee machine power usage\" on a \"Coffee machine\" device is saved as \"Power usage,\" but it displays as \"Coffee machine Power usage.\" If the entity name does not start with the device name, the name remains as is and the device context is added; for example, a switch named \"Coffee machine\" on a \"Smart plug 3\" device results in a display label of \"Smart plug 3 Coffee machine.\" What stays stable Your existing entity IDs remain unchanged. Because your automations, scripts, and dashboards refer to entities by their unique IDs, these core functions remain stable and do not require any modifications. For entities exposed to Assist",
-      "first_observed_utc": "2026-12-07T20:50:54Z",
-      "headline": "Home Assistant 2026.11 Changes Dashboard Names, Not Entity IDs",
-      "last_observed_utc": "2026-12-09T02:38:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-28T08:52:29Z",
-      "source_id": "forkast_news",
-      "source_ids": [
-        "forkast_news"
-      ],
-      "url": "https://forkast.news/home-assistant-2026-11-changes-dashboard-names-not-entity-ids/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f2e3018ce6bf1751a2f34860",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-07T20:50:38Z",
-      "headline": "Boris Vujčić: Interview with Kurier",
-      "last_observed_utc": "2026-12-09T02:37:55Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-28T08:00:00Z",
-      "source_id": "ecb_press",
-      "source_ids": [
-        "ecb_press"
-      ],
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "edaed740a369273314dc42e4",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-07T20:50:47Z",
-      "headline": "Evaluating agents entirely on the Hub",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-28T00:00:00Z",
-      "source_id": "huggingface_blog",
-      "source_ids": [
-        "huggingface_blog"
-      ],
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "09b1bfdba9a79f5acea2085b",
-      "excerpt": "This is stable release recommended for general adoption. What's Changed v4.4: ci: request an agent with host kernel for xdp tests (backport of #16290 ) by @mergify [bot] in #16787 v4.4: ignore quinn rustsecs by @nbelenkov in #16928 v4.4: ignore RUSTSEC-2026-0544 (libz-sys) by @cfkelly18 in #16953 v4.4: rpc: /v0/circulating-supply requires --full-rpc-api (backport of #16996 ) by @mergify [bot] in #16999 v4.4: ignore RUSTSEC-2026-0592 (url) by @nbelenkov in #17016 v4.4: tpu-client-next: disable unused TLS early data (backport of #16868 ) by @mergify [bot] in #17070 v4.4: quinn: bump vendored anza-quinn crates to agave4.4.2 by @stablebits in #17131 Bump version to 4.4.2 by @agave-version-bumper[bot] in #17133 Full Changelog : v4.4.1...v4.4.2",
-      "first_observed_utc": "2026-12-07T20:50:39Z",
-      "headline": "Release v4.4.2",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T22:10:03Z",
-      "source_id": "sol_agave_releases",
-      "source_ids": [
-        "sol_agave_releases"
-      ],
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2"
-    },
-    {
-      "cmc_ids": [
-        7278,
-        11841
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6825e80cf6cfebb0532f7ece",
-      "excerpt": "This thread is the home for all risk and technical assessments of syrupUSDG on Aave Arbitrum. It collects, in one place: The pre-listing asset risk assessment, under the Aave Risk Framework. The pre-listing technical asset assessment, under the Technical Asset Listing Framework. All post-listing monitoring reports, periodic refresh assessments, and any re-evaluations triggered by material changes. New assessments and updates will be posted as replies below as they are produced, so the full history stays in a single thread. 4 posts - 2 participants Read full topic",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "syrupUSDG on Aave Arbitrum Assessments",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {
-        "11841": "FULL_NAME",
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T20:08:19Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/syrupusdg-on-aave-arbitrum-assessments/26531"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cb92073c3903bfeeb4949011",
-      "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V4 reserves. Aave V4 Ethereum: Increase slope1 for frxUSD on the Core Hub from 4.25% to 4.50%. Increase slope1 for USDT on the Core Hub from 4.60% to 4.70%. Increase the add cap for USDC on the Core Hub Main Spoke from 150M to 200M. Increase the draw cap for USDC on the Core Hub Main Spoke from 100M to 175M. Increase the add cap for USDT on the Core Hub Main Spoke from 75M to 150M. Increase the draw cap for USDT on the Core Hub Main Spoke from 40M to 80M. Increase the add cap for weETH on the Core Hub EtherFi Spoke from 65K to 90K. Increase the draw cap for WETH on the Core Hub EtherFi Spoke from 55K to 90K. Increase the add cap for wstETH on the Core Hub Main Spoke from 60K to 100K. Increase the add cap for wstETH on the Core Hub Lido Spoke from 5.9K to 10K. Increase the draw cap for WETH on the Core Hub Lido Spoke from 4.8K to 9.5K. Increase the add cap for XAUt on the Core Hub Gold Spoke from 4.5K to 9K. Increase the draw cap for USDC on the Core Hub Forex Spoke from 8M to 11M. Increase the draw cap for USDC on the Core Hub Gold Spoke from 4M to 6M. Increase the draw cap for USDG on the Core Hub Gold Spoke from 2M to",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Risk Stewards: Cap and IRM Changes on Aave V4 / 2026.11.27",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T17:12:09Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v4-2026-11-27/26530"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e8ca5dfe6b0a0522b53a4f17",
-      "excerpt": "EBA E-mail alert 27 November, 2026 Date 27/11/2026 Anonymous (not verified) Fri, 11/27/2026 - 17:00 Procurement Call for expression of interest – Donation of IT equipment",
-      "first_observed_utc": "2026-12-07T20:50:55Z",
-      "headline": "EBA E-mail alert 27 November, 2026",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T16:00:03Z",
-      "source_id": "eba_press",
-      "source_ids": [
-        "eba_press"
-      ],
-      "url": "https://www.eba.europa.eu/node/20308"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cc6b1f3c94a66008e5b5eef8",
-      "excerpt": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-      "first_observed_utc": "2026-12-07T20:50:56Z",
-      "headline": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T15:27:20Z",
-      "source_id": "darkreading_news",
-      "source_ids": [
-        "darkreading_news"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b5e677680031c4e91e13e553",
-      "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Aave V3 Core: Reduce supply cap for WBTC from 41,000 to 39,000. Reduce supply cap for LINK from 8,000,000 to 7,600,000. Reduce borrow cap for LINK from 500,000 to 300,000. Decrease optimalUsageRatio for USDC from 91.00% to 90.00%. Aave V3 Mantle: Reduce supply cap for USDe from 25,000,000 to 10,000,000. Reduce borrow cap for USDe from 10,000,000 to 5,000,000. USDC Interest Rate Model (Aave V3 Core) The proposed change moves optimalUsageRatio on USDC from 91.00% to 90.00%. The base rate, Slope 1 and Slope 2 are unchanged, so the rate at the optimal point stays at 4.70% APR and the rate at full utilization stays at 14.70% APR. At the current 79.3% utilization, the post-change variable borrow rate would be 4.26% APR, up from 4.22% under the current IRM. Source: LlamaRisk, November 27, 2026 Withdrawal Liquidity at the Optimal Point Instance Asset Supplied Borrowed Utilization Idle Liquidity Aave V3 Core USDC 4,174.1M 3,308.8M 79.3% 865.3M Instance Asset Buffer at Optimal (current) Buffer at Optimal (new) Change Borrow Headroom to Optimal (current) Borrow Headroom to Optimal (new) Aave V3 Core USDC 375.7M 417.4M",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.27",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T14:35:12Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-27/26529"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "52093f454fd05226ac0068fe",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-07T20:50:38Z",
-      "headline": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "last_observed_utc": "2026-12-09T02:37:55Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T14:00:00Z",
-      "source_id": "ecb_press",
-      "source_ids": [
-        "ecb_press"
-      ],
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "010658e909bb6178fc127260",
-      "excerpt": "Thanks in advance to anyone who checks the arguments below. Errors are mine. Nothing here is a finished spec, and the recovery statement in section 5 has not been implemented as a circuit. TL;DR Under ERC-5564 schemeId 1, a quantum adversary can link and steal every unspent stealth output from public data alone. Stealth outputs are in a worse position than ordinary never-used EOAs. ERC-8441 ( schemeId 3) fixes discovery. A side effect the ERC only hints at: it also brings unspent outputs back to the “unused EOA” level against a passive adversary, because the one-time public key now depends on an ML-KEM secret. That protection has two holes that wallets can close today. (1) Payer clawback : after a discrete-log break, the payer (and any delegated scanner) can spend every unspent output it knows ss for. (2) Signature-derived keys : if any part of the key set comes from an ECDSA signature of the user’s main account (a common UX pattern), a quantum adversary re-derives everything, ML-KEM seed included. The emergency recovery fork in How to hard-fork to save most users’ funds in a quantum emergency does not cover stealth outputs : a stealth key is k_spend + t mod n , not a hash output. I give a statement R_stealth that does, analyse why the naive version is weaker than it looks (a cla",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "Stealth addresses after secp256k1 falls: payer clawback, signature-derived keys, and a recovery statement for ERC-8441 outputs",
-      "last_observed_utc": "2026-12-09T02:38:03Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T13:35:36Z",
-      "source_id": "eth_research",
-      "source_ids": [
-        "eth_research"
-      ],
-      "url": "https://ethresear.ch/t/stealth-addresses-after-secp256k1-falls-payer-clawback-signature-derived-keys-and-a-recovery-statement-for-erc-8441-outputs/26305"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1cd90a2a33053867139ca484",
-      "excerpt": "Headline: Amsterdam scheduled on Hoodi Schedule the Amsterdam fork on Hoodi at timestamp 1797361944 (Tue, 15 Dec 2026, 19:12:24 UTC). Hoodi node operators must upgrade before then. #12058",
-      "first_observed_utc": "2026-12-07T20:50:43Z",
-      "headline": "26.11.3",
-      "last_observed_utc": "2026-12-09T02:38:01Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-27T13:19:15Z",
-      "source_id": "hyperledger_besu_releases",
-      "source_ids": [
-        "hyperledger_besu_releases"
-      ],
-      "url": "https://github.com/besu-eth/besu/releases/tag/26.11.3"
-    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -368,7 +12,7 @@
       "excerpt": "A single reference point for all the fundamental resources, channels, tools, governing documents, and platforms needed to follow and/or participate in the ArbitrumDAO. This page exists to make it easier for delegates and community members to find what they need, bookmark it, and share it with newcomers. Governance Documentation A Gentle Intro to DAO Governance : Start here if you’re new to how ArbitrumDAO governance works. ArbitrumDAO Constitution : The DAO’s foundational governing document. ArbitrumDAO Code of Conduct : Standards of behavior expected of all contributors. ArbitrumDAO Procedures : Step-by-step procedures to optimize the proposal lifecycle. Community Guidelines : Forum-specific rules for discussion and conduct. DAO Contract Addresses : A list of smart contracts owned and controlled by the ArbitrumDAO. Governance Dashboards ArbData Governance Dashboard : Track proposals, delegate activity, voting power, quorum levels, and more. Arbitrum OpCo Dashboard : Track all OpCo programs. Voting & Governance Interfaces On-chain governance UI : Submit and vote on binding on-chain proposals, and delegate voting power. Snapshot: Off-chain governance : Submit and vote on off-chain proposals, including temperature checks. Backup on-chain governance UI : Use this if the primary on-c",
       "first_observed_utc": "2026-12-07T20:50:45Z",
       "headline": "Useful ArbitrumDAO Resources",
-      "last_observed_utc": "2026-12-09T02:38:02Z",
+      "last_observed_utc": "2026-12-09T19:12:01Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T12:58:39Z",
@@ -389,7 +33,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "release-2026-11-27_03-20-base",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T12:01:45Z",
@@ -410,7 +54,7 @@
       "excerpt": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encoura",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T12:00:00Z",
@@ -434,7 +78,7 @@
       "excerpt": "# Hyperlane on Kusama Hub: community-run KSM routes to Ethereum, BNB Chain and Solana Author: Igor Soares · Pre-proposal for discussion · 2026-11-27 ## Summary Kusama Hub now runs Ethereum-compatible contracts, but it is not connected to Hyperlane, the permissionless messaging network that links more than 150 chains across EVM, Solana and Cosmos. This proposal deploys Hyperlane on Kusama Hub, sets up a validator set drawn from Kusama’s own operators, opens canonical KSM routes to Ethereum, BNB Chain and Solana, and runs the deployment for six months. Requested: **US$ 45,000** for the work, paid in KSM (about 17,240 KSM at US$ 2.61 per KSM) in three milestone referenda. Nothing is paid before a working deployment on the public testnet is shown. Network fees for the mainnet deployment (up to US$ 1,500) are separate, paid at cost and advanced together with the first milestone. Every contract on Kusama Hub ends up owned and administered by Kusama governance. The contracts on Ethereum, BNB Chain and Solana are owned and administered by a multisig formed by the bridge’s validators. The deployer keeps no key with any power. ## Why Already in the ecosystem. Moonriver, Moonbeam, Astar, Acala and peaq are in the Hyperlane registry. The Hub is not. - **Already in the ecosystem.** Moonriver,",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "[Discussion] Hyperlane on Kusama Hub: community-run KSM routes to Ethereum, BNB Chain and Solana",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "1027": "FULL_NAME",
         "5426": "FULL_NAME"
@@ -458,7 +102,7 @@
       "excerpt": "TL;DR With Hegotá, the fork following Glamsterdam, Ethereum has an opportunity to provide users with the protocol-level tooling necessary to migrate their accounts to post-quantum cryptography. bogota-devnet-2 already exercises much of the foundation: EIP-8141 (Frame Transactions) , EIP-8298 (SETCODEFROM) and EIP-8151 (Account Code Restricted ecRecover) . Together, these enable custom account authorization, migration of existing accounts without changing their addresses, and restrictions on legacy ECDSA authorization through ecrecover after migration. The main missing piece is an enshrined post-quantum signature scheme: leanSPHINCS , a stateless hash-based signature scheme derived from SPHINCS+, whose final parameters remain under discussion. At ethrex , we implemented four proposals for integrating it, both without aggregation (M1) and with builder-side aggregation (M2), on the same execution-client baseline. We also implemented the corresponding payload changes in ethlambda . Our results challenge some of our own expectations: The inline PROOF-frame alternative has the smallest implementation footprint in M1 and the lowest cumulative execution-layer code churn through M2. Segregating witnesses does not materially reduce M1 bandwidth. The declarative-claims alternative has the s",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Paths to post-quantum execution in Hegotá: an experimental comparison",
-      "last_observed_utc": "2026-12-09T02:38:03Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T10:03:20Z",
@@ -479,7 +123,7 @@
       "excerpt": "AI has grown up fast. It’s not a lab experiment anymore – it’s running in production, powering real decisions, in every industry one can name. But sit in on any conversation about scaling AI and it drifts to the same handful of topics almost every time: which model, how many tokens, what’s going to cost in inference. Underneath all of that is a bigger question most teams still aren’t asking directly: who actually controls this thing? That’s the essence of digital sovereignty: being able to say, with confidence, where data lives, how it moves, who can touch it, who holds the keys, and which laws apply. For AI, that question reaches a lot further than “where is the data stored.” Sovereignty isn’t about where a workload happens to run. It’s whether one can operate, change, audit, reproduce, and walk away from the entire AI system on own terms. Two things make that question answerable instead of rhetorical. One is the agent harness : the prompts, memory, tools, identities and policies wrapped around a model which usually has more say over what an AI system does than the model itself. The other is a sovereignty scorecard : a short set of pointed questions, applied layer by layer, that turns “we control our AI” from a claim into something you can actually test. It breaks down into six ",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Control the harness, own your sovereignty",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:04Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T09:44:00Z",
@@ -500,7 +144,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:38Z",
       "headline": "ECB Consumer Expectations Survey results – October 2026",
-      "last_observed_utc": "2026-12-09T02:37:55Z",
+      "last_observed_utc": "2026-12-09T19:11:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T09:00:00Z",
@@ -521,7 +165,7 @@
       "excerpt": "We tested the draft of EIP-8298 against mainnet bytecode. The conclusion? It needs two new rules: why, and at what cost. SETCODEFROM points an account’s code hash at code another contract already deployed. The draft was generous: any account could adopt, as often as it liked, from any code running on its behalf, and the new code showed up the instant the instruction ran. That generosity is what the menu of account modes was built on, and it is where the trouble was. We ran the worst cases against bytecode that is on mainnet today: two things broke, and each gets a rule in the change we propose . Nothing is at risk now. SETCODEFROM is not live, and the fix goes into the EIP, not into anybody’s contracts. Two things you can count on today Since Cancun, EIP-6780 lets SELFDESTRUCT delete a contract only in the transaction that created it, so deployed code no longer changes. Contracts quietly started leaning on two guarantees that follow. Figure 1: two guarantees deployed code has had since Cancun, both given up by the draft: what you show is what you run, and code you borrow cannot replace yours. Neither is a consensus rule, but EIP-7702 protected the first on purpose: it refused to let EXTCODEHASH follow delegations so that no account could “temporarily masquerade as having a partic",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "A state-backed validation of SETCODEFROM",
-      "last_observed_utc": "2026-12-09T02:38:03Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T08:11:20Z",
@@ -544,7 +188,7 @@
       "excerpt": "Technical A Polkadot developer roundup covered the upcoming Polkadot App, dotUSD/CASH payments, the DryRun API for simulating cross-chain messages, and Runtime v2.6.0’s Coretime Sale ID feature for improved sale tracking and indexing (via kleaweb3 ). A FLOP testnet wallet guide highlighted Talisman as a Substrate-compatible option and reminded users to verify network metadata before signing transactions (via sujiiverma ). Ecosystem Tangem’s Polkadot support was showcased at dotAssemble, covering its seedless hardware wallet setup, 6M+ wallets sold, and hardware security patents (via dotAssemble ). Acurast ecosystem metrics and enterprise traction were recapped, including 360,000+ phones onboarded, 1.1B+ on-chain transactions, nearly 800,000 deployments, Swiss bank cyber-resilience testing via Obsidio, Upbit support for ACU, and integrations including Polkadot (via ragurammon ). PROCESSING LOG Report Generated: 2026-11-27 10:05:09 Total X posts curated: 1923 Posts Filtered and Analysed: 1889 Data Source: X (Twitter) This report is auto-generated and provided for informational purposes only by OpenShore, a Pala Labs initiative. The content is based on posts from X and may contain inaccuracies. We do not guarantee its completeness or correctness. 1 post - 1 participant Read full top",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Polkadot Socials Daily Digest: 2026-11-27",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -567,7 +211,7 @@
       "excerpt": "Phase0 Round slot component durations to the nearest millisecond ( #5756 ) Precisely compute committee weight in FCR ( #5670 ) Assert support_discount <= maximum_support in FCR ( #5788 ) Skip seen bitsets of a different length in is_non_strict_superset ( #5766 ) Add support of pending parent node to the discount in FCR ( #5789 ) Clarify that error codes start at 128 ( #5851 ) Altair Use message slots for sync committee gossip selection ( #5838 ) Fix typo in Altair light client p2p interface ( #5850 ) Electra Ignore voluntary_exit gossip with pending partial withdrawals ( #5764 ) Use committee_index for the attestation subnet in Electra ( #5768 ) Add initiate_validator_consolidation helper ( #5847 ) Fulu Limit commitments in partial data column header ( #5737 ) Bind column sidecars to the block in Fulu is_data_available ( #5765 ) Return no data column sidecars for a block without blobs ( #5767 ) Use the requestsPartial field name in partial columns ( #5844 ) Link the merged Partial Message Extension spec ( #5845 ) Gloas Fix EIP number in get_consolidation_churn_limit docstrings ( #5758 ) Separate builder and validator deposits at the Gloas fork ( #5736 ) Return no data column sidecars for a block without blobs ( #5767 ) Use proposal slot for parent choice in prepare_execution_payl",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "v1.7.0-beta.5",
-      "last_observed_utc": "2026-12-09T02:37:56Z",
+      "last_observed_utc": "2026-12-09T19:11:55Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T00:02:43Z",
@@ -588,7 +232,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:04Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T00:00:00Z",
@@ -609,7 +253,7 @@
       "excerpt": "The more xStocks are traded on Kraken Pro, the bigger the prize pool gets.",
       "first_observed_utc": "2026-12-07T20:50:38Z",
       "headline": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
-      "last_observed_utc": "2026-12-09T02:37:55Z",
+      "last_observed_utc": "2026-12-09T19:11:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-27T00:00:00Z",
@@ -630,7 +274,7 @@
       "excerpt": "This is a testnet release. https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md What's Changed refactor(cli): use versioned messages and transactions throughout by @apfitzge in #15524 SIMD504: Shred wire format upstream by @alexpyattaev in #15522 keygen, cli: generate mnemonic entropy without bip39's rand feature by @kskalski in #16240 cost-model: decode system instructions with wincode by @kskalski in #16329 SIMD-565: Add secp256r1 syscalls by @samkim-crypto in #13918 chore(deps): bump arc-swap from 1.9.2 to 1.9.3 by @dependabot [bot] in #16383 chore: Clarify comment in multinode-demo script by @steviez in #16002 [solana-syscalls] clean up abort_on_invalid_curve (SIMD-0137) by @samkim-crypto in #16420 runtime: do not inherit rent epoch by @2501babe in #16387 bpf_loader: encode / decode instructions with wincode by @kskalski in #16415 ChannelSend/ChannelTryRecv traits implementations for wake-channel by @KirillLykov in #16426 SIMD504: discard shreds with invalid LAST_SHRED_IN_SLOT flags early by @alexpyattaev in #16414 chore(deps): bump ur-registry from 1.0.8 to 1.0.9 by @yihau in #16344 clippy: fix needless_borrows_for_generic_args and unnecessary_as_slice by @kskalski in #16273 Enable wincode in place of bincode on sdk interface crates by @kskalski in #16427 [solana-syscall",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "Release v4.5.0-beta.0",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T21:15:37Z",
@@ -651,7 +295,7 @@
       "excerpt": "This is Mainnet-beta Upgrade Candidate release. It is recommended for Testnet and Devnet. https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md What's Changed v4.5: Revert \"bpf_loader: move explicit checks earlier ( #16613 )\" (backport of #16843 ) by @mergify [bot] in #16852 v4.5: ignore RUSTSEC-2026-0538 (quinn-udp) by @nbelenkov in #16927 v4.5: ignore RUSTSEC-2026-0544 (libz-sys) by @cfkelly18 in #16954 v4.5: accounts-db: Reorders SplitFile data entry's fields (backport of #16882 ) by @mergify [bot] in #16884 v4.5: rpc: /v0/circulating-supply requires --full-rpc-api (backport of #16996 ) by @mergify [bot] in #17000 v4.5: ignore RUSTSEC-2026-0592 (url) by @nbelenkov in #17015 v4.5: rpc: Deprecates methods that use account scans (backport of #17045 ) by @mergify [bot] in #17061 v4.5: fix conformance for #16852 by @buffalojoec in #16871 v4.5: tpu-client-next: disable unused TLS early data (backport of #16868 ) by @mergify [bot] in #17071 v4.5: fs: back io-uring buffers with huge pages only when requested (backport of #16797 ) by @mergify [bot] in #16822 Bump version to 4.5.0-rc.0 by @agave-version-bumper[bot] in #17097 Full Changelog : v4.5.0-beta.0...v4.5.0-rc.0",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "Release v4.5.0-rc.0",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T21:14:48Z",
@@ -674,7 +318,7 @@
       "excerpt": "This thread is the home for all risk and technical assessments of Syrup USDC (syrupUSDC) on Aave X Layer. It collects, in one place: The pre-listing asset risk assessment, under the Aave Risk Framework. The pre-listing technical asset assessment, under the Technical Asset Listing Framework. All post-listing monitoring reports, periodic refresh assessments, and any re-evaluations triggered by material changes. New assessments and updates will be posted as replies below as they are produced, so the full history stays in a single thread. 5 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Syrup USDC (syrupUSDC) on Aave X Layer Assessments",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -693,32 +337,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "ec5507c8f3d46d4ef6097247",
-      "excerpt": "EBA E-mail alert 26 November, 2026 Date 26/11/2026 Anonymous (not verified) Thu, 11/26/2026 - 17:00 News & Press The EBA follow-up review confirms high level of supervisory convergence in applying default rules across the EU/EEA",
-      "first_observed_utc": "2026-12-07T20:50:55Z",
-      "headline": "EBA E-mail alert 26 November, 2026",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-26T16:00:03Z",
-      "source_id": "eba_press",
-      "source_ids": [
-        "eba_press"
-      ],
-      "url": "https://www.eba.europa.eu/node/20304"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "6c8e70ea42a7ea105047e835",
       "excerpt": "What's Changed Highlights Sierra 1.10.0. Enum matches are now compiled to the new enum_match_v2 libfunc, a single libfunc that matches an enum, a snapshot of an enum, or a box of either, by a search over the variant indicator. Contract classes are emitted with Sierra version 1.10.0. See Sierra below for the libfuncs that are no longer part of the allowed list from this version. Faster trait solving. The extension of impl lookup contexts by a candidate's scope is now memoized, and impl candidates are ordered by build-independent key names instead of pairwise comparators. This recovers the compile-time cost of the build-independent ordering introduced in v2.21.0, and then some: nalgebra_transform3 compiles in 8.3s, compared with 13.0s on v2.20.0. #10447 #10448 Locals consistently shadow functions. A call whose name binds to a local variable now always resolves to that local, regardless of whether a closure appeared earlier in the function. Calling a non-callable local is an error ( Call expression requires a function, found T ), replacing the former Function is shadowed by a local variable warning. by @Ravan002 in #10473 #10477 Features Added the enum_match_v2 libfunc and generate it for all enum matches. Allowed libfuncs lists support a deprecation version per libfunc - the first ",
       "first_observed_utc": "2026-12-07T20:50:43Z",
       "headline": "v2.22.0",
-      "last_observed_utc": "2026-12-09T02:38:00Z",
+      "last_observed_utc": "2026-12-09T19:11:59Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T15:24:01Z",
@@ -741,7 +364,7 @@
       "excerpt": "I hold a modest amount of AAVE and follow governance discussions here, mostly on risk parameters and asset onboarding. Lately I’ve been thinking about a broader question that doesn’t fit neatly into existing sections: how much should the protocol community care about the trust assumptions in consumer hardware that delegates and voters use to sign transactions? I use a desktop setup and am considering changing my signing workflow, but I’m uncertain whether this is even a governance-relevant matter or just personal security hygiene. On one hand, individual device choices seem outside Aave’s scope. On the other, governance depends on signers whose keys aren’t compromised, so trust in firmware and vendors could matter indirectly. I have no special expertise here and haven’t used any particular device. For those who have thought about this: is there a reasonable way to frame hardware and firmware trust as a governance concern, or is it better left to each participant? Curious how delegates and long-time community members see it. Update after looking around more - Turtle Beach Stealth 700 Gen 3 Wireless Gaming Headset Review kept coming up while I was reading about firmware trust generally. I’m still unsure whether a headset review is relevant to signing keys, but I’m leaning toward tr",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "How should the Aave community think about third-party hardware wallet firmware trust?",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -764,7 +387,7 @@
       "excerpt": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "Payments systems Memorandum of Understanding",
-      "last_observed_utc": "2026-12-09T02:38:12Z",
+      "last_observed_utc": "2026-12-09T19:12:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T15:00:00Z",
@@ -787,7 +410,7 @@
       "excerpt": "Technical & Infrastructure FLOP Network’s public testnet (Built on Substrate) is live with early validator onboarding underway. Upcoming work includes miner/model onboarding, Polkadot wallet integration, routing, voucher earning and trading. Community guides also pointed users to faucet claims and Technocore DID preparation. (via flop_labs , QtarEVM , ItsNXTRO ) Polkadot SDK updates targeted stability and consensus/runtime edge cases. Recent repo activity included fixes for deep BABE fork-tree stack overflows, Cumulus unincluded-block judgment by the executing runtime, empty-range peer sync behavior, and statement DHT handling. (via JMiaozi ) Polkadot 2.0 compute-market messaging highlighted the move beyond long-term parachain slot auctions. Coverage emphasized builders being able to buy blockspace monthly or block-by-block, reframing how network compute access works. (via BSCNdecoded , iseungh89354068 ) Ecosystem & Adoption Polkadot’s consumer-app strategy remained a key narrative. Posts described the Polkadot Community Foundation’s planned mobile app as a privacy-focused product with no traditional logins, private messaging, and digital cash via DOT-backed stablecoins such as dotUSD; related website messaging centered on “freedom online,” no phone/email requirements, and user-f",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Polkadot Socials Daily Digest: 2026-11-26",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -810,7 +433,7 @@
       "excerpt": "Earlier this year, the ICF, in line with its purpose to further the Cosmos ecosystem, set out to answer a question: what should ATOM be for, and does the way the Hub operates still fit that answer? Since then, ICF engaged Cosmos Labs as a vendor; we have worked with the community to run a research process with Gauntlet, and our ecosystem team has worked in public on a potential product roadmap for the Hub. Both are now far enough along to bring to governance. While ICF as funder and Cosmos Labs as vendor both work towards the development of the Cosmos ecosystem, neither is a decision-maker, and it is essential that anything that affects the Hub is voted on and directed by Hub governance as a whole. Today we’re sharing how the governance process will work. This post is an overview and a suggested governance roadmap. It explains what we learned, what we think the Hub should consider doing about it, and how and when each decision will come to you. It took a while to get here, and we are glad to have something concrete to put in front of you. Thanks for your patience. Now the interesting part begins! Important: Nothing changes today. Nothing is voted on today. What comes below is a summary of all incoming proposals and our recommendations. Each proposal will get its own detailed disc",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "The Hub's Governance Roadmap: Tokenomics and Product Direction",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T14:15:58Z",
@@ -833,7 +456,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "polkadot-v1.26.0",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -858,7 +481,7 @@
       "excerpt": "This release contains the changes from polkadot-stable2609 to polkadot-stable2611 . ℹ️ Once published, polkadot-stable2611 will also be tagged as polkadot-v1.26.0 ; the node version for this release is v1.26.0 . 📦 The complete changelog with full descriptions is attached to this release as CHANGELOG.md , and in machine-readable form as changelog.json . 💥 Breaking Changes 87 changes are breaking according to Rust SemVer (each bumps the major version of at least one crate). Details in the 💥-marked entries below. Bridges : #13122 Snowbridge: Ethereum Glamsterdam Upgrade Support ( snowbridge-beacon-primitives , snowbridge-pallet-ethereum-client ) XCM : #12229 [pallet-revive] EIP-7702 (continued) ( pallet-revive-eth-rpc , pallet-revive , assets-common , pallet-xcm-precompiles and 3 more) XCM : #12638 [XCMP/HRMP] Retry some types of pages ( cumulus-pallet-xcmp-queue ) XCM : #12900 [pallet_balances] Remove FreezeIdentifier and MaxFreezes in favour of RuntimeFreezeReason ( pallet-balances , pallet-ah-ops , asset-hub-rococo-runtime , asset-hub-westend-runtime and 18 more) Smart Contracts (Revive) : #5841 Unify sp-core ECDSA to k256-only + low-S signature normalization (BIP-62 / EIP-2) ( sp-core , sp-runtime ) Smart Contracts (Revive) : #11079 pallet-revive: apply the EIP-150 63/64 rule to",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "Polkadot stable2611",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -883,7 +506,7 @@
       "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Stablecoin IRM: Increase Slope 1 by 10 BPS on seven stablecoin reserves across Aave V3 Core, Avalanche, Optimism, Plasma, and Mantle, and by 15 BPS for USDC on Aave V3 Base, bringing each reserve to its proposed Slope 1 target. Other IRM: Increase Slope 1 for USDC on Aave V3 Arbitrum from 4.40% to 4.50%. Raise the optimal utilization point for mUSD on Aave V3 Monad from 83% to 86%. Stablecoin IRM Changes This update completes the Aave V3 Slope 1 increases from the stablecoin interest rate adjustments proposed by TokenLogic , following the first 10 BPS step implemented in Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.11.18 . Each reserve below moves to its proposed Slope 1 target. USDC and USDT on Aave V3 Core follow the revised curves in TokenLogic’s follow-up of November 25, 2026 , which were executed in yesterday’s RS update. Instance Asset Utilization uOptimal Current Borrow APR New Borrow APR Delta Aave V3 Core PYUSD 86.3% 90.0% 4.93% 5.03% +10 BPS Aave V3 Core USDtb 70.7% 80.0% 3.62% 3.71% +9 BPS Aave V3 Base USDC 92.3% 92.0% 5.20% 5.35% +15 BPS Aave V3 Avalanche USDC 89.4% 90.0% 4.57% 4.67% +10",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Risk Stewards: IRM Changes on Aave V3 / 2026.11.26",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -906,7 +529,7 @@
       "excerpt": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-      "last_observed_utc": "2026-12-09T02:38:12Z",
+      "last_observed_utc": "2026-12-09T19:12:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T12:49:47Z",
@@ -915,27 +538,6 @@
         "boe_press"
       ],
       "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "00009a421e4e16476c6f304d",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-07T20:50:38Z",
-      "headline": "Meeting of 28-29 October 2026",
-      "last_observed_utc": "2026-12-09T02:37:55Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-26T12:30:00Z",
-      "source_id": "ecb_press",
-      "source_ids": [
-        "ecb_press"
-      ],
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
     },
     {
       "cmc_ids": [
@@ -950,7 +552,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "polkadot-v1.22.9",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -975,7 +577,7 @@
       "excerpt": "This release contains the changes from polkadot-stable2603-8 to polkadot-stable2603-9 . ℹ️ Please note: ⚠️ this is a patch release for the stable version stable2603 and contains only patches and fixes to the crates (list below). No binary or docker images will be provided for this release. Once published, polkadot-stable2603-9 will also be tagged as polkadot-v1.22.9 . The following crates were updated to the corresponding versions: Changed crates: pallet-beefy-mmr@47.2.0 cumulus-pallet-xcmp-queue@0.26.2 westend-runtime@31.1.1 📦 The complete changelog with full descriptions is attached to this release as CHANGELOG.md , and in machine-readable form as changelog.json . 💥 Breaking Changes None in this release. Changelog XCM 🛠️ Runtime Dev #13816 : Respect HRMP channel byte capacity for opaque XCMP notifications Fix outbound XCMP capability notifications being exported when the HRMP channel has insufficient byte capacity. Notifications are now exported and marked as sent only when their complete encoded size fits the current channel capacity. Otherwise, they remain eligible for a subsequent attempt when capacity becomes available. No runtime configuration changes or migrations are required. Crates: cumulus-pallet-xcmp-queue (patch) FRAME & Runtime 🛠️ Runtime Dev #13909 : Beefy ancestr",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "Polkadot stable2603-9",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -998,7 +600,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:04Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T11:37:17Z",
@@ -1021,7 +623,7 @@
       "excerpt": "new rc tag polkadot-stable2603-9-rc1",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "polkadot-stable2603-9-rc1",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1044,7 +646,7 @@
       "excerpt": "Give small CSM operators (up to 16 validators), 71% of all CSM operators, full access to RoundBeat at no charge. Ask: $9,950 for 12 months. Applicant: Faith Tosin Olapade, co-founder of RoundBeat ( roundbeat.com ). Telegram: FaithTosin. Summary RoundBeat is monitoring and alerts for Ethereum validators, built around Lido’s staking modules. It already tracks every operator in both CSM modules, epoch by epoch, on public pages that need no account: 0x01 CSM: RoundBeat 0x02 CSM: RoundBeat We ask LEGO to support three things for community stakers: Keep those public pages free. Give small CSM operators ( operators with upto 16 validators), 71% of all CSM operators, full access to RoundBeat at no charge. Add two views that answer the questions CSM’s own rules raise: “am I on track for this frame’s rewards?” and “how close is this validator to being ejected for strikes?” The problem A CSM operator’s income and bond now depend on rules that no validator dashboard shows. A validator earns its Node Operator reward for a 28-day frame only if its performance stays above a threshold, and one that falls below it gets a strike. Enough strikes eject the validator and cost bond. The Performance Oracle settles this once per frame, after the frame closes. To see it coming during the frame an operato",
       "first_observed_utc": "2026-12-07T20:50:45Z",
       "headline": "LEGO Grant Proposal: RoundBeat for Lido community stakers",
-      "last_observed_utc": "2026-12-09T02:38:03Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T11:20:50Z",
@@ -1065,7 +667,7 @@
       "excerpt": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "Financial Policy Committee Record – November 2026",
-      "last_observed_utc": "2026-12-09T02:38:12Z",
+      "last_observed_utc": "2026-12-09T19:12:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T10:30:00Z",
@@ -1088,7 +690,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "polkadot-stable2611-rc2",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1111,7 +713,7 @@
       "excerpt": "As tech stocks plunge, recall the fate of the East India Company",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "History’s warning lesson for Anthropic",
-      "last_observed_utc": "2026-12-09T02:38:15Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T09:49:07Z",
@@ -1132,7 +734,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "The fall of China’s most trusted wealth manager",
-      "last_observed_utc": "2026-12-09T02:38:15Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T09:47:52Z",
@@ -1153,7 +755,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "Mexico’s export boom is real—and disappointing",
-      "last_observed_utc": "2026-12-09T02:38:15Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T09:45:41Z",
@@ -1174,7 +776,7 @@
       "excerpt": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Cyprus Becomes Espionage Target for Iranian Hackers",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T08:00:00Z",
@@ -1197,7 +799,7 @@
       "excerpt": "Hey Is there a chance that GitHub - polkadot-js/phishing: A curated list of known less-than-honest operators on Polkadot and Substrate networks. Includes a simple JS utility function to check any host or address against this list. · GitHub could get a little maintenance push? There are a number of open PRs and issues related to both false positives as well as malicious domains which are waiting to be added. 2 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Polkadot-js/phishing maintenance",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1220,7 +822,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:04Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-26T00:00:00Z",
@@ -1243,7 +845,7 @@
       "excerpt": "Introducing Leverage for Aave V4's Ethereum and Avalanche markets on Aave Pro. Users can now open a leveraged Aave V4 position in a single transaction.",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Introducing Leverage on Aave Pro",
-      "last_observed_utc": "2026-12-09T02:38:03Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -1256,56 +858,6 @@
       "url": "https://aave.com/blog/aave-pro-leverage"
     },
     {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8ab3f42274b5e3f19bc6c6ae",
-      "excerpt": "[ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Tempo OUSD Instance Summary This ARFC deploys a Sentora Hub and Spoke instance on Aave V4 on Tempo, under the framework established in the Sentora Externally Curated Hub & Spoke Framework ARFC . All governance, role, revenue and oversight terms of that framework apply unchanged. One isolated Liquidity Hub on Tempo with OUSD as the sole borrowable asset, served by two Spokes: Sentora Tempo Bluechip and Sentora Tempo Yield. Bluechip Spoke launch collateral is cbBTC and kBTC, with further BTC wrappers and XRP wrappers to be proposed through the framework’s optimistic listing process as they launch on Tempo. Yield Spoke launch collateral is PRIME, with USDe and PST pre-approved. Pre-approved assets carry zero caps and activate only once each is live on Tempo with a qualifying oracle. Pre-approving the pending assets removes the need for a separate listing process per asset; cap activation follows the framework’s 48-hour timelock for risk-increasing actions. The Aave DAO retains contract and admin ownership via the Governance Short Executor, receives 50% of instance revenue, and authorises no credit lines to or from DAO Hubs. OUSD supply is net new to Aave, supported by incentive programs coordinated with the Tempo ecosystem. M",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "[ARFC] Sentora Externally Curated Hub & Spoke Framework on Aave V4: Tempo OUSD Instance",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-25T23:19:54Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-instance/26510"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6d1c2943cc335a6f7cd25af2",
-      "excerpt": "[ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Base RLUSD Instance Summary This ARFC deploys a second Sentora Hub and Spoke instance on Aave V4, on Base, under the framework established in the Sentora Externally Curated Hub & Spoke Framework ARFC . All governance, role, revenue and oversight terms of that framework apply unchanged. One isolated Liquidity Hub on Base with RLUSD as the sole borrowable asset, served by two Spokes: Sentora Base Bluechip and Sentora Base Yield. Bluechip Spoke launch collateral is cbBTC and cbXRP. Yield Spoke collateral (sUSDe, syrupUSDC) is approved for listing with zero caps and activates only once each asset is live on Base with a qualifying oracle. Pre-approving the pending assets removes the need for a separate listing process per asset; cap activation follows the framework’s 48-hour timelock for risk-increasing actions. The Aave DAO retains contract and admin ownership via the Governance Short Executor, receives 50% of instance revenue, and authorises no credit lines to or from DAO Hubs. Motivation Base holds the largest pool of Coinbase-wrapped collateral (cbBTC, cbXRP) of any network, yet has no RLUSD credit market curated for it. A dedicated Hub gives cbXRP and cbBTC holders an RLUSD borrow venue and gives RLUSD suppliers an attract",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "[ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Base RLUSD Instance",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-25T22:59:39Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/arfc-sentora-externally-curated-hub-spoke-on-aave-v4-base-rlusd-instance/26509"
-    },
-    {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "TITLE_ONLY",
@@ -1316,7 +868,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "Can America’s government afford “affordability”?",
-      "last_observed_utc": "2026-12-09T02:38:15Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T22:33:27Z",
@@ -1339,7 +891,7 @@
       "excerpt": "new rc tag polkadot-weekly2026w48-rc1",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "polkadot-weekly2026w48-rc1",
-      "last_observed_utc": "2026-12-09T02:37:57Z",
+      "last_observed_utc": "2026-12-09T19:11:56Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1362,7 +914,7 @@
       "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "first_observed_utc": "2026-12-07T20:50:37Z",
       "headline": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "last_observed_utc": "2026-12-09T02:37:54Z",
+      "last_observed_utc": "2026-12-09T19:11:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T20:00:00Z",
@@ -1383,7 +935,7 @@
       "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "first_observed_utc": "2026-12-07T20:50:37Z",
       "headline": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "last_observed_utc": "2026-12-09T02:37:54Z",
+      "last_observed_utc": "2026-12-09T19:11:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T20:00:00Z",
@@ -1404,7 +956,7 @@
       "excerpt": "This is a Mainnet ready release. Reduced mainnet memory usage from 159 to 142 GiB Alpenglow is now the only available consensus mode. The following configuration keys are no longer supported: [consensus] alpenglow , [tiles.tower] write_vote_history_file , and [tiles.txsend] txsend_src_port Added a new failover mechanism between two Firedancer validators, designed to be easy to use, fast, and secure. Refer to the failover guide for details Support for all Solana 4.4 features Support for geo_aware_leader_schedule ( SIMD-0675 ), validator_location_registration ( SIMD-0674 ), and stricter_shred_validation ( SIMD-0504 ) features The transaction cache and cost tracker gained fallback disk paths, which will not be written during routine or healthy operations. Configurable at [paths] txncache and [paths] cost_tracker Added a new iavf kernel-bypass networking provider for Intel ice/i40e NICs through SR-IOV virtual functions Added an experimental auction scheduling strategy for block packing, enabled with [tiles.pack] schedule_strategy = \"auction\" Improvements to the experimental efficient mode ( [layout] mode = \"efficient\" )",
       "first_observed_utc": "2026-12-07T20:50:44Z",
       "headline": "Firedancer Mainnet Release v26.11.1",
-      "last_observed_utc": "2026-12-09T02:38:01Z",
+      "last_observed_utc": "2026-12-09T19:12:00Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T19:51:06Z",
@@ -1427,7 +979,7 @@
       "excerpt": "Ecosystem Web3 Foundation released a privacy-focused paper mapping an ordinary workday’s data trail: 68 organizations and ~271 data-processing events for one model adult, with 76% of studied organizations describing profiling and 71% sharing data with commercial partners (via AcademyPolkadot: post ). Polkadot resurfaced Amir Taaki’s 2018 Web3 Summit message about making technology accessible beyond expert C++ developers, tying the theme back to privacy, accessibility, and digital sovereignty (via Blockcastcc: post ; TTT_News_: post ). WUD launched a Base-edition liquidity-burn event with NFT rewards, positioning the Polkadot-native meme project for broader Base/Coinbase app exposure (via gavunwud: post ). Network, Technical & Governance Polkadot SDK polkadot-stable2611-rc1 was cut, with repo-watch notes highlighting statement-store DHT path/flag changes, an XCMP queue byte-capacity guard, and cfg-exclusive pallet indices (via JMiaozi: post ). Polkadot’s average transaction fee fell to a reported record low of $0.00669 on Nov. 23, meaning $1 covers roughly 149 transactions (via chainspect_app: post ). PROCESSING LOG Report Generated: 2026-11-25 10:04:32 Total X posts curated: 1667 Posts Filtered and Analysed: 1507 Data Source: X (Twitter) This report is auto-generated and provided",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Polkadot Socials Daily Digest: 2026-11-25",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1450,7 +1002,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "2026 List of Global Systemically Important Banks (G-SIBs)",
-      "last_observed_utc": "2026-12-09T02:38:12Z",
+      "last_observed_utc": "2026-12-09T19:12:13Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T17:00:00Z",
@@ -1471,7 +1023,7 @@
       "excerpt": "Press enquiries: +41 61 280 8477 press@fsb.org Ref: 18/2026 The Financial Stability Board (FSB) today published the 2026 list of global systemically important banks (G-SIBs). The list uses end-2025 data and applies the assessment methodology designed by the Basel Committee on Banking Supervision (BCBS). The 29 banks identified as G-SIBs by the FSB in 2026 remain the same as in 2025. Source",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "FSB publishes 2026 G-SIB list",
-      "last_observed_utc": "2026-12-09T02:38:12Z",
+      "last_observed_utc": "2026-12-09T19:12:13Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T17:00:00Z",
@@ -1480,31 +1032,6 @@
         "fsb_press"
       ],
       "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "137e42a20e358e4ba797b21b",
-      "excerpt": "Aave App’s recent strengthening of partnership with Tron is a clear win from business perspective . Tron holds a substantial share of on-chain liquidity, particularly in stablecoins, which represents a meaningful growth opportunity for Aave. That said, Tron has well-documented technical and security limitations, as @stani stated already [ARFC] Deploy Aave v3 on Tron , @ernesto also confirmed previously (and his technical assessment carries weight). In that light, the current approach of offering app-level access rather than deploying the protocol on Tron strikes the very smart balance between capturing demand and managing risk . One additional consideration: reputation risk associated with Justin Sun (“Cut Sun” by Chinese internet) should not be overlooked. “Cut Sun” is once again facing significant public backlash in China today over a recent tweet mocking JD.com , stating that “JD’s market cap will soon fall below TRON’s, and TRON has only 500 employees.”. For JD, my family has been a loyal JD customer for 15 years. Not a single counterfeit, and delivery, exchanges and returns have always been excellent. Among China’s logistics companies, JD’s efficiency and service are top-tier. As of Sept 30, 2026, the JD.com ecosystem employs over 900,000 people, making it one of China’s lar",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Aave App x Tron : Good Business, Questionnable Company",
-      "last_observed_utc": "2026-12-09T02:37:59Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-25T16:50:14Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/aave-app-x-tron-good-business-questionnable-company/26508"
     },
     {
       "cmc_ids": [],
@@ -1517,7 +1044,7 @@
       "excerpt": "This release contains the Epoch 4.1 hard fork described in SIP-046. Epoch 4.1 is set to activate on mainnet at Bitcoin block 979,500, which we expect around December 9, 2026. ⚠️ Required upgrade before Bitcoin block 979,500 This is a required upgrade for every mainnet node, miner and signer. Both the stacks-node and stacks-signer binaries must be on 4.1.0 before Bitcoin block 979,500. A node that has not upgraded by then will stop following the Stacks chain at the activation height. A signer paired with such a node will stop signing blocks. 4.1.0 works with chainstate directories from 4.0.x, so you do not need to resync. If you are upgrading from 4.0.5 or earlier, the upgrade notes from 4.0.6 also apply to you: upgrade the stacks-node before its signer (or both together), and note that you can't roll back to 4.0.5 or earlier once the node has migrated its databases. ⚠️ Testnet: earlier hard fork and a required config change Epoch 4.1 activates on testnet first, at testnet burn block 45,300, which we expect around December 3, 2026. Unlike mainnet, the testnet epoch schedule is not built into the binary. It comes from the [[burnchain.epochs]] entries in each node's config file. Every testnet node operator needs to do both of the following before burn block 45,300: Upgrade to 4.1.0.",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Release 4.1.0",
-      "last_observed_utc": "2026-12-09T02:38:05Z",
+      "last_observed_utc": "2026-12-09T19:12:05Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T16:35:37Z",
@@ -1538,7 +1065,7 @@
       "excerpt": "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills. In this era of development now, we’re starting to get a taste of that again. We’re experimenting more, and taking in more changes, because it’s all new! For the last four years at GitHub Universe, we’ve had hackable conference badges. What started as a simple e-ink display for your name and job title morphed into a labor of love for Martin Woodward , VP of Developer Relations. This year, the badge evolved into a device with a color screen, rechargeable battery, accelerometer sensors, and touch-sensitive gaming controls. The tinkering we’ve seen with the badges has been amazing. Hacking the GitHub Universe Badge with these 3 apps that I made!! #GitHubUniverse https://t.co/Qy5wYPqXf5 — Connie Xu (@conniecodes) October 28, 2026 you can play octo drive on your @github universe badge! repo - https://t.co/DrYkhjvMVt https://t.co/S6jVwxPdEY — Rishab Kumar (@rishabincloud) October 27, 2026 Coding needs room for play According to the Octoverse report, 40% o",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Art of play in the age of AI",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T16:00:00Z",
@@ -1559,7 +1086,7 @@
       "excerpt": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T15:48:04Z",
@@ -1580,7 +1107,7 @@
       "excerpt": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "It's a Bot World. We're Just Living in It",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T15:20:27Z",
@@ -1601,7 +1128,7 @@
       "excerpt": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary. I used an evidence-first method on four public applications, from a small Node.js game to a large Java enterprise resource planning (ERP) application. Each needed a different treatment, but the way I collected evidence, chose the next experiment, and decided on possible proof points was repeatable. This post walks through that process so you can apply it to one application of your own. It also shows how to encode the procedure in a GitHub Copilot agent skill while keeping architectural judgment with the people responsible for the system. Build evidence before choosing a target The label on an application rarely tells you enough. “Java microservices” doesn’t tell you which Java Development Kit (JDK) runs in production, where that version is pinned, whether the tests execute, or which interfaces other systems depend on. “Legacy monolith” doesn’t tell you whether the business core is broken or whether one retired platform dependency prevents the application from starting. Before you recommend a change, ",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "How to choose the next safe step in application modernization",
-      "last_observed_utc": "2026-12-09T02:38:04Z",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T15:00:00Z",
@@ -1622,7 +1149,7 @@
       "excerpt": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-      "last_observed_utc": "2026-12-09T02:38:13Z",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T15:00:00Z",
@@ -1643,7 +1170,7 @@
       "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
       "first_observed_utc": "2026-12-07T20:50:52Z",
       "headline": "v1.35.11",
-      "last_observed_utc": "2026-12-09T02:38:10Z",
+      "last_observed_utc": "2026-12-09T19:12:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T14:57:49Z",
@@ -1664,7 +1191,7 @@
       "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
       "first_observed_utc": "2026-12-07T20:50:52Z",
       "headline": "v1.36.7",
-      "last_observed_utc": "2026-12-09T02:38:10Z",
+      "last_observed_utc": "2026-12-09T19:12:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T14:57:06Z",
@@ -1685,7 +1212,7 @@
       "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
       "first_observed_utc": "2026-12-07T20:50:52Z",
       "headline": "v1.37.3",
-      "last_observed_utc": "2026-12-09T02:38:10Z",
+      "last_observed_utc": "2026-12-09T19:12:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T14:55:41Z",
@@ -1706,7 +1233,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:40Z",
       "headline": "v2.75.0-rc.0",
-      "last_observed_utc": "2026-12-09T02:37:58Z",
+      "last_observed_utc": "2026-12-09T19:11:57Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T14:51:07Z",
@@ -1727,7 +1254,7 @@
       "excerpt": "This is a development prerelease containing changes under active development. It may not work correctly, and some changes may not be included in a regular release. Based on N.2.9.8, the release patches a mining cache reservation bug in coordinated mining: A miner in a coordinated mining set could see a constant stream of mining_worker_failed_to_process_chunk1 errors with the reason cache_limit_exceeded , even with plenty of free memory. The node did not reserve mining cache space for the second recall range it read on behalf of a peer, so those reads used up the space reserved for the node's own recall ranges. The node now reserves the space before it reads a range for a peer. When the cache is full, the peer request waits, and it is dropped once its VDF step is too old. Thanks to Discord user Qwinn for reporting the bug.",
       "first_observed_utc": "2026-12-07T20:50:49Z",
       "headline": "Release N.2.9.8-dev-cm-cache-20261125",
-      "last_observed_utc": "2026-12-09T02:38:06Z",
+      "last_observed_utc": "2026-12-09T19:12:06Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T14:25:04Z",
@@ -1748,7 +1275,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:40Z",
       "headline": "v2.75.0-beta.0",
-      "last_observed_utc": "2026-12-09T02:37:58Z",
+      "last_observed_utc": "2026-12-09T19:11:57Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-25T14:17:59Z",
@@ -1771,7 +1298,7 @@
       "excerpt": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
       "first_observed_utc": "2026-12-07T20:50:37Z",
       "headline": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-      "last_observed_utc": "2026-12-09T02:37:55Z",
+      "last_observed_utc": "2026-12-09T19:11:53Z",
       "match_methods": {
         "29420": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -1782,6 +1309,456 @@
         "sec"
       ],
       "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "bcb521b51d6d40af22a57661",
+      "excerpt": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "AI Is Exposing Problems Security Has Lived With for Years",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T14:06:06Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a9bc069d7df2112171f7d581",
+      "excerpt": "AI Search , our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported adding your website as a data source for a while now, automatically crawling, converting and indexing its pages. Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search endpoints available from your domain and to make sure that agents know where to find the index and know how to use it. Today we're introducing Search for Agents , which puts that setup behind a toggle in your Cloudflare dashboard. Turn it on for your zone, and our service will create your AI Search instance, start indexing your content, and make search discoverable and available from your own domain. How it works The idea follows naturally from Markdown for Agents , where Cloudflare's network converts any HTML page to Markdown in real time for enabled zones using content negotiation headers. Similarly, Search for Agents leverages the power of AI Search by automatically creating an index for your zone and exposing APIs that any AI agent can discover and use to search your website, under your domain, all done at the network level",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Introducing Search for Agents",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T14:00:00Z",
+      "source_id": "cloudflare_blog",
+      "source_ids": [
+        "cloudflare_blog"
+      ],
+      "url": "https://blog.cloudflare.com/search-for-agents/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1ccaa1266b3e8eb3339c6559",
+      "excerpt": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T14:00:00Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DEFI_ACTIVITY"
+      ],
+      "event_id": "dea9c7dc309f0e636d0cd9e9",
+      "excerpt": "By Ulysse Pavloff (University of Bern) and Lin Oshitani @linoscope (Nethermind Research) TL;DR We recently published a paper exploring the optimal design of L2 fee-setting rules. Here are the main findings. The optimal fee rule depends on what we want to minimize. When penalizing fee changes alongside vault error, the optimal rule retains part of the previous fee. When penalizing deviations from the break-even fee instead, a proportional rule is optimal. One parameter sets the trade-off. The fee-memory coefficient \\pi chooses between a vault close to its target and a smooth fee. Historical analysis adds other concerns. On replayed Ethereum prices, Arbitrum’s rule is about as good as LQR near its own setting. A proportional rule has the smaller worst deficit, and when a fee cap binds, the reserve size decides. Why the vault needs feedback An L2 pays Ethereum to post its transaction data and charges its users fees to recover these costs. The fee vault tracks the accumulated difference between these two flows: fee revenue flows in, and L1 posting costs flow out. Because L1 costs can change faster than user fees adjust, the vault balance can drift away from its target. Suppose the target balance is 10 ETH, but a spike in L1 costs has reduced it to 8 ETH. Even if the L2 perfectly matc",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Optimal Dynamic Fees for L2s: A Vault Approach",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T13:44:39Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/optimal-dynamic-fees-for-l2s-a-vault-approach/26293"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "8dee11816cc93685b624b9ab",
+      "excerpt": "by Jihoon Song Introduction This article explores how FOCIL could evolve as Ethereum adopts post-quantum cryptography. It examines how the PQ transition could affect the roles of includers, builders and attesters. IL Committee Selection IL committee are the first 16 members of beacon committees. FOCIL uses the same rule under PQ Gasper. The design space is still open for PQ Decoupled Consensus. One option is to draw the IL committee from the available chain committee. Either way, committee selection should be straightforward. IL Building Before the full PQ transition and without signature or proof aggregation, IL transactions can use different signature schemes, including leanSPHINCS. With the 8 KiB limit on transaction bytes per IL, an IL can include one transaction carrying a large hash-based signature, such as a leanSPHINCS signature (7,740 B). ILs can therefore support PQ transactions before the transition is complete. The IL building mechanism itself doesn’t change. With aggregation, the EL periodically combines mempool wrappers into a recursive STARK proof. When the CL calls getInclusionList , the EL selects transactions from its mempool within the 8 KiB transaction-byte limit. It can start with an existing recursive proof and select a subset of the transactions it covers, ",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "FOCIL and Ethereum's PQ transition",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T12:30:34Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/focil-and-ethereums-pq-transition/26292"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "47d81b03cfcf66d4917a4a45",
+      "excerpt": "An open source adventure featuring Kubernetes, agent-substrate, kagent, AI agents, drones, and more! Just 30 seconds before going live for the KubeCon + CloudNativeCon NA 2026 closing keynote, “Cloud Native Without Limits: What Can AI Agents Do for Us?”, while Abdel Sghiouar was introducing me, Cory Jett leaned over and whispered: “The drone isn’t connecting to the controller!” 😱 A heart-stopping moment! Thankfully, a quick reboot saved the day. And then came the moment I’ll never forget: walking onto the stage with a live drone following right behind me! 🚁✨ And when I finally walked off stage, all the nervousness and anxiety were gone. I was just SO happy! What a feeling! ❤️ On-stage live demo with the drone and big screens 🥋 From Amsterdam to Salt Lake City: Never give up! After my Amsterdam keynote , where the drone camera failed, Christian Dussol taught me the martial arts lesson of “Osu” (never give up! 🥋💪). That lesson stuck with me, and I wanted to push the boundaries even further in Salt Lake City. Striking the “Osu” posture after the Amsterdam keynote While brainstorming with Allison Price around our theme, “Cloud Native Without Limits,” we asked ourselves: What if we could let the audience experience what it’s like to fly and build something live on stage, powered by AI",
+      "first_observed_utc": "2026-12-07T20:50:47Z",
+      "headline": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
+      "last_observed_utc": "2026-12-09T19:12:04Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T12:30:00Z",
+      "source_id": "cncf_blog",
+      "source_ids": [
+        "cncf_blog"
+      ],
+      "url": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c0fdeca5bfd2c130fa490b12",
+      "excerpt": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability CVE-2025-41450 Danfoss AK-SM 800A Series Improper Authentication Vulnerability CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability CVE-2026-133275 Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-133303 Mitel MiCollab XML Injection Vulnerability CVE-2026-133311 Mitel MiCollab Weak Authentication Vulnerability CVE-2026-133323 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-133324 Mitel MiCollab Not Failing Securely Vulnerability CVE-2026-133469 Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinf",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T12:00:00Z",
+      "source_id": "cisa_advisories",
+      "source_ids": [
+        "cisa_advisories"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "8879b14687b6c7ee0f8d6e38",
+      "excerpt": "IC release-2026-11-20_03-19-enable-heap-limits-hotfix",
+      "first_observed_utc": "2026-12-07T20:50:42Z",
+      "headline": "release-2026-11-20_03-19-enable-heap-limits-hotfix",
+      "last_observed_utc": "2026-12-09T19:11:58Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T10:26:15Z",
+      "source_id": "icp_releases",
+      "source_ids": [
+        "icp_releases"
+      ],
+      "url": "https://github.com/dfinity/ic/releases/tag/release-2026-11-20_03-19-enable-heap-limits-hotfix"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "3caaf5319dfbc3f718758233",
+      "excerpt": "Protocol This release introduces protocol version 41 On testnet , this protocol version can be enabled no earlier than 2026-11-25 19:24 UTC (start of epoch 738). Please ensure that you update your validators before this epoch change. Otherwise, if the upgrade threshold is reached, the protocol will remove you from the committee, and both you and your delegators will lose rewards. #13457 : Starfish commits a block's transactions when its header is first traversed even if the acknowledgment quorum was reached earlier (protocol version 41, all networks except Mainnet). #13555 : new feature flag secp256r1_ecrecover_checks_x_below_p (protocol 41): ecdsa_r1::secp256r1_ecrecover aborts for a signature whose restored x-coordinate is not below the field modulus, instead of wrapping it and recovering a public key. #13529 : limit the Move authenticators run at execution to max_auth_gas where validator attestation is enabled (devnet). #13505 : Protocol version 41 enables transaction dependencies on all networks except Mainnet and Testnet: a programmable transaction may name one earlier transaction in a transaction dependency input and runs its commands only if that transaction succeeded in the current epoch. If the dependency fails after the dependent was sequenced, the dependent executes as",
+      "first_observed_utc": "2026-12-07T20:50:51Z",
+      "headline": "[Testnet] v1.37.0-rc",
+      "last_observed_utc": "2026-12-09T19:12:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T10:02:12Z",
+      "source_id": "iota_releases",
+      "source_ids": [
+        "iota_releases"
+      ],
+      "url": "https://github.com/iotaledger/iota/releases/tag/v1.37.0-rc"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4f472c43c583579fb03a5317",
+      "excerpt": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
+      "first_observed_utc": "2026-12-07T20:50:55Z",
+      "headline": "Regulators implement growth-friendly securitisation reforms",
+      "last_observed_utc": "2026-12-09T19:12:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T10:00:00Z",
+      "source_id": "boe_press",
+      "source_ids": [
+        "boe_press"
+      ],
+      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "fadb2ef0cab94a6a08bb2067",
+      "excerpt": "Thousands of builders at a global gathering of Ethereum communities and allies building open, secure and verifiable technology. From November 3–6, the Ethereum community gathered at the Jio World Convention Centre (JWCC) in Mumbai for Devcon 8, bringing together developers, researchers, creators, students, and community leaders from India and...",
+      "first_observed_utc": "2026-12-07T20:50:37Z",
+      "headline": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
+      "last_observed_utc": "2026-12-09T19:11:54Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "df3be113c8aed13fbadf7f5f",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:47Z",
+      "headline": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "last_observed_utc": "2026-12-09T19:12:04Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T00:00:00Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c0641207cf18d8ff471c4a90",
+      "excerpt": "Aave App is the world's savings app. After an early access period with users in more than 170 countries, the waitlist is finally over. Starting today, anyone can download Aave App on iOS and Android and start saving without a Ghost Pass.",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Aave App Fully Launches on iOS and Android",
+      "last_observed_utc": "2026-12-09T19:12:03Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-25T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-app-launch"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c8a3b87b2f68a2cfeb1d8aea",
+      "excerpt": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "What Chasing the Holy Grail of Hacking Was Like",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T23:30:19Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1b2736ce04512a9869f54fba",
+      "excerpt": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "Satellites Have a Ground-Level Cybersecurity Problem",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T22:05:34Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c83402675689447ee6747fd7",
+      "excerpt": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T21:48:06Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "716dc2a9a70db27428c9d096",
+      "excerpt": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T21:36:11Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f1f41fa891995b561b9ad856",
+      "excerpt": "26.11.2 Includes a lot of performance improvements (mempool prewarming and same-sender parallel execution on mainnet, one fewer block execution per QBFT block, 8–11× less CPU for RLPx encryption) and fixes (including security ones), so upgrading is strongly recommended. Breaking Changes The Docker images use the Eclipse Temurin JRE again instead of the JDK, which they have used by mistake since 26.5.0. The image is about 62 MB smaller, and the JDK tools ( jcmd , jstack , jmap , jshell , javac and others) are no longer in it; java , jfr and keytool still are. #11877 eth_createAccessList now returns an error for a transaction that is not valid at the target block, as eth_estimateGas does. This includes a block before Berlin, where an access list transaction is not valid, and fee fields before London. Previously the method returned an empty access list, or an execution reverted result with the gas cap as gasUsed . #11631 In a call that runs with zero fees, the BLOBBASEFEE opcode now returns the block's blob base fee instead of 1, as in Geth. A call runs with zero fees in eth_call , debug_traceCall , trace_call , trace_callMany and GraphQL call when it has no fee fields, all fee fields are zero, or it sets strict: false , and in eth_estimateGas and eth_createAccessList when it sets s",
+      "first_observed_utc": "2026-12-07T20:50:43Z",
+      "headline": "26.11.2",
+      "last_observed_utc": "2026-12-09T19:12:00Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T21:30:49Z",
+      "source_id": "hyperledger_besu_releases",
+      "source_ids": [
+        "hyperledger_besu_releases"
+      ],
+      "url": "https://github.com/besu-eth/besu/releases/tag/26.11.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "TOKEN_SUPPLY"
+      ],
+      "event_id": "ca80a1f4476479a3fb4545e2",
+      "excerpt": "Mapping the vulnerabilities in global commerce",
+      "first_observed_utc": "2026-12-07T20:50:57Z",
+      "headline": "Are America’s supply chains really more vulnerable than China’s?",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T20:34:14Z",
+      "source_id": "economist_finance",
+      "source_ids": [
+        "economist_finance"
+      ],
+      "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ee53adbaa022cb629b983f02",
+      "excerpt": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "first_observed_utc": "2026-12-07T20:50:37Z",
+      "headline": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "last_observed_utc": "2026-12-09T19:11:53Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T19:00:00Z",
+      "source_id": "fed_monetary",
+      "source_ids": [
+        "fed_monetary",
+        "fed_press"
+      ],
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ea8349b18f100694c7abc447",
+      "excerpt": "The pitfalls of being a proxy bet for a technological revolution",
+      "first_observed_utc": "2026-12-07T20:50:57Z",
+      "headline": "Copper shows how AI is messing with markets",
+      "last_observed_utc": "2026-12-09T19:12:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-11-24T18:12:38Z",
+      "source_id": "economist_finance",
+      "source_ids": [
+        "economist_finance"
+      ],
+      "url": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets"
     }
   ]
 }
