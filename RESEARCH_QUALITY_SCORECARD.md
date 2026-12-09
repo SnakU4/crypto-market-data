@@ -240,3 +240,46 @@ path for scoped non-execution external reviews and the two archived TRON
 receipts; other execution evidence types require validated proof, not a
 reviewer assertion alone. Broad original-source deepening and fresh material
 evidence for the 69 other assets remain unfinished.
+
+
+## 2026-12-09 – fixed-denominator mass-enrichment feasibility test
+
+The last full research assessment remains the documented evening deepening
+assessment (stored weighted result 7.645, rounded 7.6/10). This experiment is
+not a new full-universe score. **PARTIAL_RESEARCH** remains.
+
+[Benchmark evidence](docs/intelligence/manual_inputs/20261209_mass_enrichment_benchmark.json)
+and [successful read-only test run](https://github.com/SnakU4/crypto-market-data/actions/runs/48237468376).
+The original manifest-bound export contains 14,751 rows including 196 adaptive
+rows. Using the unchanged canonical denominator of 14,555 and original
+substance classifier, 2,918 are substantive and 11,637 are shallow.
+A reproducible, unweighted hash-selected sample of 1,000 shallow rows was
+screened against the frozen index; 941 were opaque Google links and 59 direct
+URLs. All 1,000 outcomes are in the test artifact; hashes were validated.
+211 regression tests passed.
+
+The automated result was **2/1,000 (0.2%)** strict technical passes. The
+existing Google resolution circuit was open (64 historical failures, 32 in the
+last 36 hours); none of the 941 opaque links was retried live. Of 59 direct
+URLs, 40 were attempted, 15 were withheld after host access/rate limits,
+and four were images rather than articles. 21 release API attempts produced
+two strict passes, 19 direct HTML attempts produced zero. Both strict passes
+were release boilerplate (links/licensing), with zero new economically
+substantive findings on manual review. This is a feasibility test under
+actual access constraints, not a population-wide estimate of retrievability.
+
+Twelve additional selected headline web searches produced no read target body;
+13 existing-index match candidates were reviewed manually, identifying two
+missed exact same-publisher archive links (Bank of England and TechCrunch).
+The Bank of England original body was read, but the original direct row was
+already substantive. These are source links, not independent information.
+Examples of wrong coin mappings (Avalanche mapped to ATOM, UNI price
+commentary also mapped to DOT) remain raw evidence; no numerator or
+denominator change was made.
+
+No production data, collection workflow schedule, scoring weight, threshold,
+or historical timestamp changed. No score increase is asserted. Do not scale
+this opaque-headline recovery method without a successful new controlled
+trial. Existing-source linking and fact-level event research are separate
+tasks from discovery-lead enrichment. The 70% full-corpus and 90% candidate
+thresholds remain unmet.
