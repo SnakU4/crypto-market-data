@@ -1,0 +1,56 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T120351Z_lido_expense_buyback_vote",
+  "source_cutoff_utc": "2026-12-09T02:55:54Z",
+  "review_scope": "Targeted review of the high-priority Lido expense and buyback restructuring candidate. Determines whether the proposal became binding policy and checks the reported vote outcome; separates the forum author's proposals from DAO-approved changes.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:628f069e783a770f8e2fc7",
+      "cmc_id": 8000,
+      "candidate_snapshot": {
+        "event_id": "MC:628f069e783a770f8e2fc7",
+        "cmc_id": 8000,
+        "category": "TOKENOMICS",
+        "title": "Proposal for Comprehensive Expense Optimization and NEST/stETH Buyback Parameter Restructuring",
+        "source_url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x517a6972a1b5ac20b4237b83a794f1ec4230ebe2cd35c293d6c03dafee40980f",
+        "source_excerpt": "A community proposal asked for an external expense audit, a proposed 50% Lido Labs workforce cut, a lower NEST revenue trigger and changed LDO buyback allocation, plus dynamic stETH/LDO buybacks.",
+        "publication_utc": "2026-09-21T13:39:07Z",
+        "first_observed_utc": "2026-12-09T02:55:17Z"
+      },
+      "reviewed_utc": "2026-12-09T12:03:51Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "The official Lido Governance thread records the Snapshot vote ending Sep 24, 2026 without quorum, with 1.3K LDO For and 29.4M LDO Against. Kvorum independently resolves the same Snapshot hash and identifies it as a non-binding signaling vote with no on-chain actions; however, Kvorum's displayed tally fields show 40 voters but zero voting power and are not usable as an independent numerical check. The proposal therefore did not enact the suggested expense cuts or buyback changes. Its author was a forum participant; the record does not support describing these measures as Lido DAO policy.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "Lido Governance Forum",
+          "url": "https://research.lido.fi/t/proposal-for-comprehensive-expense-optimization-and-nest-steth-buyback-parameter-restructuring/11921",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:03:51Z",
+          "exact_claim_evidence": "Official forum governance-data bot states the Snapshot vote ended Sep 24 without reaching quorum and reports For 1.3K LDO versus Against 29.4M LDO. The initial post identifies this as a community discussion proposal."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "Kvorum Snapshot proposal analysis",
+          "url": "https://app.kvorum.watch/daos/lido/proposals/snapshot/0x517a6972a1b5ac20b4237b83a794f1ec4230ebe2cd35c293d6c03dafee40980f",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:03:51Z",
+          "exact_claim_evidence": "Kvorum identifies the same Snapshot proposal and states it is a non-binding signaling proposal with no on-chain actions. Its own tally display is internally inconsistent (40 voters, zero VP, Against 100% of 0), so it is used only to corroborate proposal type/non-execution, not the numerical vote result."
+        }
+      ],
+      "exact_confirmed_claim": "Lido Governance's official forum reports the Snapshot vote on the proposal ended Sep 24, 2026 without quorum, with 1.3K LDO For and 29.4M Against; it was a non-binding signaling proposal with no on-chain actions, not enacted DAO policy.",
+      "independence_rationale": "The official Lido forum records the vote closure and tally. Kvorum independently indexes the same Snapshot identifier and confirms its signaling-only, no-on-chain-action character. Kvorum's numerical tally import conflicts internally and is explicitly not relied upon for the For/Against quantities.",
+      "economic_mechanism": "Had the measures been adopted, they proposed lowering a revenue trigger from $40M to $30M and redirecting all revenue above the threshold to LDO buybacks, alongside expense reductions and dynamic purchases. Since the vote lacked quorum and carried no on-chain actions, none of those cash-flow or token-supply mechanisms is established as implemented; no LDO buyback or price effect is inferred.",
+      "uncertainty": "The forum's vote tally is the sole usable numeric tally found; the independent index's vote-power fields are malformed. The review does not establish whether the author later resubmitted any component separately, nor does it test current NEST contract parameters or actual Lido Labs headcount.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "execution_reference": null,
+      "gate_matches_material_claim": true,
+      "gate_scope": "SIGNALING_VOTE_OUTCOME",
+      "gate_scope_rationale": "The candidate is a proposal to change policy. The review establishes that the vote ended without quorum and had no on-chain actions, so proposed measures are not treated as adopted or executed."
+    }
+  ],
+  "asset_searches": []
+}
