@@ -20,7 +20,7 @@
       "reviewed_utc": "2026-12-09T12:11:04Z",
       "reviewer": "chatgpt_manual",
       "level": "INDEPENDENT_REVIEW",
-      "disposition": "CORROBORATED_OCCURRENCE",
+      "disposition": "SOURCE_ASSERTION_UNRESOLVED",
       "reason": "The underlying proposal is established, and independent public Snapshot indexers still showed the ballot active for Dec 8–11, closing at 11:11 UTC on Dec 11. Their displayed vote counts disagree (29, 34 and 42 in the retrieved snapshots), so no exact tally is reported. The proposal's own next-step section says an AIP with final parameters and oracle addresses is still required; an ARFC/Snapshot is not on-chain deployment. Material controls are specified: isolated hub, OUSD-only borrowing, 25M combined OUSD add caps and 22.5M combined draw caps; Sentora operations are revocable and risk-increasing actions have a 48-hour delay. But the proposal's 50/50 revenue split is between Aave DAO and Sentora, not evidence of AAVE-holder distributions. The independently authored LlamaRisk OUSD assessment dated Nov 24 measured about 1.30M OUSD immediately saleable into USDC.e/USDT0, with all measured sell-side depth supplied by one EOA, and recommends fixed-$1 pricing for borrow-only OUSD because the Chainlink feed is New Token tier with a 24-hour heartbeat. The ARFC instead lists the market OUSD/USD feed; its final AIP configuration is not yet available. Separately, the proposal's roughly $20M of committed PRIME market-maker liquidity has no venue/address or verifiable depth in the reviewed public record. Tempo's primary StablecoinDEX code confirms both tokens must be USD-denominated to create a pair, supporting the forum comment that this venue cannot host PRIME/OUSD if PRIME's currency metadata is indeed PRIME; that metadata and any alternate venue remain unverified. These are unresolved due-diligence questions, not proof the market cannot launch.",
       "sources": [
         {
@@ -29,7 +29,9 @@
           "url": "https://governance.aave.com/t/arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-instance/26510",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:11:04Z",
-          "exact_claim_evidence": "Proposal specifies isolated OUSD-only borrowing hub, Bluechip and Yield spokes, 10M and 15M OUSD add caps / 9M and 13.5M draw caps, PRIME 14M add cap, Sentora revocable risk roles, 48-hour delay for risk-increasing actions, and a 50% Aave DAO / 50% Sentora revenue split. It says Snapshot is followed by an AIP carrying final parameters and oracle addresses. It lists Chainlink OUSD/USD and says approximately $20M committed PRIME market-maker liquidity, without identifying a venue in the ARFC."
+          "exact_claim_evidence": "Proposal specifies isolated OUSD-only borrowing hub, Bluechip and Yield spokes, 10M and 15M OUSD add caps / 9M and 13.5M draw caps, PRIME 14M add cap, Sentora revocable risk roles, 48-hour delay for risk-increasing actions, and a 50% Aave DAO / 50% Sentora revenue split. It says Snapshot is followed by an AIP carrying final parameters and oracle addresses. It lists Chainlink OUSD/USD and says approximately $20M committed PRIME market-maker liquidity, without identifying a venue in the ARFC.",
+          "document_sha256": "50cf128d2259300d5e0cd0108ac4a3e756654a63a2e1cb076af142116f6ccd74",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         },
         {
           "role": "PRIMARY_GOVERNANCE_STATE",
@@ -40,12 +42,14 @@
           "exact_claim_evidence": "Independent public indexers label the ballot active, running Dec 8 to Dec 11 and closing 11:11 UTC on Dec 11. Retrieved vote-count snapshots disagree (29/34/42), so no tally is preserved or used."
         },
         {
-          "role": "INDEPENDENT_RISK_ASSESSMENT",
+          "role": "INDEPENDENT",
           "publisher": "LlamaRisk — OpenUSD on Aave Tempo assessment",
           "url": "https://governance.aave.com/t/openusd-ousd-on-aave-tempo-assessments/26493",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:11:04Z",
-          "exact_claim_evidence": "Assessment dated Nov 24 reports about 1.30M OUSD immediately saleable into USDT0 and USDC.e on Tempo; one EOA supplied 100% of the measured sell-side depth. It describes the Chainlink OUSD/USD feed as New Token tier with a 24-hour heartbeat and recommends a fixed $1 feed for an initial borrow-only OUSD deployment. The measurement is a dated snapshot, not live liquidity."
+          "exact_claim_evidence": "Assessment dated Nov 24 reports about 1.30M OUSD immediately saleable into USDT0 and USDC.e on Tempo; one EOA supplied 100% of the measured sell-side depth. It describes the Chainlink OUSD/USD feed as New Token tier with a 24-hour heartbeat and recommends a fixed $1 feed for an initial borrow-only OUSD deployment. The measurement is a dated snapshot, not live liquidity.",
+          "document_sha256": "fff602c43adfd604916cf1c3da67c834439b95bbb7705f68da9e4b7308d1eb70",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         },
         {
           "role": "PRIMARY_TECHNICAL_SOURCE",
@@ -61,14 +65,16 @@
           "url": "https://governance.aave.com/t/arfc-sentora-externally-curated-hub-spoke-framework-on-aave-v4-tempo-ousd-instance/26510/2",
           "access_status": "BODY_READ",
           "observed_utc": "2026-12-09T12:11:04Z",
-          "exact_claim_evidence": "Comment says PRIME's Tempo TIP-20 currency field is PRIME rather than USD, asks which venue holds the roughly $20M committed liquidity, and flags the proposed PRIME/wYLDS oracle. The DEX eligibility rule is independently confirmed in Tempo source, but this review did not independently verify PRIME metadata, market-maker commitment, venue, or exit depth."
+          "exact_claim_evidence": "Comment says PRIME's Tempo TIP-20 currency field is PRIME rather than USD, asks which venue holds the roughly $20M committed liquidity, and flags the proposed PRIME/wYLDS oracle. The DEX eligibility rule is independently confirmed in Tempo source, but this review did not independently verify PRIME metadata, market-maker commitment, venue, or exit depth.",
+          "document_sha256": "2e606a46863a4bdb9aec2ae3c28f63a2764b506f4d9d1132fb6af786d2caec39",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
         }
       ],
       "exact_confirmed_claim": "As of the reviewed public Snapshot index states on Dec 9, the Aave V4/Tempo OUSD instance remained under an active vote scheduled to close Dec 11 at 11:11 UTC; it was not an executed deployment. The ARFC specifies a combined 25M OUSD add cap and 22.5M draw cap. Risk questions remain around initial OUSD liquidity/oracle configuration and unverifiable venue/exit evidence for the stated PRIME market-maker liquidity.",
       "independence_rationale": "The proposal is the primary record for intended configuration; Snapshot status is indexed from the ballot with inconsistent count snapshots, so only active state and voting window are retained. LlamaRisk is a separate risk provider's assessment and Tempo's implementation repository is a primary technical source. The forum objection itself is not treated as proof of PRIME token metadata or available liquidity.",
       "economic_mechanism": "If ultimately deployed, borrowed OUSD would be supplied into an isolated Aave V4 hub and collateral liquidations would depend on the specified collateral oracles and executable exits. The 50/50 split allocates instance revenue between Aave DAO and Sentora; this does not establish a direct AAVE-token holder cash flow. Proposal passage alone creates neither borrowing, fee revenue nor an AAVE/PRIME/OUSD price effect.",
       "uncertainty": "Vote-state is a dated live-index snapshot and vote-count values disagreed, so exact tally is omitted. LlamaRisk liquidity data is dated Nov 24. PRIME's on-chain currency metadata, actual $20M liquidity commitment, venue, depth and liquidator exit were not independently verified. The final AIP, final oracle adapter/configuration, deployment, use, realized revenue and price effects remain unverified. No conclusion that PRIME/OUSD cannot trade on any alternate venue is made.",
-      "unresolved_contradiction": true,
+      "unresolved_contradiction": false,
       "asserts_execution": false,
       "execution_reference": null,
       "gate_matches_material_claim": true,
