@@ -321,3 +321,8 @@ The post-review scores below apply modest changes only to depth and novelty. Sou
 4. Preserve unresolved quantities: issuer-reported aggregate INJ burns have not been independently rebuilt; PENDLE's 4.0x buyback/emissions ratio is unreconciled; no net-supply or price effect follows from either review.
 
 The highest-value next step is a focused, reproducible source-and-occurrence audit of the existing 48 claims, prioritizing those with a direct primary record or accessible transaction receipt. Do not start another workflow automatically. These constraints preclude a 9.0 score.
+
+
+### Retrospective source-capture follow-up after the latest run
+
+After the 19:28:56Z workflow gate cutoff, a new hash-backed review was added at [20261209T194810Z_arbitrum_proposal_source_capture.json](docs/intelligence/manual_inputs/semantic_reviews/20261209T194810Z_arbitrum_proposal_source_capture.json). It captures the Binance-authored forum proposal, the Tally-linked on-chain proposal/vote record and independent BlockPinned reporting, with SHA-256 values for the exact extracted page-text captures and an explicit `PROPOSAL_OCCURRENCE` scope. The captured records show distinct forum (Nov 5), Snapshot (Nov 9) and on-chain (Nov 16) dates; the later Dec 4 vote/queue does not establish delivery. Because this review was observed at 19:48:10Z, it is excluded from the run's source cutoff and the reported 4/48 count. No workflow was rerun, and this post-assessment review does not change the 7.8 score above.
