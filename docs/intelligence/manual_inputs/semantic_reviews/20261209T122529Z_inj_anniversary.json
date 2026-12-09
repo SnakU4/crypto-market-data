@@ -1,0 +1,80 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261209T122529Z_inj_anniversary_tokenomics",
+  "source_cutoff_utc": "2026-12-09T02:55:54Z",
+  "review_scope": "Targeted follow-up of the high-priority Injective five-year recap candidate. Verifies the U.S. ETF listing through Nasdaq and examines the issuer's buyback/burn narrative against one later on-chain round and the SEC-filed issuance/supply disclosure. Does not infer price impact.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:764428197fe5bc04350f9e",
+      "cmc_id": 7226,
+      "candidate_snapshot": {
+        "event_id": "MC:764428197fe5bc04350f9e",
+        "cmc_id": 7226,
+        "category": "TOKENOMICS",
+        "title": "5 year injective anniversary",
+        "source_url": "https://injective.com/blog/5-year-injective-anniversary",
+        "source_excerpt": "Learn Injective Mainnet 5 Year Anniversary: A Year in Review injective November 8, 2026 • 10 min read Injective mainnet went live on November 8, 2021. Five years on, it is a blockchain where you can trade crypto, (public & Pre-IPO) stocks, FX and commodities onchain, settle in USDC natively, earn a share of ecosystem revenue through the INJ Community BuyBack and, for the first time, get INJ exposure through a U.S. ETF. The last twelve months did more to shape Injective than any year before. Native EVM opened the chain to Ethereum developers, more than $12 billion traded on Injective's onchain orderbook, INJ arrived on Robinhood, Coinbase, Rev",
+        "publication_utc": null,
+        "first_observed_utc": "2026-11-14T19:05:59Z"
+      },
+      "reviewed_utc": "2026-12-09T12:25:29Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "The official Injective recap is dated Nov 8, 2026. Its statement that INJ had U.S. ETF exposure by then is independently confirmed by Nasdaq's alert: the Canary Staked INJ ETF (INJC) was scheduled to list effective Nov 5, and the SEC filed its effectiveness notice Nov 4. The recap's token-supply framing requires a limit: it reports 517,692 INJ burned in the first 14 monthly Community BuyBack rounds and 7,295,039 burned across mechanisms since 2021, but those cumulative amounts were not independently rebuilt here. BlockPinned's independent chain analysis reports the later 25 Nov round #236 burned 21,375 INJ; it estimates about 344,117 new INJ issued over the same 28-day interval, so this round's burn offset about 6.21% of issuance. Separately, the SEC-filed prospectus says as of Sep 15 total supply was 122,895,808 INJ, 22.9% above the 100M genesis supply because cumulative issuance had exceeded burns; prevailing annualized issuance stood at the 4.40% upper bound then in effect. Thus the BuyBack's burn effect is real, but it does not establish that total supply was falling. The recurring burn and ETF listing are confirmed; first-year aggregate burn and net scarcity/price effects are not independently proven.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "Injective — Mainnet 5 Year Anniversary: A Year in Review",
+          "url": "https://injective.com/blog/5-year-injective-anniversary",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:25:29Z",
+          "exact_claim_evidence": "Injective's November 8, 2026 anniversary post reports first 14 Community BuyBack rounds burned 517,692 INJ and all-time recorded burns of 7,295,039 INJ. It reports January's IIP-617 issuance-range change and a U.S. ETF. The post is the issuer's own summary; these cumulative figures are not independently reconciled in this review.",
+          "document_sha256": "420a578b5b6c57c0c3310b98f08b7c5678b2958fce6071bbb709e260188f16f8",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "BlockPinned — Injective November Community BuyBack round 236",
+          "url": "https://terminal.blockpinned.com/en/news/page-12/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:25:29Z",
+          "exact_claim_evidence": "BlockPinned's on-chain analysis reports round 236 closed Nov 25, 2026 with 21,375 INJ burned, and total on-chain supply fell by that amount after accounting for issuance in the settlement block. It estimates about 344,117 INJ issued over the same 28 days; the burn equals about 6.21% of that issuance. It links the round's bid transaction 0x980bb61d17d58ad0a0811d4807cbb46f83560c2e3d4f715bcf992638601cfca6 and settlement block 193276299 on InjScan.",
+          "document_sha256": "3f922713ae4ee3717169df36db50bca4f87f8654edc0d1e163071c589913fe10",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Nasdaq Trader Alert — INJC listing",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-179",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:25:29Z",
+          "exact_claim_evidence": "Nasdaq's Nov 4, 2026 Trader Alert states it will begin listing Canary Staked INJ ETF (INJC) effective Nov 5, with ETF valuation-data dissemination starting that day.",
+          "document_sha256": "67c482cd8329a0d9f2e7f12c6319aa091ba2e6b3ee437ec19625176c924a8de0",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "SEC-filed Canary Staked INJ ETF prospectus",
+          "url": "https://www.sec.gov/Archives/edgar/data/2073616/000199937126024476/inj-424b3_110426.htm",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-09T12:25:29Z",
+          "exact_claim_evidence": "The prospectus states that as of Sept 15, 2026 INJ total supply was 122,895,808, about 22.9% above the 100M genesis supply because cumulative issuance exceeded cumulative burns; annualized issuance was at the then-current 4.40% upper bound. It states the supply is not capped and can rise or fall with issuance and burn activity.",
+          "document_sha256": "46af2dd148984ab3406e24ff66406ed76eb1c25b335089cda9cff2fc3e5147c1",
+          "capture_representation": "SHA-256 of the exact evidence excerpt preserved in this review record."
+        }
+      ],
+      "exact_confirmed_claim": "Nasdaq confirmed that the Canary Staked INJ ETF (INJC) would list effective Nov 5, 2026, consistent with Injective's Nov 8 recap. For the later Nov 25 round #236, BlockPinned reports 21,375 INJ burned; its estimate of 344,117 INJ issued in the same 28-day interval means that round's burn offset about 6.21% of issuance. The SEC-filed prospectus reports total supply at 122,895,808 INJ as of Sep 15, 22.9% above genesis supply, with annualized issuance at 4.40%. The issuer's cumulative first-14-round burn total is reported but not independently reconstructed here.",
+      "independence_rationale": "The Injective recap is the original issuer source. Nasdaq independently records the exchange's effective listing date; BlockPinned reports a separate chain measurement and links the bid transaction and settlement block on InjScan; the SEC filing gives a dated risk disclosure of issuance and net supply. These support the listing and scoped burn/issuance comparison without validating every issuer-reported aggregate.",
+      "economic_mechanism": "Community BuyBack participants commit INJ, which is burned, in exchange for a pro-rata share of ecosystem revenue. This reduces supply by the amount burned; protocol minting for staking rewards continues and varies with bonded share and governance-set bounds. The SEC filing's Sept 15 snapshot and BlockPinned's Nov round show burns can coexist with net issuance. The ETF listing creates a U.S. brokerage access route but does not itself imply ETF inflows, spot purchases, staking amounts or demand for on-chain INJ.",
+      "uncertainty": "The first-14-round total of 517,692 INJ and all-time burn total 7,295,039 INJ remain issuer-reported aggregates in this review, not independently summed receipts. BlockPinned's 344,117 issuance figure is a 28-day estimate, and 21,375/344,117 is a period comparison, not a full supply reconciliation. The SEC disclosure is dated Sept 15, not a live current supply call. ETF listing is verified, but fund holdings, flows and on-chain purchase demand are not. No price effect is inferred.",
+      "unresolved_contradiction": false,
+      "asserts_execution": true,
+      "execution_reference": "https://injscan.com/transaction/0x980bb61d17d58ad0a0811d4807cbb46f83560c2e3d4f715bcf992638601cfca6",
+      "gate_matches_material_claim": true,
+      "gate_scope": "ETF_LISTING_AND_SCOPED_BUYBACK_BURN; CUMULATIVE_SUPPLY_EFFECT_LIMITED",
+      "gate_scope_rationale": "The review verifies a discrete ETF listing and later buyback burn through exchange/chain evidence and quantifies the burn against an interval's issuance. It leaves the issuer's cumulative first-year burn total unrebuilt and does not claim net deflation, future scarcity or token-price impact."
+    }
+  ],
+  "asset_searches": []
+}
