@@ -47,24 +47,29 @@
       "task_id": "T:4b15f31bbb18"
     },
     {
-      "results": 4,
+      "results": 5,
       "status": "OK",
       "task_id": "T:fc35c83f416c"
     },
     {
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "status": "FAILED",
+      "results": 10,
+      "status": "OK",
+      "task_id": "T:c3830c41432a"
+    },
+    {
+      "results": 12,
+      "status": "OK",
       "task_id": "T:6b2b6fb9adad"
     },
     {
-      "results": 10,
+      "results": 12,
       "status": "OK",
       "task_id": "T:7bb7f71d09bc"
     },
     {
-      "results": 9,
+      "results": 12,
       "status": "OK",
-      "task_id": "T:31da484b6b8e"
+      "task_id": "T:97755c2593e5"
     },
     {
       "results": 0,
@@ -72,34 +77,29 @@
       "task_id": "T:8ee4d4f28e7c"
     },
     {
+      "results": 7,
+      "status": "OK",
+      "task_id": "T:0cee957f6031"
+    },
+    {
       "results": 12,
       "status": "OK",
       "task_id": "T:3d6520993f81"
     },
     {
-      "results": 7,
+      "results": 12,
+      "status": "OK",
+      "task_id": "T:98f8c88f4575"
+    },
+    {
+      "results": 8,
       "status": "OK",
       "task_id": "T:362db588bc93"
     },
     {
-      "results": 1,
+      "results": 6,
       "status": "OK",
       "task_id": "T:cfc5feba1e5d"
-    },
-    {
-      "results": 12,
-      "status": "OK",
-      "task_id": "T:d41b72ddef0f"
-    },
-    {
-      "results": 3,
-      "status": "OK",
-      "task_id": "T:53e0927cbb0d"
-    },
-    {
-      "results": 12,
-      "status": "OK",
-      "task_id": "T:a69d7a308c08"
     }
   ],
   "adjacent_discovery_source": {
@@ -119,8 +119,8 @@
   "coin_descriptive_sources_audit": {
     "all_100_substantive_background": false,
     "assets": 100,
-    "calls": 37,
-    "coins_with_cross_exchange_market_observations": 93,
+    "calls": 92,
+    "coins_with_cross_exchange_market_observations": 11,
     "coins_with_dated_third_party_events": 0,
     "coins_with_substantive_dated_event_details": 0,
     "configured_sources": [
@@ -130,14 +130,23 @@
       "coingecko_public_coin_profiles"
     ],
     "disclaimer": "Third-party descriptive context is not independently verified, current news, or token-price causality.",
-    "errors": [],
-    "extra_calls": 33,
+    "errors": [
+      "coinpaprika:LIT:HTTPError",
+      "coinpaprika_events:BTC:HTTP_402",
+      "coinpaprika_events:LTC:HTTP_402",
+      "coinpaprika_events:XRP:HTTP_402",
+      "coinpaprika_markets:BTC:HTTP_402",
+      "coinpaprika_markets:LTC:HTTP_402",
+      "coinpaprika_markets:XRP:HTTP_402"
+    ],
+    "extra_calls": 6,
     "extra_endpoint_state": {
-      "markets": "PROBES_ACCEPTED_CONTINUE"
+      "events": "DISABLED_AFTER_THREE_HTTP_FAILURES",
+      "markets": "DISABLED_AFTER_THREE_HTTP_FAILURES"
     },
     "extra_ok": {
       "events": 0,
-      "markets": 33
+      "markets": 0
     },
     "historical_network_disabled": false,
     "profile_gaps": [
@@ -162,18 +171,42 @@
     },
     "strict_name_and_symbol_matching": true,
     "substantive_project_profiles": 98,
-    "success": 35
+    "success": 83
   },
   "coin_linked_repository_release_audit": {
     "all_raw_titles_and_feeds_not_counted_without_substantive_text": true,
     "api": "GITHUB_PUBLIC_REST_RELEASES_KEYLESS",
     "cached_substantive_release_events": 8,
-    "coin_ids_targeted": 1,
+    "coin_ids_targeted": 5,
     "new_substantive_release_events": 0,
     "newly_supported_coins": 0,
     "no_credential_or_paid_api": true,
     "no_verified_token_catalysts_claimed": true,
     "probe_log": [
+      {
+        "feed_entries": 7,
+        "repo": "ethereumproject/go-ethereum",
+        "status": "OK",
+        "substantive_events": 0
+      },
+      {
+        "feed_entries": 0,
+        "repo": "tezos/tezos",
+        "status": "OK",
+        "substantive_events": 0
+      },
+      {
+        "feed_entries": 0,
+        "repo": "quantnetwork/eth-contract-metadata",
+        "status": "HTTP_404",
+        "substantive_events": 0
+      },
+      {
+        "feed_entries": 0,
+        "repo": "hashgraph/hashgraph.github.io",
+        "status": "HTTP_404",
+        "substantive_events": 0
+      },
       {
         "feed_entries": 7,
         "repo": "mantlenetworkio/mantle",
@@ -182,7 +215,7 @@
       }
     ],
     "provider_project_repo_association_is_not_token_event": true,
-    "repositories_probed": 1,
+    "repositories_probed": 5,
     "source_identity_quarantine": [],
     "substantive_release_events_recent_hours": {
       "24": 0,
@@ -192,22 +225,300 @@
   },
   "coin_project_sitemap_article_audit": {
     "cached_substantive_site_articles": 59,
-    "coins_with_new_substantive_site_articles": 0,
+    "coins_with_new_substantive_site_articles": 2,
     "never_claims_confirmed_token_catalyst": true,
-    "new_substantive_undated_site_articles": 0,
-    "project_sitemaps_probed": 0,
+    "new_substantive_undated_site_articles": 4,
+    "project_sitemaps_probed": 26,
     "quarantine": [],
     "sitemap_lastmod_is_not_article_publication_time": true,
-    "sites": [],
+    "sites": [
+      {
+        "host": "kucoin.com",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "KCS"
+      },
+      {
+        "host": "rendernetwork.com",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "RENDER"
+      },
+      {
+        "host": "bitget.com",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "BGB"
+      },
+      {
+        "host": "worldcoin.org",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:OVERSIZED"
+        ],
+        "substantive": 0,
+        "symbol": "WLD"
+      },
+      {
+        "host": "tezos.com",
+        "pages_attempted": 2,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 2,
+        "symbol": "XTZ"
+      },
+      {
+        "host": "telco.in",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "TEL"
+      },
+      {
+        "host": "xinfin.org",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "XDC"
+      },
+      {
+        "host": "superintelligence.io",
+        "pages_attempted": 0,
+        "sitemaps": 3,
+        "status": [
+          "root:OK",
+          "parse:SITEMAPINDEX",
+          "nested:OK",
+          "nested:OK"
+        ],
+        "substantive": 0,
+        "symbol": "FET"
+      },
+      {
+        "host": "okex.com",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:UNSAFE_OR_NOT_PUBLIC"
+        ],
+        "substantive": 0,
+        "symbol": "OKB"
+      },
+      {
+        "host": "bitfinex.com",
+        "pages_attempted": 4,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "LEO"
+      },
+      {
+        "host": "gatechain.io",
+        "pages_attempted": 0,
+        "sitemaps": 3,
+        "status": [
+          "root:OK",
+          "parse:SITEMAPINDEX",
+          "nested:OK",
+          "nested:OK"
+        ],
+        "substantive": 0,
+        "symbol": "GT"
+      },
+      {
+        "host": "paxos.com",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "PAXG"
+      },
+      {
+        "host": "gold.tether.to",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:INVALID_XML"
+        ],
+        "substantive": 0,
+        "symbol": "XAUt"
+      },
+      {
+        "host": "just.network",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "JST"
+      },
+      {
+        "host": "raydium.io",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "RAY"
+      },
+      {
+        "host": "pendle.finance",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "PENDLE"
+      },
+      {
+        "host": "sun.io",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:UNSAFE_OR_NOT_PUBLIC"
+        ],
+        "substantive": 0,
+        "symbol": "SUN"
+      },
+      {
+        "host": "ton.org",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "GRAM"
+      },
+      {
+        "host": "bt.io",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:UNSAFE_OR_NOT_PUBLIC"
+        ],
+        "substantive": 0,
+        "symbol": "BTT"
+      },
+      {
+        "host": "ondo.foundation",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "ONDO"
+      },
+      {
+        "host": "bittensor.com",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 0,
+        "symbol": "TAO"
+      },
+      {
+        "host": "app.aero.xyz",
+        "pages_attempted": 0,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:INVALID_XML"
+        ],
+        "substantive": 0,
+        "symbol": "AERO"
+      },
+      {
+        "host": "ether.fi",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:ROBOTS_DISALLOW"
+        ],
+        "substantive": 0,
+        "symbol": "ETHFI"
+      },
+      {
+        "host": "monad.xyz",
+        "pages_attempted": 2,
+        "sitemaps": 1,
+        "status": [
+          "root:OK",
+          "parse:URLSET"
+        ],
+        "substantive": 2,
+        "symbol": "MON"
+      },
+      {
+        "host": "pudgypenguins.com",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "PENGU"
+      },
+      {
+        "host": "gettrumpmemes.com",
+        "pages_attempted": 0,
+        "sitemaps": 0,
+        "status": [
+          "root:HTTPError"
+        ],
+        "substantive": 0,
+        "symbol": "TRUMP"
+      }
+    ],
     "skips": {
-      "cooldown": 112
+      "cooldown": 71
     }
   },
   "coin_substantive_news_freshness_summary": {
-    "coins_with_any_substantive_source_item": 97,
-    "coins_with_substantive_published_item_24h": 18,
-    "coins_with_substantive_published_item_72h": 29,
-    "coins_with_substantive_published_item_7d": 34
+    "coins_with_any_substantive_source_item": 99,
+    "coins_with_substantive_published_item_24h": 7,
+    "coins_with_substantive_published_item_72h": 28,
+    "coins_with_substantive_published_item_7d": 35
   },
   "combined_project_background_gaps": [],
   "cross_source_schedule_discrepancy_audit": {
@@ -361,60 +672,298 @@
     }
   },
   "direct_coin_project_feed_discovery_audit": {
-    "by_project": [],
+    "by_project": [
+      {
+        "coin": "ETC",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 6,
+        "url": "https://ethereumclassic.org/"
+      },
+      {
+        "coin": "XTZ",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.tezos.com/"
+      },
+      {
+        "coin": "KCS",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.kucoin.com/"
+      },
+      {
+        "coin": "QNT",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 3,
+        "url": "https://quant.network/"
+      },
+      {
+        "coin": "HBAR",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 9,
+        "url": "https://www.hedera.com/"
+      },
+      {
+        "coin": "RENDER",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://rendernetwork.com/"
+      },
+      {
+        "coin": "BGB",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.bitget.com/"
+      },
+      {
+        "coin": "WLD",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://worldcoin.org"
+      },
+      {
+        "coin": "SUI",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://sui.io/"
+      },
+      {
+        "coin": "TEL",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.telco.in/"
+      },
+      {
+        "coin": "XDC",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.xinfin.org/"
+      },
+      {
+        "coin": "FET",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK",
+          "feed:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.superintelligence.io/"
+      },
+      {
+        "coin": "OKB",
+        "feed_statuses": [
+          "home:UNSAFE_OR_NOT_PUBLIC",
+          "feed:UNSAFE_OR_NOT_PUBLIC"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.okex.com/"
+      },
+      {
+        "coin": "LEO",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.bitfinex.com/"
+      },
+      {
+        "coin": "GT",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://gatechain.io"
+      },
+      {
+        "coin": "PAXG",
+        "feed_statuses": [
+          "home:OVERSIZED",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://www.paxos.com/paxgold"
+      },
+      {
+        "coin": "XAUt",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 0,
+        "url": "https://gold.tether.to/"
+      },
+      {
+        "coin": "JST",
+        "feed_statuses": [
+          "home:HTTPError",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://just.network"
+      },
+      {
+        "coin": "RAY",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://raydium.io"
+      },
+      {
+        "coin": "PENDLE",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://pendle.finance"
+      },
+      {
+        "coin": "SUN",
+        "feed_statuses": [
+          "home:UNSAFE_OR_NOT_PUBLIC",
+          "feed:UNSAFE_OR_NOT_PUBLIC"
+        ],
+        "substantive_items": 0,
+        "url": "https://sun.io/#/home"
+      },
+      {
+        "coin": "GRAM",
+        "feed_statuses": [
+          "home:OVERSIZED",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://ton.org"
+      },
+      {
+        "coin": "BTT",
+        "feed_statuses": [
+          "home:UNSAFE_OR_NOT_PUBLIC",
+          "feed:UNSAFE_OR_NOT_PUBLIC"
+        ],
+        "substantive_items": 0,
+        "url": "https://bt.io/"
+      },
+      {
+        "coin": "ONDO",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://ondo.foundation"
+      },
+      {
+        "coin": "TAO",
+        "feed_statuses": [
+          "home:OK",
+          "feed:HTTPError"
+        ],
+        "substantive_items": 0,
+        "url": "https://bittensor.com"
+      },
+      {
+        "coin": "AERO",
+        "feed_statuses": [
+          "home:OK",
+          "feed:OK"
+        ],
+        "substantive_items": 0,
+        "url": "https://app.aero.xyz/"
+      }
+    ],
     "cached_substantive_source_items_reused": 17,
-    "coins_with_new_source_excerpts": 0,
-    "new_substantive_source_excerpts": 0,
+    "coins_with_new_source_excerpts": 3,
+    "new_substantive_source_excerpts": 11,
     "not_independent_primary_claims": true,
     "only_public_advertised_or_standard_feed_candidates": true,
-    "persisted_substantive_source_items": 17,
-    "project_domains_attempted": 0,
+    "persisted_substantive_source_items": 24,
+    "project_domains_attempted": 26,
     "publisher_identity_rule": "PROJECT_SITE_BODY_MATCH; EXCHANGES_REQUIRE_TITLE_AND_BODY",
     "publisher_website_identity_quarantine": [],
     "skipped": {
-      "recent_probe": 112
+      "recent_probe": 59
     }
   },
   "direct_research_full_source_audit": {
-    "batch_count": 40,
-    "count": 3123,
+    "batch_count": 39,
+    "count": 3114,
     "mode": "FULL_SHA_VERIFIED_BATCHES"
   },
   "event_evidence_dossier_audit": {
     "chain_reference_candidate_count": 7,
-    "coins_with_evidence_dossiers": 23,
-    "coins_without_material_evidence_dossiers": 77,
+    "coins_with_evidence_dossiers": 24,
+    "coins_without_material_evidence_dossiers": 76,
     "cross_domain_topic_candidates_count": 2,
     "cross_domain_topic_overlap_is_not_independent_confirmation": true,
     "dated_candidate_count": 33,
     "direct_snapshot_proposal_count": 7,
     "independently_verified_event_claims": 0,
-    "numeric_details_in_candidate_count": 22,
+    "numeric_details_in_candidate_count": 23,
     "publisher_document_existence_is_not_claim_verification": true
   },
   "evidence_counts": {
     "adjacent_full_event_rows": 1058,
     "adjacent_read_index_event_rows": 500,
-    "canonical_research_leads": 12142,
+    "canonical_research_leads": 12144,
     "cumulative_linked_repository_release_events": 8,
-    "direct_publisher_article_excerpts": 268,
-    "direct_publisher_article_fetch_attempted": 80,
+    "direct_publisher_article_excerpts": 285,
+    "direct_publisher_article_fetch_attempted": 77,
     "engine_rows": 3216,
     "expanded_rows": 8932,
-    "free_adaptive_followup_leads": 178,
+    "free_adaptive_followup_leads": 204,
     "gdelt_original_publisher_article_items": 0,
     "global_research_quantitative_data_families": 3,
-    "integrated_event_rows_before_dedup": 13113,
-    "long_excerpts_by_character_count_not_claim_verification": 6303,
+    "integrated_event_rows_before_dedup": 13104,
+    "long_excerpts_by_character_count_not_claim_verification": 6328,
     "manual_high_context_selection_count": 300,
-    "manual_verified_source_annotations_loaded": 113,
-    "new_coin_project_feed_events": 17,
-    "new_source_discovery_items": 17,
+    "manual_verified_source_annotations_loaded": 123,
+    "new_coin_project_feed_events": 24,
+    "new_source_discovery_items": 0,
     "non_asset_structured_market_and_network_observations": 2839,
-    "project_sitemap_substantive_article_items": 59,
-    "research_event_rows": 3123,
+    "project_sitemap_substantive_article_items": 60,
+    "research_event_rows": 3114,
     "snapshot_public_governance_proposals": 40,
-    "substantive_source_excerpt_leads": 2933
+    "substantive_source_excerpt_leads": 2952
   },
   "excluded_ambiguous_okx_structured_records": 2,
   "gdelt_original_publisher_discovery_audit": {
@@ -454,186 +1003,338 @@
     "source_type": "REVIEWED_ORIGINAL_PUBLISHER_DOCUMENTS"
   },
   "manual_research_evidence_input": {
-    "eligible": 113,
+    "eligible": 123,
     "post_cutoff": 0,
-    "rows": 113
+    "rows": 123
   },
   "material_event_triage": {
     "coins_per_category": {
       "EXCHANGE_LISTING": 2,
       "GOVERNANCE": 6,
       "SECURITY_INCIDENT": 2,
-      "TOKENOMICS": 18
+      "TOKENOMICS": 19
     },
-    "coins_with_any_material_event_candidate": 23,
-    "coins_with_material_candidate_published_last_24h": 1,
-    "coins_with_material_candidate_published_last_72h": 4,
+    "coins_with_any_material_event_candidate": 24,
+    "coins_with_material_candidate_published_last_24h": 0,
+    "coins_with_material_candidate_published_last_72h": 2,
     "rejections": {
-      "ASSET_IDENTITY_INSUFFICIENT": 185,
-      "MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE": 48,
+      "ASSET_IDENTITY_INSUFFICIENT": 184,
+      "MATERIAL_CLAIM_NOT_EXPLICIT_IN_TITLE": 49,
       "NOT_A_NAMED_GOVERNANCE_DECISION_OR_PROPOSAL": 7,
-      "NO_EXPLICIT_LEGAL_REGULATOR_ACTION_IN_HEADLINE": 8,
+      "NO_EXPLICIT_LEGAL_REGULATOR_ACTION_IN_HEADLINE": 9,
       "NO_INCIDENT_IN_TITLE_SECURITY_ENGINEERING_ONLY": 8,
-      "NO_MATERIAL_EVENT_CLAUSE": 899,
+      "NO_MATERIAL_EVENT_CLAUSE": 908,
       "NO_SUBSTANTIVE_TEXT": 9067,
       "OTHER_ENTITY_SECURITY_OR_REGULATORY_EVENT": 1,
       "OTHER_PROJECT_PUBLISHER_ECOSYSTEM_SPILLOVER": 5,
       "PRICE_OR_BOT_NOISE": 6,
       "PROJECT_TECH_DOC_WITHOUT_TOKEN_SPECIFIC_EVENT": 22,
-      "TOKENOMICS_CLAIM_CONCERNS_OTHER_ASSET_OR_BACKGROUND": 9,
+      "TOKENOMICS_CLAIM_CONCERNS_OTHER_ASSET_OR_BACKGROUND": 11,
       "TOKENOMICS_COMMENTARY_NOT_REPORTED_SUPPLY_CHANGE": 3
     },
     "source_claims_not_price_predictions": true,
     "verified_market_catalysts": 0
   },
   "new_public_source_discovery_audit": {
-    "advertised_existing_feed_count": 1,
+    "advertised_existing_feed_count": 3,
     "domain_cooldown_hours": 72,
-    "domains_attempted": 4,
-    "domains_found_content": 2,
-    "domains_skipped_due_to_recent_probe": 84,
-    "new_feed_items": 17,
+    "domains_attempted": 14,
+    "domains_found_content": 0,
+    "domains_skipped_due_to_recent_probe": 74,
+    "new_feed_items": 0,
     "not_verified_facts": true,
     "sources": [
       {
         "advertised_feeds": [
-          "https://bitcoinist.com/feed/"
+          "https://www.banklesstimes.com/feed/",
+          "https://www.banklesstimes.com/comments/feed/"
         ],
         "article_count": 0,
-        "domain": "bitcoinist.com",
-        "duplicate_feed_url": "https://bitcoinist.com/feed/",
-        "feed_status": "ALREADY_COLLECTED",
+        "domain": "banklesstimes.com",
+        "duplicate_feed_url": "https://www.banklesstimes.com/feed/",
+        "feed_status": "HTTPError",
         "home_status": "OK",
         "substantive": 0
       },
       {
+        "advertised_feeds": [
+          "https://blog.ethereum.org/en/feed.xml"
+        ],
         "article_count": 0,
-        "domain": "etherscan.io",
+        "domain": "blog.ethereum.org",
+        "feed_status": "OVERSIZED",
+        "home_status": "TRUNCATED_PUBLIC_HOMEPAGE",
+        "substantive": 0
+      },
+      {
+        "article_count": 0,
+        "domain": "economist.com",
         "feed_status": "NOT_DISCOVERED",
         "home_status": "HTTPError",
         "substantive": 0
       },
       {
         "advertised_feeds": [
-          "https://hackaday.com/feed/",
-          "https://hackaday.com/comments/feed/"
+          "https://huggingface.co/blog/feed.xml"
         ],
-        "article_count": 7,
-        "domain": "hackaday.com",
-        "feed_status": "OK",
+        "article_count": 0,
+        "domain": "huggingface.co",
+        "duplicate_feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_status": "ALREADY_COLLECTED",
         "home_status": "OK",
-        "substantive": 7
+        "substantive": 0
       },
       {
         "advertised_feeds": [
-          "https://hedera.com/feed/",
-          "https://hedera.com/comments/feed/"
+          "https://www.nature.com/nature.rss"
         ],
-        "article_count": 10,
-        "domain": "hedera.com",
-        "feed_status": "OK",
+        "article_count": 0,
+        "domain": "nature.com",
+        "duplicate_feed_url": "https://www.nature.com/nature.rss",
+        "feed_status": "ALREADY_COLLECTED",
         "home_status": "OK",
-        "substantive": 10
+        "substantive": 0
+      },
+      {
+        "article_count": 0,
+        "domain": "thedefiant.io",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "HTTPError",
+        "substantive": 0
+      },
+      {
+        "advertised_feeds": [],
+        "article_count": 0,
+        "domain": "u.today",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "OK",
+        "substantive": 0
+      },
+      {
+        "advertised_feeds": [],
+        "article_count": 0,
+        "domain": "aave.com",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "OK",
+        "substantive": 0
+      },
+      {
+        "article_count": 0,
+        "domain": "bankofengland.co.uk",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "ROBOTS_DISALLOW",
+        "substantive": 0
+      },
+      {
+        "advertised_feeds": [],
+        "article_count": 0,
+        "domain": "blockworks-co.imgix.net",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "OK",
+        "substantive": 0
+      },
+      {
+        "article_count": 0,
+        "domain": "darkreading.com",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "HTTPError",
+        "substantive": 0
+      },
+      {
+        "article_count": 0,
+        "domain": "theregister.com",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "ROBOTS_DISALLOW",
+        "substantive": 0
+      },
+      {
+        "advertised_feeds": [
+          "https://www.wired.com/feed/rss"
+        ],
+        "article_count": 0,
+        "domain": "wired.com",
+        "duplicate_feed_url": "https://www.wired.com/feed/rss",
+        "feed_status": "ALREADY_COLLECTED",
+        "home_status": "TRUNCATED_PUBLIC_HOMEPAGE",
+        "substantive": 0
+      },
+      {
+        "article_count": 0,
+        "domain": "forum.zcashcommunity.com",
+        "feed_status": "NOT_DISCOVERED",
+        "home_status": "HTTPError",
+        "substantive": 0
       }
     ],
-    "substantive_feed_items": 17
+    "substantive_feed_items": 0
   },
   "official_assets": 100,
   "original_news_publisher_deepening_audit": {
-    "by_coin": [],
+    "by_coin": [
+      {
+        "cmc_id": 27075,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "MNT"
+      },
+      {
+        "cmc_id": 5690,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "RENDER"
+      },
+      {
+        "cmc_id": 11092,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "BGB"
+      },
+      {
+        "cmc_id": 4172,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "LUNC"
+      },
+      {
+        "cmc_id": 28177,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "PYTH"
+      },
+      {
+        "cmc_id": 28321,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "POL"
+      },
+      {
+        "cmc_id": 29210,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "JUP"
+      },
+      {
+        "cmc_id": 29420,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "VIRTUAL"
+      },
+      {
+        "cmc_id": 30171,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "ENA"
+      },
+      {
+        "cmc_id": 30495,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "MON"
+      },
+      {
+        "cmc_id": 32196,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "HYPE"
+      },
+      {
+        "cmc_id": 33038,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "SKY"
+      },
+      {
+        "cmc_id": 33251,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "WLFI"
+      },
+      {
+        "cmc_id": 34104,
+        "index_articles": 0,
+        "index_status": "HTTP_503",
+        "pages_attempted": 0,
+        "publisher_substantive": 0,
+        "rejections": {},
+        "symbol": "MORPHO"
+      }
+    ],
     "cached_original_publisher_articles": 38,
-    "coins_index_queried": 0,
+    "coins_index_queried": 14,
     "coins_with_new_original_article": 0,
-    "failed_index_queries": 0,
+    "failed_index_queries": 14,
     "new_original_publisher_substantive_articles": 0,
     "no_content_is_not_no_news": true,
     "pinned_document_audit": [
       {
-        "attempted_utc": "2026-12-10T06:05:40Z",
-        "cmc_id": 26997,
-        "source_class": "ISSUER_DOCUMENT",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "ZRO",
-        "url": "https://layerzero.network/blog/reintroducing-zro"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:40Z",
-        "cmc_id": 5488,
-        "source_class": "ISSUER_DOCUMENT",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "JST",
-        "url": "https://support.just.network/hc/en-us/articles/63549329069593-Announcement-Upgrade-to-the-JST-Buyback-Burn-Mechanism"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:41Z",
-        "cmc_id": 4269,
-        "source_class": "EXCHANGE_DOCUMENT",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "GT",
-        "url": "https://www.gate.com/it/announcements/article/102086"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:41Z",
-        "cmc_id": 39064,
-        "source_class": "PROJECT_TECHNICAL_ACTIVITY",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "NIGHT",
-        "url": "https://midnight.network/blog/ledger-9-upgrade-on-mainnet"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:42Z",
-        "cmc_id": 10529,
-        "source_class": "ISSUER_PRESS_RELEASE",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "SUN",
-        "url": "https://www.globenewswire.com/news-release/2026/10/28/3390285/0/en/sun-io-completes-52nd-buyback-and-burn-total-sun-burned-surpasses-685m-as-sunswap-accelerates-ecosystem-integrations.html"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:42Z",
-        "cmc_id": 29814,
-        "source_class": "GOVERNANCE_PROPOSAL",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "ETHFI",
-        "url": "https://governance.ether.fi/t/ether-fi-dao-proposal-treasury-deployment-for-ethfi-buy-back-program/3178"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:42Z",
+        "attempted_utc": "2026-12-10T21:23:24Z",
         "cmc_id": 3773,
         "source_class": "EXCHANGE_DOCUMENT",
         "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
         "symbol": "FET",
-        "url": "https://feed.bithumb.com/notice/1655523"
-      },
-      {
-        "attempted_utc": "2026-12-10T06:05:44Z",
-        "cmc_id": 3773,
-        "source_class": "EXCHANGE_DOCUMENT",
-        "status": "NO_ACCESSIBLE_SUBSTANTIVE_BODY",
-        "symbol": "FET",
-        "url": "https://digitalx.miraeasset.com/notice/detail/?noticeId=pV2KAgfLPUgFv625flGLQ"
+        "url": "https://coinone.co.kr/info/notice/5916"
       }
     ],
     "pinned_document_new_coins": 0,
-    "pinned_document_pages_attempted": 8,
+    "pinned_document_pages_attempted": 1,
     "pinned_document_substantive": 0,
     "publisher_pages_attempted": 0,
-    "source_index_endpoint_pause_active": true,
+    "source_index_endpoint_pause_active": false,
     "source_index_endpoint_unavailable": false,
     "source_index_rate_limited": false
   },
   "per_coin": {
-    "any_mapped_research_family_including_reported_supply": 100,
-    "candidate_news_links": 99,
+    "any_mapped_research_family_including_reported_supply": 93,
+    "candidate_news_links": 100,
     "coins_missing_substantive_coin_specific_context": 0,
     "coins_missing_substantive_project_background_combined": 0,
     "coins_with_curated_project_source_context": 35,
-    "coins_with_public_cross_exchange_market_data": 93,
+    "coins_with_public_cross_exchange_market_data": 11,
     "coins_with_substantive_coin_specific_context": 100,
-    "coins_with_substantive_coinspecific_article_context": 98,
+    "coins_with_substantive_coinspecific_article_context": 99,
     "coins_with_substantive_dated_third_party_events": 0,
     "coins_with_substantive_project_background_combined": 100,
     "coins_with_substantive_project_source_context": 33,
-    "coins_without_substantive_coinspecific_article_context": 2,
+    "coins_without_substantive_coinspecific_article_context": 1,
     "coins_without_substantive_project_background": 2,
     "curated_exchange_only_docs_substantive": 0,
     "curated_issuer_docs_substantive": 8,
@@ -707,18 +1408,18 @@
     ]
   },
   "publisher_article_enrichment_audit": {
-    "attempted": 80,
+    "attempted": 77,
     "by_scope": {
-      "ASSET_CANDIDATE": 6,
-      "GLOBAL_UNRESOLVED": 34
+      "ASSET_CANDIDATE": 3,
+      "GLOBAL_UNRESOLVED": 15
     },
-    "cached_substantive_reused": 228,
-    "candidate_coins_targeted": 10,
-    "candidate_coins_with_substantive_publisher_excerpt": 5,
-    "cumulative_substantive_current_corpus": 268,
+    "cached_substantive_reused": 267,
+    "candidate_coins_targeted": 12,
+    "candidate_coins_with_substantive_publisher_excerpt": 1,
+    "cumulative_substantive_current_corpus": 285,
     "selection_policy": "PREFER_UNCOVERED_COINS_THEN_SECTOR_AND_GLOBAL",
-    "substantive": 40,
-    "succeeded": 45
+    "substantive": 18,
+    "succeeded": 24
   },
   "quality_caveat": "Search origin and provider metrics are NOT independently verified causal asset claims.",
   "research_quality_gate": {
@@ -733,11 +1434,11 @@
     "material_research_status": "PARTIAL_RESEARCH",
     "project_background_context_status": "COMPLETE",
     "project_background_not_fresh_catalyst": true,
-    "publisher_excerpts": 268,
-    "publisher_source_attempted": 80,
+    "publisher_excerpts": 285,
+    "publisher_source_attempted": 77,
     "raw_all_leads_denominator_unchanged": true,
     "reason": "Extraction and discovery are not proof of independently verified 24h causal facts.",
-    "substantive_context_share": 0.2416,
+    "substantive_context_share": 0.2431,
     "substantive_context_target_met": true,
     "technical_source_integration": "PASSED"
   },
@@ -758,8 +1459,8 @@
     "adjacent": "2026-12-10T06:02:22Z",
     "engine": "2026-12-10T06:05:00Z",
     "expanded": "2026-12-10T06:02:53Z",
-    "market": "2026-12-10T05:59:38Z",
-    "research": "2026-12-10T06:00:44Z"
+    "market": "2026-12-10T11:32:54Z",
+    "research": "2026-12-10T06:53:37Z"
   },
   "source_context_audit": {
     "by_plane_and_access_type": {
@@ -779,7 +1480,7 @@
         "distinct_source_domains": 1,
         "feed_summary_count": 0,
         "published_date_missing": 0,
-        "published_last_24h": 318,
+        "published_last_24h": 99,
         "published_last_72h": 575,
         "substantive": 0,
         "substantive_published_last_72h": 0,
@@ -798,35 +1499,35 @@
       },
       "direct_project_feed:DIRECT_SOURCE": {
         "article_extract_count": 0,
-        "distinct_source_domains": 4,
+        "distinct_source_domains": 6,
         "feed_summary_count": 0,
         "published_date_missing": 0,
-        "published_last_24h": 0,
-        "published_last_72h": 0,
-        "substantive": 12,
-        "substantive_published_last_72h": 0,
-        "total": 12
+        "published_last_24h": 1,
+        "published_last_72h": 2,
+        "substantive": 24,
+        "substantive_published_last_72h": 2,
+        "total": 24
       },
       "direct_project_sitemap:DIRECT_SOURCE": {
         "article_extract_count": 0,
         "distinct_source_domains": 21,
         "feed_summary_count": 0,
-        "published_date_missing": 53,
+        "published_date_missing": 54,
         "published_last_24h": 0,
         "published_last_72h": 0,
-        "substantive": 53,
+        "substantive": 54,
         "substantive_published_last_72h": 0,
-        "total": 53
+        "total": 54
       },
       "expanded:DIRECT_SOURCE": {
         "article_extract_count": 0,
         "distinct_source_domains": 20,
         "feed_summary_count": 0,
         "published_date_missing": 1,
-        "published_last_24h": 127,
-        "published_last_72h": 206,
+        "published_last_24h": 92,
+        "published_last_72h": 180,
         "substantive": 293,
-        "substantive_published_last_72h": 196,
+        "substantive_published_last_72h": 171,
         "total": 304
       },
       "expanded:GOOGLE_NEWS_AGGREGATOR": {
@@ -834,8 +1535,8 @@
         "distinct_source_domains": 1,
         "feed_summary_count": 0,
         "published_date_missing": 0,
-        "published_last_24h": 1610,
-        "published_last_72h": 4619,
+        "published_last_24h": 342,
+        "published_last_72h": 3692,
         "substantive": 0,
         "substantive_published_last_72h": 0,
         "total": 8041
@@ -853,14 +1554,14 @@
       },
       "manual:DIRECT_SOURCE": {
         "article_extract_count": 2,
-        "distinct_source_domains": 78,
+        "distinct_source_domains": 85,
         "feed_summary_count": 0,
-        "published_date_missing": 84,
+        "published_date_missing": 93,
         "published_last_24h": 0,
-        "published_last_72h": 3,
-        "substantive": 100,
-        "substantive_published_last_72h": 3,
-        "total": 100
+        "published_last_72h": 1,
+        "substantive": 107,
+        "substantive_published_last_72h": 1,
+        "total": 109
       },
       "manual_original_research:DIRECT_SOURCE": {
         "article_extract_count": 0,
@@ -873,27 +1574,16 @@
         "substantive_published_last_72h": 0,
         "total": 10
       },
-      "new_primary_source:DIRECT_SOURCE": {
-        "article_extract_count": 0,
-        "distinct_source_domains": 2,
-        "feed_summary_count": 11,
-        "published_date_missing": 0,
-        "published_last_24h": 1,
-        "published_last_72h": 2,
-        "substantive": 11,
-        "substantive_published_last_72h": 2,
-        "total": 11
-      },
       "research:DIRECT_SOURCE": {
-        "article_extract_count": 266,
-        "distinct_source_domains": 84,
-        "feed_summary_count": 2412,
+        "article_extract_count": 283,
+        "distinct_source_domains": 83,
+        "feed_summary_count": 2391,
         "published_date_missing": 20,
-        "published_last_24h": 742,
-        "published_last_72h": 1130,
-        "substantive": 2266,
-        "substantive_published_last_72h": 971,
-        "total": 2840
+        "published_last_24h": 332,
+        "published_last_72h": 1067,
+        "substantive": 2276,
+        "substantive_published_last_72h": 923,
+        "total": 2831
       },
       "snapshot_governance:DIRECT_SOURCE": {
         "article_extract_count": 0,
@@ -901,9 +1591,9 @@
         "feed_summary_count": 0,
         "published_date_missing": 0,
         "published_last_24h": 0,
-        "published_last_72h": 3,
+        "published_last_72h": 1,
         "substantive": 40,
-        "substantive_published_last_72h": 3,
+        "substantive_published_last_72h": 1,
         "total": 40
       }
     },
@@ -1000,6 +1690,10 @@
         "substantive": 3,
         "total": 3
       },
+      "COIN_PROJECT_SITE_1321": {
+        "substantive": 4,
+        "total": 4
+      },
       "COIN_PROJECT_SITE_2010": {
         "substantive": 8,
         "total": 8
@@ -1009,16 +1703,16 @@
         "total": 1
       },
       "COIN_PROJECT_SITE_3155": {
-        "substantive": 2,
-        "total": 2
+        "substantive": 3,
+        "total": 3
       },
       "COIN_PROJECT_SITE_39125": {
         "substantive": 1,
         "total": 1
       },
       "COIN_PROJECT_SITE_4642": {
-        "substantive": 5,
-        "total": 5
+        "substantive": 7,
+        "total": 7
       },
       "COIN_REPO_1831": {
         "substantive": 6,
@@ -1077,8 +1771,8 @@
         "total": 3
       },
       "COIN_SITE_SITEMAP_30495": {
-        "substantive": 2,
-        "total": 2
+        "substantive": 3,
+        "total": 3
       },
       "COIN_SITE_SITEMAP_3155": {
         "substantive": 1,
@@ -1119,14 +1813,6 @@
       "COIN_SITE_SITEMAP_8916": {
         "substantive": 2,
         "total": 2
-      },
-      "DYNAMIC_hackaday.com": {
-        "substantive": 1,
-        "total": 1
-      },
-      "DYNAMIC_hedera.com": {
-        "substantive": 5,
-        "total": 5
       },
       "PINNED_ORIGINAL_DOCUMENT_2087": {
         "substantive": 1,
@@ -1185,8 +1871,8 @@
         "total": 1
       },
       "PUBLIC_COMMUNITY": {
-        "substantive": 144,
-        "total": 144
+        "substantive": 143,
+        "total": 143
       },
       "SECURITY_EVENTS": {
         "substantive": 1,
@@ -1321,7 +2007,7 @@
         "total": 10
       },
       "boe_press": {
-        "substantive": 48,
+        "substantive": 50,
         "total": 50
       },
       "btc_core_releases": {
@@ -1349,8 +2035,8 @@
         "total": 5
       },
       "chatgpt_manual": {
-        "substantive": 106,
-        "total": 106
+        "substantive": 114,
+        "total": 116
       },
       "cisa_advisories": {
         "substantive": 17,
@@ -1365,7 +2051,7 @@
         "total": 10
       },
       "cnbc_news": {
-        "substantive": 12,
+        "substantive": 11,
         "total": 30
       },
       "cncf_blog": {
@@ -1380,16 +2066,12 @@
         "substantive": 0,
         "total": 25
       },
-      "coinjournal_news": {
-        "substantive": 9,
-        "total": 9
-      },
       "coinspeaker_news": {
         "substantive": 10,
         "total": 10
       },
       "cointelegraph": {
-        "substantive": 29,
+        "substantive": 30,
         "total": 30
       },
       "cointribune_news": {
@@ -1445,7 +2127,7 @@
         "total": 50
       },
       "datacenterdynamics_news": {
-        "substantive": 16,
+        "substantive": 20,
         "total": 20
       },
       "decrypt": {
@@ -1469,7 +2151,7 @@
         "total": 10
       },
       "ecb_press": {
-        "substantive": 13,
+        "substantive": 14,
         "total": 15
       },
       "economist_finance": {
@@ -1509,11 +2191,11 @@
         "total": 67
       },
       "fed_monetary": {
-        "substantive": 11,
+        "substantive": 13,
         "total": 15
       },
       "fed_press": {
-        "substantive": 9,
+        "substantive": 11,
         "total": 14
       },
       "filecoin_releases": {
@@ -1725,7 +2407,7 @@
         "total": 10
       },
       "huggingface_blog": {
-        "substantive": 55,
+        "substantive": 58,
         "total": 70
       },
       "huggingface_transformers_releases": {
@@ -1801,7 +2483,7 @@
         "total": 7
       },
       "linuxfoundation": {
-        "substantive": 7,
+        "substantive": 8,
         "total": 8
       },
       "litecoin_releases": {
@@ -1893,7 +2575,7 @@
         "total": 10
       },
       "pytorch_releases": {
-        "substantive": 2,
+        "substantive": 4,
         "total": 10
       },
       "radix_releases": {
@@ -2009,7 +2691,7 @@
         "total": 1
       },
       "utoday_news": {
-        "substantive": 68,
+        "substantive": 69,
         "total": 69
       },
       "vechain_releases": {
@@ -2021,7 +2703,7 @@
         "total": 8
       },
       "wired_news": {
-        "substantive": 20,
+        "substantive": 21,
         "total": 50
       },
       "xrp_releases": {
@@ -2041,9 +2723,9 @@
         "total": 10
       }
     },
-    "direct_research_substantive_count": 2266,
-    "direct_research_substantive_ratio": 0.7979,
-    "direct_research_total": 2840,
+    "direct_research_substantive_count": 2276,
+    "direct_research_substantive_ratio": 0.804,
+    "direct_research_total": 2831,
     "disclaimer": "Substantive source text, not verified 24h causal evidence."
   },
   "source_failures": {
@@ -2086,163 +2768,181 @@
     "research": [
       {
         "error": "HTTP 429",
-        "observed_utc": "2026-12-10T06:01:09Z",
+        "observed_utc": "2026-12-10T06:53:55Z",
         "source_id": "aptos_forum",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:08Z",
+        "started_utc": "2026-12-10T06:53:55Z",
         "status": "ERROR",
         "url": "https://forum.aptoslabs.com/latest.rss"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:01:05Z",
+        "observed_utc": "2026-12-10T06:53:53Z",
         "source_id": "bis_press",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:05Z",
+        "started_utc": "2026-12-10T06:53:53Z",
         "status": "ERROR",
         "url": "https://www.bis.org/rss/index.xml"
       },
       {
         "error": "HTTP 403",
-        "observed_utc": "2026-12-10T06:00:46Z",
+        "observed_utc": "2026-12-10T06:53:38Z",
         "source_id": "bls_cpi",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:46Z",
+        "started_utc": "2026-12-10T06:53:38Z",
         "status": "ERROR",
         "url": "https://www.bls.gov/feed/cpi.rss"
       },
       {
         "error": "HTTP 403",
-        "observed_utc": "2026-12-10T06:00:46Z",
+        "observed_utc": "2026-12-10T06:53:38Z",
         "source_id": "bls_jobs",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:46Z",
+        "started_utc": "2026-12-10T06:53:38Z",
         "status": "ERROR",
         "url": "https://www.bls.gov/feed/empsit.rss"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:00:55Z",
+        "observed_utc": "2026-12-10T06:53:46Z",
         "source_id": "btc_core_notices",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:55Z",
+        "started_utc": "2026-12-10T06:53:46Z",
         "status": "ERROR",
         "url": "https://bitcoincore.org/en/releases.atom"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:01:05Z",
+        "observed_utc": "2026-12-10T06:53:53Z",
         "source_id": "cftc_press",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:04Z",
+        "started_utc": "2026-12-10T06:53:53Z",
         "status": "ERROR",
         "url": "https://www.cftc.gov/RSS/PressReleases.xml"
       },
       {
+        "error": "HTTP 429",
+        "observed_utc": "2026-12-10T06:53:59Z",
+        "source_id": "cmc_supply_batch_1",
+        "source_type": "json",
+        "started_utc": "2026-12-10T06:53:59Z",
+        "status": "ERROR",
+        "url": "https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest?id=1%2C2%2C52%2C74%2C131%2C328%2C512%2C1027%2C1321%2C1437%2C1659%2C1831%2C1839%2C1958%2C1975%2C2010%2C2011%2C2087%2C2280%2C2394%2C2634%2C2694%2C3077%2C3155%2C3602%2C3635%2C3773%2C3794%2C3897%2C3957%2C4030%2C4172%2C4269%2C4642%2C4705%2C4847%2C5176%2C5426%2C5488%2C5690&convert=USD&skip_invalid=true"
+      },
+      {
         "error": "HTTP 403",
-        "observed_utc": "2026-12-10T06:00:46Z",
+        "observed_utc": "2026-12-10T06:53:38Z",
         "source_id": "coinbase_blog",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:46Z",
+        "started_utc": "2026-12-10T06:53:38Z",
         "status": "ERROR",
         "url": "https://www.coinbase.com/blog/rss.xml"
       },
       {
+        "error": "HTTP 500",
+        "observed_utc": "2026-12-10T06:53:53Z",
+        "source_id": "coinjournal_news",
+        "source_type": "rss",
+        "started_utc": "2026-12-10T06:53:52Z",
+        "status": "ERROR",
+        "url": "https://coinjournal.net/feed/"
+      },
+      {
         "error": "HTTP 403",
-        "observed_utc": "2026-12-10T06:01:04Z",
+        "observed_utc": "2026-12-10T06:53:53Z",
         "source_id": "fxstreet_news",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:04Z",
+        "started_utc": "2026-12-10T06:53:53Z",
         "status": "ERROR",
         "url": "https://www.fxstreet.com/rss/news"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:00:52Z",
+        "observed_utc": "2026-12-10T06:53:43Z",
         "source_id": "injective_releases",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:52Z",
+        "started_utc": "2026-12-10T06:53:43Z",
         "status": "ERROR",
         "url": "https://github.com/InjectiveLabs/injective-core/releases.atom"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:01:08Z",
+        "observed_utc": "2026-12-10T06:53:55Z",
         "source_id": "lido_blog",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:08Z",
+        "started_utc": "2026-12-10T06:53:54Z",
         "status": "ERROR",
         "url": "https://lido.fi/blog/rss.xml"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:00:57Z",
+        "observed_utc": "2026-12-10T06:53:46Z",
         "source_id": "optimism_blog",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:56Z",
+        "started_utc": "2026-12-10T06:53:46Z",
         "status": "ERROR",
         "url": "https://www.optimism.io/blog/rss.xml"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:01:00Z",
+        "observed_utc": "2026-12-10T06:53:49Z",
         "source_id": "pancake_releases",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:00Z",
+        "started_utc": "2026-12-10T06:53:49Z",
         "status": "ERROR",
         "url": "https://github.com/pancakeswap/pancake-frontend/releases.atom"
       },
       {
         "error": "HTTP 500",
-        "observed_utc": "2026-12-10T06:00:47Z",
+        "observed_utc": "2026-12-10T06:53:39Z",
         "source_id": "rekt_security",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:46Z",
+        "started_utc": "2026-12-10T06:53:38Z",
         "status": "ERROR",
         "url": "https://rekt.news/rss.xml"
       },
       {
         "error": "HTTP 429",
-        "observed_utc": "2026-12-10T06:00:47Z",
+        "observed_utc": "2026-12-10T06:53:39Z",
         "source_id": "solana_blog",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:46Z",
+        "started_utc": "2026-12-10T06:53:38Z",
         "status": "ERROR",
         "url": "https://solana.com/news/rss.xml"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:01:08Z",
+        "observed_utc": "2026-12-10T06:53:55Z",
         "source_id": "stellar_blog",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:08Z",
+        "started_utc": "2026-12-10T06:53:54Z",
         "status": "ERROR",
         "url": "https://stellar.org/blog/feed"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:01:00Z",
+        "observed_utc": "2026-12-10T06:53:49Z",
         "source_id": "synthetix_releases",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:00Z",
+        "started_utc": "2026-12-10T06:53:49Z",
         "status": "ERROR",
         "url": "https://github.com/Synthetixio/synthetix/releases.atom"
       },
       {
         "error": "HTTP 404",
-        "observed_utc": "2026-12-10T06:00:56Z",
+        "observed_utc": "2026-12-10T06:53:46Z",
         "source_id": "uniswap_blog",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:00:56Z",
+        "started_utc": "2026-12-10T06:53:46Z",
         "status": "ERROR",
         "url": "https://blog.uniswap.org/rss.xml"
       },
       {
         "error": "HTTP 429",
-        "observed_utc": "2026-12-10T06:01:06Z",
+        "observed_utc": "2026-12-10T06:53:54Z",
         "source_id": "venturebeat_news",
         "source_type": "rss",
-        "started_utc": "2026-12-10T06:01:05Z",
+        "started_utc": "2026-12-10T06:53:53Z",
         "status": "ERROR",
         "url": "https://venturebeat.com/feed/"
       }

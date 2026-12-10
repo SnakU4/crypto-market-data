@@ -46,24 +46,29 @@
       "task_id": "T:4b15f31bbb18"
     },
     {
-      "results": 4,
+      "results": 5,
       "status": "OK",
       "task_id": "T:fc35c83f416c"
     },
     {
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "status": "FAILED",
+      "results": 10,
+      "status": "OK",
+      "task_id": "T:c3830c41432a"
+    },
+    {
+      "results": 12,
+      "status": "OK",
       "task_id": "T:6b2b6fb9adad"
     },
     {
-      "results": 10,
+      "results": 12,
       "status": "OK",
       "task_id": "T:7bb7f71d09bc"
     },
     {
-      "results": 9,
+      "results": 12,
       "status": "OK",
-      "task_id": "T:31da484b6b8e"
+      "task_id": "T:97755c2593e5"
     },
     {
       "results": 0,
@@ -71,34 +76,29 @@
       "task_id": "T:8ee4d4f28e7c"
     },
     {
+      "results": 7,
+      "status": "OK",
+      "task_id": "T:0cee957f6031"
+    },
+    {
       "results": 12,
       "status": "OK",
       "task_id": "T:3d6520993f81"
     },
     {
-      "results": 7,
+      "results": 12,
+      "status": "OK",
+      "task_id": "T:98f8c88f4575"
+    },
+    {
+      "results": 8,
       "status": "OK",
       "task_id": "T:362db588bc93"
     },
     {
-      "results": 1,
+      "results": 6,
       "status": "OK",
       "task_id": "T:cfc5feba1e5d"
-    },
-    {
-      "results": 12,
-      "status": "OK",
-      "task_id": "T:d41b72ddef0f"
-    },
-    {
-      "results": 3,
-      "status": "OK",
-      "task_id": "T:53e0927cbb0d"
-    },
-    {
-      "results": 12,
-      "status": "OK",
-      "task_id": "T:a69d7a308c08"
     }
   ],
   "no_auto_source_installation": true,
@@ -170,9 +170,9 @@
     },
     {
       "evidence_ids": [
+        "research:aabbfe33d7d7598af9",
         "research:c938ad3a08dee16ccc",
-        "research:020b28c2abbb0ddebf",
-        "research:50ada20dad4cf81904"
+        "research:020b28c2abbb0ddebf"
       ],
       "query": "\"digital euro\" crypto financial markets when:2d",
       "results": 12,
@@ -223,39 +223,51 @@
     {
       "evidence_ids": [],
       "query": "\"Bitget Token\" crypto when:2d",
-      "results": 4,
+      "results": 5,
       "scope": "ASSET_RESEARCH",
       "status": "QUERIED",
       "task_id": "T:fc35c83f416c",
       "trigger": "OBSERVED_MARKET_ANOMALY"
     },
     {
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "evidence_ids": [],
+      "query": "\"Falcon Finance\" crypto when:2d",
+      "results": 10,
+      "scope": "ASSET_RESEARCH",
+      "status": "QUERIED",
+      "task_id": "T:c3830c41432a",
+      "trigger": "OBSERVED_MARKET_ANOMALY"
+    },
+    {
       "evidence_ids": [],
       "query": "\"Venice Token\" crypto when:2d",
-      "results": 0,
+      "results": 12,
       "scope": "ASSET_RESEARCH",
-      "status": "FAILED",
+      "status": "QUERIED",
       "task_id": "T:6b2b6fb9adad",
       "trigger": "OBSERVED_MARKET_ANOMALY"
     },
     {
       "evidence_ids": [],
       "query": "\"Kite\" crypto when:2d",
-      "results": 10,
+      "results": 12,
       "scope": "ASSET_RESEARCH",
       "status": "QUERIED",
       "task_id": "T:7bb7f71d09bc",
       "trigger": "OBSERVED_MARKET_ANOMALY"
     },
     {
-      "evidence_ids": [],
-      "query": "\"MemeCore\" crypto when:2d",
-      "results": 9,
-      "scope": "ASSET_RESEARCH",
+      "evidence_ids": [
+        "followup:7c9ea309e8622efce4",
+        "followup:5e3987bd7fe4cd37d2",
+        "followup:7c9ea309e8622efce4"
+      ],
+      "query": "\"tokenized stock\" crypto blockchain when:2d",
+      "results": 12,
+      "scope": "GLOBAL_OR_SECTOR",
       "status": "QUERIED",
-      "task_id": "T:31da484b6b8e",
-      "trigger": "OBSERVED_MARKET_ANOMALY"
+      "task_id": "T:97755c2593e5",
+      "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
     },
     {
       "evidence_ids": [
@@ -268,6 +280,19 @@
       "scope": "GLOBAL_OR_SECTOR",
       "status": "QUERIED",
       "task_id": "T:8ee4d4f28e7c",
+      "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
+    },
+    {
+      "evidence_ids": [
+        "followup:7a50355e732264f988",
+        "followup:7a50355e732264f988",
+        "followup:8d007c4108ef10e717"
+      ],
+      "query": "\"coinbase robinhood\" crypto blockchain when:2d",
+      "results": 7,
+      "scope": "GLOBAL_OR_SECTOR",
+      "status": "QUERIED",
+      "task_id": "T:0cee957f6031",
       "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
     },
     {
@@ -285,12 +310,25 @@
     },
     {
       "evidence_ids": [
+        "followup:5ec4edc96f6f6d0c4a",
+        "followup:c2ebce94c5db56bd52",
+        "followup:ea542f2de9c9674393"
+      ],
+      "query": "\"live chart\" crypto blockchain when:2d",
+      "results": 12,
+      "scope": "GLOBAL_OR_SECTOR",
+      "status": "QUERIED",
+      "task_id": "T:98f8c88f4575",
+      "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
+    },
+    {
+      "evidence_ids": [
         "followup:d3d8683cab903508e5",
         "followup:d3d8683cab903508e5",
         "followup:d3d8683cab903508e5"
       ],
       "query": "\"mastercard stripe\" crypto blockchain when:2d",
-      "results": 7,
+      "results": 8,
       "scope": "GLOBAL_OR_SECTOR",
       "status": "QUERIED",
       "task_id": "T:362db588bc93",
@@ -303,49 +341,10 @@
         "followup:d3d8683cab903508e5"
       ],
       "query": "\"prepare quantum\" crypto blockchain when:2d",
-      "results": 1,
+      "results": 6,
       "scope": "GLOBAL_OR_SECTOR",
       "status": "QUERIED",
       "task_id": "T:cfc5feba1e5d",
-      "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
-    },
-    {
-      "evidence_ids": [
-        "followup:d3d8683cab903508e5",
-        "followup:d3d8683cab903508e5",
-        "followup:d3d8683cab903508e5"
-      ],
-      "query": "\"quantum computing\" crypto blockchain when:2d",
-      "results": 12,
-      "scope": "GLOBAL_OR_SECTOR",
-      "status": "QUERIED",
-      "task_id": "T:d41b72ddef0f",
-      "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
-    },
-    {
-      "evidence_ids": [
-        "followup:d3d8683cab903508e5",
-        "followup:d3d8683cab903508e5",
-        "followup:d3d8683cab903508e5"
-      ],
-      "query": "\"solana taps\" crypto blockchain when:2d",
-      "results": 3,
-      "scope": "GLOBAL_OR_SECTOR",
-      "status": "QUERIED",
-      "task_id": "T:53e0927cbb0d",
-      "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
-    },
-    {
-      "evidence_ids": [
-        "followup:d3d8683cab903508e5",
-        "followup:d3d8683cab903508e5",
-        "followup:d3d8683cab903508e5"
-      ],
-      "query": "\"stripe coinbase\" crypto blockchain when:2d",
-      "results": 12,
-      "scope": "GLOBAL_OR_SECTOR",
-      "status": "QUERIED",
-      "task_id": "T:a69d7a308c08",
       "trigger": "SECOND_HOP_FROM_NEW_FINDINGS"
     }
   ]
