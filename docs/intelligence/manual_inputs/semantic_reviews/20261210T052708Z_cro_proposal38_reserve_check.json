@@ -1,0 +1,69 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261210T052708Z_cro_proposal38_reserve_check",
+  "source_cutoff_utc": "2026-12-09T19:28:56Z",
+  "review_scope": "Retrospective follow-up of the existing CRO Proposal 38 candidate. Rechecks the official proposal, compares the target burn with the reported reserve balance and supply, and records the live vote-index snapshot. Confirms proposal occurrence only; does not confirm the burn, funding sufficiency, supply reduction or vote outcome.",
+  "claim_reviews": [
+    {
+      "event_id": "MC:1ed467efa4b4a55a611f54",
+      "cmc_id": 3635,
+      "candidate_snapshot": {
+        "event_id": "MC:1ed467efa4b4a55a611f54",
+        "cmc_id": 3635,
+        "category": "TOKENOMICS",
+        "title": "Cronos proposal 38 places a conditional reserve burn before voters",
+        "source_url": "https://cronos.com/about-cro/",
+        "source_excerpt": "The project scheduled voting from December 3 to December 17 at 18:25 UTC. If approved, the planned upgrade would cease new minting, implement an initial catch-up burn and subsequently retire 1.25 billion CRO monthly; target cumulative reserve reduction is 50 billion.",
+        "publication_utc": null,
+        "first_observed_utc": "2026-12-08T12:44:19Z"
+      },
+      "reviewed_utc": "2026-12-10T05:27:08Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "CORROBORATED_OCCURRENCE",
+      "reason": "Cronos's official Proposal 38 page describes an on-chain vote from Dec 3 to Dec 17, ending at 18:25 UTC, and proposes removing new CRO minting, a catch-up burn and monthly reserve burns of 1.25 billion CRO through Mar 17, 2030, with 50 billion CRO stated as the total target and 20 billion CRO retained in reserve. OnChainBeat independently reports that the reserve wallet held 46.67 billion CRO on Dec 5 and chain supply was 99.07 billion, including 428 million at the burn address. It reports an effective-supply projection from 98.64 billion to about 48.71 billion. Validator.info's governance index at this review cutoff displayed turnout at 7.81% against 33.40% quorum, with quorum not reached; this is a dynamic third-party index, not a final result. The proposal's stated occurrence and high-level terms are corroborated. The 3.33-billion difference between reported reserve balance and stated burn target is not reconciled by the sources reviewed; the official page's catch-up burn of vested CRO may address it, but no exact address-level funding path was verified. No burn, mint cessation, supply reduction, proposal passage or price effect is claimed.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "Cronos — Proposal 38 / About CRO",
+          "url": "https://cronos.com/about-cro/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:27:08Z",
+          "exact_claim_evidence": "Cronos states Proposal 38 is an on-chain vote from Dec 3 18:25 UTC to Dec 17 18:25 UTC; it would remove the CRO mint module, make a Day-1 catch-up burn of vested CRO, burn 1.25 billion CRO monthly through Mar 17 2030 for a stated 50 billion CRO total, and leave 20 billion CRO in reserve.",
+          "document_sha256": "67f8df4792ec6bf0da3c17313ac560aac77ebaf49f36c0aa87b7ee877e8c8e99",
+          "capture_representation": "SHA-256 of exact page-text excerpts returned by the web reader from the relevant proposal sections; not raw HTML."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "OnChainBeat — Cronos reserve and supply analysis",
+          "url": "https://onchainbeat.com/news/2026/12/cronos-50-billion-cro-burn-vote-reserve-holds-46-7-billion/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:27:08Z",
+          "exact_claim_evidence": "OnChainBeat reports the reserve wallet at 46.67 billion CRO and total on-chain supply at 99.07 billion on Dec 5, including 428 million CRO at the burn address. It says Proposal 38 projects effective supply from 98.64 billion to about 48.71 billion and notes already-vested CRO would have to return to the reserve.",
+          "document_sha256": "4150ba89681821d8362fa3c61636c0cef530d0bb439774cb9f62a0caf80a890b",
+          "capture_representation": "SHA-256 of exact page-text excerpts returned by the web reader from the relevant article sections; not raw HTML."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "Validator.info — Cronos POS governance state",
+          "url": "https://validator.info/cronos-pos/governance/38",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:27:08Z",
+          "exact_claim_evidence": "At retrieval, Validator.info displayed 1.14 billion CRO Yes and 0.12 million No; turnout 7.81% against 33.40% quorum, quorum not reached. The vote remained within the official Dec 3–17 window. This is a time-sensitive index snapshot.",
+          "document_sha256": "835196d05436531bc899373537f94fe3bc80059a935b7cfe64205717aa4c42c7",
+          "capture_representation": "SHA-256 of exact page-text excerpt returned by the web reader for the displayed vote state; not raw HTML."
+        }
+      ],
+      "exact_confirmed_claim": "Cronos Proposal 38 is a live on-chain governance proposal described by the project as ending new CRO minting and burning 50 billion CRO from the Strategic Reserve, with 20 billion CRO left in reserve. The proposal's occurrence and stated terms are confirmed. The current reserve balance, the catch-up funding path, implementation and any supply effect are not fully reconciled.",
+      "independence_rationale": "Cronos is the original source for the proposal text and voting window. OnChainBeat reports a separate chain-data cross-check of reserve and total-supply balances; Validator.info separately indexes the governance tally. These are distinct publishers and domains. The chain-data reports corroborate the proposal context but do not validate completion or resolve the reserve gap.",
+      "economic_mechanism": "If approved and executed, removal of the mint module would stop future CRO issuance at the upgrade; scheduled reserve burns would reduce maximum supply. The reserve balance is distinct from circulating float, and the 20 billion CRO retained in reserve would remain outstanding. Stopping future minting, burning reserve CRO and reducing immediately market-available supply are separate mechanisms.",
+      "uncertainty": "OnChainBeat's Dec 5 reserve snapshot is 46.67 billion CRO, 3.33 billion below the 50-billion target. Cronos describes a Day-1 catch-up burn of vested CRO, which may bridge this gap; the reviewed evidence does not reconcile the exact quantity, accounts or whether the catch-up is included in the stated 50-billion total. Validator.info is a third-party tally index captured while the vote remains open. Effective supply is not circulating supply. No on-chain execution or price effect was established.",
+      "unresolved_contradiction": false,
+      "asserts_execution": false,
+      "gate_matches_material_claim": true,
+      "gate_scope": "PROPOSAL_OCCURRENCE",
+      "gate_scope_rationale": "The original candidate is explicitly a Proposal 38 governance proposal. This review corroborates that proposal and its stated terms; it does not certify its result, the proposed amount's funding path, mint removal or any burn execution."
+    }
+  ],
+  "asset_searches": []
+}
