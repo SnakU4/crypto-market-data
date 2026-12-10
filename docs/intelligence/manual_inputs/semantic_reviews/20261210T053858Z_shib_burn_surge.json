@@ -1,0 +1,69 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261210T053858Z_shib_burn_surge",
+  "source_cutoff_utc": "2026-12-09T19:28:56Z",
+  "review_scope": "BURST_AMOUNT_CORROBORATED; RATE_BASELINE_AND_AGGREGATE_WINDOW_UNRESOLVED",
+  "claim_reviews": [
+    {
+      "event_id": "MC:f6555ac51c07bb9545274e",
+      "cmc_id": 5994,
+      "candidate_snapshot": {
+        "event_id": "MC:f6555ac51c07bb9545274e",
+        "cmc_id": 5994,
+        "category": "TOKENOMICS",
+        "title": "SHIB Burn Activity Revives With 3,005% Surge After Shiba Inu Rare Lows",
+        "source_url": "https://u.today/shib-burn-activity-revives-with-3005-surge-after-shiba-inu-rare-lows",
+        "source_excerpt": "SHIB Burn Activity Revives With 3,005% Surge After Shiba Inu Rare Lows News By Tomiwabold Olajide Dec 7, 2026 SHIB burn activity returned with a 3,005% surge as SHIB price recovered from the bruising selloff in the past week. Advertisement Cover image via U.Today Disclaimer: The opinions expressed by our writers are their own and do not represent the views of U.Today. The financial and market information provided on U.Today is intended for informational purposes only. U.Today is not liable for any financial losses incurred while trading cryptocurrencies. Conduct your own research by contacting financial experts before making any investment de",
+        "publication_utc": "2026-12-07T15:15:16Z",
+        "first_observed_utc": "2026-12-07T20:50:53Z"
+      },
+      "reviewed_utc": "2026-12-10T05:38:58Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "PARTIALLY_CORROBORATED",
+      "reason": "Three Shibburn ledger transfers (13,029,951; 27,677,606; 56,442,424) sum exactly to 97,149,981 SHIB over ~19h, matching U.Today's rounded 97.15m. Against 585.617T circulating, this is 0.0000166%; at quoted price it is ~$321. The cluster is ~25.1% of Shibburn's observed 30-day total. Crypto Burn Tracker's independent 30d figure 328.01m differs from Shibburn 387.15m by 59.14m (15.3%). The +3,005% prior-window baseline is not reconstructed.",
+      "sources": [
+        {
+          "role": "PRIMARY_DATA",
+          "publisher": "Shibburn ledger",
+          "url": "https://www.shibburn.com/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Listed transfers: 13,029,951 at 2026-12-06 16:19:35 UTC; 27,677,606 at 23:03:23; 56,442,424 at 2026-12-07 11:25:11. Sum 97,149,981 SHIB.",
+          "document_sha256": "a2fc1b6285cb4f83d399119912377622e198733c569a473cf05cf711efe00809",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "U.Today 3,005% report",
+          "url": "https://u.today/shib-burn-activity-revives-with-3005-surge-after-shiba-inu-rare-lows?amp=",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "7 Dec 2026: attributes 97.15m prior-24h SHIB and +3,005% to Shibburn; 136.23m over 7d; 388.22m over 30d; quoted price ~$0.0000033.",
+          "document_sha256": "7a4d4cdc931776276b4fd63c4088d9ac087155d11f1314a7175a3d7df3751036",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "INDEPENDENT",
+          "publisher": "Crypto Burn Tracker",
+          "url": "https://cryptoburntracker.com/burns/shiba-inu/",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Observed 10 Dec 2026 05:31 UTC: 328,009,451 SHIB from 10 Nov to 9 Dec (30 UTC days), 10,933,648/day; 115.68m from 3–9 Dec. It counts finalized logs at four reviewed burn destinations.",
+          "document_sha256": "8f1a75d1d1b0e85e4a09a2af71f2f3dd653a40a0d9ca3b831d1ee79dc4fc05dc",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        }
+      ],
+      "exact_confirmed_claim": "Three listed transfers on Dec 6–7 total 97,149,981 SHIB, matching 97.15m. That is about 0.0000166% of circulating supply and about $321 at quoted price. The 3,005% baseline and aggregate 30-day total are not harmonized.",
+      "independence_rationale": "Shibburn's ledger is distinct from U.Today. Crypto Burn Tracker uses its own finalized ERC-20 log index and fixed reviewed destinations; it provides an independent methodology cross-check but differs materially in 30d total. Exact tx hashes were not exposed.",
+      "economic_mechanism": "The transfers reduce nominal SHIB supply at dead destinations but create no cash flow. About one quarter of Shibburn's 30d figure arrived in the short cluster, showing concentration and low-base effect, not a persistent new run rate.",
+      "uncertainty": "Prior 24h denominator was not frozen. Two trackers differ ~59.14m (~15.3%) for reported 30d totals; window/index coverage may explain but evidence did not reconcile. Price conversion approximate.",
+      "unresolved_contradiction": true,
+      "asserts_execution": false,
+      "gate_matches_material_claim": true,
+      "gate_scope": "BURST_AMOUNT_CORROBORATED; RATE_BASELINE_AND_AGGREGATE_WINDOW_UNRESOLVED",
+      "gate_scope_rationale": "Three listed transfers on Dec 6–7 total 97,149,981 SHIB, matching 97.15m. That is about 0.0000166% of circulating supply and about $321 at quoted price. The 3,005% baseline and aggregate 30-day total are not harmonized."
+    }
+  ],
+  "asset_searches": []
+}
