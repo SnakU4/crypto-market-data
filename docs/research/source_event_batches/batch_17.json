@@ -1,94 +1,6 @@
 {
-  "capture_utc": "2026-12-10T06:00:44Z",
+  "capture_utc": "2026-12-10T06:53:37Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3b5d3200115853acb0c46e77",
-      "excerpt": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
-      "first_observed_utc": "2026-12-07T20:50:36Z",
-      "headline": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-      "last_observed_utc": "2026-12-10T06:00:45Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:37:02Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c4b97a779ac9a5673a41411e",
-      "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Aave V3 Core: Increase borrow cap for WETH from 1,500,000 to 1,950,000. Decrease optimalUsageRatio for USDT from 92.00% to 90.00%. Increase variableRateSlope1 for USDT from 3.50% to 3.70%. Aave V3 Prime: Reduce supply cap for wstETH from 55,000 to 50,000. Aave V3 Polygon: Reduce borrow cap for USDT0 from 30,000,000 to 19,000,000. Reduce borrow cap for USDC from 25,000,000 to 16,000,000. Reduce supply cap for WETH from 20,000 to 16,000. USDT Interest Rate Model (Aave V3 Core) The proposed change moves optimalUsageRatio on USDT from 92.00% to 90.00% and variableRateSlope1 from 3.50% to 3.70%, which aligns the USDT curve with the USDC curve on Aave V3 Core (90.00% optimal usage, 1.00% base rate, 3.70% Slope 1, 10.00% Slope 2). The base rate and Slope 2 are unchanged, so the rate at the optimal point moves from 4.50% to 4.70% APR and the rate at full utilization from 14.50% to 14.70% APR. At the current 73.7% utilization, the post-change variable borrow rate would be 4.03% APR, up from 3.80% under the current IRM. Source: LlamaRisk, December 7, 2026 Withdrawal Liquidity at the Optimal Point Instance Asset Suppl",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.07",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:30:42Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-07/26692"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cddd0fa8ab0fa7cc34b8f362",
-      "excerpt": "CODE_COLOR: CODE_YELLOW_MAINNET RELEASE_VERSION: 2.15.0 PROTOCOL_UPGRADE: TRUE DATABASE_UPGRADE: TRUE SECURITY_UPGRADE: FALSE External contract calls 2.15 adds external contract calls ( NEP-667 ). An external call is a new kind of transaction that carries a contract's name and a payload. The contract decides in its __external_call method whether to accept the call. It then pays for the call from its own balance. Checking a signature, a nonce and an expiry, which the protocol does for a signed transaction, becomes the contract's responsibility. A wallet can therefore be a contract that checks a passkey or any other signature scheme that access keys do not support. Its owner needs no access key and no relayer to use it. The call is accepted if __external_call finishes without an error within 20 Tgas and the contract's balance covers the cost. Otherwise the call is rolled back and nobody pays. A call can also carry a state init, so a new wallet needs only a plain transfer to its universal account, and its first call installs the code. A chunk takes at most one external call per contract. A view call of __external_call simulates a call and returns its result or error. Clients send a call through send_tx . Rollback from 2.15 to 2.14 If a node has problems on 2.15, it can go back to 2.",
-      "first_observed_utc": "2026-12-07T20:50:39Z",
-      "headline": "2.15.0",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:25:35Z",
-      "source_id": "near_releases",
-      "source_ids": [
-        "near_releases"
-      ],
-      "url": "https://github.com/near/nearcore/releases/tag/2.15.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ac35b27e3a9161cdee6fe384",
-      "excerpt": "Raspberry Pi has announced a beta release for a much-requested power-saving feature: suspend-to-RAM, compatible with the Broadcom BCM2712-based Raspberry Pi 5 range including the Raspberry Pi 500/500+ and the Raspberry Pi Compute Module 5. \"What is suspend to RAM? It's what your laptop does first when you close the lid,\" Raspberry Pi's Tim Gover explains, \"so that it can wake in a second or two rather than boot. Until now, a Raspberry Pi 5 had two main states: on and standby. Suspend to RAM sits in between. Everything is switched off except for the memory, which is left quietly refreshing itself with the entire state of the system held intact inside it.\" Power management has not been a strong suit of the Raspberry Pi family. Energy-saving advice has ranged from undervolting and underclocking the CPU and GPU to disabling features like the radio module, HDMI outputs, and even the status LEDs to minimize idle draw. Suspend-to-RAM, then, is a big win for Raspberry Pi 5 owners: rather than leaving the system at idle all the time, a suspend can be triggered to dramatically lower power draw without losing any open applications or memory-held data. \"We're measuring between 230mW and 370mW in suspend on a Raspberry Pi 5,\" Gover says of internal testing. \"The SDRAM consumes approximately ~",
-      "first_observed_utc": "2026-12-07T20:50:56Z",
-      "headline": "The Raspberry Pi 5 Finally Gets a Much-Requested Power-Saving Feature: Suspend-to-RAM",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:23:31Z",
-      "source_id": "hackster_news",
-      "source_ids": [
-        "hackster_news"
-      ],
-      "url": "https://hackster.imgix.net/uploads/attachments/2034935/_PvrKk1jA0P.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
-    },
     {
       "cmc_ids": [
         1027
@@ -102,7 +14,7 @@
       "excerpt": "The Ethereum Foundation now treats the BN254 curve as insecure even against ordinary computers. Tornado Cash cannot replace the curve, so users are told to withdraw gradually. RAILGUN can upgrade through governance, and Ethereum’s base layer and wallets are unaffected. Several cryptographers dispute how weak BN254 really is. On December 6, the Ethereum Foundation told developers and users that BN254 “should now be treated as insecure, including against classical, non-quantum attackers.” Ethereum has used this elliptic curve to verify zero-knowledge proofs since 2017. Foundation researchers Justin Drake and Antonio Sanso wrote the advisory, and Tornado Cash has the most at stake: its four ETH pools held roughly 306,483 ETH (about $444 million) on the day of the warning, and its contracts cannot swap out the weakened cryptography. The Foundation says Ethereum’s base layer, ordinary wallets and ERC-20 tokens are not affected. The advisory also leaves out details that usually come with a security disclosure. It doesn’t describe the attack, say who found it or report any stolen funds, and nobody has publicly confirmed an exploit tied to BN254 since. Why Tornado Cash has no patch Tornado Cash lets a user deposit ETH and later withdraw it to an unrelated address. To withdraw, the user s",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "Ethereum Warns Its Privacy Tech Can Be Broken Without Quantum",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -125,7 +37,7 @@
       "excerpt": "Ripple joins global Financial players managing over $71 trillion in assets at Abu Dhabi event.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Ripple CEO Brad Garlinghouse Set for Major Abu Dhabi Finance Event Appearance",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T14:10:06Z",
@@ -146,7 +58,7 @@
       "excerpt": "Hi everyone, I’ve submitted a grant application to ZCG for Mosaec and would love the community’s feedback: Open issue ZcashCommunityGrants/zcashcommunitygrants Grant Application - Mosaec: borrow against ZEC without liquidation opened 01:41PM - 07 Dec 26 UTC youvandra ### Terms and Conditions - [x] I agree to the [Grant Agreement](https://9ba4718 … c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) terms if funded - [x] I agree to [Provide KYC information](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) if funded above $50,000 USD - [x] I agree to disclose conflicts of interest - [x] I agree to adhere to the [Code of Conduct](https://forum.zcashcommunity.com/t/zcg-code-of-conduct/41787) and [Communication Guidelines](https://forum.zcashcommunity.com/t/zcg-communication-guidelines/44284) - [x] I understand all milestone deliverables will be validated and accepted by their intended users or their representatives, who will confirm that the deliverables meet the required quality, functionality, and usability for each user story. - [x] I agree that for any new open-source software, I will create a `CONTRIBUTING.md` file that reflects the high standards of Zcash development, using the [`l",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Grant Application - Mosaec: borrow against ZEC without liquidation",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T14:01:51Z",
@@ -171,7 +83,7 @@
       "excerpt": "Comparing meme coins to collapsed NFTs, Bloomberg's Mike McGlone says clearing $10 billion in joke tokens may signal a Bitcoin bottom .",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME",
         "5994": "FULL_NAME",
@@ -196,7 +108,7 @@
       "excerpt": "chore: tagging commit for XTS promotion",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "xts-candidate",
-      "last_observed_utc": "2026-12-10T06:00:59Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T13:52:06Z",
@@ -219,7 +131,7 @@
       "excerpt": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
       "first_observed_utc": "2026-12-07T20:50:36Z",
       "headline": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "last_observed_utc": "2026-12-10T06:00:45Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -242,7 +154,7 @@
       "excerpt": "Single Day Performance Test passed for build-00439",
       "first_observed_utc": "2026-12-07T20:50:48Z",
       "headline": "sdpt-pass-00439",
-      "last_observed_utc": "2026-12-10T06:00:59Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T13:19:13Z",
@@ -263,7 +175,7 @@
       "excerpt": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” Pachocki now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. To avoid it, he has a big new idea for enforcing an AI slowdown between rival labs. Here’s how it would work, and why he thinks setting limits is so urgent . What’s working, what’s changing, what’s next in 2027? What were the biggest storylines in AI and climate tech in 2026? And what should we expect in the year ahead? We’ll explore these questions at an exclusive MIT Technology Review Roundtables event this Thursday. Join executive editor Niall Firth in conversation with climate reporter Casey Crownhart and AI reporter Grace Huckins for",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T13:10:00Z",
@@ -284,7 +196,7 @@
       "excerpt": "Single Day Longevity Test passed for build-00439",
       "first_observed_utc": "2026-12-07T20:50:48Z",
       "headline": "sdlt-pass-00439",
-      "last_observed_utc": "2026-12-10T06:00:59Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T13:00:36Z",
@@ -305,7 +217,7 @@
       "excerpt": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI model to the developer’s environment. It determines what context the model receives, which tools it can execute, what permissions it has, and whether workflows can run unattended in CI or other automation. Eligible maintainers and contributors have access to vendor-sponsored AI tooling programs and subsidized subscriptions. However, access varies across the community, and contributors don’t necessarily have access to the same models or services as maintainers. A harness that supports multiple models and providers lets developers keep their existing tools, configuration, and workflows as their model preferences or access change. Instead of adopting a new development environment for every model, they can reuse the one they already know. For CNCF projects, this raises a broader question: how can maintainers and contributors choose coding harnesses without unnecessarily tying themselves to a single vendor? Vendor neutrality is not a checkbox It is tempting to classify a tool as vendor-neutral because it is open source or because it supports models from several providers. Neit",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Choosing a vendor-neutral AI coding harness",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T12:30:00Z",
@@ -326,7 +238,7 @@
       "excerpt": "Japan's SBI Holdings becomes the first Asian investor in Boerse Stuttgart's tokenized settlement platform Seturion, alongside Morgan Stanley and BNY .",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Ripple Partner Joins Morgan Stanley and Nasdaq in Blockchain Project Seturion",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T12:10:45Z",
@@ -349,7 +261,7 @@
       "excerpt": "Shiba Inu might return to the critical 85 trillion exchange reserve threshold as recovering inflows threaten the sustainability of the asset's price recovery.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Shiba Inu (SHIB) to Come Back to 85 Trillion Level in Next 48 Hours",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "5994": "FULL_NAME"
       },
@@ -374,7 +286,7 @@
       "excerpt": "Summary Certora proposes to continue as the Aave DAO’s security partner for another 12 months, from 9 November 2026 to 8 November 2027. The engagement covers the whole suite of Aave products and the current infrastructure. It is delivered by a dedicated team of 4.25 full-time equivalents (FTE) plus account and project management, covering smart contract reviews, formal verification, front-end and offchain audits, governance proposal reviews, incident response and a seat on the emergency guardian, for a total of 2,100,000 USD streamed in GHO. Motivation Certora has worked with the Aave DAO without interruption since March 2022, across four consecutive engagements approved by the DAO. Over that time we have reviewed every major Aave release, including Aave v3, GHO, the AAVE token v3, the cross-chain governance system and Aave v4, and completed more than 100 security reviews. Our role has grown with the protocol: Aave v4: involved since the design stage, in 2026 we formally verified the core v4 contracts and Stable Vaults, alongside three audit rounds. Governance: since February 2024 we have reviewed every AIP that reaches the onchain stage. Emergency response: since August 2024 we have been a signer on both the governance guardian and the protocol emergency guardian. In 2026 we hel",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "[ARFC] Certora <> Aave Security Partnership 2026–2027",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -397,7 +309,7 @@
       "excerpt": "Lloyds has launched a blockchain wallet for selected corporate and institutional clients. Clients can swap ordinary deposits for tokenized deposits and trade tokenized money market funds. The FCA registration covers anti-money laundering rules only, not the crypto regime arriving in 2027. Lloyds has not named the blockchain behind the new wallet. Lloyds Banking Group has started offering selected corporate and institutional clients a blockchain wallet built on a public network, a service the bank says no other UK lender has launched . The December 7 rollout came three days after Lloyds was added to the Financial Conduct Authority’s cryptoasset register, and it lets businesses convert ordinary deposits into tokenized deposits and use them to buy and sell tokenized money market funds. Chief Executive Charlie Nunn had told a banking conference in December 2025 that tokenized deposits would roll out in the first half of 2027, so the UK’s third-largest bank is now offering blockchain settlement as a live product months ahead of its own timetable. What the Blockchain Wallet Offers Corporates The first version is open only to selected clients rather than the bank’s full base of about 26 million customers and roughly 1 million business relationships. Eligible companies can move sterling ",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "Lloyds Beats Its Own 2027 Target With a Blockchain Wallet",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T12:05:23Z",
@@ -418,7 +330,7 @@
       "excerpt": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings: Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts. Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls. Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "Privacy Violations in LLMs",
-      "last_observed_utc": "2026-12-10T06:01:06Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T12:03:20Z",
@@ -439,7 +351,7 @@
       "excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation ",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T12:00:00Z",
@@ -464,7 +376,7 @@
       "excerpt": "XRP has resumed its weekly ETF dominance over Bitcoin and Ethereum as it begins to see fresh capital inflows again while others stay in the red.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "XRP Outperforms Bitcoin and Ethereum in Weekly ETF Flows",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME",
         "1027": "FULL_NAME"
@@ -488,7 +400,7 @@
       "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns. Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track ",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T11:21:08Z",
@@ -509,7 +421,7 @@
       "excerpt": "Private voting has two well developed properties. One is eligibility: only entitled people vote, and nobody votes twice. The other is ballot secrecy, which keeps the content of a choice hidden. A third requirement doesn’t follow from either of them. Call it completeness of the participant set: all of the recorded participants were counted, and only them. It’s worth separating this from two neighbours right away. The first is tally completeness, meaning every submitted ballot made it into the result and not some subset a coordinator picked. The second is abstention. In most schemes abstention is one of the choices, so it’s a submitted ballot too. Completeness of the participant set isn’t about either. Someone who stays out submits nothing at all, neither a vote nor an abstention. Here’s why it stands apart. You can’t get at it by checking consequences. Someone who doesn’t submit creates no record and changes no total, and their absence leaves no gap in the log. There’s nothing to compare “everyone was counted” against, because the second set doesn’t exist. Where I got stuck. It isn’t a missing primitive. Multiset equality proofs are established work. Give me two sets and the question is answered with known tools. What’s missing is the second set. The construction. Suppose that whe",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Completeness of the participant set: how do you account for the ones who never submit?",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T11:17:58Z",
@@ -532,7 +444,7 @@
       "excerpt": "This updates my January proposal ( Tokenomic: Revenue-Linked Inflation ), which is now closed. I am opening a dedicated thread, as suggested in the roadmap discussion, so that the design can be reviewed on its own. cc @qxnico @RoboMcGobo @Guinch_Roze Summary (no code) Anyone can open a revenue stream : an amount of ATOM paid to stakers and validators, block by block, over a chosen period. Each block, the chain counts real revenue (transaction fees + streams) and mints only what is missing to reach the security budget. So every ATOM of revenue replaces one minted ATOM. Automatically, with no milestone and no vote. If revenue goes down, the mint fills the gap again. This module does not create revenue. It is the pipe that brings revenue to stakers and reduces inflation by the same amount. It is a possible implementation of Proposal 3: automatic, measured on-chain, and reversible by construction. What changed since January Constant cost per block. The January version looped over all active streams. This one does not: the cost of a block is the same with one stream or one million. Minimal change to x/mint. In v1 the target is simply what x/mint would mint today. We only subtract revenue from it. Streams as payment for a service. A stream can be a subscription, not a donation (see bel",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Revenue streams that reduce inflation (updated design)",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T11:05:03Z",
@@ -555,7 +467,7 @@
       "excerpt": "XRP holders get NIGHT airdrop date as major Japanese crypto exchange reveals distribution plan.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "2010": "FULL_NAME"
       },
@@ -578,7 +490,7 @@
       "excerpt": "A sharp increase in XRP Ledger OfferCancel activity could signal a shift in trader sentiment and potentially mark the beginning of a long-awaited market reversal, although weak trading volume remains a concern.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "XRP Hits 60% in Order Cancellation Metric: Explaining Why It Is Bullish",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T10:10:00Z",
@@ -599,7 +511,7 @@
       "excerpt": "The release of Pydantic AI v2.73.0 , published on November 24, 2026, introduces a significant architectural update for developers working with multi-agent systems . This update adds an opt-in capability for sub-agents to pass deferred tool calls up to their caller, allowing the parent to handle these requests before the child resumes. This mechanism, detailed in PR #14115 , provides a structured way to manage tool execution boundaries when a sub-agent encounters a requirement for approval or external data. By default, this feature is disabled. Developers must explicitly enable it by setting forward_deferred_calls=True within the SubAgents configuration. When enabled, if a child reaches a state requiring DeferredToolRequests , the delegate call triggers an ApprovalRequired exception. This allows the parent run to return the requests to its own caller. The handoff lets the caller respond to the child’s requirements rather than leave them inside the delegate. Integration requires specific handling on the parent side. The parent’s output_type must include DeferredToolRequests , or it must implement a HandleDeferredToolCalls handler. Crucially, every pending child call requires an answer for the child to proceed. The framework provides delegated_requests() to expose the child’s calls,",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "Pydantic AI v2.73.0: SubAgent Deferred Call Routing",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T09:58:55Z",
@@ -608,31 +520,6 @@
         "forkast_news"
       ],
       "url": "https://forkast.news/pydantic-ai-v2-73-0-subagent-deferred-call-routing/"
-    },
-    {
-      "cmc_ids": [
-        2010
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a9a0165f537d5cf0cdc11c2e",
-      "excerpt": "Key takeaways Cardano (ADA) trades above $0.130 on Monday after falling to $0.110, its lowest level since November 2020. Large whale wallets holding between 10 million and 100 million ADA have shed 190 million tokens since December 1. ADA faces immediate resistance at $0.138, while a breakdown below $0.110 could expose the cryptocurrency to further multi-year lows. Cardano (ADA) extended its recovery on Monday, trading above $0.130 after suffering a sharp correction last week that pushed the cryptocurrency to its lowest level in six years. ADA has recovered approximately 18% from its recent low of $0.110 as the broader cryptocurrency market attempts to stabilize following last week’s massive sell-off. However, on-chain data reveals that large Cardano holders continue to reduce their exposure, raising concerns about the sustainability of the latest recovery. Technical indicators also suggest that the rebound could be a temporary relief rally rather than the beginning of a sustained bullish reversal. Cardano whales shed 190 million ADA tokens On-chain data from Santiment indicates that selling pressure among Cardano’s largest holders remains a significant obstacle to its recovery. According to Santiment’s Supply Distribution metric, whale wallets holding between 10 million and 100 ",
-      "first_observed_utc": "2026-12-07T20:50:53Z",
-      "headline": "Cardano rebounds above $0.13 as whales dump 190 million ADA",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
-      "match_methods": {
-        "2010": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T09:33:31Z",
-      "source_id": "coinjournal_news",
-      "source_ids": [
-        "coinjournal_news"
-      ],
-      "url": "https://coinjournal.net/news/cardano-rebounds-above-0-13-as-whales-dump-190-million-ada/"
     },
     {
       "cmc_ids": [],
@@ -645,7 +532,7 @@
       "excerpt": "Gaia v29.2.1 Release Notes Important v29.2.1 publishes the source of the security fixes in the binary-only v29.2.0 release. Nodes running v29.2.0 can switch to v29.2.1 at any time. There is no halt height and no governance upgrade. Blocks from height 34125530 (the v29.2.0 halt height on December 1) must be processed by v29.2.0 or v29.2.1 . A node syncing from before height 34125530 needs v29.1.0 until that height. Changelog This release includes the security fixes in CometBFT v0.38.27, Cosmos SDK v0.53.9, wasmd v0.60.11 and wasmvm v2.3.7. The binary-only v29.2.0 release was built with pre-release versions of the same fixes ( #4264 ). See the Changelog. Switching from v29.2.0 Stop gaiad . Replace the binary with v29.2.1. With Cosmovisor, replace the binary under cosmovisor/current/bin . Do not create cosmovisor/upgrades/v29.2.1 . Start gaiad . Check that gaiad version prints v29.2.1 and gaiad query wasm libwasmvm-version prints 2.3.7 . For more details, please refer to https://github.com/cosmos/gaia/blob/main/UPGRADING.md . ⚡️Download & Verification Binaries for linux and darwin are available below. You can verify all release binaries using the public verification keys and instructions provided here .",
       "first_observed_utc": "2026-12-07T20:50:39Z",
       "headline": "v29.2.1",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T09:22:19Z",
@@ -666,7 +553,7 @@
       "excerpt": "Stay, Spread, Fund: one staker incentive plan for the Hub TL;DR Three changes that work as one system: STAY: Restake your rewards, get a share of a 9% pool. SPREAD: Delegate to a smaller validator that does its job, earn more. FUND: lower the community pool tax from 2% to 0.5%. The freed rewards pay for part 2, so no staker loses anything to it. Each part has its own simulator; the last section puts everything together. How to take part ? Let’s discuss one part at a time, so the thread stays readable. Each part ends with a poll: keep it, make it stronger, make it weaker, or drop it. When you vote, please reply with a short message: start with the part number (e.g. “Part 2”), say why you voted that way, and, if you can, propose a fix or a better parameter. Simulator codes are welcome: tune a simulator, copy your settings code and paste it in your reply so others can load it. The vision: ATOM has to pay the people who believe in it. Today the protocol pays everyone the same, whether they sell every reward on the day they get it, or restake for years with a small validator that votes and never goes down. The result is what Gauntlet measured: a large share of rewards ends up on exchanges, stake concentrates in a few validators, and Hub decentralization has become a meme. Foundations ",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Tokenomics : one staker incentive plan for the Hub",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T09:20:21Z",
@@ -675,31 +562,6 @@
         "cosmos_governance"
       ],
       "url": "https://forum.cosmos.network/t/tokenomics-one-staker-incentive-plan-for-the-hub/17700"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "10a0a92891c6ff7d71ad2df3",
-      "excerpt": "Key takeaways BTC recovers to $48,500 on Monday after plunging to $40,832, its lowest level since January 2024. Bitcoin remains significantly below its 50-day, 100-day and 200-day Exponential Moving Averages (EMAs). Bitcoin faces major resistance at $58,115, while renewed selling pressure could trigger a retest of $40,832. Bitcoin (BTC) extended its recovery on Monday, climbing above $48,500 as the broader cryptocurrency market attempted to recover from last week’s devastating correction. The leading cryptocurrency trades at $48,686, recovering approximately 15.2% from its recent low of $40,832, a level not seen since January 2024. Despite the encouraging start to the week, Bitcoin remains within a firmly bearish market structure following a correction of more than 22%. Technical indicators suggest that the latest rebound could be a temporary relief rally rather than the beginning of a sustained bullish reversal. Bitcoin recovers following market crash The broader cryptocurrency market is showing signs of stabilization after last week’s aggressive sell-off pushed several leading digital assets to multi-year lows. Ethereum (ETH) recovered above $1,500 after briefly falling to $1,243, its lowest level since January 2023. Meanwhile, XRP climbed above $0.80 after dropping to $0.646 l",
-      "first_observed_utc": "2026-12-07T20:50:53Z",
-      "headline": "Bitcoin rebounds above $48k after hitting a two-year low",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T09:20:13Z",
-      "source_id": "coinjournal_news",
-      "source_ids": [
-        "coinjournal_news"
-      ],
-      "url": "https://coinjournal.net/news/bitcoin-rebounds-above-48k-after-hitting-a-two-year-low/"
     },
     {
       "cmc_ids": [
@@ -714,7 +576,7 @@
       "excerpt": "Hello i would like to know how can i create a polkadot token withtou code please ? Thank you 3 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "How to create Polkadot token without code?",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -739,7 +601,7 @@
       "excerpt": "Ripple's David Schwartz pushes back on Cardano founder Charles Hoskinson, arguing an AI lab moving Satoshi's 1 million BTC to a new address isn't theft.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "'Not Theft': Ripple CTO Emeritus on AI Lab Taking Satoshi's 1 Million Bitcoin",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -762,7 +624,7 @@
       "excerpt": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T08:30:00Z",
@@ -786,7 +648,7 @@
       "excerpt": "Lil Pump has unexpectedly entered Bitcoin's quantum-computing debate, sharing a surprisingly technical take on cryptographic vulnerabilities, post-quantum upgrades and the future of Satoshi Nakamoto's dormant coins.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Rapper Lil Pump Is Suddenly Bitcoin (BTC) Cryptography Expert",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME",
         "36507": "UNAMBIGUOUS_TICKER_CANDIDATE"
@@ -812,7 +674,7 @@
       "excerpt": "Bitcoin holders are ramping up their quantum defenses, with the amount of vulnerable BTC dropping by 3.7% in a single week, according to Galaxy Research.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Bitcoin Holders Ramp Up Quantum Defenses, Galaxy Digital Says",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -835,7 +697,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-      "last_observed_utc": "2026-12-10T06:01:06Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T06:00:00Z",
@@ -856,7 +718,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
-      "last_observed_utc": "2026-12-10T06:01:06Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T06:00:00Z",
@@ -879,7 +741,7 @@
       "excerpt": "Tesla CEO Elon Musk has dismissed fears that rapid advances in artificial intelligence pose an imminent threat to Bitcoin, insisting that the leading cryptocurrency still has plenty of time to strengthen its cryptographic defenses.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Bitcoin's AI Threat Is Not Imminent, Elon Musk Claims",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -902,7 +764,7 @@
       "excerpt": "Summary A small read-only interface through which a smart account states the facts a wallet, explorer or tracker needs to label it post-quantum: its scheme, its current key commitment and index, and every classical (ECDSA) key that can still act on it. Plus one rotation event and a fixed procedure that turns the facts into a label. Why A post-quantum signature check is not enough on its own. An account that verifies WOTS but also lets an ECDSA owner call execute , keeps an ECDSA recovery module, or sits behind a proxy with an ECDSA admin is exactly as weak as ECDSA. Today the only way to know is to read the source of every deployment. Interface interface IPostQuantumAccount /* is IERC165 */ { event PQKeyRotated(uint256 indexed keyIndex, bytes32 nextCommitment); function pqScheme() external view returns (string memory); function pqKeyCommitment() external view returns (bytes32); function pqKeyIndex() external view returns (uint256); function classicalAuthorities() external view returns (address[] memory); // ECDSA alone is enough function classicalCosigners() external view returns (address[] memory); // ECDSA required alongside PQ function upgradeAuthorities() external view returns (address[] memory); // can change code/validator/modules } A tracker labels an account by stopping a",
       "first_observed_utc": "2026-12-09T02:37:59Z",
       "headline": "ERC-8549: Post-Quantum Account Facts",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T05:33:06Z",
@@ -925,7 +787,7 @@
       "excerpt": "This Week’s Top Stories: November 30 – December 4.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -948,7 +810,7 @@
       "excerpt": "Agenda UTC Date & Time Dec 16, 2026, 16:00 UTC Agenda Meeting Room: Zoom Editors’ Discussion AI in the EIP ecosystem - AGENTS.md (ref: Comment ) Demo of EIPsInsight EIP Builder (ref: Comment ) Keeper of Consensus Update EIP-1: Update EIP-1 with EIP Coordinator details by poojaranjan · Pull Request #12643 · ethereum/EIPs · GitHub Updates on topics from earlier meetings Notes & action Items from EIPIP 132 Status Update checklist for Authors & Editors : Editor’s agreement to add this list to CONTRIBUTING.md to add 2-3 main points to bot’s comment along with a ping to editors for review EIP Editing Office Hours Editors’ availability → add to the schedule EIP Insight Dec 2026 Jan - Dec 2026 PR Merged EIP Editor & EIP Reviewer Community feedback/update Project Showcase or feedback: if interested, please leave a comment. Meeting Time: Wednesday, December 16, 2026 at 16:00 UTC (60 minutes) GitHub Issue 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "EIPIP Meeting #133, Dec 16, 2026",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T01:14:43Z",
@@ -971,7 +833,7 @@
       "excerpt": "XRP and Shiba Inu are attempting to rebound after a brutal market-wide sell-off, but persistent bearish trends and unresolved quantum-security concerns leave their recovery prospects uncertain.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "5994": "FULL_NAME"
       },
@@ -994,7 +856,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Cracked — researchers solve the paradox of egg shells",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1015,7 +877,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Harness Adapters for All, Now!",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1036,7 +898,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Versatile antibody defangs two types of snake-venom toxins",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1057,7 +919,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "<i>Nature</i>’s 10: Ten people who helped to shape science in 2026",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1078,7 +940,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2 Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1099,7 +961,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1120,7 +982,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Will vibe-coded software help your research?",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1141,7 +1003,7 @@
       "excerpt": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Photochemical deconstruction of alkenes into alkylating reagents",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-07T00:00:00Z",
@@ -1164,7 +1026,7 @@
       "excerpt": "ZCG application: Grant Application - zecwear: watch-only Zcash companion for Wear OS · Issue #625 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Applicant: acxxcxx (individual developer) Requested: $16,150 · Category: Wallets · License: AGPL-3.0 Summary zecwear is an open-source Wear OS companion that shows a Zcash balance and incoming payments on your watch using only a viewing key, so neither the phone app nor the watch can ever spend funds. Why There is no Zcash app for smartwatches. I checked the source of the main Android Zcash wallets and found no Wear OS code. Checking “have I been paid?” today means unlocking the phone and opening a wallet that holds spending keys. A view-only watch gives merchants, people receiving tips and everyday users a quick, private glance that cannot leak spending power if the phone or watch is lost. What already exists (testnet) Pre-release v0.1.0-alpha.1 : signed APKs, SHA-256 checksums and GitHub build provenance. Phone: UFVK import, view-only sync with per-pool balances checked against a known test wallet, background sync every 30 minutes. Watch: balance hidden until tap, data age and “Out of date” warning, refresh from the watch, four themes. The watch has no Zcash SDK and only receives balances and up to five recent transactions (no ad",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Grant Application - zecwear: watch-only Zcash companion for Wear OS",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1187,7 +1049,7 @@
       "excerpt": "TL;DR If a quantum-vulnerable account migrates by getting code (EIP-7702-style delegation, SETCODEFROM , or a successor-code scheme), its old ECDSA key keeps working inside any contract that calls ecrecover without checking for code. I tested which contracts do. Of 406 permit-capable tokens among the 3,000 most active, 359 accept a valid ECDSA signature from an account with code. That is $96.2B of $103.5B market cap once USDC is set aside (93%). Only 21 refuse, and USDC is $45.8B of that. Seaport 1.5 and 1.6 and Safe 1.3.0 and 1.4.1 accept it too. Permit2 refuses. The value is concentrated. Among the top-100 holders of 99 honoring tokens, plain accounts with an exposed key hold about $31.6B, and the top 1,000 of them hold 95% of that. I could not find a published measurement of this, so I ran one. The probe is a short script included below, so the numbers can be spot-checked without anything from me. Why measure this Several threads here and in the EIP process point at ecrecover as a migration hotspot: Migration Strategies for EOAs under the Quantum Threat (which asks for measurements of permit and ecrecover usage), EIP-8151 (restrict ecrecover by account code), and the registry-based design in arXiv 2611.25663 . What I did not find is a count of how many deployed contracts actua",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "In-place account migration leaves ECDSA authority alive in tokens, Seaport and Safe: a behavioral census",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T23:30:04Z",
@@ -1210,7 +1072,7 @@
       "excerpt": "Heya, Zcash Community! First of all, I’d like to introduce myself. My name is John Francisco , and I lead Zcash Club Guayaquil (CZG). I’m 32 years old, a Computer Science and Informatics Engineer based in Guayaquil, Ecuador. On a more personal note, I’m a huge cat lover — I have 10 cats! I’m also a big fan of the rock band Placebo. I’m really excited to share this new chapter with you. A special thank you to @yoditar , zcashesp and Zcash Mexico for guiding me throughout the process of bringing Zcash Club Guayaquil to life in Ecuador. On Saturday, December 5, 2026, we held our first Zcash Club Guayaquil meetup. We shared valuable insights, had meaningful conversations, and explored a variety of topics, from AI chip infrastructure to regulation, privacy, payment gateways, and accounting. Yes, an accountant joined us! He’s exploring Web3, privacy tools, and Web3 cards. A defector from the traditional financial system, perhaps? Anyone can explore Web3. Personally, I enjoy sharing what I’ve learned and experienced so others can discover, research, and find privacy tools that fit into their everyday lives. Humans are naturally curious. Let’s follow that curiosity and discover more than we already know. Every country and every city has its own culture and its own people. Sometimes, when",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Club Zcash Guayaquil: Our First Meetup",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1230,10 +1092,10 @@
         "GENERAL_NEWS"
       ],
       "event_id": "6562d20254d42db396455849",
-      "excerpt": "With all the announcements from Anthropic this week, and with how fast ai is getting at finding vulnerabilities and breaking systems, the whole concept of immutable smart contracts makes less and less sense. we’re basically assuming that code written today will remain secure against everything that comes tomorrow when the tools and ai models available to attackers are improving every day. maybe it’s time for Ethereum to rethink immutability as the default, we should be able to fix implementations without compromising the guarantees users originally signed up for, and yes upgradeability already exists, but I think it’s worth asking whether the underlying model still makes sense in the first place. the real challenge is figuring out how to do that without introducing new trust assumptions or giving someone the power to arbitrarily change the rules. is there a way to just commit to intent, not code ? 5 posts - 3 participants Read full topic",
+      "excerpt": "With all the announcements from Anthropic this week, and with how fast ai is getting at finding vulnerabilities and breaking systems, the whole concept of immutable smart contracts makes less and less sense. we’re basically assuming that code written today will remain secure against everything that comes tomorrow when the tools and ai models available to attackers are improving every day. maybe it’s time for Ethereum to rethink immutability as the default, we should be able to fix implementations without compromising the guarantees users originally signed up for, and yes upgradeability already exists, but I think it’s worth asking whether the underlying model still makes sense in the first place. the real challenge is figuring out how to do that without introducing new trust assumptions or giving someone the power to arbitrarily change the rules. is there a way to just commit to intent, not code ? 6 posts - 4 participants Read full topic",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Does smart contracts concept still make sense PQAI?",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T20:59:03Z",
@@ -1254,7 +1116,7 @@
       "excerpt": "The Raspberry Pi Compute Module 5 packs a lot of computing power into a tiny package, and thanks to the popularity of the platform, there are plenty of carrier boards available for it. But depending on the needs of a particular project, there may be better ways to spend your hardware budget. Radxa has introduced a compute module called the CM-A7 that offers an affordable alternative to the Compute Module 5 without requiring developers to design an entirely new carrier board. Measuring 55x40 mm, the CM-A7 has the same footprint as the CM5. It is also compatible with the official Raspberry Pi Compute Module 5 IO Board and a number of third-party carrier boards. That could save developers quite a bit of time and money, especially if they have already designed a product around the Raspberry Pi hardware. And in some respects, the CM-A7 is actually an upgrade over its more familiar counterpart. At the heart of the module is an Allwinner A733 system-on-chip that sports a pair of Arm Cortex-A76 CPU cores clocked at up to 2.0 GHz and six Cortex-A55 cores running at up to 1.8 GHz. There is also a 200 MHz RISC-V coprocessor for real-time processing tasks and an Imagination BXM-4-64 MC1 GPU. The processor can be paired with as much as 16 GB of LPDDR5 RAM and optional onboard eMMC storage. An",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Radxa Takes on the Raspberry Pi CM5",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:55Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T20:49:37Z",
@@ -1275,7 +1137,7 @@
       "excerpt": "Discussion thread for ERC-8547 , a companion to ERC-8004. It was first raised in the ERC-8004 thread , and this topic replaces that as discussions-to . Problem. ERC-8004 gives agents identity, reputation and validation hooks, but no standard way for an agent to prove its own history. Logs served by an operator can be edited after the fact, and anything signed with the agent’s ECDSA keys depends on secp256k1. Proposal (additive, no change to the 8004 registries): A postQuantum object in the registration file: alg (ML-DSA-44/65/87 from FIPS 204, or SLH-DSA-SHA2-128s/192s/256s from FIPS 205), publicKey , a logs URL template per UTC day, and optionally the agent’s wallets . Each day the agent commits to its action log (one entry per action, ending in the tx hash when there is one) with a domain-separated keccak Merkle root, and signs a canonical message binding agentRegistry , agentId , the day, the entry count and the root. Validators verify the signature off chain, recompute the root, check every referenced receipt (and that it involves the agent’s wallets), and record the result in the 8004 Validation Registry ( requestHash = keccak256(message) , tag = \"pq-log-v1\" ). An IAgentLogAnchor contract stores one root per day across agents, accepted only with EIP-712 signatures from a quo",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "ERC-8547: Post-Quantum Agent Attestations",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T19:58:13Z",
@@ -1298,7 +1160,7 @@
       "excerpt": "Hello Zcash community! I’m excited to share another milestone from our Zcash on the Road (Zcash Yollarda) journey across Türkiye. Our project is going really well. Since the beginning of our journey, we have introduced Zcash to hundreds of people, explained the importance of financial privacy, and demonstrated how to use Zingo Wallet through hands-on experiences. We continue to document these encounters through street interviews, conversations with local businesses, and travel vlogs, capturing real people, genuine reactions, and spontaneous conversations. However, our mission goes beyond simply introducing people to Zcash. We also want to create opportunities for people to use ZEC in their everyday lives. Our second business now accepts Zcash! During our first stop in Istanbul, we purchased our camera equipment using ZEC. The photography equipment store agreed to accept Zcash as a payment method, and we added the business to ZECmap. During our second stop in Kocaeli, we visited a local automotive repair and maintenance business. We introduced Zcash to the owner, explained the importance of financial privacy, and discussed how ZEC could be used as a payment method in his business. Following our conversation, we reached an agreement, and the business has now added Zcash as an accep",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Real-World Zcash Adoption in Türkiye: Our Second Business Now Accepts $ZEC!",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1321,7 +1183,7 @@
       "excerpt": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
       "first_observed_utc": "2026-12-07T20:50:52Z",
       "headline": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
-      "last_observed_utc": "2026-12-10T06:01:03Z",
+      "last_observed_utc": "2026-12-10T06:53:51Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T19:43:58Z",
@@ -1342,7 +1204,7 @@
       "excerpt": "A deep analysis of SETCODEFROM vs. key rotation embedded within frames. Thanks to Ben, Colin, Jochem and Toni for the discussions on this topic that lead here I’m one of the four authors of SETCODEFROM , and for months I’ve argued that it’s how an Ethereum account should leave its ECDSA key behind: what it opens up , what it has to be careful with , what it leaves in client databases . This post is about why I’m now deeply reconsidering its inclusion in Hegotá, the fork after Glamsterdam, where frame transactions are scheduled and SETCODEFROM is only being considered. Toni Wahrstätter has proposed something much smaller: let an EOA swap its key for a post-quantum one inside a frame transaction, with no wallet contract involved. I’ll call it set-key, after the operation it adds. It looks like a plausible, much faster path to post-quantum keys on the execution layer (PQ-EL), and it’s the reason I’m reconsidering. This is where I stand today. It isn’t a position of the EIP’s authors, and at least one of them wants SETCODEFROM in the fork. The core argument I make is in the section What it’ll cost us . The sections before it explain how the two proposals work. The problem: one address, one key Figure 1: an EOA’s address comes from one secp256k1 key that it can’t change, and that key ",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "A plausible, much faster path towards PQ-EL key rotation exists. And here's what it'll cost us",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T18:40:03Z",
@@ -1363,7 +1225,7 @@
       "excerpt": "Soaring earnings are confounding the usual gauges",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "The stock market has become impossible to value",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T18:19:02Z",
@@ -1386,7 +1248,7 @@
       "excerpt": "Ethereum Foundation researcher Justin Drake has urged Tornado Cash users to withdraw their funds, warning that recent cryptographic advances could put hundreds of millions of dollars at risk.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -1409,7 +1271,7 @@
       "excerpt": "Measured on Base mainnet today, 6 December 2026. From 12:24 UTC one token contract, 0x34b931710afbbc2bc9a531495e9050552b5b7889 , began emitting Transfer events at scale: 1,302,747 of them by 18:05 UTC, to 475,354 distinct receiving addresses (counted with eth_getLogs on a public node). Its name and symbol read as “USDC” but are built from other scripts: U+A4F4 (Lisu letter U), U+054F (Armenian), U+13A0 (Cherokee) and U+216D (Roman numeral one hundred), with U+17B5, a Khmer character that renders as nothing, between them. Decimals: 6. We watch the paying wallets of ERC-8004 agents. In that set the token planted 946 look-alikes into 431 wallets between 12:27 and 17:47 UTC: each transfer names an address that copies the first and last characters of an address the wallet had paid before (629 different copies). As of 17:47 UTC no agent in our set has paid a copy. Three cheap checks for a wallet, or for an agent’s last step before it signs: Show token identity by contract address, and flag names and symbols that mix scripts or contain default-ignorable code points (the mixed-script and confusable checks of Unicode TS #39 ). Never offer an address from a transfer of an unknown token as a recent or suggested recipient. Before sending, compare the destination with the user’s own past reci",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "A look-alike \"USDC\" on Base today: 1.3 million transfers in six hours, and three checks wallets can make",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T18:08:24Z",
@@ -1430,7 +1292,7 @@
       "excerpt": "What if XRP is much closer to a comeback than the chart suggests? Perplexity predicts that XRP could trade around $3.25 by December 31, 2027 , which it calls its single final number. Its full range runs from $0.35 to $9.00. The starting point is rough. As of 16:12 UTC on December 6, 2026, XRP trades at $0.7795 , up 9.9% in 24 hours but down 34.3% over 30 days. So is this a bounce inside a brutal slide, or the opening scene of something bigger? SOURCE: Perplexity response to Cryptonews, Dec. 6, 2026 Cryptonews asked Perplexity on December 6, 2026, and gave it the latest market data. The question was simple: where could XRP trade by December 31, 2027? It had to give a bear, base and bull case with a price for each, name the one catalyst that matters most, and commit to one number. Can Real Institutional Use Rescue XRP? Perplexity’s base case is $3.25 . In that scenario, regulatory clarity supports gradual institutional accumulation, ETF assets grow and the broader crypto market recovers. The model says that would mean a gain of roughly 4.2× from today’s price. One detail is worth flagging. Perplexity words this as XRP regaining and modestly exceeding its 2025 high. The all-time high on the chart is $3.65, set on 2025-07-17, so $3.25 actually sits a little below that record. It is s",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This Happen?",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T16:14:54Z",
@@ -1451,7 +1313,7 @@
       "excerpt": "While running a census of all EIP-7702 authorizations on mainnet (blocks 26,515,053–26,565,452, ~7 days ending 5 Dec 2026), I found two delegate contracts used exclusively for address poisoning. As of 6 Dec 2026 neither carries a label on Etherscan. Delegate Delegated accounts Hard-coded controller 0x7bafbC8C81159fDdF5e1b825D7BA88de0007E40a 22,522 0xe23d4c395C0aC388D7CE06F3BD12EBEe0b684F9E 0x0BcbfF74764Ca86325F0A3aCfC3deD47F2e7f9BE 4,165 0xC501653e08F0155f56E1E14E2868a921267F3438 (itself delegated to the same contract) Mechanism. Both delegates are unverified and expose a single batch-execution entry point. It reverts unless msg.sender is the hard-coded controller, then performs the CALLs the caller supplies. The delegated accounts are vanity look-alikes of real counterparties. Minutes after a victim pays a real address, a look-alike delegated to one of these contracts sends the victim dust, so that the look-alike shows up in the victim’s history. Example. On 3 Dec 2026 at 04:55 UTC, 0x634e3C53… sent 3.033644 ETH to 0xf104…C53c . Two minutes later, the look-alike 0xF104c0F5…C53c , delegated to 0x0BcbfF74… , sent back 0.000003033 ETH, the same digits as the real amount. The pattern itself is known, and Etherscan already labels similar contracts (e.g. 0xe6B97aA1…43ed , “Poisoner”).",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "Unlabeled EIP-7702 address-poisoning infrastructure: 26,687 delegated look-alike accounts, two delegates",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T15:55:28Z",
@@ -1474,7 +1336,7 @@
       "excerpt": "Shiba Inu's Shytoshi Kusama marks a pause in X activity following a brief return.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Back to Testing? Shiba Inu’s Shytoshi Kusama Goes Quiet After Brief X Return",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "5994": "FULL_NAME"
       },
@@ -1499,7 +1361,7 @@
       "excerpt": "Following November delistings on centralized exchanges, XMR jumped from $247.53 to $297.93 after Monero made its post-quantum roadmap a top priority.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Monero (XMR) Rebounds 20% After 60% Drop: What the New Post-Quantum Plan Changes",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "328": "FULL_NAME"
       },
@@ -1522,7 +1384,7 @@
       "excerpt": "XRP fix amendment faces race against the clock with 25 days left in 2026.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "XRP Fix Upgrade Countdown: Will It Activate With 25 Days Left in 2026?",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T14:55:51Z",
@@ -1543,7 +1405,7 @@
       "excerpt": "This is draft ERC-8548, Agent Trial Balance (ATB) : how an AIFi Unit of ERC-8454 records economic events, reconciles native quantities, and publishes a trial balance and financial statements that readers can reproduce under a declared accounting policy. Repository (ERC text, reference implementation, schemas, profiles, vectors, worked cases): GitHub - garyyang-finchip/agent-trial-balance: Agent Trial Balance Framework · GitHub PR: Add ERC: Agent Trial Balance by garyyang-finchip · Pull Request #2323 · ethereum/ERCs · GitHub Why ERC-8454 gives an AI economic unit a boundary, roles, observations and valuation receipts. Three questions stay open for any counterparty that wants to admit such a unit into a swarm, extend it credit or subcontract to it: which facts does the unit recognize, in which period and account; how are its position and result for a period rebuilt from its entries; and who, besides the unit, provides the cash and capacity it runs on. The last question is the motivating one. An agent earns 100 of task income, receives 80 and pays 30 of inference itself: from the wallet, an operating inflow of 50. If a further model bill of 90 was owed by the agent and settled by its sponsor, the agent’s result for the period is a loss of 20. Both figures are true, and a reader need",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "ERC-8548: Agent Trial Balance (ATB) - trial balances, ledgers and reproducible financial statements for AI economic units",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T14:40:42Z",
@@ -1566,7 +1428,7 @@
       "excerpt": "Cameron Winklevoss proposed three ways to handle Satoshi’s coins before quantum computers can reach them. CZ said he would support any of the three and is not committed to freezing the coins. Nine Bitcoin developers plan to publish post-quantum proposals by the end of January 2027. No one has publicly shown a working quantum attack on Bitcoin’s cryptography. Binance founder Changpeng Zhao said on December 6 that he would support whatever the Bitcoin community decides about the roughly one million BTC attributed to Satoshi Nakamoto. A powerful enough quantum computer could one day spend those coins. Zhao was replying to Gemini co-founder Cameron Winklevoss, who set out three options : leave the coins alone, burn them through a hard fork once a migration window closes, or redirect them to miners. Bitcoin has never had to settle the question underneath this exchange. Can the network change its rules to protect itself when the change also locks some owners out of their own coins? Why CZ no longer backs freezing Satoshi’s one million BTC Winklevoss prefers the deadline but says the decision belongs to Bitcoin’s users. CZ suggested a freeze in June on the Galaxy Brains podcast, and he is now stepping back from it: “All three options are fine with me personally.” He also disputed the id",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "3 Ways Bitcoin Could Handle Satoshi’s Coins, According to Winklevoss",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1591,7 +1453,7 @@
       "excerpt": "Satoshi Nakamoto's alleged 1.094 million BTC is back near $50 billion after a false alarm over a 2009 wallet that moved 50 BTC.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Satoshi's Bitcoin (BTC) Back Near $50 Billion After 2009 Wallet Panic",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1614,7 +1476,7 @@
       "excerpt": "Managing privacy in a shared household can feel complex, but Google’s settings are designed to be handled in distinct layers. Rather than a single master switch, you have specific controls for your long-term history, short-term service data, and whether your voice recordings help improve services. Gemini for Home is currently rolling out gradually, and you will receive a notification when it is ready for your devices. Once you have updated, you can manage these settings directly using Google’s help resources . Understanding Home History When Voice Match is enabled and Home History is turned on, your Gemini for Home activity—such as your voice-assistant queries—is saved to your Google Account. Google uses this information to improve its services, including training generative AI models . You can review and manage this data through My Activity or by navigating in the Google Home app to Profile > Home settings > Home features > Privacy > Home History. Within these settings, you can choose how long your data is kept. The default auto-delete period is 18 months, but you can adjust this to 3 or 36 months, or opt to turn off auto-delete entirely. It is important to note that these settings manage your auto-delete schedule; they are not a request to delete specific items immediately. Man",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "Gemini for Home History has an 18-month default and a 24-hour caveat",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T14:05:23Z",
@@ -1637,7 +1499,7 @@
       "excerpt": "Bitcoin attempts to recover above $46,000 following a steep sell-off, but weakening market sentiment and quantum-security concerns continue to challenge the possibility of a sustainable rebound.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Bitcoin (BTC) Price Analysis for December 6: Bulls Suddenly Strike Back as BTC Smashes Through $46,000",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1660,7 +1522,7 @@
       "excerpt": "Thanks in advance to anyone who checks the arguments and numbers below. Errors are mine and I will correct them in public with a date. Nothing here is a finished spec, and nothing in section 4 or 5 has been implemented beyond what section 2 reports. Disclosure. ERC-8441 (schemeId 3) is by namnc. I am not an author. I maintain an independent TypeScript implementation of it (erc8441-ts), and I wrote the gas experiment in section 2. ERC-8810 is by z0r0z. The SLH-DSA verifier I measured is glaux, by bernalli. Neither erc8441-ts nor the experiment has had an independent review. TL;DR ERC-8441 outputs are plain EOAs with key k_spend + t . A recovery rule that reads ERC-8810 needs a PQ commitment bound to each output, fixed before any break, which the output’s own secp256k1 key cannot rewrite afterwards. An output has no storage and no registry entry, so there is nothing to bind to. The obvious fixes (register each output in ERC-8810, or write a commitment into a 7702 delegate) both need an ECDSA signature from the output before the break. That signature reveals the one-time public key and undoes the hash barrier that scheme 3 gives unspent outputs. I sketch two constructions that avoid this. A: one ERC-8810 entry per recipient plus a proof at recovery time. B: a new schemeId whose outp",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Binding a one-time stealth address to a pre-registered PQ commitment: two constructions, and what an SLH-DSA backup path costs on a 7702 delegate",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T13:22:50Z",
@@ -1683,7 +1545,7 @@
       "excerpt": "Starknet’s token has broken the pattern of lower highs and lower lows that held since October. STRK now trades above both its 50-day and 200-day moving averages. The daily RSI has swung from oversold to overbought in less than a week. StarkWare co-founder Eli Ben-Sasson announced plans for a standalone Starknet base layer. Starknet (STRK) has more than doubled in a week. On Sunday it traded near $0.064 after an intraday high of $0.0728, and the rebound ended the steady slide that followed the token’s October peak . The rally picked up speed on December 3, the day StarkWare co-founder Eli Ben-Sasson announced that Starknet will launch its own base-layer blockchain , with a testnet due within 45 days and mainnet planned for the first quarter of 2027. CoinMarketCap data shows STRK up almost 62% in 24 hours and more than 116% over seven days, which lifts its market capitalization to about $506 million. Starknet (STRK) daily technical analysis. Source: Alexander Stefanov, TradingView. A 160% Rebound From the December Low STRK bottomed at $0.02447 in early December. Its run back above $0.064 adds up to a gain of roughly 162%, and it gives the token its first higher high since the selling began in October. Buyers have also reclaimed the 50-day exponential moving average (EMA) at $0.0395",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "STRK Price Jumps 160% After Starknet Unveils Its Own L1",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {
         "22691": "FULL_NAME"
       },
@@ -1706,7 +1568,7 @@
       "excerpt": "tl;dr Protocol One is a design for asynchronous asset interop between two rollups on one L1. A user gives input assets on a source chain, and another gives output assets on a destination chain. The two parties enforce settlement directly. In one L2 transaction, a party both escrows funds on the source chain and commits to a subset of escrows on the destination chain that it deems final and acceptable for settlement. A followup L1 transaction then messages both chains to match two or more L2 escrows, with inclusion proofs against the subset commitments. The design has no light client, no oracle, no stake, no dispute, and no timelock, relying only on L1 message ordering and delivery. Each party follows its own finality view and carries its own reorg risk. No party depends on the view of a different party, so the design adds no new trust assumptions. Safety and liveness are guaranteed. Using ZK proofs, we can generalize this to enable interop between any two chains using a common DA layer. Leveraging subjective finality In today’s cross-chain intent-based transfers a user locks input assets on a source chain, and a solver fronts the output assets on a destination chain to then later unlock the input assets when a settlement system has verified the fill. Most designs decide when a fi",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Protocol One: Interop without added trust assumptions",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T12:48:03Z",
@@ -1727,7 +1589,7 @@
       "excerpt": "A plain run continued any unfinished run that agreed with block_compression, so a stopped --compression none run could uncompress the whole cache unasked. Only unfinished runs that compress are continued now, and uncompressing always needs --compression none.",
       "first_observed_utc": "2026-12-07T20:50:49Z",
       "headline": "canary-c308140: fix(node): never let a plain compress-blocks run uncompress the cache",
-      "last_observed_utc": "2026-12-10T06:00:59Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T12:43:52Z",
@@ -1748,7 +1610,7 @@
       "excerpt": "XRP has fallen to around $0.75 amid a sharp cryptocurrency market sell-off, with quantum-computing fears weighing on sentiment and $0.70 emerging as the next psychological support level.",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "XRP Price Recovery Starts: Revealing Key Levels for the Asset",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T12:40:00Z",
@@ -1769,7 +1631,7 @@
       "excerpt": "Hello everyone, I am posting this proposal for community feedback. The full application is on GitHub: zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia) · Issue #623 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Summary zip321-kit is a small open-source TypeScript library plus a static web tool for building, parsing, validating, and sharing Zcash ZIP-321 payment URIs and QR codes, with documentation and UI strings in English and Bahasa Indonesia. ZIP-321 payment URIs let a sender open a wallet with the recipient address, amount, memo, and label pre-filled. Today, every merchant, donation page, or community tool that wants a “Pay with Zcash” link or QR code has to implement the URI format itself, and small mistakes (wrong amount encoding, unescaped memo text, malformed address) lead to failed or confusing payments. zip321-kit aims to be the boring, well-tested building block for that. Deliverables TypeScript library (npm package, MIT licence): build/parse/validate ZIP-321 URIs, including multi-payment URIs, amount handling in ZEC and zatoshis, memo/label/message parameters, and clear typed errors for invalid input. Static web tool (no backend, no tracking): a form to create a payment URI and QR code, paste-to-validate an existing URI, and copy/down",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Grant Application - zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia)",
-      "last_observed_utc": "2026-12-10T06:00:51Z",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-06T12:33:59Z",
@@ -1792,7 +1654,7 @@
       "excerpt": "Robert Kiyosaki says he has sold all of his cryptocurrency after a warning about AI-related security risks. Willy Woo, Bit Paine and BIP-360 author Hunter Beast have also cut their Bitcoin exposure. US agencies and two AI labs say the new findings pose no immediate, widespread threat to existing cryptography. Hours after his exit, Kiyosaki signalled he plans to buy crypto again. Robert Kiyosaki, the author of Rich Dad Poor Dad and one of Bitcoin’s most vocal celebrity supporters, said early on December 6 that he has sold all of his cryptocurrency after being warned about security risks tied to artificial intelligence. His post went out at 01:39 UTC, four days after US security agencies disclosed that advanced AI models had uncovered mathematical weaknesses in some cryptographic systems. It puts him alongside several long-time Bitcoin holders who have reduced their exposure while the price slid to around $44,200. Kiyosaki wrote that he is “100% out of Crypto” and that he sold after being “informed that AI could hack into crypto”, adding that buying early had left him with large profits. He said the rest of his portfolio is now in apartment buildings, commercial real estate, oil wells and physical gold and silver. He gave no date for the sales, no portfolio size, no exit prices and",
       "first_observed_utc": "2026-12-07T20:50:54Z",
       "headline": "Robert Kiyosaki Joins Bitcoin Veterans Selling Over AI Risk",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1803,6 +1665,144 @@
         "crypto_news_flash"
       ],
       "url": "https://www.crypto-news-flash.com/robert-kiyosaki-bitcoin-selling-ai-risk/?utm_source=rss&utm_medium=rss&utm_campaign=robert-kiyosaki-bitcoin-selling-ai-risk"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1eb40e5bf4231f62d3d7a545",
+      "excerpt": "XRP broke below its daily and weekly Bollinger Bands after a drop to $0.65, leaving three price levels to reclaim on the way back to $1.",
+      "first_observed_utc": "2026-12-07T20:50:53Z",
+      "headline": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-06T11:22:35Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/xrps-return-to-1-could-take-months-as-price-breaks-below-bollinger-bands-at-076"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3fea9daef427b687b9feeefe",
+      "excerpt": "Early Bitcoin miner has moved nearly $440 million worth of dormant BTC, drawing attention to a wallet group linked to a famous 2020 message challenging Craig Wright's claim to be Satoshi Nakamoto.",
+      "first_observed_utc": "2026-12-07T20:50:53Z",
+      "headline": "2009 Bitcoin Miner Behind Famous Craig Wright Message Moves $440 Million in BTC",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-06T10:45:00Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/2009-bitcoin-miner-behind-famous-craig-wright-message-moves-440-million-in-btc"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "bd5c62e27add0bfbe2af69e8",
+      "excerpt": "What if the ugliest chart in crypto is also the setup for a monster rebound? DeepSeek predicts Bitcoin could climb to $72,000 by December 31, 2027 , a gain of roughly 60% from today. Then it adds a twist: it picks Ethereum as the bigger winner. Bitcoin was trading at $44,812 at 10:31 UTC on December 6, 2026. That is up 2.2% in 24 hours, but down 41.1% over 30 days and 64% below its all-time high of $126,080. Is this the bottom, or just a pause? SOURCE: DeepSeek response to Cryptonews, Dec. 6, 2026 Cryptonews asked DeepSeek on December 6, 2026, giving it the latest market data for Bitcoin and Ethereum. The question was simple: which asset gains more in percentage terms by the end of 2027, and what is the price target for each? The model had to pick a winner. It did. Why Does DeepSeek Think Oversold Bitcoin Can Rally? The thesis starts with one number: a daily RSI of 18 for Bitcoin. DeepSeek calls both Bitcoin and Ethereum “deeply oversold after massive drawdowns from all-time highs.” Ethereum’s daily RSI is 26. Historically, such extreme bearish readings often precede strong mean-reversion rallies. From there, DeepSeek expects “a significant recovery” over the 13 months to December 31, 2027. It treats Bitcoin’s 50-day average of $69,123 as a “logical target.” Its forecast sits jus",
+      "first_observed_utc": "2026-12-07T20:50:53Z",
+      "headline": "DeepSeek AI Predicts a Wild Bitcoin Rebound to $72,000: Could ETH Still Win?",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-06T10:32:45Z",
+      "source_id": "cryptonews_news",
+      "source_ids": [
+        "cryptonews_news"
+      ],
+      "url": "https://cryptonews.com/news/deepseek-ai-predicts-bitcoin-rebound-72000-eth-winner/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "0004f5d681f6ca693c2dd520",
+      "excerpt": "The U.S. Commodity Futures Trading Commission finalized an amendment to Regulation 40.11 on Friday, creating a case-by-case framework for sports event contracts that Kalshi says could unwind two appeals losses. The amendment takes effect 60 days after Federal Register publication. Chairman Michael Selig said in a press release announcing the final rule: “Today’s final rule gives the Commission a durable, transparent framework for identifying the event contracts Congress directed us to scrutinize.” The stakes reach beyond one regulator’s rulebook: the amendment governs sports-event contracts, a category that reportedly represented at least 70% of notional volume at leading prediction markets as of December 4, and it lands with two appellate rulings against Kalshi already in the courts. Key takeaways The CFTC finalized the Regulation 40.11 amendment on December 4, effective 60 days after Federal Register publication. The new framework could reshape Kalshi’s appeals losses in the Ninth and Fourth Circuits. Kalshi will seek rehearing in the Fourth Circuit; its Ninth Circuit case awaits the Supreme Court. A ‘game-changer’ for Kalshi’s lawsuits The new appendix, labeled “Prediction Markets; Public Interest Determinations,” uses the Commodity Exchange Act’s Special Rule, which covers co",
+      "first_observed_utc": "2026-12-07T20:50:53Z",
+      "headline": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-06T08:14:09Z",
+      "source_id": "cryptonews_news",
+      "source_ids": [
+        "cryptonews_news"
+      ],
+      "url": "https://cryptonews.com/news/cftc-sports-event-contracts-rule/"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ee1eb18dc5c66c6dd6b4b799",
+      "excerpt": "Nine Bitcoin Core developers have committed to drafting proposals for post-quantum signatures in Bitcoin by the end of January 2027, Matt Corallo said in a statement on X on Thursday . The signatories, including Corallo, Pieter Wuille, Tim Ruffing and six other maintainers, said the proposals would give Bitcoin users a way to transact that does not rest on elliptic curve cryptography, the signature scheme that protects the network today and that a sufficiently capable quantum computer could break. Bitcoin traded at $43,909 at 08:10 UTC on Sunday, down 1.8% over 24 hours and 26% over the week, with a market cap of $884 billion. Bitcoin (BTC) 24h 7d 30d 1y All time Key takeaways Nine Bitcoin Core maintainers committed on December 3 to draft post-quantum signature proposals by the end of January 2027. The move accelerates a long-running effort after warnings about new AI-driven cryptographic discoveries triggered a heavy selloff. The developers stressed they know of no concrete attacks; the proposals face public review and user adoption. “The time to act is now” The nine developers, signing as individuals , said the drafts will cover three pieces: a signature scheme built to withstand quantum attacks, a way to use it inside Bitcoin Script, and at least one new output type. “We inten",
+      "first_observed_utc": "2026-12-07T20:50:53Z",
+      "headline": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-06T08:13:54Z",
+      "source_id": "cryptonews_news",
+      "source_ids": [
+        "cryptonews_news"
+      ],
+      "url": "https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "16eaab573623ceab8164201a",
+      "excerpt": "x.com ZODL | Zcash Open Development Lab @zodl_co x.com/i/article/2129… 7:37 AM - 6 Dec 2026 20 3 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-07T20:50:41Z",
+      "headline": "Why is ZODL censoring coinholder voting for Quantum upgrades?",
+      "last_observed_utc": "2026-12-10T06:53:42Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-06T08:07:35Z",
+      "source_id": "zcash_governance",
+      "source_ids": [
+        "zcash_governance"
+      ],
+      "url": "https://forum.zcashcommunity.com/t/why-is-zodl-censoring-coinholder-voting-for-quantum-upgrades/59953"
     }
   ]
 }

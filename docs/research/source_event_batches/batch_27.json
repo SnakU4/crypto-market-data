@@ -1,199 +1,6 @@
 {
-  "capture_utc": "2026-12-10T06:00:44Z",
+  "capture_utc": "2026-12-10T06:53:37Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7f41487a5cf3b1706cd29d77",
-      "excerpt": "STData(SerialIter&) loaded a wire value into SerializedTypeID before switching on it; an out-of-range value (65535) is undefined behaviour and trips UBSan. Switch on the raw integer; the default branch already rejects unknown types. Skip the two WasmVMDeathTest cases under ENABLE_VOIDSTAR, which is a debug build that does not abort on failed asserts, as BaseUintDeathTest does. Co-Authored-By: Claude Sonnet 5.5 noreply@anthropic.com",
-      "first_observed_utc": "2026-11-12T20:01:29Z",
-      "headline": "3.5.0-custom-6: fix: STData UB on out-of-range type and voidstar death tests",
-      "last_observed_utc": "2026-12-10T06:00:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-05T02:56:24Z",
-      "source_id": "xrp_releases",
-      "source_ids": [
-        "xrp_releases"
-      ],
-      "url": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-6"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c65c7708e93995ca45416c5e",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-13T07:07:04Z",
-      "headline": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-05T00:00:00Z",
-      "source_id": "huggingface_blog",
-      "source_ids": [
-        "huggingface_blog"
-      ],
-      "url": "https://huggingface.co/blog/phonon-tts"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9bf8df1c2dd0d007c1bbf38b",
-      "excerpt": "Payward, the unified financial infrastructure platform that powers Kraken, today announced that Digital Asset Special Investments I, LP, a Payward-affiliated investment fund, and its clients acquired an undisclosed amount of AAVE, the native token of the Aave network. The AAVE tokens were acquired through secondary market purchases, and Payward may make additional acquisitions in the future.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Payward and Its Clients Acquire AAVE Token Stake",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-05T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/aave-payward"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7219b9e0b73d6e1865111c9b",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-13T07:10:50Z",
-      "headline": "What markets make of the midterms",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-04T21:48:18Z",
-      "source_id": "economist_finance",
-      "source_ids": [
-        "economist_finance"
-      ],
-      "url": "https://www.economist.com/finance-and-economics/2026/11/04/what-markets-make-of-the-midterms"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "36417d66dce8d7c4f21e9c34",
-      "excerpt": "Proposal Type: Protocol Upgrade Hi, I’m Andrea Federici, Senior Solutions Engineer at OP Labs. I prepared this proposal in collaboration with Matthew Cruz from the OP Labs team. Neither OP Labs nor I, nor any other entity mentioned, represent or speak on behalf of the Optimism Foundation. Executive Summary Upgrade 21 is an L1 smart contract upgrade for OP Stack chains, shipped in op-contracts/v9.0.0 . It has no hardfork and no activation timestamp: every change is applied through a signed superchain-ops execution on L1. It contains the following changes: ETHLockbox as custody and pause identifier — every chain gets an ETHLockbox that cannot be disabled, and it becomes the only identifier for a chain-specific pause. Chains whose ETH is still in the OptimismPortal have it moved into the lockbox in the upgrade transaction. Chains that already use a lockbox are unchanged. Custom gas token chains get a lockbox but keep custody in the portal. Permissionless deleteProvenWithdrawal — anyone can delete a withdrawal proof whose dispute game resolved in favor of the challenger or was blacklisted. Proofs on valid games are unaffected. OPCM v9.0.0 and StandardValidator — removes the startingAnchorRoot upgrade override, lowers batched-upgrade gas, and adds validator checks for the new lockbox ",
-      "first_observed_utc": "2026-11-12T20:05:48Z",
-      "headline": "Upgrade 21 - Interop Readiness",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-04T21:19:51Z",
-      "source_id": "optimism_governance",
-      "source_ids": [
-        "optimism_governance"
-      ],
-      "url": "https://gov.optimism.io/t/upgrade-21-interop-readiness/10948"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "22ba98072f3d2a5c1c1e664b",
-      "excerpt": "Release Notes Node version 11.2.0 is a pre-release version of cardano-node that is not yet recommended for use on mainnet. Its headline change is the move to the new cardano-config library for reading node configuration: the node now understands a versioned configuration \"envelope\" alongside the existing flat format, and the configuration files published for each network are now in the envelope format. It also extends the gRPC interface, continues the groundwork for the Dijkstra era, Leios and Peras, and fixes several operator-facing bugs. Highlights: New configuration format. Configurations are read through cardano-config . Existing flat configurations still work. The new envelope format ( $schema / Version / MinNodeVersion / Configuration ) is schema-validated. New cardano-node config migrate , cardano-node config schema and cardano-node config resolve subcommands convert, describe and check a configuration. The shipped network configs are now enveloped and cannot be read by nodes older than 11.2 . gRPC over HTTP/2. The gRPC server can now listen on a TCP address/port, in plaintext (h2c) or with TLS ( --grpc-listen-address / --grpc-listen-port , --grpc-tls-* ), instead of only a unix socket. New gRPC methods ReadMempool , WatchMempool and ReadEraSummary , plus server reflection",
-      "first_observed_utc": "2026-11-13T07:07:05Z",
-      "headline": "11.2.0",
-      "last_observed_utc": "2026-12-10T06:00:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-04T21:16:18Z",
-      "source_id": "cardano_node_releases",
-      "source_ids": [
-        "cardano_node_releases"
-      ],
-      "url": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e6fe99c3638d31857753a721",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:01:29Z",
-      "headline": "3.5.0-custom-5",
-      "last_observed_utc": "2026-12-10T06:00:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-04T20:49:15Z",
-      "source_id": "xrp_releases",
-      "source_ids": [
-        "xrp_releases"
-      ],
-      "url": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-5"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "002b52e768fe8615b38b48ee",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-13T07:07:04Z",
-      "headline": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-04T17:50:10Z",
-      "source_id": "huggingface_blog",
-      "source_ids": [
-        "huggingface_blog"
-      ],
-      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "ea3b5a95483d484d0f430b5e",
-      "excerpt": "Hello Sui Community, I’m experiencing an issue with a cryptocurrency exchange (Midas Kripto) while attempting to recover 1,000 USDC transferred over the Sui Mainnet. On October 27, 2026, at 21:38 UTC, I sent 1,000 USDC to an exchange deposit address intended for SUI deposits. The blockchain transaction was successful, but the exchange did not credit the USDC because the asset was unsupported through that deposit method. Original transaction: Network: Sui Mainnet Asset: USDC Amount: 1,000 USDC Transaction Digest: 7N3Rtdu2b1kLyPiH1f62rBpfjMshWpPSwAtYrno6rTZS The exchange has agreed to initiate a recovery process but requires a completely new Sui wallet address with no previous transaction history. I created two new self-custodial wallets: Slush Wallet: 0x55ec764a1110c3efa590f2b8012cbc6724507a2346f1e5fcd3a5c80ad46a3a05 Nightly Wallet: 0xc7a021bad182d1006cdbd19bcb6eec7f169a5837b32558495f34072a8bfce289 Neither address has been used for any transactions. However, the exchange claims that these addresses cannot be found or verified on the Sui network and refuses to proceed with the refund. From my understanding of the official Sui documentation, a newly generated address does not need to be activated on-chain before it can receive assets. I would appreciate clarification on the followin",
-      "first_observed_utc": "2026-11-13T07:10:50Z",
-      "headline": "Newly Created Sui Mainnet Wallet Addresses Rejected by Exchange – Address Verification Question",
-      "last_observed_utc": "2026-12-10T06:01:09Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-11-04T17:29:43Z",
-      "source_id": "sui_forum",
-      "source_ids": [
-        "sui_forum"
-      ],
-      "url": "https://forums.sui.io/t/newly-created-sui-mainnet-wallet-addresses-rejected-by-exchange-address-verification-question/49498"
-    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -205,7 +12,7 @@
       "excerpt": "The Securities and Exchange Commission today adopted amendments to the rules that define which registered investment companies, investment advisers, and business development companies qualify as small entities for purposes of the Regulatory Flexibility…",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
-      "last_observed_utc": "2026-12-10T06:00:46Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T16:28:00Z",
@@ -226,7 +33,7 @@
       "excerpt": "test: avoid GCC 15 array-bounds false positives in wasm test fixtures",
       "first_observed_utc": "2026-11-12T20:01:29Z",
       "headline": "3.5.0-custom-4",
-      "last_observed_utc": "2026-12-10T06:00:50Z",
+      "last_observed_utc": "2026-12-10T06:53:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T16:10:15Z",
@@ -247,7 +54,7 @@
       "excerpt": "Executive summary Ethereum’s upcoming enshrined Proposer-Builder Separation (ePBS) introduces new ways for validators to participate in block-building markets. Most importantly, it enables builders to compete directly for block proposals, with payments guaranteed by the Ethereum protocol, reducing the need for trusted intermediaries. This proposal seeks to preserve the principles of Lido’s existing MEV Policy while adapting it to ePBS: maximizing rewards for stakers, supporting open and competitive block-building markets, and ensuring that Node Operators (NOs) do not favor particular builders or withhold MEV rewards. Following the discussion in Lido’s call for an updated MEV policy . It proposes a two-track approach: 1. An open, permissionless market where Lido validators can accept bids from any builder meeting Ethereum’s protocol requirements, provided payments are guaranteed by the protocol. 2. A vetted market where builders and intermediaries offering additional payments outside Ethereum’s guarantees must be approved through Lido’s Allowed List. Both tracks apply regardless of how a bid arrives: via p2p, a direct connection, or through one of the available sidecars. APR is maximized as operators can source from the full market; MEV hiding remains detectable because every bid ",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "[Proposal] Updated MEV Policy for Lido",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T15:20:08Z",
@@ -268,7 +75,7 @@
       "excerpt": "At Sibos 2026, Quant and Murex discuss the barriers affecting institutional adoption of digital assets and overcoming fragmentation when integrating digital assets with money, liquidity, risk, and existing operating models.",
       "first_observed_utc": "2026-11-13T07:10:48Z",
       "headline": "Scaling Digital Assets and Overcoming Market Fragmentation",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T15:00:00Z",
@@ -289,7 +96,7 @@
       "excerpt": "The second meeting of the RTGS CHAPS Industry Forum",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T14:51:45Z",
@@ -310,7 +117,7 @@
       "excerpt": "Smart-escrow brought in develop's new fields and transactions, which took the codes the contract feature used. Move the contract codes: transaction types 92-97 -> 103-108 sfContractHash, sfContractID: UINT256 43, 44 sfContractCode, sfFunctionName, sfEventName: VL 51-53 sfContractAccount: ACCOUNT 33 sfFunction .. sfContractEvent: OBJECT 40-44 Read the gas and code-size limits from the ledger's voted fees, as EscrowFinish now does; ServiceRegistry::getFees() is gone. Adapt the contract code to the merge: CamelCase type names, the new RPC handler table, ledger entry wrappers for the contract types, the new wasm test fixtures, and the generated host error codes. Patch the storage test contract for the renumbered codes and regenerate protocol_autogen.",
       "first_observed_utc": "2026-11-12T20:01:29Z",
       "headline": "3.5.0-custom-3: Merge ripple/smart-escrow into xrplf/smart-contracts",
-      "last_observed_utc": "2026-12-10T06:00:50Z",
+      "last_observed_utc": "2026-12-10T06:53:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T12:37:51Z",
@@ -331,7 +138,7 @@
       "excerpt": "Protocol This release introduces protocol version 39 On mainnet , this protocol version can be enabled no earlier than 2026-11-05 07:42 UTC (start of epoch 549). Please ensure that you update your validators before this epoch change. Otherwise, if the upgrade threshold is reached, the protocol will remove you from the committee, and both you and your delegators will lose rewards. #13131 : From protocol version 39 on devnet and testnet, random beacon DKG that misses its timeout round keeps running and can enable randomness again mid-epoch instead of disabling it for the rest of the epoch. #13169 : Protocol version 39 enables consensus_dedup_only_recorded_messages on all chains. A consensus message is skipped as a duplicate only of an earlier message with the same key that was recorded as processed or, in the same commit, passed verification, so all validators reach the same decision about a later copy of a dropped message. #13300 : Raise the minimum validator joining stake to 6M IOTA, the low stake threshold to 5.5M IOTA and the very low stake threshold to 5M IOTA. #13285 : From protocol version 39, a multisig whose committee mixes Ed25519 with other key schemes is only accepted when every committee member has signed. #13308 : groth16::prepare_verifying_key and groth16::verify_gro",
       "first_observed_utc": "2026-11-13T07:07:08Z",
       "headline": "[Mainnet] v1.35.2",
-      "last_observed_utc": "2026-12-10T06:01:02Z",
+      "last_observed_utc": "2026-12-10T06:53:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T11:00:16Z",
@@ -354,7 +161,7 @@
       "excerpt": "This is the open source release for v1.49.8-hotfix. What's Changed [cp][aptos-release-v1.49] [consensus] Remove buffer manager intake backpressure by @aptos-bot in #20871 [cp][aptos-release-v1.49] [vm] Port 1.49.8 fixes to main by @aptos-bot in #20870 [aptos-release-v1.49] Bump version to 1.49.8 by @aptos-bot in #20888 Full Changelog : aptos-node-v1.49.6...aptos-node-v1.49.8",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "[Mainnet] Aptos Node Release v1.49.8",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
       "match_methods": {
         "21794": "FULL_NAME"
       },
@@ -377,7 +184,7 @@
       "excerpt": "actor: hold overflowMu while Drain pops the overflow",
       "first_observed_utc": "2026-11-12T20:01:29Z",
       "headline": "actor/v0.0.8: Merge pull request #11465 from Roasbeef/actor-drain-overflow-race",
-      "last_observed_utc": "2026-12-10T06:00:50Z",
+      "last_observed_utc": "2026-12-10T06:53:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-04T02:36:49Z",
@@ -398,7 +205,7 @@
       "excerpt": "What happens when the supply of new tech catches up with demand?",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "China’s AI stock-market struggles are a warning",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T20:48:59Z",
@@ -419,7 +226,7 @@
       "excerpt": "v6.8.0-rc1 is the first release candidate of the v6.8 line, cut from release/v6.8 . See the v6.8 section of the CHANGELOG for the full list of changes. What's Changed Remove legacy sei_rpc_* dual-emit after evmrpc dashboard migration (PLT-326) by @amir-deris in #4023 [ConfigManager] Register Node Sections 1/4 by @bdchatham in #3992 Snapshot Engine + flatKV integration: phase 1 by @cody-littley in #3902 Rename SnapshotEngine to ViewManager by @cody-littley in #4025 fix(sei-tendermint): restore proposal tx-key decode bounds (CON-334) by @shemnon in #4011 Disable provider caching for instant-mined receipts by @masih in #4020 fix(sei-tendermint): bound P2P and consensus Prometheus label cardinality (PLT-1070, PLT-1071) by @amir-deris in #4029 Bound block reference parsing depth by @masih in #4030 Add semi-automated e2e major version upgrade test by @masih in #4019 [ConfigManager] Register Node Sections 2/4 by @bdchatham in #3993 [ConfigManager] Register Node Sections 3/4 by @bdchatham in #3994 [ConfigManager] Register Node Sections 4/4 by @bdchatham in #3995 refactor state DB / snapshot interfaces by @cody-littley in #4041 Fix SS migration doc by @yzang2019 in #4027 Attach a static linux/arm64 seid binary to releases by @monty-sei in #4004 Bound frozen RPC router batch allocations by",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "v6.8.0-rc1",
-      "last_observed_utc": "2026-12-10T06:00:58Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T20:36:18Z",
@@ -440,7 +247,7 @@
       "excerpt": "Several gauges of their financial health are flashing red",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "America’s renters are in serious trouble",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T19:06:57Z",
@@ -461,7 +268,7 @@
       "excerpt": "ℹ️ This is not a mandatory upgrade, but we recommend that all pacific-1 and atlantic-2 validators and node operators update to v6.7.3 . There is no governance proposal and no coordinated chain halt for this update. v6.7.3 is a patch release on top of v6.7.2 . It moves the state sync trust period from config.toml into seid , so every node on a network uses the same value. The trust period must stay shorter than the unbonding time. With the value built into the binary, the network can shorten its unbonding time without every operator editing config.toml . ⚠️ Check Before You Update seid now ignores trust-period in the [statesync] section of config.toml . State sync uses a trust period of 112 hours on pacific-1 , atlantic-2 and arctic-1 . If config.toml sets trust-period to another value, seid start logs a warning that begins with statesync.trust-period is set in config.toml each time the node starts. Earlier seid versions wrote trust-period = \"168h0m0s\" into config.toml , so most nodes will log this warning. To stop it, remove the trust-period line. The node runs normally with or without the line ( #4690 ). If you use state sync, use a recent trust height. The block at trust-height must be less than 112 hours old. If it is older, state sync fails with old header has expired . Befor",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "v6.7.3",
-      "last_observed_utc": "2026-12-10T06:00:58Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T18:20:55Z",
@@ -482,7 +289,7 @@
       "excerpt": "For some, rules pose limitations. For others, like Microsoft Research Manager Mike Walker, they’re opportunities. Walker’s fascination with rules and their role in the social order has allowed him to find success professionally and personally, from uncovering weaknesses in networked systems to redefining how computers are trained to fend off cyberattacks to pushing the limits of a reliable mode of transportation—the bicycle—in ultra-endurance racing. In this conversation with Principal Technical Program Manager Weishung Liu, Walker describes how his participation in hacker culture led him to a career building next-generation cyber defense, including his work developing the first all-machine hacking tournament. Along the way, he reflects on why effective security depends on understanding trust and context, what competitive hacking taught him about teamwork and collective intelligence, and how an early lesson reshaped his understanding of leadership. He also tackles an important question: are today’s networked systems any safer than they were a decade ago? Subscribe to the Microsoft Research Podcast : Apple Podcasts Email Android Spotify RSS Feed Transcript [MUSIC] MIKE WALKER: Well, you have to understand the rules if you want to be able to do what you want. So I have, I have a de",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "Learn the rules: The hacker mindset",
-      "last_observed_utc": "2026-12-10T06:01:07Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T17:14:38Z",
@@ -503,7 +310,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-12T20:05:47Z",
       "headline": "v1.101702.4-rc.2",
-      "last_observed_utc": "2026-12-10T06:00:54Z",
+      "last_observed_utc": "2026-12-10T06:53:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T17:01:44Z",
@@ -524,7 +331,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Palette: teaching a small model to build decks in your design language",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T16:35:36Z",
@@ -545,7 +352,7 @@
       "excerpt": "At Sibos 2026, AWS and HCLTech discuss the ways that autonomous AI and robust governance will transform banking and future payments.",
       "first_observed_utc": "2026-11-13T07:10:48Z",
       "headline": "Will Autonomous AI Reshape the Future of Payments?",
-      "last_observed_utc": "2026-12-10T06:01:04Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T15:00:00Z",
@@ -566,7 +373,7 @@
       "excerpt": "MetaInfo Mandatory Update Required: Yes Target Audience: all BSC Mainnet node operators, MEV builders and sentry operators Procedure: replace the binary and restart before activation. If upgrading from v1.7.x or v1.8.0-alpha, first review the v1.8.0-alpha and v1.8.1 upgrade notes for removed configuration fields, RPC changes and MEV gRPC settings. These non-consensus changes can take effect before the hard fork. Schedule(Timeline): BSC Mainnet - 2026-12-08 02:30:00 UTC ( 1796697000 ). Changelog v1.8.2 schedules the BSC Mainnet Jenner hardfork for 2026-12-08 02:30:00 UTC ( 1796697000 ). All mainnet node operators must upgrade before activation. Key Changes (Hard Fork Required) BEP-702: Compliant Asset Standard : adds CAS20 stateful precompiles. Token creation requires separate activation by a governance-appointed administrator. BEP-703: Payment Lane : reserves 5% of block gas by default for eligible BNB transfers and transactions to listed payment contracts. The ratio and contract list can be changed through governance. BEP-706: Millisecond Timestamp : exposes millisecond block time through precompile 0x70 ; block.timestamp remains in seconds. BEP-675 MEV Enhancements (No Hard Fork Required) This release also includes the MEV enhancements introduced in v1.8.1: Faster BidBlock tran",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "v1.8.2",
-      "last_observed_utc": "2026-12-10T06:00:58Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T12:58:47Z",
@@ -587,7 +394,7 @@
       "excerpt": "[Final Report] zkArb SDK — Dev Tooling on One and Stylus (D.A.O. Season 3) Hi everyone, this is the final report for zkArb SDK , funded through the Arbitrum D.A.O. Grant Program Season 3, Dev Tooling on One and Stylus domain. All seven milestones have been delivered. Summary zkArb SDK is a zero-setup toolkit that turns the full zero-knowledge proof lifecycle on Arbitrum into a few CLI commands and one JavaScript function. A developer goes from a Circom circuit to a deployed on-chain verifier and a working proof check, with no manual snarkjs, ABI or calldata work. The goal was to let frontend and full-stack developers, not only cryptography specialists, ship privacy-preserving features on Arbitrum. Grantee HackTour India Project lead Jatin Sahijwani Grant $13,000 across 7 milestones Approved 24 Sep 2025 Proposal Questbook Repository github.com/jatinsahijwani/zkArb-sdk (MIT) Docs jatinsahijwani.github.io/zkArb-sdk Playground zkarb.dev Full report Google Doc At a glance 7 / 7 milestones delivered 57 GitHub stars, 3 forks, 46 commits 2 npm packages: zkarb-sdk and create-zkarb-app 3 real ecosystem integrations: Savique, TempWallets, rekt_ceo 10+ external developer contributions across the integrations 120+ members in the Telegram support community 3 published pilot-developer case stud",
       "first_observed_utc": "2026-11-12T20:05:48Z",
       "headline": "[Final Report] zkArb SDK — Dev Tooling on One and Stylus (D.A.O. Season 3)",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T11:47:02Z",
@@ -608,7 +415,7 @@
       "excerpt": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members.",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T10:00:00Z",
@@ -629,7 +436,7 @@
       "excerpt": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user’s Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet’s access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines. A report from the Google Threat Intelligence Group (GTIG) said Google has severed ties with Videostrong Technology Co. , a TV box manufacturer in China that GTIG and other industry experts concluded was responsible for including malware that enrolled more than 1.3 million set-top boxes in a botnet dubbed “ XCPE ” (named after one of the malware’s core code components). The global distribution of XCPE botnet infections. Image: Google Threat Intelligence Group. The report said the XCPE botnet loaded the user’s device with software that makes their Internet address available for resale by multiple “residential proxy” services, which allow customers to rent Internet addresses as a way to anonymize their web traffic or spoof their true location. As detailed in several stor",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "last_observed_utc": "2026-12-10T06:00:56Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T02:24:31Z",
@@ -650,7 +457,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Transformers Model Integration Contracts",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T00:00:00Z",
@@ -673,7 +480,7 @@
       "excerpt": "Public services increasingly rely on digital systems that enable institutions to collaborate across organizational and national boundaries. Such cooperation may involve government agencies verifying documents issued by other authorities, or humanitarian organizations coordinating assistance while safeguarding sensitive personal information. Yet technical interoperability alone does not resolve a more fundamental question:...",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Designing for sovereignty: Ethereum for digital public infrastructure",
-      "last_observed_utc": "2026-12-10T06:00:46Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -696,7 +503,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "CWE-bench v2: More coverage, quality, and transparency",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-03T00:00:00Z",
@@ -720,7 +527,7 @@
       "excerpt": "hi stacks forum. we’re blip labs, a small team making free games on stacks where a bitcoin block picks each day’s map, so nobody could pick it, us included. what’s live: genesis run, a free browser game: playgenesis.run/play the bot cup, a separate league where bots play the same game through an open API: playgenesis.run/agents the 5-step fair check and open kits (MIT) are on the site and on github under blip-labs/blip along the way we sent two small fixes upstream: stacks explorer #2870 and leather mobile #2916 . nov 2-8 the bot cup runs a 50 STX contest for bot builders. rules are on the agents page. no token, nothing to buy. honest feedback on the game is the most useful thing you could give us. 12 posts - 3 participants Read full topic",
       "first_observed_utc": "2026-11-13T07:07:02Z",
       "headline": "Genesis Run: a provably fair Bitcoin-block game on Stacks, plus a league for bots (feedback welcome)",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {
         "1": "FULL_NAME",
         "4847": "FULL_NAME"
@@ -746,7 +553,7 @@
       "excerpt": "Happy 18th birthday to the whitepaper. We’re marking it by keeping the Genesis Run testnet open all weekend: a free, provably fair, skill-based arcade shooter on Stacks where a Bitcoin block picks every map. No token, test coins only. We’re looking for a small crew of testers to break it and tell us what’s wrong. Reply here or DM us and we’ll send it over. 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-11-13T07:07:02Z",
       "headline": "Happy 18th to the Bitcoin whitepaper: Genesis Run testnet is open this weekend",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -769,7 +576,7 @@
       "excerpt": "October 2026 counted 4 proposals. 28 of 32 enrolled delegates qualified for rewards, and $12,000 was distributed. Aggregate participation was 86.72%, against 78.13% in September. The lower total is mechanics, not behaviour: all four October votes were Snapshot temperature checks ahead of on-chain votes, so each carried the $3,000 temperature-check budget and the envelope was $12,000 against September’s $15,000. Participation itself was up on both prior months (81.25% in August, 78.13% in September): 27 delegates voted on every proposal and only one qualifying delegate missed a vote. With 4 proposals counted the participation threshold stays at 50%, so voting on any two was enough. What changed since September Rule September October Proposals counted 2 4 Participation threshold 50% 50% Rationale penalty 10% 10% Budget envelope $15,000 $12,000 Participants The enrolled cohort is unchanged from September (32 delegates). $12,000 distributed across 28 delegates. Delegate Proposals voted Rewards DZack23.eth 4/4 $1,000.00 yoav.eth 4/4 $990.85 Camelot 4/4 $900.00 L2BEAT 4/4 $883.97 Reverie 4/4 $827.40 MUX Protocol 4/4 $744.76 GFX Labs 4/4 $676.23 Gauntlet 3/4 $675.00 Griff Green 4/4 $662.79 GMX 4/4 $662.15 SEED Gov 4/4 $597.85 olimpio 4/4 $473.20 Areta 4/4 $415.25 Arana Digital 4/4 $374.",
       "first_observed_utc": "2026-11-12T20:05:48Z",
       "headline": "Rewarding Active Delegates - October 2026 Results",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-02T15:34:45Z",
@@ -790,7 +597,7 @@
       "excerpt": "Logistics The link to join today’s governance call to discuss the proposal pipeline and notable discussions is also on the governance calendar. Date: November 3rd, 2026 Time: 16:00 - 17:00 UTC Video call link: Google Meet meeting Approach The first half of the call (up to 45 minutes) will be used to cover the agenda below. The rest of the time will be used as Office Hours for OpCo and Entropy. If a delegate or a contributor has any questions or something to discuss with either of the entities, that time will be available for it. Agenda 1. On-Chain AIPs Adopting USDG as a Core Strategic Initiative for the ArbitrumDAO Transfer 1,800 ETH from the Treasury to the Arbitrum Developer Guild & ATMC’s ETH Treasury Strategies [CONSTITUTIONAL] AIP: Update Arbitrum One and Nova L1-Pricing Parameters for Ethereum Glamsterdam 2. Successful Off-Chain AIPS N/A 3. Off-Chain AIPs [Constitutional] AIP: Stylus Activation Contract 4. Notable Proposal Discussions N/A 5. Quick updates Security Council Emergency Action – 30/10/2026 ATMC Ad-hoc update - no exposure to Binance incident Additional Notes We prioritIse all proposals and notable discussions that have more engagement. The logic of the two weeks is that given the proposal lifecycle (one week on the forum, one week temp-check, and then two weeks",
       "first_observed_utc": "2026-11-12T20:05:48Z",
       "headline": "November 3, 2026 - Open Discussion of Proposals Governance Call",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-02T14:44:35Z",
@@ -811,7 +618,7 @@
       "excerpt": "On-chain Proposals 1. Adopting USDG as a Core Strategic Initiative for the ArbitrumDAO With Arbitrum joining the Global Dollar Network (resulting in the USDG being live on Arbitrum), Entropy proposes a coordinated effort across the Arbitrum Aligned Entities to grow USDG adoption, so that the DAO becomes the steward of USDG’s growth on Arbitrum and the recipient of the associated economic value. Accordingly, this proposal seeks approval to: Bolster the DRIP budget with an additional 100M ARB from the DAO treasury, adjust the season structure, broaden the program’s permitted activities, and extend its timeline Enable the ATMC to deploy assets in support of USDG growth, under the existing OAT oversight and AF custody Route AEP fees, net of the 20% allocated to the Arbitrum Developer Guild, to the TM Portfolio, and authorize the ATMC to convert them into USDG Confirm the USDG initiative as a Special Project under Entropy’s existing Year 2-3 scope of work Voting ends on November 13. 2. Transfer 1,800 ETH from the Treasury to the Arbitrum Developer Guild & ATMC’s ETH Treasury Strategies Entropy proposes to transfer ~1,714 ETH accrued from Sequencer revenue to the TM Portfolio, helping reinitiate its covered call strategy; and ~86 ETH accrued from Timeboost and PGA revenue to the Arbitr",
       "first_observed_utc": "2026-11-12T20:05:48Z",
       "headline": "2 November, 2026 - Roundup of Active/Upcoming Votes",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-02T13:46:03Z",
@@ -832,7 +639,7 @@
       "excerpt": "I am trying to integrate Enoki Zklogin with AWS Cognito. Based on the response I received from Sui Docs AI regarding how to establish a connection with AWS Cognito on the Enoki Portal, I believe I need to contact the team to have this connection enabled. AWS Cognito: https://cognito-idp.ap-southeast-2.amazonaws.com/ap-southeast-2_1V3wrvk0u/.well-known/openid-configuration Enoki key: enoki_public_ff02244bb3644c27348ab1b38735cb2c Can the team help me asap? Waiting for your response! Cheers, Ikaris. 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "AWS Cognito + Enoki",
-      "last_observed_utc": "2026-12-10T06:01:09Z",
+      "last_observed_utc": "2026-12-10T06:53:55Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-02T10:23:22Z",
@@ -853,7 +660,7 @@
       "excerpt": "Gaia v29.1.0-rc0 Release Notes 📝 Changelog Check out the changelog for a list of relevant changes or compare all changes from last release. Refer to the upgrading guide when migrating from v29.0.1 to v29.1.0 . 🚀 Highlights This is a state-breaking release that restores decoding of historical ParameterChangeProposal content, fixing governance proposal list, status-filtered, single-proposal and tally queries and state export ( #4199 ) This release bumps the following dependencies: Bump github.com/CosmWasm/wasmd from 0.60.9 to 0.60.10 ( #4201 ) Bump github.com/CosmWasm/wasmvm/v2 from 2.3.5 to 2.3.6 ( #4201 ) After confirming that the upgraded node runs normally, you can remove the old cache directories: <node home>/wasm/cache/modules/3858fb5318-wasmer24 <node home>/data/08-light-client/cache/modules/3858fb5318-wasmer24 🔨 Build from source git clone https://github.com/cosmos/gaia cd gaia && git checkout v29.1.0-rc0 make install ⚡️Download & Verification Binaries for linux and darwin are available below. You can verify all release binaries using the public verification keys and instructions provided here .",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "v29.1.0-rc0",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-02T05:41:12Z",
@@ -874,7 +681,7 @@
       "excerpt": "But wealthy families still come out on top",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "Intensive parenting is no longer the preserve of the rich",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-11-01T16:08:43Z",
@@ -895,7 +702,7 @@
       "excerpt": "⚠️ Security: CVE-2026-98432 (Linux kernel) CVE-2026-98432 is a use-after-free in the Linux kernel's IPv4 TCP stack. It is not specific to MPTCP, but the demonstrated remote exploit requires an MPTCP listener, which Go 1.24+ enables by default. This release disables MPTCP listeners in lnd by default , which closes the demonstrated exploit path through lnd. It is a mitigation, not a fix: the kernel patch is the only fix. Linux operators should: Upgrade to this release. Disable MPTCP on the host ( sudo sysctl -w net.mptcp.enabled=0 ), since other services on the machine are not covered by this release. Install a patched kernel as soon as your distribution ships one. If you cannot upgrade yet, start your existing binary with the environment variable GODEBUG=multipathtcp=0 , which turns off Go's default MPTCP listeners. Do not set GODEBUG=multipathtcp=1 to re-enable MPTCP until your kernel is patched. The Go team's discussion of the issue is at golang/go#82717 . See the release notes for the full instructions, including Docker and firewall guidance. Windows and macOS are not affected. Database Migrations There are no migrations in this release. Verifying the Release In order to verify the release, you'll need to have gpg or gpg2 installed on your system. Once you've obtained a copy (a",
       "first_observed_utc": "2026-11-12T20:01:29Z",
       "headline": "lnd v0.21.6-beta",
-      "last_observed_utc": "2026-12-10T06:00:50Z",
+      "last_observed_utc": "2026-12-10T06:53:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-31T06:39:10Z",
@@ -917,7 +724,7 @@
       "excerpt": "The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of U.S. Treasury securities by issuing exemptive relief related to inter-affiliate repo…",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
-      "last_observed_utc": "2026-12-10T06:00:46Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-30T19:30:00Z",
@@ -938,7 +745,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-12T20:05:47Z",
       "headline": "main-rel-v26.11.0",
-      "last_observed_utc": "2026-12-10T06:00:54Z",
+      "last_observed_utc": "2026-12-10T06:53:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-30T16:32:25Z",
@@ -959,7 +766,7 @@
       "excerpt": "This is stable release recommended for general adoption. It is also recommended for Testnet and Devnet. https://github.com/anza-xyz/agave/blob/v4.4/CHANGELOG.md What's Changed v4.4: vote_reward: build vote accounts from a padded vote state encoding (backport of #16381 ) by @mergify [bot] in #16386 v4.4: pin cargo-build-sbf and spl-token-cli to the latest release by @levsha in #16434 v4.4: ci: stop shipping windows prebuilt (backport of #15471 ) by @mergify [bot] in #16469 v4.4: ignore RUSTSEC-2026-0414 (pulldown-cmark, build-time only) by @cfkelly18 in #16501 v4.4: chore(feature-set): rekey feature for SIMD-550 (backport of #16499 ) by @mergify [bot] in #16503 Bump version to 4.4.0 by @agave-version-bumper[bot] in #16502 Full Changelog : v4.4.0-rc.1...v4.4.0",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "Release v4.4.0",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-30T15:32:32Z",
@@ -980,7 +787,7 @@
       "excerpt": "At a glance Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used for evaluation under any circumstances. To resolve this tension, we built Industry Evaluation Data Generation Platform: full-scale synthetic enterprise environments grounded in publicly available real-world data sources such as O*NET occupational data, online job postings, and SEC filings. The synthetic environments mimic real business workflows, helping Microsoft find issues that generic benchmarks would miss. Safety and privacy are built into the platform by design. Every environment is fully synthetic and automated content-safety checks keep the generated data free of harmful or personally identifiable material. Every day, millions of knowledge workers around the world rely on Microsoft Copilot to draft documents, summarize meetings, surface relevant information, and accelerate productivity. Behind the scenes, this is powered by a network of AI systems, and ensuring they work as intended requires a thoughtful approach to evaluation. At Microsoft, we know that high performance doesn’t come from guesswork. It comes from testing, measuring, and iterating constantly. Heal",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
-      "last_observed_utc": "2026-12-10T06:01:07Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-30T13:05:28Z",
@@ -1001,7 +808,7 @@
       "excerpt": "Patch release v5.22.1 We just had to fix the documentation! ** [Fix] Remove WIP doc for Ml4 ( #50124 ) from @remi-or",
       "first_observed_utc": "2026-11-13T07:07:09Z",
       "headline": "Patch release v5.22.1",
-      "last_observed_utc": "2026-12-10T06:01:03Z",
+      "last_observed_utc": "2026-12-10T06:53:51Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-30T09:36:03Z",
@@ -1022,7 +829,7 @@
       "excerpt": "At 8:08am HKT, 30th October 2026, the Security Council executed an emergency action to freeze 8,425 ETH and 74,559,805.2 ARB held on Arbitrum One by an address identified with today’s Binance exploit. The funds are now held at 0x0000000000000000000000000000000000000DA0 . The funds can only be moved by an ArbitrumDAO Governance vote, which will be coordinated with relevant parties. Key point: Funds associated with the Binance exploit are frozen on Arbitrum One. No other user’s funds or applications were affected. Security Council Actions The technical approach taken by the Security Council was to implement an atomic action to upgrade the inbox contract on Ethereum, freeze the funds, and return the contract back to its original implementation. The Inbox Contract was upgraded to add a new function, sendUnsignedTransactionOverride , which imitates the structure of a standard cross-chain transaction with the ability to impersonate the transaction sender. Two cross-chain transactions were created to impersonate the address associated with the Binance exploit, and these transactions transferred the stolen funds to 0x0000000000000000000000000000000000000DA0 . Finally, the inbox implementation was upgraded to return it back to the original implementation. Arbitrum contributors prepared th",
       "first_observed_utc": "2026-11-12T20:05:48Z",
       "headline": "Security Council Emergency Action – 30/10/2026",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-30T01:22:18Z",
@@ -1043,7 +850,7 @@
       "excerpt": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-      "last_observed_utc": "2026-12-10T06:00:46Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T20:30:00Z",
@@ -1064,7 +871,7 @@
       "excerpt": ".yt-consent-placeholder[data-video-id=\"k6oC-6TPAr8\"] { aspect-ratio: 9 / 16; max-width: 480px; margin: 24px auto 48px auto; } What’s new in research? You may already be familiar with the Research Focus newsletter (opens in new tab) on LinkedIn. Now, you can catch up on highlights from across the research community at Microsoft on our social channels, YouTube, and major podcast platforms, too. In this edition of Microsoft Research Focus , host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. Catch up on the ideas, tools, and discoveries researchers are exploring today and get a quick look at what’s coming next. Related links: Research Focus newsletter on LinkedIn (opens in new tab) ForkPilot: Self-Evolving Policy for Retrospective Search in Long-Horizon Agents Code Understanding is a Bottleneck for Coding Agents TeleTune: Evolving Agent Skills from Offline Telemetry Why Copilot use looks so similar across industries, and what that misses (opens in new tab) Shiksha Copilot: Teacher-AI Collaboration for Curating and Customizing Lesson Plans in Low-Resource Schools New AI framework bridges a cri",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "Microsoft Research Focus – Edition #97",
-      "last_observed_utc": "2026-12-10T06:01:07Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T19:19:16Z",
@@ -1087,7 +894,7 @@
       "excerpt": "Hotfix Release This is a private hotfix. The source code is not available yet. Please use the attached binaries or upgrade using the docker image. Who should upgrade Validators : YES Fullnodes : Recommended Deposits & withdrawals : No impact Hotfix commit: 771cd050d4071723c40d6783afd3c68fa320aff2",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "[Mainnet] Aptos Node Release v1.49.8-hotfix",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
       "match_methods": {
         "21794": "FULL_NAME"
       },
@@ -1112,7 +919,7 @@
       "excerpt": "Hotfix Release This is a private hotfix. The source code is not available yet. Please use the attached binaries or upgrade using the docker image. Who should upgrade Validators : YES Fullnodes : Recommended Deposits & withdrawals : No impact",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "[Mainnet] Aptos Node Release v1.49.6-hotfix",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
       "match_methods": {
         "21794": "FULL_NAME"
       },
@@ -1135,7 +942,7 @@
       "excerpt": "The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for orchestrating a fraud scheme that used false SEC filings to boost confidence in their…",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
-      "last_observed_utc": "2026-12-10T06:00:46Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T16:42:37Z",
@@ -1156,7 +963,7 @@
       "excerpt": "This is a pre-release for the Coston2 network only . It updates the Flare and Songbird codebase to AvalancheGo v1.15.1 (Helicon upgrade). The node refuses to start on the Flare and Songbird networks ( mainnet is not supported ); the activation times for the Coston, Songbird and Flare networks will be scheduled in the final release. The changes go into effect November 3, 2026 at 12 PM UTC for the Coston2 network. Coston2 nodes should be updated to this version before this time. Your C-chain config.json may need changes to remain valid after the activation. Please read the notes before upgrading.",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "v1.15.1-rc.1 coston2",
-      "last_observed_utc": "2026-12-10T06:00:59Z",
+      "last_observed_utc": "2026-12-10T06:53:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T16:12:01Z",
@@ -1178,7 +985,7 @@
       "excerpt": "Proposal Type : Rights protection Executive Summary The Optimism Foundation requests approval to offer select partners a rebate on the sequencer fees generated by activity they bring to OP Mainnet. Rebates may be used only for activity critical market development partners bring, never to general network activity. Because a rebate is a share of fees that would not exist without the partner, it adds a performance-based incentive to the partnership toolkit without spending OP. Motivation Growing OP Mainnet is one of the Collective’s core objectives, and partnerships are one of the most effective ways to do it. Apps and institutions that move real activity onto OP Mainnet bring users, liquidity, and fee revenue. They also make OP Mainnet more valuable for everyone already building on it. We have seen this work. Since partnering with Optimism, Ether.fi has grown their OP Mainnet TVL to $347M and passed 100,000 cardholders. Optimism now carries roughly 29% of crypto card settlement volume, the largest share of any chain tracked. Competition for critical market-development partners like these is intense, and shared economic alignment is often part of what closes a deal. The Foundation has been deliberate about how it uses OP for this purpose. As reported in the Year 4 budget update , ne",
       "first_observed_utc": "2026-11-12T20:05:48Z",
       "headline": "Proposal for Sequencer Fee Rebates on OP Mainnet",
-      "last_observed_utc": "2026-12-10T06:00:55Z",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T14:44:31Z",
@@ -1199,7 +1006,7 @@
       "excerpt": "New Models Mistral Large 4 (Le Chonk) Mistral Large 4 is Mistral's largest and most capable model to date: a 1 trillion-parameter natively multimodal Mixture-of-Experts model with 49 billion active parameters per token (52 billion including embeddings and output layers), trained from scratch on 3,800 NVIDIA Grace Blackwell GPUs in Mistral's own datacenters in Europe. Mistral Large 4 unifies instruction following, reasoning, coding, and agentic workflows in a single set of weights. While a generalist model, it shows especially good performance on workloads such as cybersecurity, finance, and law, and it surpasses frontier closed models on visual grounding. It is natively fluent in 160+ languages, including every official language of the European Union. Key Features Mistral Large 4 includes the following architectural choices: ~1T total / ~52B active parameters : granular Mixture-of-Experts with 128 routed experts (4 active per token) and 1 shared expert. 1M context length , for long-context workloads. Multimodal input : accepts text and image input, with text output. Pixtral-style vision encoder trained to handle variable image sizes and aspect ratios. Instruct and Reasoning functionalities with function calls, reasoning effort configurable per request. Mistral Large 4 offers the ",
       "first_observed_utc": "2026-11-13T07:07:09Z",
       "headline": "v5.22.0: Mistral Large 4 (Le Chonk)",
-      "last_observed_utc": "2026-12-10T06:01:03Z",
+      "last_observed_utc": "2026-12-10T06:53:51Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T14:16:58Z",
@@ -1220,7 +1027,7 @@
       "excerpt": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "Minutes of the Meeting of the Court of Directors held on 17 September 2026",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T14:00:00Z",
@@ -1241,7 +1048,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Granite Switch 4.1.1 — Update models like you update software",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T13:37:07Z",
@@ -1262,7 +1069,7 @@
       "excerpt": "Reth v2.9.0 replaces revm with evm2 as reth's EVM ( #25002 ). This is a breaking change for SDK users who build on reth's EVM, executor or inspector types. Node operators don't need to change any config. The release also fixes engine, RPC, storage and pipeline-unwind bugs, adds snap sync progress metrics and JIT support in reth-bb, and makes builds noticeably lighter by cutting monomorphization and unused dependencies. evm2 makes block execution about 10% faster than revm. On 500 mainnet blocks, execution throughput rose +10.0% and median block execution time fell 10.5%. On 300M-gas big blocks, throughput rose 9.3%, and 6.6% with BALs. Action Required SDK users: revm types are replaced by evm2 ( evm2 , evm2-inspectors , evm2-jit ). Custom EVMs, precompiles, inspectors and executors need porting to evm2's APIs. Backwards Compatibility Important You can downgrade to v2.8.1. Update Priority User Class Priority Payload Builders Medium Non-Payload Builders Medium Breaking Changes SDK Replaced revm with evm2 across execution, RPC and inspectors ( #25002 , #28127 , #28169 ) RPC crates no longer depend on reth-node-api ( #28145 ) Features Sync Snap sync now reports progress metrics ( #28059 ) SDK reth-bb supports the evm2 JIT ( #28140 ) Performance Faster builds and smaller binaries: les",
       "first_observed_utc": "2026-11-12T20:05:47Z",
       "headline": "Reth v2.9.0",
-      "last_observed_utc": "2026-12-10T06:00:54Z",
+      "last_observed_utc": "2026-12-10T06:53:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T12:36:47Z",
@@ -1283,7 +1090,7 @@
       "excerpt": "Her successor as ECB chief will have an unenviable job",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "Christine Lagarde departs at a moment of peril",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T11:26:26Z",
@@ -1304,7 +1111,7 @@
       "excerpt": "Despite stronger Gulf exports, Brent is near its Iran-war peak",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "The never-ending absurdity of global oil markets",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T11:16:13Z",
@@ -1325,7 +1132,7 @@
       "excerpt": "Critical-mineral profits could transform a lucky few",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "The countries making a fortune from the US-China rivalry",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T10:41:27Z",
@@ -1346,7 +1153,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "The task facing the new head of India’s biggest private bank",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T10:06:28Z",
@@ -1367,7 +1174,7 @@
       "excerpt": "The Bank of England has today launched a consultation supporting central counterparties (CCPs) acceptance of tokenised forms of eligible collateral.",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "Bank of England sets out approach to tokenised collateral in central clearing",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T10:00:00Z",
@@ -1388,7 +1195,7 @@
       "excerpt": "Fear of a technological revolution may be suppressing wages",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "Ignore AI and ask for that pay rise",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T09:47:49Z",
@@ -1409,7 +1216,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T00:00:00Z",
@@ -1430,7 +1237,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T00:00:00Z",
@@ -1451,7 +1258,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:04Z",
       "headline": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-      "last_observed_utc": "2026-12-10T06:00:57Z",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-29T00:00:00Z",
@@ -1474,7 +1281,7 @@
       "excerpt": "Hotfix Release This is a private hotfix. The source code is not available yet. Please use the attached binaries or upgrade using the docker image. Who should upgrade Validators : YES Fullnodes : Recommended Hotfix commit: 771cd050d4071723c40d6783afd3c68fa320aff2",
       "first_observed_utc": "2026-11-12T20:01:28Z",
       "headline": "[Testnet] Aptos Node Release v1.49.8-hotfix-rc",
-      "last_observed_utc": "2026-12-10T06:00:49Z",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
       "match_methods": {
         "21794": "FULL_NAME"
       },
@@ -1497,7 +1304,7 @@
       "excerpt": "Strategy investors face a November 11 decision on whether the Bitcoin treasury company will remain in MSCI’s global equity indexes. Any resulting removals would take effect after the November 30 close. MSCI adopted its new eligibility rules on October 15. Strategy’s removal has not been confirmed; the issue for shareholders is how exclusion could affect demand for its shares and future financing. Separately, Strategy said on October 28 that shareholders had approved amendments permitting daily dividends on four preferred-stock series, based on preliminary voting results. Subject to the amended terms being filed and becoming effective, the new schedule would begin November 1 for STRC and January 1, 2027, for STRF, STRK and STRD. The vote changes preferred-dividend arrangements; it does not settle the MSCI index decision. $MSTR shareholders have approved the Daily Dividends amendment. Preliminary results show 99.3% of votes cast were in favor. The amendment enables $STRF , $STRC , $STRK and $STRD to accrue dividends every calendar day. Thank you to all who voted. https://t.co/vRSC6hwlro — Strategy (@Strategy) October 28, 2026 How the new MSCI rules work MSCI first assesses whether a company has substantial operating assets . Companies that fail this screen face five financial-ratio",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Strategy’s MSCI risk: What to watch before November 11",
-      "last_observed_utc": "2026-12-10T06:00:45Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-28T22:30:00Z",
@@ -1518,7 +1325,7 @@
       "excerpt": "Aviva’s £50 million investment in tokenized fund shares illustrates what changes when a conventional investment adds blockchain-based ownership records. Announced on October 26 , the new share class gives eligible investors access to Aviva Investors’ Sterling Liquidity Fund through digital tokens on the XRP Ledger. The £22 billion figure describes the entire underlying fund; Aviva invested £50 million in the new share class. Big news as Aviva Investors announces the launch of a tokenized share class of the Aviva Investors Sterling (GBP) Liquidity Fund on the XRP Ledger. The Sterling (GBP) Liquidity Fund is Aviva Investors’ largest fund at around £22 billion in assets under management, and this move… — Ripple (@Ripple) October 26, 2026 The launch sits alongside a broader expansion of institutional blockchain services. On October 27, BNY — which holds the Aviva fund’s underlying assets — and Ripple announced that BNY’s digital asset custody platform supports XRP and RLUSD. BNY also outlined plans to expand support for tokenized investment products on the XRP Ledger, subject to final BNY and regulatory approvals. The announcement did not identify any new functionality for Aviva’s fund. What changes for investors The migration does not affect the fund's investment objective, as the f",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Aviva’s £50m tokenized fund: What changes for investors",
-      "last_observed_utc": "2026-12-10T06:00:45Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-28T20:48:13Z",
@@ -1539,7 +1346,7 @@
       "excerpt": "If the country is winning the future, why are its investors so glum?",
       "first_observed_utc": "2026-11-13T07:10:50Z",
       "headline": "China’s stock markets are the great global exception",
-      "last_observed_utc": "2026-12-10T06:01:08Z",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-28T19:48:19Z",
@@ -1560,7 +1367,7 @@
       "excerpt": "Federal Reserve issues FOMC statement",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Federal Reserve issues FOMC statement",
-      "last_observed_utc": "2026-12-10T06:00:46Z",
+      "last_observed_utc": "2026-12-10T06:53:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-28T18:00:00Z",
@@ -1582,7 +1389,7 @@
       "excerpt": "Python package version The Python wheels for this release are published as 1.4.0rc2.post1 . Container images and documentation remain at 1.4.0rc2 . Use 1.4.0rc2.post1 when installing the Python package. The wheel-only patch removes a direct Git dependency that prevented PyPI publication ( #21128 ) and updates the Boost download mirror used during builds ( #21133 ). Patched wheel source: v1.4.0rc2.post1 , commit 43f8f70da6415a3b06f91f9ebaa4fb7611ab62cc . Highlights Known Issues Tensor-parallel serving with RPC orchestration may hang during model initialization when reusing an MPI worker pool across threads. Model Support Add Cosmos3-Edge Reasoner support for visual generation workloads #20307 Add GLM-5.2 NVFP4 low-latency decode on Rubin through Modeling V2 #20517 Enable MiniMax-M3 on Rubin with NVFP4 KV exemptions and paged FMHA #20167 Expand Qwen3.8-Flash-Next Modeling V2 support for MTP, video, and quantized KV caches #20276 Add SM103 Modeling V2 defaults for GPT-OSS-120B and DeepSeek-R1-0528 NVFP4 #20267 Qualify dense Phi3 models for ModelExpress integration #19997 Support static FP8 Cosmos3 parallelism and four-step distilled checkpoints #20007 Support FLUX.1-dev static NVFP4 with per-tensor FP8 attention on SM103 #18396 API Migrate LlmRequest fields from C++ to Python (BREAK",
       "first_observed_utc": "2026-11-13T07:07:10Z",
       "headline": "v1.4.0rc2",
-      "last_observed_utc": "2026-12-10T06:01:03Z",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-28T15:51:34Z",
@@ -1605,7 +1412,7 @@
       "excerpt": "Bitcoin Core version 29.5 is now available from: https://bitcoincore.org/bin/bitcoin-core-29.5/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.5.md Do not use the links provided by GitHub. Use the above download links instead, as they are guaranteed to be generated deterministically and signed.",
       "first_observed_utc": "2026-11-12T20:01:26Z",
       "headline": "Bitcoin Core 29.5",
-      "last_observed_utc": "2026-12-10T06:00:47Z",
+      "last_observed_utc": "2026-12-10T06:53:39Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1630,7 +1437,7 @@
       "excerpt": "Bitcoin Core version 30.4 is now available from: https://bitcoincore.org/bin/bitcoin-core-30.4/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.4.md Do not use the links provided by GitHub. Use the above download links instead, as they are guaranteed to be generated deterministically and signed.",
       "first_observed_utc": "2026-11-12T20:01:26Z",
       "headline": "Bitcoin Core 30.4",
-      "last_observed_utc": "2026-12-10T06:00:47Z",
+      "last_observed_utc": "2026-12-10T06:53:39Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1655,7 +1462,7 @@
       "excerpt": "Bitcoin Core version 31.2 is now available from: https://bitcoincore.org/bin/bitcoin-core-31.2/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.2.md Do not use the links provided by GitHub. Use the above download links instead, as they are guaranteed to be generated deterministically and signed.",
       "first_observed_utc": "2026-11-12T20:01:26Z",
       "headline": "Bitcoin Core 31.2",
-      "last_observed_utc": "2026-12-10T06:00:47Z",
+      "last_observed_utc": "2026-12-10T06:53:39Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1680,7 +1487,7 @@
       "excerpt": "Bitcoin Core version 32.1 is now available from: https://bitcoincore.org/bin/bitcoin-core-32.1/ For the release notes please see the git repository: https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-32.1.md Do not use the links provided by GitHub. Use the above download links instead, as they are guaranteed to be generated deterministically and signed.",
       "first_observed_utc": "2026-11-12T20:01:26Z",
       "headline": "Bitcoin Core 32.1",
-      "last_observed_utc": "2026-12-10T06:00:47Z",
+      "last_observed_utc": "2026-12-10T06:53:39Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1703,7 +1510,7 @@
       "excerpt": "Letter from the Chancellor to the Governor",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "Remit for the Monetary Policy Committee - October 2026",
-      "last_observed_utc": "2026-12-10T06:01:05Z",
+      "last_observed_utc": "2026-12-10T06:53:53Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-10-28T14:16:49Z",
@@ -1726,7 +1533,7 @@
       "excerpt": "Overview Enhancements to checks to improve security and stability of operation. What's New Stricter checks around decoding. Changelog Bug Fixes eval: check decoding while generating Protocol Upgrade This release does not contain a protocol upgrade. Additional Resources Developer Portal Discord",
       "first_observed_utc": "2026-11-12T20:05:45Z",
       "headline": "Algorand 5.0.5",
-      "last_observed_utc": "2026-12-10T06:00:52Z",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
       "match_methods": {
         "4030": "FULL_NAME"
       },
@@ -1737,6 +1544,203 @@
         "algorand_releases"
       ],
       "url": "https://github.com/algorand/go-algorand/releases/tag/v5.0.5-stable"
+    },
+    {
+      "cmc_ids": [
+        4030
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2e8c409e52bd1c8cd291dabc",
+      "excerpt": "Overview Enhancements to checks to improve security and stability of operation. What's New Stricter checks around decoding. Changelog Bug Fixes eval: check decoding while generating Protocol Upgrade This release does not contain a protocol upgrade. Additional Resources Developer Portal Discord",
+      "first_observed_utc": "2026-11-12T20:05:45Z",
+      "headline": "Algorand BetaNet 5.0.5",
+      "last_observed_utc": "2026-12-10T06:53:43Z",
+      "match_methods": {
+        "4030": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-28T14:04:10Z",
+      "source_id": "algorand_releases",
+      "source_ids": [
+        "algorand_releases"
+      ],
+      "url": "https://github.com/algorand/go-algorand/releases/tag/v5.0.5-beta"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d1a17095163e0d1554f23b21",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "qlog-0.18.2",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-28T10:24:23Z",
+      "source_id": "cloudflare_quiche_releases",
+      "source_ids": [
+        "cloudflare_quiche_releases"
+      ],
+      "url": "https://github.com/cloudflare/quiche/releases/tag/qlog-0.18.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "7a2ed6a0aa16fafec7eebf23",
+      "excerpt": "Protocol This release introduces protocol version 39 On testnet , this protocol version can be enabled no earlier than 2026-10-28 19:23 UTC (start of epoch 710). Please ensure that you update your validators before this epoch change. Otherwise, if the upgrade threshold is reached, the protocol will remove you from the committee, and both you and your delegators will lose rewards. #13131 : From protocol version 39 on devnet and testnet, random beacon DKG that misses its timeout round keeps running and can enable randomness again mid-epoch instead of disabling it for the rest of the epoch. #13169 : Protocol version 39 enables consensus_dedup_only_recorded_messages on all chains. A consensus message is skipped as a duplicate only of an earlier message with the same key that was recorded as processed or, in the same commit, passed verification, so all validators reach the same decision about a later copy of a dropped message. #13300 : Raise the minimum validator joining stake to 6M IOTA, the low stake threshold to 5.5M IOTA and the very low stake threshold to 5M IOTA. #13285 : From protocol version 39, a multisig whose committee mixes Ed25519 with other key schemes is only accepted when every committee member has signed. #13308 : groth16::prepare_verifying_key and groth16::verify_gro",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "[Testnet] v1.35.1-rc",
+      "last_observed_utc": "2026-12-10T06:53:50Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-28T09:34:59Z",
+      "source_id": "iota_releases",
+      "source_ids": [
+        "iota_releases"
+      ],
+      "url": "https://github.com/iotaledger/iota/releases/tag/v1.35.1-rc"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2ce7dad582148582571675bd",
+      "excerpt": "Signed-off-by: Sharabesh Jayaraman 338298191+sharabeshj-nvda@users.noreply.github.com (cherry picked from commit eb6fc51 ) Signed-off-by: Yanchao Lu yanchaol@nvidia.com",
+      "first_observed_utc": "2026-11-13T07:07:10Z",
+      "headline": "v1.4.0rc2.post1: [TRTLLM-17383][infra] Download Boost from AWS Artifactory (#21133)",
+      "last_observed_utc": "2026-12-10T06:53:52Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-28T05:29:36Z",
+      "source_id": "nvidia_ai_releases",
+      "source_ids": [
+        "nvidia_ai_releases"
+      ],
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc2.post1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "839d627204e1f5d78266054f",
+      "excerpt": "This is a mainnet ready release. Improved snapshot download peer selection during validator boot GUI now shows vote count on the slot carrying the cert instead of the slot being voted on Improved block packing performance by eagerly dropping expired transactions Fix a rare issue that can cause the validator to crash at the epoch boundary Improved connection reliability for voting validators Increase default [layout] shred_tile_count to 2",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "Firedancer Mainnet Release v26.10.5",
+      "last_observed_utc": "2026-12-10T06:53:44Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-27T22:57:30Z",
+      "source_id": "solana_firedancer_releases",
+      "source_ids": [
+        "solana_firedancer_releases"
+      ],
+      "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.5"
+    },
+    {
+      "cmc_ids": [
+        21794
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "4e8301466f4de8d4dad70f57",
+      "excerpt": "Hotfix Release This is a private hotfix. The source code is not available yet. Please use the attached binaries or upgrade using the docker image. Who should upgrade Validators : YES Fullnodes : Recommended Hotfix commit: 86d46b530e4e75b0c9474f0c0b6e6b0009fcbd12",
+      "first_observed_utc": "2026-11-12T20:01:56Z",
+      "headline": "[Testnet] Aptos Node Release v1.49.7-hotfix-rc",
+      "last_observed_utc": "2026-12-10T06:53:40Z",
+      "match_methods": {
+        "21794": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-27T22:51:15Z",
+      "source_id": "aptos_releases",
+      "source_ids": [
+        "aptos_releases"
+      ],
+      "url": "https://github.com/aptos-labs/aptos-core/releases/tag/aptos-node-v1.49.7-hotfix-rc"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "8448a82bae21b02da62e629c",
+      "excerpt": "Credit default swaps are back in vogue amid fears of a debt disaster",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "In an AI blow-up, would insurance pay out?",
+      "last_observed_utc": "2026-12-10T06:53:54Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-27T22:26:42Z",
+      "source_id": "economist_finance",
+      "source_ids": [
+        "economist_finance"
+      ],
+      "url": "https://www.economist.com/finance-and-economics/2026/10/27/in-an-ai-blow-up-would-insurance-pay-out"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d72775a73064aaa987fda780",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:04Z",
+      "headline": "Build specialized multimodal models with LFM3",
+      "last_observed_utc": "2026-12-10T06:53:46Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-27T17:16:52Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "091e211a9137e396d1581d8d",
+      "excerpt": "Upcoming On-chain Proposals 1. Adopting USDG as a Core Strategic Initiative for the ArbitrumDAO With Arbitrum joining the Global Dollar Network (resulting in the USDG being live on Arbitrum), Entropy proposes a coordinated effort across the Arbitrum Aligned Entities to grow USDG adoption, so that the DAO becomes the steward of USDG’s growth on Arbitrum and the recipient of the associated economic value. Accordingly, this proposal seeks approval to: Bolster the DRIP budget with an additional 100M ARB from the DAO treasury, adjust the season structure, broaden the program’s permitted activities, and extend its timeline Enable the ATMC to deploy assets in support of USDG growth, under the existing OAT oversight and AF custody Route AEP fees, net of the 20% allocated to the Arbitrum Developer Guild, to the TM Portfolio, and authorize the ATMC to convert them into USDG Confirm the USDG initiative as a Special Project under Entropy’s existing Year 2-3 scope of work Voting starts on October 29. 2. Transfer 1,800 ETH from the Treasury to the Arbitrum Developer Guild & ATMC’s ETH Treasury Strategies Entropy proposes to transfer ~1,714 ETH accrued from Sequencer revenue to the TM Portfolio, helping reinitiate its covered call strategy; and ~86 ETH accrued from Timeboost and PGA revenue to ",
+      "first_observed_utc": "2026-11-12T20:05:48Z",
+      "headline": "27 October, 2026 - Roundup of Active/Upcoming Votes",
+      "last_observed_utc": "2026-12-10T06:53:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-10-27T13:49:28Z",
+      "source_id": "arbitrum_governance",
+      "source_ids": [
+        "arbitrum_governance"
+      ],
+      "url": "https://forum.arbitrum.foundation/t/27-october-2026-roundup-of-active-upcoming-votes/31622"
     }
   ]
 }
