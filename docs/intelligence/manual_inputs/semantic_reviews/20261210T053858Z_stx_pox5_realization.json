@@ -1,0 +1,90 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261210T053858Z_stx_pox5_realization",
+  "source_cutoff_utc": "2026-12-09T19:28:56Z",
+  "review_scope": "PROPOSAL_RATIFIED_AND_MAINNET_USE_CONFIRMED; QUANTITY_SNAPSHOT_RECONCILIATION_OPEN",
+  "claim_reviews": [
+    {
+      "event_id": "MC:95c37ccef6805c12ae83c5",
+      "cmc_id": 4847,
+      "candidate_snapshot": {
+        "event_id": "MC:95c37ccef6805c12ae83c5",
+        "cmc_id": 4847,
+        "category": "TOKENOMICS",
+        "title": "Introducing the Bitcoin Staking SIP v1 Draft",
+        "source_url": "https://forum.stacks.org/t/introducing-the-bitcoin-staking-sip-v1-draft/18862",
+        "source_excerpt": "Following up on sharing the Bitcoin Staking whitepaper last month, SIP authors have put together a first draft of the PoX-5 SIP - the formal proposal to bring Bitcoin Staking to the network. This post introduces the SIP, summarizes why Bitcoin Staking is the right mechanism to anchor Bitcoin capital on Stacks, and covers some important requirements for Staking that include a change to the STX emission schedule. Bitcoin is the largest pool of capital in crypto, near $1.57 trillion (Bybit, May 2026), yet less than 1% of supply earns any yield, against 19% to 67% on major proof-of-stake networks. Closing even part of that gap is the largest capi",
+        "publication_utc": "2026-06-03T20:00:21Z",
+        "first_observed_utc": "2026-11-13T07:07:02Z"
+      },
+      "reviewed_utc": "2026-12-10T05:38:58Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "PARTIALLY_CORROBORATED",
+      "reason": "The June candidate has since become ratified SIP-045 and deployed PoX-5. The SIP pairs self-custodial BTC timelocks with STX locks; miner BTC bids fund rewards; issuance returns to 1,000 STX/block from 500. 3% target and bootstrap parameters are Endowment-set, not guaranteed; SIP flags STX/BTC reward reflexivity. A 14d recap reports 230 BTC, 3.57m STX, 0.28 BTC rewards. Other official sources report 250 BTC at launch and later 220 (or 225) bonded against 230 capacity. Current explorer shows 2,780.3 BTC across four active bonds and on-chain rewards.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "SIP-045 formal specification",
+          "url": "https://github.com/stacksgov/sips/blob/main/sips/sip-045/sip-045-pox-5-bitcoin-staking.md",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Ratified SIP-045 pairs a self-custodial BTC timelock with STX lock for BTC yield, restores 1,000 STX/block from 500, and describes 3% target APY / bootstrap parameters as Endowment-set. Rewards flow from miner bids; fees are the intended long-run source, and the SIP flags reflexivity if lower STX price weakens miner bids and BTC rewards.",
+          "document_sha256": "6f64be64a3f7322a6253f35a68c6571f68837e7b7048a9fad07dc89d43e2d7c0",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Stacks Labs launch",
+          "url": "https://www.stacks.co/blog/the-genesis-bond-is-live-institutions-begin-bitcoin-staking-on-stacks",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "10 Sep 2026 launch article: four institutions bonded BTC; article says 250 BTC at launch; BTC timelocked on Bitcoin L1; weekly BTC rewards expected through PoX.",
+          "document_sha256": "ad3582cd76c35bc9b9ac20c662e93dea86b0df519dd940a08db4697c08b06a21",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Stacks Labs 14-day recap",
+          "url": "https://www.stacks.co/blog/bitcoin-staking-on-stacks-early-data-14-day-bond-recap",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "25 Sep 2026: first 14 days reported 230 BTC bonded with 3.57m STX and 0.28 BTC rewards from miners.",
+          "document_sha256": "77e84dd7649c396231ca894d2df6e3fa245a120ba6e4d281ee3ffc7879726240",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Stacks bond reports",
+          "url": "https://www.stacks.co/bond-reports",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Genesis Bond capacity sold out at 230 BTC, but Bond 1 bonded value listed as 220 BTC; Bond 2 later sold out at 505 BTC, 483 BTC through pooled StackingDAO.",
+          "document_sha256": "5f139b844aef6d828b488b5f41bcd70462bfb9788f7d76eec4194e6b510504aa",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "CHAIN_EXPLORER",
+          "publisher": "Stacks Explorer",
+          "url": "https://explorer.stacks.co/staking",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "10 Dec observation: 2,780.3 BTC across four active bonds; 1,045 BTC confirmed enrollments within current bond; activity showed Genesis reward credits and 5 BTC early release.",
+          "document_sha256": "8df04d86a7ba42044e6b2a29000e24e7b24efb17d30dbf856be9f258f0e470e7",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        }
+      ],
+      "exact_confirmed_claim": "PoX-5/SIP-045 progressed from draft to ratification and mainnet use. Official sources record bonded BTC/STX and reward credits; current explorer reports 2,780.3 BTC across four active bonds. Genesis values conflict (250, 230, 225/220 BTC) and remain unresolved.",
+      "independence_rationale": "Formal SIP records activation and vote audit against Stacks/Bitcoin chains; Stacks Labs reports staged launch/use; Stacks Explorer separately exposes confirmed enrollment and rewards. This confirms implementation/use but not consistent public quantity snapshots.",
+      "economic_mechanism": "BTC is timelocked on L1 and paired with STX; miners' PoX bids fund BTC rewards. First 14d pairing implies ~15,522 STX/BTC. 0.28 BTC is ~0.122% of 230 BTC over 14d (~3.18% simple annualized only as arithmetic). SIP also changes STX issuance; long-run fee flywheel remains an objective, with Endowment bootstrap controls and reflexivity risk.",
+      "uncertainty": "3% target not guaranteed. Launch/recap/later-bond amounts 250/230/225/220 are unreconciled and could mix gross/capacity/net but unproven. Current explorer state is time-sensitive; PoX-6 not yet evidenced. No price effect inferred.",
+      "unresolved_contradiction": true,
+      "asserts_execution": true,
+      "execution_reference": "https://explorer.stacks.co/staking",
+      "gate_matches_material_claim": true,
+      "gate_scope": "PROPOSAL_RATIFIED_AND_MAINNET_USE_CONFIRMED; QUANTITY_SNAPSHOT_RECONCILIATION_OPEN",
+      "gate_scope_rationale": "PoX-5/SIP-045 progressed from draft to ratification and mainnet use. Official sources record bonded BTC/STX and reward credits; current explorer reports 2,780.3 BTC across four active bonds. Genesis values conflict (250, 230, 225/220 BTC) and remain unresolved."
+    }
+  ],
+  "asset_searches": []
+}
