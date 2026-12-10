@@ -1,0 +1,79 @@
+{
+  "schema_version": "cmc100-semantic-review-batch-v1",
+  "batch_id": "20261210T053858Z_gt_q3_burn",
+  "source_cutoff_utc": "2026-12-09T19:28:56Z",
+  "review_scope": "ISSUER_DISCLOSURE_ONLY; ONCHAIN_EXECUTION_UNRESOLVED",
+  "claim_reviews": [
+    {
+      "event_id": "MC:552fc067e948639f716036",
+      "cmc_id": 4269,
+      "candidate_snapshot": {
+        "event_id": "MC:552fc067e948639f716036",
+        "cmc_id": 4269,
+        "category": "TOKENOMICS",
+        "title": "GateToken Q3 2026 burn disclosure",
+        "source_url": "https://www.gate.com/it/announcements/article/102086",
+        "source_excerpt": "Gate's Q3 notice reports a transfer of 1,987,321.243152 GT to its burn address, with cumulative burns of 191,934,541 tokens against original supply of 300 million. It identifies Ethereum transaction 0x4d0e1a6c996f1e9720a1b87f9d12999eee65f0ee83c7f61456fc5992b03cb5e2. The issuer reports an October 5 publication at 06:10 UTC. Transaction status and exact transfer log require independent verification.",
+        "publication_utc": "2026-10-05T06:10:00Z",
+        "first_observed_utc": "2026-12-08T11:08:27Z"
+      },
+      "reviewed_utc": "2026-12-10T05:38:58Z",
+      "reviewer": "chatgpt_manual",
+      "level": "INDEPENDENT_REVIEW",
+      "disposition": "SOURCE_ASSERTION_UNRESOLVED",
+      "reason": "The Q3 notice claims the named burn, while Gate's dashboard and Q2 notice support internal arithmetic. Q3 volume is 22.7% below Q2; it is 0.662% of initial supply and about 1.90% of Gate-reported circulation. Cumulative 191.935m/300m = 63.98%. The linked Etherscan page was inaccessible, so the transfer is not independently confirmed.",
+      "sources": [
+        {
+          "role": "PRIMARY",
+          "publisher": "Gate Q3 notice",
+          "url": "https://www.gate.com/it/announcements/article/102086",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "5 Oct 2026: 1,987,321.2431520 GT sent to burn address; claimed value >$22.35m; cumulative 191,934,541 GT against 300m initial supply; linked tx 0x4d0e1a6c996f1e9720a1b87f9d12999eee65f0ee83c7f61456fc5992b03cb5e2.",
+          "document_sha256": "ffc231f408d4f79f8d25217793a7d3e568570d0ce8fa0f316a7ee7703a793014",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Gate Q2 notice",
+          "url": "https://www.gate.com/it/announcements/article/100511",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Q2 2026: 2,570,063.3829548 GT burned; cumulative total 189,947,219; reported value >$17.75m.",
+          "document_sha256": "fa010a205ca250d0b5c5ebc89d0eb32fa0ba968a5f577da33215af9bcddce408",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Gate GT dashboard",
+          "url": "https://www.gate.com/gt",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Observed 10 Dec 2026: circulating supply 104,739,123; cumulative burned 191,934,540; burn address 0x2b8F8d19F5ba3bEc5B44dEDeD3818a427895f308. Circulating includes spot, cold storage, on-chain staking, and PoS mining.",
+          "document_sha256": "002301e994179028e89ad67f738ae45169b1a7bdb4452d65239a1a885f057c01",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        },
+        {
+          "role": "PRIMARY",
+          "publisher": "Gate Learn burn model",
+          "url": "https://www.gate.com/learn/articles/gatetoken-gt-issuance-and-burn-mechanism/16744",
+          "access_status": "BODY_READ",
+          "observed_utc": "2026-12-10T05:38:58Z",
+          "exact_claim_evidence": "Gate says historically a portion of quarterly profits, mainly net trading-fee income, funds buybacks and on-chain burns; it describes around 20% historically. This does not establish Q3 2026 source-of-funds or revenue.",
+          "document_sha256": "730014f46ec7a74e50b9567ff5d8aa83e2fdd4f52624ce6d9fcf1ef91c1f0cb9",
+          "capture_representation": "SHA-256 of exact selected text excerpt recorded here; reader exposed source text, not raw HTML."
+        }
+      ],
+      "exact_confirmed_claim": "Gate published a Q3 notice claiming a 1,987,321.243152 GT burn and cumulative burns of 191,934,541 GT. Its cumulative ratio is 63.98% of initial 300m; Q3 volume declined 22.7% vs Q2. Transaction execution is unresolved.",
+      "independence_rationale": "All sources with amounts, supply definitions, and burn-model claims are Gate-published. A transaction hash and burn address are supplied, but explorer receipt/logs could not be inspected.",
+      "economic_mechanism": "Gate says historical buybacks are funded from part of platform profits, mainly net trading fees. Q3 token amount declined while its reported USD valuation rose; USD headline does not demonstrate a rising buyback budget. No price effect or holder payout follows mechanically.",
+      "uncertainty": "On-chain receipt, GT contract, balance delta, source of funds and Q3 revenue are unchecked. Gate's circulation is a publisher-defined aggregate.",
+      "unresolved_contradiction": true,
+      "asserts_execution": false,
+      "gate_matches_material_claim": false,
+      "gate_scope": "ISSUER_DISCLOSURE_ONLY; ONCHAIN_EXECUTION_UNRESOLVED",
+      "gate_scope_rationale": "Gate published a Q3 notice claiming a 1,987,321.243152 GT burn and cumulative burns of 191,934,541 GT. Its cumulative ratio is 63.98% of initial 300m; Q3 volume declined 22.7% vs Q2. Transaction execution is unresolved."
+    }
+  ],
+  "asset_searches": []
+}
