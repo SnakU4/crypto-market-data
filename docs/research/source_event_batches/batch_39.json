@@ -1,442 +1,6 @@
 {
-  "capture_utc": "2026-12-11T08:32:35Z",
+  "capture_utc": "2026-12-14T07:03:24Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b7680ded29bf18cb308fabf4",
-      "excerpt": "1.17.0 (2022-12-28) Features add additional flashloan scenario ( 8888093 ) add unit test for reserve configuration ( 49d0f4e ) bump to beta version ( 348ce20 ) enable and disable flashloans ( bb62572 ) remove borrow enabled requirement ( 8b9221b ) switch bit used for flashloan enabled ( 748818f ) updated price oracle sentinel interface ( 0457e71 ) updates and tests ( 8d12d79 ) Bug Fixes Add license to L2Pool contract ( #765 ) ( 56fd7ba ) add validation to simpleFlashLoan ( bf652c2 ) Avoid emitting events when balanceIncrease is zero ( #745 ) ( 43f34c9 ) Capitalize license name of contracts ( fba69f0 ) CEI to fix reentrancy risk with reentrant tokens (eg ERC777) ( #704 ) ( 7fbdc6e ) check revert msg and event emission ( 284b492 ) Complete interfaces of IReserveInterestRateStrategy and IPoolDataProvider ( #766 ) ( a00dda8 ) Fix condition of full liquidation of collateral ( #753 ) ( 56bcf5d ) Fix docs param in burnScaled ( 6b504d4 ) Fix param of IAToken function ( 1cb9ba1 ) Fix test of inaccuracy when liquidationProtocolFee is on ( 7d8b7bf ) Fix typo in docs ( #752 ) ( 9ccb1ab ) Install the last package of periphery for the rewards contract update ( 066259a ) make InterestRateStrategy contract inheritable ( d06f8f2 ) make InterestRateStrategy contract inheritable ( 0311475 ) Make tr",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "v1.17.0",
-      "last_observed_utc": "2026-12-11T08:32:40Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2022-12-28T16:05:42Z",
-      "source_id": "aave_v3_releases",
-      "source_ids": [
-        "aave_v3_releases"
-      ],
-      "url": "https://github.com/aave/aave-v3-core/releases/tag/v1.17.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "fb5d18f1705d5f45aa1901b0",
-      "excerpt": "1.16.2 (2022-07-28) Features bump ci node.js to 16 ( 82a11d2 ) set to hardhat 2.10.0 and ethers to 5.6.9 ( 9b50898 ) Bug Fixes dependencies ( f844a45 ) load market test data correctly, fix atoken/debt token names ( 72d1264 ) remove npm ci cache, bump gas reporter to fixed version 1.0.8 set ethers to fixed version 5.6.1 ( bbb2dfd ) upgrade periphery and deploy library to latest version ( 902b48a ) use ethers 5.5.3 to prevent different @ethersproject/bignumber version ( 5411930 ) Miscellaneous Chores release 1.16.2 ( 32901d1 )",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "v1.16.2",
-      "last_observed_utc": "2026-12-11T08:32:40Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2022-08-01T08:29:37Z",
-      "source_id": "aave_v3_releases",
-      "source_ids": [
-        "aave_v3_releases"
-      ],
-      "url": "https://github.com/aave/aave-v3-core/releases/tag/v1.16.2"
-    },
-    {
-      "cmc_ids": [
-        74
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "03d2a5fd7a89fb8ab62e4980",
-      "excerpt": "This is a new minor version release, including important security updates and changes to network efficiency. All Dogecoin Core users - miners, services, relay operators and wallet users - are strongly recommended to upgrade. A full description of all changes is available in the release notes Security-related fixes This release contains multiple security related fixes: The alert system has been removed and processing of alert messages has been disabled The transaction download system has been made more reliable The protocol implementation has been amended to reject buggy or malformed messages Memory management in events of high network traffic or when connected to extremely slow peers has been improved Fee Recommendation This release changes the recommended dust limit for all participants on the Dogecoin network from 1 DOGE to 0.01 DOGE . The full recommendation can be found in the documentation . Breaking changes The behavior of the dumpwallet and backupwallet RPC methods, to exclusively write to the directory specified by -backupdir and no longer overwrite files The maximum number of addnode records that a node will track has been limited to 800 New features A new RPC method, liststucktransactions has been added to help wallet operators identify if any transactions are stuck (ha",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "Dogecoin Core 1.14.6",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
-      "match_methods": {
-        "74": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2022-07-20T23:58:01Z",
-      "source_id": "doge_releases",
-      "source_ids": [
-        "doge_releases"
-      ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.6"
-    },
-    {
-      "cmc_ids": [
-        74
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "03642337c904f00d780d6578",
-      "excerpt": "This is a new minor version release, including important security updates and changes to network policies. All Dogecoin Core users, miners, services, relay operators and wallet users are strongly recommended to upgrade. This release can be installed over an existing 1.14 installation seamlessly, without the need for uninstallation, re-indexation or re-download. Simply shut down your running Dogecoin-QT or dogecoind, perform the installation and restart your node. Important Security Updates This release contains fixes for 2 high severity vulnerabilities that affect most Dogecoin Core users: Remote Code Execution in Dogecoin QT ( CVE-2021-3401 ) Sensitive Information Exposure on Unix platforms ( CVE-2019-15947 ) Dogecoin QT (Graphical User Interface) users on all platforms and wallet users on the Linux platform are urged to please update their installations to this version immediately , to prevent malicious actors from exploiting these vulnerabilities. Fee Reductions This release finalizes a new minimum fee recommendation for all participants on the Dogecoin network, following the reduction of relay and mining defaults in 1.14.4. With this release, the minimum fees when creating transactions are recommended to be as follows: the recommended minimum transaction fee is 0.01 DOGE/kb, ",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "Dogecoin Core 1.14.5",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
-      "match_methods": {
-        "74": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-11-08T18:52:11Z",
-      "source_id": "doge_releases",
-      "source_ids": [
-        "doge_releases"
-      ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.5"
-    },
-    {
-      "cmc_ids": [
-        74
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9bf9fe46999595e3a7988be3",
-      "excerpt": "This is a new minor version release, including various bugfixes and performance improvements. It is a recommended update for all users. This release can be installed over an existing 1.14 installation seamlessly, without the need for uninstallation, re-indexation or re-download. Simply shut down your running Dogecoin-QT or dogecoind, perform the installation and restart your node. Enabling Future Fee Reductions Prepares the network for a reduction of the recommended fees by reducing the default fee requirement 1000x for transaction relay and 100x for mining. At the same time it increases freedom for miner, wallet and node operators to agree on fees regardless of defaults coded into the Dogecoin Core software by solidifying fine-grained controls for operators to deviate from built-in defaults. This realizes the first part of a two-stage update to lower the fee recommendation - a followup release will implement the lower fee recommendation, once the network has adapted to the relay defaults introduced with this version of Dogecoin Core. Synchronization Improvements Removes a bug in the network layer where a 1.14 node would open many parallel requests for headers to its peers, increasing the total data transferred during initial block download up to 50 times the required data, per p",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "Dogecoin Core 1.14.4",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
-      "match_methods": {
-        "74": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-08-21T00:30:41Z",
-      "source_id": "doge_releases",
-      "source_ids": [
-        "doge_releases"
-      ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.4"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "da1e93464fe3bf3d375b4e6c",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-05-04T16:46:59Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "002fd3b0fec6d08e3aec439d",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-rc.2",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-04-20T15:29:10Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-rc.2"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "444e1d9e3eb0513ab911513c",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-rc.1",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-31T18:34:02Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-rc.1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "bb02cec017d1c7f3945f66cf",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-rc.0",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-22T21:08:47Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-rc.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "bd6946e326d28c8bfabb4909",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-beta.10",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-12T20:28:38Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-beta.10"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "22a00beb1bc96b59204f6164",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-beta.9",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-05T18:24:44Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-beta.9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b69a4600c8b0ca185a28ec09",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-beta.8",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-05T16:46:46Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-beta.8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a037e48cee3b5efd848b5ac7",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-beta.7",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-01T20:06:25Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-beta.7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "67e3e8e446e3865a4cce6647",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-beta.6",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-01T16:33:56Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-beta.6"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cb4386504b93e1017278b15b",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v1.0.0-beta.5",
-      "last_observed_utc": "2026-12-11T08:32:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-03-01T14:50:04Z",
-      "source_id": "uniswap_v3_releases",
-      "source_ids": [
-        "uniswap_v3_releases"
-      ],
-      "url": "https://github.com/Uniswap/v3-core/releases/tag/v1.0.0-beta.5"
-    },
-    {
-      "cmc_ids": [
-        74
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1f4d29cc6d2514777052cd68",
-      "excerpt": "This is a new minor update that includes important performance improvements. It is a strongly recommended update for everyone. This release can be installed over an existing 1.14 installation seamlessly, without the need for uninstallation, re-indexation or re-download. Simply shut down your running Dogecoin-QT or dogecoind, perform the installation and restart your node. Improve synchronization speed Significantly improves the speed at which a node can upload blocks, by removing expensive integrity checks that were performed each time a block is sent to another node. When a block is received and during rescans of the locally stored blockchain, the checks are still performed. Reduce default mempool expiry time Reduces the default time that transactions are cached in the mempool from 336 hours to 24 hours. This default setting can be overridden with the -mempoolexpiry parameter by individual node operators to a value (expressed in hours) that makes the most sense for the use cases the node serves. Other changes and improvements Increase block download timeouts Add size_on_disk, prune_target_size, automatic_pruning to getblockchaininfo Add query options to listunspent RPC call Set BIP65 softfork heights in chainparams.cpp. Update package links for OSX cross compilation. Change IPC ",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "Dogecoin Core 1.14.3",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
-      "match_methods": {
-        "74": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2021-02-28T21:14:19Z",
-      "source_id": "doge_releases",
-      "source_ids": [
-        "doge_releases"
-      ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.3"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f9e65736e7704de689345f83",
-      "excerpt": "Applies the patch discussed on Comradery and this notebook . People could use flash loans to manipulate speeds, so we require externally owned accounts in order to poke. People are farming in whichever market they can pay the most interest in, so we instead make speeds proportional to market size.",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "COMP Distribution Patch",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2020-06-27T16:22:17Z",
-      "source_id": "compound_releases",
-      "source_ids": [
-        "compound_releases"
-      ],
-      "url": "https://github.com/compound-finance/compound-protocol/releases/tag/v2.8.1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "802e44ee933a8d1b3c314bc5",
-      "excerpt": "This is the final release for the COMP distribution mechanism to the Comptroller. It contains the deployment configurations for mainnet, kovan, and ropsten, as well as the code changes for the protocol. Once applied, users of 'comped' markets will receive units of the Compound governance token whenever they interact with the protocol. COMP is distributed at a steady rate (controlled by the admin), and earned based on the fraction of total supply or borrow held by each user within a market, and that market's share of total interest generated. Above a certain threshold, earned COMP is automatically transferred to the user. COMP which has not yet been transferred may be claimed explicitly. This patch also adds a Reservoir contract, which will drip COMP to the Comptroller contract at a constant rate, whenever poked. The Reservoir effectively guarantees the Comptroller will have enough COMP to distribute, up to a maximum rate. The Comptroller also now tracks the entire list of markets that have ever been supported. The existing Market struct is modified to track an additional 'isComped' field.",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "COMP Distribution System",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2020-06-15T04:17:28Z",
-      "source_id": "compound_releases",
-      "source_ids": [
-        "compound_releases"
-      ],
-      "url": "https://github.com/compound-finance/compound-protocol/releases/tag/v2.8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d3f17301b0daa8fa10b1bfc3",
-      "excerpt": "This patch adds the final deployments for the COMP distribution system (aka flywheel) to mainnet, kovan, and ropsten. It includes testnet harnesses, as well as the scripts that will be used to initialize all the pre-existing borrower COMP indices. Co-authored-by: Max Wolff maxcwolff@gmail.com Co-authored-by: Geoff Hayes hayesgm@gmail.com",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "v2.7.18: Final deployments (#83)",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2020-06-09T18:06:54Z",
-      "source_id": "compound_releases",
-      "source_ids": [
-        "compound_releases"
-      ],
-      "url": "https://github.com/compound-finance/compound-protocol/releases/tag/v2.7.18"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c332e4d53b19cc994b8285e9",
-      "excerpt": "This patch adds a COMP distribution mechanism to the Comptroller. Once applied, users of 'comped' markets will receive units of the Compound governance token whenever they interact with the protocol. COMP is distributed at a steady rate (controlled by the admin), and earned based on the fraction of total supply or borrow held by each user within a market, and that market's share of total interest generated. Above a certain threshold, earned COMP is automatically transferred to the user. COMP which has not yet been transferred may be claimed explicitly. This patch also adds a Reservoir contract, which will drip COMP to the Comptroller contract at a constant rate, whenever poked. The Reservoir effectively guarantees the Comptroller will have enough COMP to distribute, up to a maximum rate. The Comptroller also now tracks the entire list of markets that have ever been supported. The existing Market struct is modified to track an additional 'isComped' field. This patch also contains configuration for connecting to a fully verifiable Kovan flywheel testnet.",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "COMP Distribution System",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2020-05-28T05:57:07Z",
-      "source_id": "compound_releases",
-      "source_ids": [
-        "compound_releases"
-      ],
-      "url": "https://github.com/compound-finance/compound-protocol/releases/tag/v2.7-alpha1.0"
-    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -448,7 +12,7 @@
       "excerpt": "This patch adds a COMP distribution mechanism to the Comptroller nicknamed the 'flywheel'. Whenever a user interacts with the protocol, the *Allowed hooks now trigger tracking of a COMP supply and borrow index, and a distribution of COMP to user's whose supply or borrow balances may have changed, proportional to the fraction of total protocol interest they have accumulated. Tracking interest between markets is accomplished via COMP 'speeds', which are a fraction of a total COMP rate being distributed, proportional to that market's share of total borrow interest (per block, at the time of recalculation). Anyone may trigger a recalculation of speeds at any time. Tracking interest for a user is accomplished via per-market indices which track the amount of COMP that should have been distributed to the market, given the COMP speeds, the total COMP rate, and the number of blocks that have elapsed since the last update. This patch also adds a Dripper, which distributes Comp (or any token) to a target (Comptroller) at some fixed rate. The goal of Dripper is to be simple and immutable. Anyone can poke the Dripper at any time to move Comp to the Comptroller as per the scheduled rate. If there is not enough Comp in the Dripper, we drip as much as we can and will try to drip the complete exp",
       "first_observed_utc": "2026-11-13T07:07:07Z",
       "headline": "audit-2.7-alpha1.0: Pre-release branch for Flywheel (#40)",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
+      "last_observed_utc": "2026-12-14T07:03:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2020-05-08T23:18:12Z",
@@ -469,7 +33,7 @@
       "excerpt": "This patch adds a COMP distribution mechanism to the Comptroller nicknamed the 'flywheel'. Whenever a user interacts with the protocol, the *Allowed hooks now trigger tracking of a COMP supply and borrow index, and a distribution of COMP to user's whose supply or borrow balances may have changed, proportional to the fraction of total protocol interest they have accumulated. Tracking interest between markets is accomplished via COMP 'speeds', which are a fraction of a total COMP rate being distributed, proportional to that market's share of total borrow interest (per block, at the time of recalculation). Anyone may trigger a recalculation of speeds at any time. Tracking interest for a user is accomplished via per-market indices which track the amount of COMP that should have been distributed to the market, given the COMP speeds, the total COMP rate, and the number of blocks that have elapsed since the last update. This patch also adds a Dripper, which distributes Comp (or any token) to a target (Comptroller) at some fixed rate. The goal of Dripper is to be simple and immutable. Anyone can poke the Dripper at any time to move Comp to the Comptroller as per the scheduled rate. If there is not enough Comp in the Dripper, we drip as much as we can and will try to drip the complete exp",
       "first_observed_utc": "2026-11-13T07:07:07Z",
       "headline": "audit-flywheel: Pre-release branch for Flywheel (#40)",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
+      "last_observed_utc": "2026-12-14T07:03:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2020-05-08T23:18:12Z",
@@ -490,7 +54,7 @@
       "excerpt": "This release includes changes to CToken in order to support listing Tether. In particular, underlying transfer fees are accounted for properly when moving underlying in and out of the CToken. This release also creates a number of small gas optimizations. The goal is to reduce about 10-20K of gas on operations by simplifying certain operations in the protocol, without significantly changing behavior. This release also includes a new deploy script and Compound Lens contract. The lens can be used for fetching data from the protocol in bulk, to cut down on web3 provider usage. Finally, this release includes a change to the DAI interest rate model to bump gapPerBlock from 0.05% to 2% . More specifically with regards to CToken changes: Remove checkTransferIn in favor of looking at the effect of transfer to handle fees, which obviates the need for checking the transfer in. Change our delegator contract to use msg.data directly, instead of re-encoding. This removes some unnecessary repacking. Reduce potentially redundant SLOADs by memoizing values. Do not re-accrue interest multiple-times per block (as the interest accrued is, by definition, zero, beyond the first transaction in a block for a given cToken). Remove localVars structs as Solidity handles more variables correctly and it clea",
       "first_observed_utc": "2026-11-13T07:07:07Z",
       "headline": "Tether, CToken gas optimizations, and a new DAI interest rate model",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
+      "last_observed_utc": "2026-12-14T07:03:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2020-04-30T17:34:16Z",
@@ -511,7 +75,7 @@
       "excerpt": "Fix scenarios for DAIInterestRateModelV2 Add a test rinkeby cUSDT using a faucet token",
       "first_observed_utc": "2026-11-13T07:07:07Z",
       "headline": "v2.7: Rinkeby cUSDT and scenario fix for DAIInterestRateModelV2 (#37)",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
+      "last_observed_utc": "2026-12-14T07:03:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2020-04-30T17:19:24Z",
@@ -532,7 +96,7 @@
       "excerpt": "This patch adds Tether support and creates a number of small gas optimizations. The goal is to reduce about 10-20K of gas on operations by simplying certain operations in the protocol, without significantly changing behavior. Specfically we: Remove checkTransferIn as the now look at the effect of transfer to handle fees, which obviates the need for check transfer in. Change our delegator contract to use msg.data directly, instead of re-encoding. This removes some unnecessary repacking. Reduce potentially redunant SLOADs by memoizing values. Do not re-accrue interest multiple-times per block (as the interest accrued is, by definition, zero, beyond the first transaction in a block for a given cToken). Remove localVars structs as Solidity handles more variables correctly and it cleans up code. In some cases, switch from CarefulMath to SafeMath (that is, revert instead of returning error codes). This is done in select places as it's technically a change of behavior and needs to be handled carefully. Add Tether to Price Oracle Proxy. Bump up to 0.5.16, but: Update Solidity 0.6.x-style contract inheritence (that is, interfaces cannot declare constants, etc)",
       "first_observed_utc": "2026-11-13T07:07:07Z",
       "headline": "audit-2.6-alpha2.0-rev: Tether Support and Gas Optimizations",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
+      "last_observed_utc": "2026-12-14T07:03:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2020-04-13T17:12:33Z",
@@ -553,7 +117,7 @@
       "excerpt": "This patch adds Tether support and creates a number of small gas optimizations. The goal is to reduce about 10-20K of gas on operations by simplying certain operations in the protocol, without significantly changing behavior. Specfically we: Remove checkTransferIn as the now look at the effect of transfer to handle fees, which obviates the need for check transfer in. Change our delegator contract to use msg.data directly, instead of re-encoding. This removes some unnecessary repacking. Reduce potentially redunant SLOADs by memoizing values. Do not re-accrue interest multiple-times per block (as the interest accrued is, by definition, zero, beyond the first transaction in a block for a given cToken). Remove localVars structs as Solidity handles more variables correctly and it cleans up code. In some cases, switch from CarefulMath to SafeMath (that is, revert instead of returning error codes). This is done in select places as it's technically a change of behavior and needs to be handled carefully. Add Tether to Price Oracle Proxy. Bump up to 0.5.16, but: Update Solidity 0.6.x-style contract inheritence (that is, interfaces cannot declare constants, etc)",
       "first_observed_utc": "2026-11-13T07:07:07Z",
       "headline": "audit-oz-tether: Tether Support and Gas Optimizations",
-      "last_observed_utc": "2026-12-11T08:32:51Z",
+      "last_observed_utc": "2026-12-14T07:03:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2020-04-13T17:12:33Z",
@@ -576,7 +140,7 @@
       "excerpt": "All users are encouraged to upgrade to this version, it includes an important bugfix to 1.14.0, and enables support for OP_CHECKLOCKTIMEVERIFY compared to pre-1.14.0. This is a bugfix release which: Reverts a change of behaviour in the getauxblock command. The target field was renamed to _target in Namecoin and this change should not have appeared in Dogecoin, for compatibility with previous mining pool configurations. This has now been corrected. Fix description of supermajority based forks in getblockchaininfo - the full block version number was used instead of just the last byte, which made it appear forks were triggered early. Change references to \"Bitcoin\" to \"Dogecoin\" - these weren't user visible, but are done for consistency. Corrects the handling of so-called dust outputs in regards to calculating fees. This fixes an issue where a change output smaller than 1 DOGE would create a transaction that was not going to be relayed. Note: We have skipped 1.14.1 as the last bug and its fix were found after 1.14.1 was tagged already.",
       "first_observed_utc": "2026-11-12T20:01:57Z",
       "headline": "Dogecoin Core 1.14.2",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
+      "last_observed_utc": "2026-12-14T07:03:28Z",
       "match_methods": {
         "74": "FULL_NAME"
       },
@@ -599,7 +163,7 @@
       "excerpt": "Fix RPC description of supermajority based forks",
       "first_observed_utc": "2026-11-12T20:01:57Z",
       "headline": "v1.14.1: Merge pull request #1601 from langerhans/1.14-supermajority-rpc",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
+      "last_observed_utc": "2026-12-14T07:03:28Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2019-07-14T18:53:40Z",
@@ -622,7 +186,7 @@
       "excerpt": "This is the long awaited Dogecoin Core 1.14! Please make sure, if you upgrade an existing version, to make a (current!) backup of your wallet.dat file! We have successfully upgraded existing wallets in our testing, but you should always keep a backup of that file regardless. This version contains a soft fork to enable BIP-65 (OP_CHECKLOCKTIMEVERIFY). The fork is locked in at 750 of the previous 1000 blocks. At 950 of the previous 1000 blocks with base version 4, the client will start to reject blocks with a base version of <= 3. For pool operates this means that they should update to the final 1.14 version once it is released asap, but at least before the fork is activated to not risk mining invalid blocks after 95% of the mined blocks are on base version 4. While this is not very relevant to end users you should still make sure to update to 1.14 final sooner than later. Updating will also enable us to continue testing with the 1.17 client, so please do so. Please note that getinfo is deprecated and will be removed in the next Dogecoin release. There are now several different commands that contain parts of that data instead. Please see the release notes for detail. Full release notes are available at https://github.com/dogecoin/dogecoin/blob/master/doc/release-notes.md",
       "first_observed_utc": "2026-11-12T20:01:57Z",
       "headline": "Dogecoin Core 1.14",
-      "last_observed_utc": "2026-12-11T08:32:41Z",
+      "last_observed_utc": "2026-12-14T07:03:28Z",
       "match_methods": {
         "74": "FULL_NAME"
       },
@@ -645,7 +209,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "review-LA1: Fix rebase conflict.",
-      "last_observed_utc": "2026-12-11T08:32:49Z",
+      "last_observed_utc": "2026-12-14T07:03:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2018-04-17T13:24:23Z",
@@ -666,7 +230,7 @@
       "excerpt": "Opam: fix installation of the functorize protocol",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "expertise-FI1",
-      "last_observed_utc": "2026-12-11T08:32:49Z",
+      "last_observed_utc": "2026-12-14T07:03:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2018-03-08T14:42:53Z",
@@ -683,11 +247,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "e96f3b8b486755a2b35d914e",
-      "excerpt": "Democrat Jake Johnson inspired a generation of Minnesota students to work on his successful campaign",
-      "first_observed_utc": "2026-12-09T19:12:16Z",
-      "headline": "Math teacher heads to Congress—with former students as part of his team",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
+      "event_id": "fd1823b461c5294c4a534161",
+      "excerpt": "But expenditures could fall this year because agencies are making fewer new grants",
+      "first_observed_utc": "2026-12-12T08:46:21Z",
+      "headline": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -695,7 +259,28 @@
       "source_ids": [
         "science_magazine_news"
       ],
-      "url": "https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team"
+      "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "cfcd0d3ae0ca9137cf9dbef1",
+      "excerpt": "Denser air and specialized anatomy may have helped some early aviators take to the skies",
+      "first_observed_utc": "2026-12-12T08:46:21Z",
+      "headline": "The early evolution of flight took a twisty path",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
+      "match_methods": {},
+      "published_time_status": "UNKNOWN",
+      "published_utc": null,
+      "source_id": "science_magazine_news",
+      "source_ids": [
+        "science_magazine_news"
+      ],
+      "url": "https://www.science.org/content/article/early-evolution-flight-took-twisty-path"
     },
     {
       "cmc_ids": [],
@@ -708,7 +293,7 @@
       "excerpt": "Find reveals the history of breadmaking extends far beyond the Near East and the Mediterranean",
       "first_observed_utc": "2026-12-11T08:32:57Z",
       "headline": "Dough! Blobs unearthed in the Amazon reveal residents made bread hundreds of years ago",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -729,7 +314,7 @@
       "excerpt": "ESMA proposes simpler EU Taxonomy reporting 29 October 2026 Issuer disclosure Sustainable finance The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its Final Report providing technical advice to the European Commission on simplifying key performance indicators under the Taxonomy Disclosures Delegated Act. ESMA recommends narrowing the mandatory operating expenditure (OpEx) KPI to non-capitalised research and development expenditure. It also proposes simpler group Taxonomy reporting, including removing the weighted-average KPI, and targeted measures to make disclosures more proportionate, clearer and easier to use. The Technical Advice was coordinated with the other European Supervisory Authorities, in particular on the voluntary use of counterparties’ OpEx information and group-level Taxonomy reporting. The proposals support ESMA’s simplification and burden reduction objectives, while focussing reporting on information that is useful for decision-making, and preserving the relevance, comparability and reliability of Taxonomy disclosures. Next steps ESMA has submitted the Final Report and its technical advice to the European Commission for consideration in its review of the Taxonomy Disclosures Delegated Act. F",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "ESMA proposes simpler EU Taxonomy reporting",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -750,7 +335,7 @@
       "excerpt": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing investment services. The exercise will look at how firms use these technologies, manage potential risks for investors, and ensure compliance with MiFID II requirements, including through appropriate governance, controls, and safeguards. It will also help ESMA and NCAs better understand the use of AI in investment services across the EU and identify emerging supervisory challenges. The CSA will focus on three areas: Use of AI in investment services. How chatbots and virtual assistants interact with clients, tools to support investment or portfolio decisions, and other applications that may affect the services investors receive. Governance and oversight. Who is responsible for AI tools and their outputs, how new uses are approved and monitored, whether staff are appropriately trained, and how firms oversee third-party or publicly available AI tools. Risks and safeguards . How",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "ESMA and national authorities to examine the use of AI in investment services",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -771,7 +356,7 @@
       "excerpt": "ESMA publishes latest edition of its newsletter 29 October 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter , covering key activities and publications from September and October 2026. This edition opens with the appointment of Carlo Comporti as ESMA’s next Chair . His appointment was confirmed by the Council of the European Union, and he will take up his position on 1 November 2026. Top news highlights include ESMA’s 2027 Annual Work Programme , setting out priorities for stronger, simpler and more integrated EU capital markets; the new Union Strategic Supervisory Priority on digital innovation; and the European Supervisory Authorities’ priorities for 2027 . Other key publications featured in this edition include: the preparations for the transition to T+1 settlement , the ESAs’ call for vigilance over external dependencies, cyber threats and private markets , ESMA’s proposals to make MiCA clearer, safer and ready for emerging services , and its second Trends, Risks and Vulnerabilities Report of 2026 . Other updates include a Memorandum of Understanding with the Securities and Exchange Board of India , ESMA’s analysis of the ",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "ESMA publishes latest edition of its newsletter",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -788,32 +373,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "80b7593b0e6944090345ee76",
-      "excerpt": "Stone blades and cracked bones reveal sophisticated teamwork in a mysterious group of our ancient relatives",
-      "first_observed_utc": "2026-12-11T08:32:57Z",
-      "headline": "Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
-      "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
-      "source_ids": [
-        "science_magazine_news"
-      ],
-      "url": "https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "7d1fecebca21a2f7ada2f6b9",
       "excerpt": "As transplants of cells’ energy generators draw investment and human trials, some warn the claims outpace the evidence",
       "first_observed_utc": "2026-12-11T08:32:57Z",
       "headline": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -830,11 +394,53 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
+      "event_id": "7b5de0c4e737fa97a22ac543",
+      "excerpt": "Robotic floats show Antarctic waters are a few years away from an acidification tipping point",
+      "first_observed_utc": "2026-12-12T08:46:21Z",
+      "headline": "Southern Ocean nears ominous shell-dissolving threshold",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
+      "match_methods": {},
+      "published_time_status": "UNKNOWN",
+      "published_utc": null,
+      "source_id": "science_magazine_news",
+      "source_ids": [
+        "science_magazine_news"
+      ],
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "77880d0561c247a8c50fea3e",
+      "excerpt": "Unusual find in naturally layered rock could give researchers a degradation-based timer to estimate the age of ancient DNA",
+      "first_observed_utc": "2026-12-12T08:46:21Z",
+      "headline": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
+      "match_methods": {},
+      "published_time_status": "UNKNOWN",
+      "published_utc": null,
+      "source_id": "science_magazine_news",
+      "source_ids": [
+        "science_magazine_news"
+      ],
+      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
       "event_id": "7496299dd39d98347eb5031d",
       "excerpt": "EU seeks nominations for stakeholder group on tokenisation standards in finance 09 November 2026 Digital Finance and Innovation The European Central Bank (ECB), together with the European Commission and the European Securities and Markets Authority (ESMA), is calling upon wholesale financial industry stakeholders to express their interest in joining the European Tokenisation Standards Group (ETSG). The group will bring together industry stakeholders to develop common standards for an interconnected tokenised financial ecosystem. The group aims to establish a framework for monitoring compliance with the agreed standards and may formulate recommendations for EU authorities on how to incentivise compliance with those standards. Its work will be market-driven and shaped by the contributions and consensus of industry stakeholders. To this end, the ETSG will be chaired by participants from the industry, with the ECB, the Commission and ESMA acting as observers. Participation in the ETSG is open to a wide range of stakeholders, including EU associations, private entities, global institutions, fintech companies and technical providers working on tokenisation or DLT-based financial services, in accordance with its mandate . Industry stakeholders and public bodies interested in joining the",
       "first_observed_utc": "2026-11-13T07:10:49Z",
       "headline": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -855,7 +461,7 @@
       "excerpt": "DRSP supervisory responsibilities remain unchanged following ESMA assessment 18 November 2026 Market data Supervision The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has finalised its annual assessment of the derogation criteria for Data Reporting Services Providers (DRSPs) . ESMA’s supervisory responsibilities for DRSPs will remain unchanged, as the ten DRSPs currently supervised by ESMA continue to exceed the relevant derogation thresholds, while the derogated DRSPs remain under the supervision of their respective national competent authorities (NCAs). The assessment is based on data from the 2025 calendar year. Next steps Following the notification of the outcome of the assessment, ESMA will continue to monitor developments and engage with NCAs and supervised entities to ensure a smooth and transparent supervisory process. Background ESMA is responsible for the authorisation and supervision of DRSPs, except for those subject to a derogation where their activities are of limited relevance for the internal market. ESMA conducts an assessment annually to ensure that supervisory responsibilities reflect the evolving relevance of DRSPs in the EU market. Press contact: Cristina Bonillo Olivares Senior Communications Officer ",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -872,32 +478,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "6cb8eda27f3d5fbf13b2efbe",
-      "excerpt": "NOAA is attaching a sensor to commercial aircraft that could fill gaps in weather and climate observations",
-      "first_observed_utc": "2026-12-10T06:01:07Z",
-      "headline": "A new way to monitor the atmosphere takes flight",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
-      "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
-      "source_ids": [
-        "science_magazine_news"
-      ],
-      "url": "https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "4feb423db6316ad39ca4454b",
       "excerpt": "Scientists likely caused the accidental release of an old virus, triggering a pandemic. But its widely cited death toll is wrong",
       "first_observed_utc": "2026-12-11T08:32:57Z",
       "headline": "Did the 1977 ‘Russian flu’ really kill 700,000 people?",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -918,7 +503,7 @@
       "excerpt": "ESMA identifies areas for improvement in intangible assets reporting 10 December 2026 Financial reporting Issuer disclosure The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, publishes More than meets the eye : A thematic study on the accounting of intangible assets in the EEA . The study identifies recurring accounting challenges and opportunities to improve how companies report intangible assets, making information clearer and more useful for investors. Drawing on financial reports prepared under the European Single Electronic Format ( ESEF ) from 2020 to 2025, case discussions, and a review of financial statement disclosures by 60 issuers across 16 EEA countries, the study finds that the importance and composition of recognised intangible assets vary across sectors and companies. ESMA encourages issuers to provide clearer, company-specific disclosures and better connect financial statements with information on research and development, technology investments, business strategies and risks. ESMA’s recommendations aim to improve reporting under the existing accounting framework, without introducing new accounting or disclosure requirements. The findings also contribute European market and enforcement evidence to the broader",
       "first_observed_utc": "2026-12-11T08:32:56Z",
       "headline": "ESMA identifies areas for improvement in intangible assets reporting",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -935,11 +520,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "397fa3de157c0707a565610b",
-      "excerpt": "ESMA streamlines several Q&As as part of simplification efforts 22 October 2026 Market Abuse MiFID - Secondary Markets Short Selling Simplification and Burden Reduction The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, has updated its Questions and Answers (Q&As) on market structure under MiFID II , the Market Abuse Regulation (MAR) and the Short Selling Regulation (SSR) , removing outdated, duplicative and no longer relevant guidance as part of its Simplification and Burden Reduction (SBR) initiative . The exercise focused on identifying Q&As that are no longer relevant due to legislative amendments that are reflected in established market practices, or that are covered by other ESMA guidance. As a result, several Q&As have been withdrawn or amended, including instances where the same issues are addressed in other ESMA publications such as supervisory briefings and opinions. The goal of the initiative is to reduce unnecessary complexity, remove obsolete guidance and ensure that ESMA's Q&As remain relevant, proportionate and consistent with the current legislative framework. Stakeholders are encouraged to refer to the updated set of Q&As together with any other ESMA guidance for the most comprehensive interpretation of the applicable rules. Fu",
-      "first_observed_utc": "2026-11-13T07:10:49Z",
-      "headline": "ESMA streamlines several Q&As as part of simplification efforts",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "event_id": "43c607b2b1cf5e40129c06ac",
+      "excerpt": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement 11 December 2026 CCP The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has today launched a Call for Evidence on the effectiveness of the Active Account Requirement . The Call for Evidence aims to gather information from market participants on how the Active Account Requirement is working in practice. This includes whether it is achieving its objectives of reducing excessive reliance on systemically important third-country central counterparties (CCPs) and strengthening the resilience of EU clearing markets. It also seeks views on complementing measures that could further enhance the Active Account Requirement framework. ESMA invites market participants, including CCPs, clearing members, their clients, and other relevant stakeholders, to share their experience and provide evidence to support its assessment of the requirement. Interested stakeholders are invited to submit their contributions by Friday, 12 February 2027 using the response form accompanying the Call for Evidence. In its interim assessment of Active Account Requirement published in July 2026, ESMA identified early signs of increased clearing activity at EU CCPs. The preliminar",
+      "first_observed_utc": "2026-12-12T08:46:20Z",
+      "headline": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -947,49 +532,7 @@
       "source_ids": [
         "esma_press"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2535bc2e59a18e2880016edc",
-      "excerpt": "Plumes at Enceladus may be evaporating surface ice, not ocean spray",
-      "first_observed_utc": "2026-12-11T08:32:57Z",
-      "headline": "New telescope data complicate search for life on Saturn’s moon",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
-      "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
-      "source_ids": [
-        "science_magazine_news"
-      ],
-      "url": "https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "20b4ee279767c3f6b2b3a8ca",
-      "excerpt": "One dose of an antibiotic can prevent disease in kids who live with a newly diagnosed patient",
-      "first_observed_utc": "2026-12-11T08:32:57Z",
-      "headline": "Simple, cheap treatment cuts cholera risk in children",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
-      "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
-      "source_ids": [
-        "science_magazine_news"
-      ],
-      "url": "https://www.science.org/content/article/simple-cheap-treatment-cuts-cholera-risk-children"
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement"
     },
     {
       "cmc_ids": [],
@@ -1002,7 +545,7 @@
       "excerpt": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents 30 November 2026 Board of Appeal Joint Committee The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) has dismissed an appeal brought by Insurance Joint-Stock Company DallBogg: Life and Health AD (DallBogg) against the European Insurance and Occupational Pensions Authority (EIOPA). The appeal concerned EIOPA’s decision on a request for public access to documents under Regulation (EC) No 1049/2001. The request related to documents exchanged between national supervisory authorities through a cooperation platform established by EIOPA, as well as related documents held by EIOPA. EIOPA had refused public access to a number of the requested documents, while granting full or partial access to others. The Board of Appeal concluded that EIOPA’s decision was adopted in accordance with the applicable legal framework and dismissed the appeal. In particular, the Board found that EIOPA could rely on the exceptions under Regulation (EC) No 1049/2001 protecting the purpose of inspections, investigations and audits, as well as an institution’s decision-making process, subject to a specific assessment of the documents concerned and the absence of ",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -1013,25 +556,29 @@
       "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa"
     },
     {
-      "cmc_ids": [],
+      "cmc_ids": [
+        27075
+      ],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "1187be64aa38bb51aa06d31d",
-      "excerpt": "New policies at some journals to restrict use of U.S. survey data helped—but other publications saw an increase",
-      "first_observed_utc": "2026-12-11T08:32:57Z",
-      "headline": "Crackdown on flimsy health survey papers makes a dent",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
-      "match_methods": {},
+      "event_id": "14360bed35b3d83950721aac",
+      "excerpt": "Mysterious blob of rock suggests how the massive volcanic eruptions behind the Great Dying came to pass",
+      "first_observed_utc": "2026-12-12T08:46:21Z",
+      "headline": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
+      "match_methods": {
+        "27075": "FULL_NAME"
+      },
       "published_time_status": "UNKNOWN",
       "published_utc": null,
       "source_id": "science_magazine_news",
       "source_ids": [
         "science_magazine_news"
       ],
-      "url": "https://www.science.org/content/article/crackdown-flimsy-health-survey-papers-makes-dent"
+      "url": "https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle"
     },
     {
       "cmc_ids": [],
@@ -1044,7 +591,7 @@
       "excerpt": "France reacts to investigation that found government underestimated radiation exposure",
       "first_observed_utc": "2026-12-11T08:32:57Z",
       "headline": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
-      "last_observed_utc": "2026-12-11T08:32:57Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -1061,11 +608,32 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
+      "event_id": "09764cb41dd1224a30beaf09",
+      "excerpt": "Marine microbes double previous speed record and move like a school of fish",
+      "first_observed_utc": "2026-12-12T08:46:21Z",
+      "headline": "Watch the world’s fastest swimming bacterium in action",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
+      "match_methods": {},
+      "published_time_status": "UNKNOWN",
+      "published_utc": null,
+      "source_id": "science_magazine_news",
+      "source_ids": [
+        "science_magazine_news"
+      ],
+      "url": "https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
       "event_id": "081007d68f85b2b1ba4a5472",
       "excerpt": "Jimmy Kvarnström appointed Vice-Chair of ESMA 10 December 2026 About ESMA Board of Supervisors Press Releases The Board of Supervisors of the European Securities and Markets Authority (ESMA) has appointed Jimmy Kvarnström as its next Vice-Chair. Mr Kvarnström is the Executive Director of Markets at the Swedish Financial Supervisory Authority (Finansinspektionen). He will serve as ESMA's Vice-Chair for a two-and-a-half-year term, from 16 December 2026 to 15 June 2029. He will be succeeding Vojtěch Belling, Executive Director of the Financial Market Regulation and International Cooperation Department at the Czech National Bank (CNB), who has completed two consecutive terms and is not eligible for reappointment. Mr. Belling will continue to serve on ESMA's Board of Supervisors as a representative of the CNB. Carlo Comporti, ESMA Chair, said: \"I am pleased to announce the appointment of Jimmy Kvarnström as ESMA's Vice-Chair. As a member of the Board of Supervisors, Jimmy has demonstrated his commitment to ESMA and brings valuable experience in financial markets and supervision. I look forward to working closely with him in his new role. I would also like to take this opportunity to also thank Vojtěch Belling for his significant contributions over the last five years to ESMA as ESMA's",
       "first_observed_utc": "2026-12-11T08:32:56Z",
       "headline": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
@@ -1086,7 +654,7 @@
       "excerpt": "New EU-wide repository brings together financial education initiatives from national financial authorities 09 December 2026 Investor protection Joint Committee The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financial supervisory authorities across the EU and EEA. The repository provides a unique overview of the approaches taken by authorities to strengthen financial literacy and offers valuable information to citizens and other stakeholders interested in learning about good practices. It includes initiatives from 29 countries from the EU and EEA covering the banking, investment, insurance and pensions sectors, implemented between 2024 and 2025. While most are aimed at consumers in general, many target specific audiences, including retail investors, older people, university students, children, families, women, and migrants. The repository highlights several trends in financial education across Europe, including: a strong focus on digital and multi-channel approaches, including social media content, podcasts, and mobile applications; the growing use of games, simulators, and other interactive tools to make learning more engaging; recurring thematic awareness campa",
       "first_observed_utc": "2026-12-09T19:12:14Z",
       "headline": "New EU-wide repository brings together financial education initiatives from national financial authorities",
-      "last_observed_utc": "2026-12-11T08:32:56Z",
+      "last_observed_utc": "2026-12-14T07:03:41Z",
       "match_methods": {},
       "published_time_status": "UNKNOWN",
       "published_utc": null,
