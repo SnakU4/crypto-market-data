@@ -1,831 +1,6 @@
 {
-  "capture_utc": "2026-12-19T20:15:49Z",
+  "capture_utc": "2026-12-19T23:52:38Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "dea0e3b8ec632ff7ba2c3057",
-      "excerpt": "2547crates.io snapshot\\n---\\n- near-async - https://crates.io/crates/…",
-      "first_observed_utc": "2026-12-07T20:50:39Z",
-      "headline": "crates-0.39.0",
-      "last_observed_utc": "2026-12-19T20:15:52Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:37:27Z",
-      "source_id": "near_releases",
-      "source_ids": [
-        "near_releases"
-      ],
-      "url": "https://github.com/near/nearcore/releases/tag/crates-0.39.0"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c4b97a779ac9a5673a41411e",
-      "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Aave V3 Core: Increase borrow cap for WETH from 1,500,000 to 1,950,000. Decrease optimalUsageRatio for USDT from 92.00% to 90.00%. Increase variableRateSlope1 for USDT from 3.50% to 3.70%. Aave V3 Prime: Reduce supply cap for wstETH from 55,000 to 50,000. Aave V3 Polygon: Reduce borrow cap for USDT0 from 30,000,000 to 19,000,000. Reduce borrow cap for USDC from 25,000,000 to 16,000,000. Reduce supply cap for WETH from 20,000 to 16,000. USDT Interest Rate Model (Aave V3 Core) The proposed change moves optimalUsageRatio on USDT from 92.00% to 90.00% and variableRateSlope1 from 3.50% to 3.70%, which aligns the USDT curve with the USDC curve on Aave V3 Core (90.00% optimal usage, 1.00% base rate, 3.70% Slope 1, 10.00% Slope 2). The base rate and Slope 2 are unchanged, so the rate at the optimal point moves from 4.50% to 4.70% APR and the rate at full utilization from 14.50% to 14.70% APR. At the current 73.7% utilization, the post-change variable borrow rate would be 4.03% APR, up from 3.80% under the current IRM. Source: LlamaRisk, December 7, 2026 Withdrawal Liquidity at the Optimal Point Instance Asset Suppl",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Risk Stewards: Cap and IRM Changes on Aave V3 / 2026.12.07",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:30:42Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-12-07/26692"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cddd0fa8ab0fa7cc34b8f362",
-      "excerpt": "CODE_COLOR: CODE_YELLOW_MAINNET RELEASE_VERSION: 2.15.0 PROTOCOL_UPGRADE: TRUE DATABASE_UPGRADE: TRUE SECURITY_UPGRADE: FALSE External contract calls 2.15 adds external contract calls ( NEP-667 ). An external call is a new kind of transaction that carries a contract's name and a payload. The contract decides in its __external_call method whether to accept the call. It then pays for the call from its own balance. Checking a signature, a nonce and an expiry, which the protocol does for a signed transaction, becomes the contract's responsibility. A wallet can therefore be a contract that checks a passkey or any other signature scheme that access keys do not support. Its owner needs no access key and no relayer to use it. The call is accepted if __external_call finishes without an error within 20 Tgas and the contract's balance covers the cost. Otherwise the call is rolled back and nobody pays. A call can also carry a state init, so a new wallet needs only a plain transfer to its universal account, and its first call installs the code. A chunk takes at most one external call per contract. A view call of __external_call simulates a call and returns its result or error. Clients send a call through send_tx . Rollback from 2.15 to 2.14 If a node has problems on 2.15, it can go back to 2.",
-      "first_observed_utc": "2026-12-07T20:50:39Z",
-      "headline": "2.15.0",
-      "last_observed_utc": "2026-12-19T20:15:52Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T14:25:35Z",
-      "source_id": "near_releases",
-      "source_ids": [
-        "near_releases"
-      ],
-      "url": "https://github.com/near/nearcore/releases/tag/2.15.0"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "LEGAL_CORPORATE"
-      ],
-      "event_id": "187040decaec9dd544fc55ee",
-      "excerpt": "Summary Certora proposes to continue as the Aave DAO’s security partner for another 12 months, from 9 November 2026 to 8 November 2027. The engagement covers the whole suite of Aave products and the current infrastructure. It is delivered by a dedicated team of 4.25 full-time equivalents (FTE) plus account and project management, covering smart contract reviews, formal verification, front-end and offchain audits, governance proposal reviews, incident response and a seat on the emergency guardian, for a total of 2,100,000 USD streamed in GHO. Motivation Certora has worked with the Aave DAO without interruption since March 2022, across four consecutive engagements approved by the DAO. Over that time we have reviewed every major Aave release, including Aave v3, GHO, the AAVE token v3, the cross-chain governance system and Aave v4, and completed more than 100 security reviews. Our role has grown with the protocol: Aave v4: involved since the design stage, in 2026 we formally verified the core v4 contracts and Stable Vaults, alongside three audit rounds. Governance: since February 2024 we have reviewed every AIP that reaches the onchain stage. Emergency response: since August 2024 we have been a signer on both the governance guardian and the protocol emergency guardian. In 2026 we hel",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "[ARFC] Certora <> Aave Security Partnership 2026–2027",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T12:05:49Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/arfc-certora-aave-security-partnership-2026-2027/26691"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "DEFI_ACTIVITY",
-        "MACRO",
-        "TOKEN_SUPPLY"
-      ],
-      "event_id": "7e56605681aafee07fbad9cc",
-      "excerpt": "This updates my January proposal ( Tokenomic: Revenue-Linked Inflation ), which is now closed. I am opening a dedicated thread, as suggested in the roadmap discussion, so that the design can be reviewed on its own. cc @qxnico @RoboMcGobo @Guinch_Roze Summary (no code) Anyone can open a revenue stream : an amount of ATOM paid to stakers and validators, block by block, over a chosen period. Each block, the chain counts real revenue (transaction fees + streams) and mints only what is missing to reach the security budget. So every ATOM of revenue replaces one minted ATOM. Automatically, with no milestone and no vote. If revenue goes down, the mint fills the gap again. This module does not create revenue. It is the pipe that brings revenue to stakers and reduces inflation by the same amount. It is a possible implementation of Proposal 3: automatic, measured on-chain, and reversible by construction. What changed since January Constant cost per block. The January version looped over all active streams. This one does not: the cost of a block is the same with one stream or one million. Minimal change to x/mint. In v1 the target is simply what x/mint would mint today. We only subtract revenue from it. Streams as payment for a service. A stream can be a subscription, not a donation (see bel",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Revenue streams that reduce inflation (updated design)",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T11:05:03Z",
-      "source_id": "cosmos_governance",
-      "source_ids": [
-        "cosmos_governance"
-      ],
-      "url": "https://forum.cosmos.network/t/revenue-streams-that-reduce-inflation-updated-design/17701"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "896066b665694041d23d7aad",
-      "excerpt": "Gaia v29.2.1 Release Notes Important v29.2.1 publishes the source of the security fixes in the binary-only v29.2.0 release. Nodes running v29.2.0 can switch to v29.2.1 at any time. There is no halt height and no governance upgrade. Blocks from height 34125530 (the v29.2.0 halt height on December 1) must be processed by v29.2.0 or v29.2.1 . A node syncing from before height 34125530 needs v29.1.0 until that height. Changelog This release includes the security fixes in CometBFT v0.38.27, Cosmos SDK v0.53.9, wasmd v0.60.11 and wasmvm v2.3.7. The binary-only v29.2.0 release was built with pre-release versions of the same fixes ( #4264 ). See the Changelog. Switching from v29.2.0 Stop gaiad . Replace the binary with v29.2.1. With Cosmovisor, replace the binary under cosmovisor/current/bin . Do not create cosmovisor/upgrades/v29.2.1 . Start gaiad . Check that gaiad version prints v29.2.1 and gaiad query wasm libwasmvm-version prints 2.3.7 . For more details, please refer to https://github.com/cosmos/gaia/blob/main/UPGRADING.md . ⚡️Download & Verification Binaries for linux and darwin are available below. You can verify all release binaries using the public verification keys and instructions provided here .",
-      "first_observed_utc": "2026-12-07T20:50:39Z",
-      "headline": "v29.2.1",
-      "last_observed_utc": "2026-12-19T20:15:52Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T09:22:19Z",
-      "source_id": "cosmos_releases",
-      "source_ids": [
-        "cosmos_releases"
-      ],
-      "url": "https://github.com/cosmos/gaia/releases/tag/v29.2.1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "47451fe7b4f03bbead1f76d1",
-      "excerpt": "Stay, Spread, Fund: one staker incentive plan for the Hub TL;DR Three changes that work as one system: STAY: Restake your rewards, get a share of a 9% pool. SPREAD: Delegate to a smaller validator that does its job, earn more. FUND: lower the community pool tax from 2% to 0.5%. The freed rewards pay for part 2, so no staker loses anything to it. Each part has its own simulator; the last section puts everything together. How to take part ? Let’s discuss one part at a time, so the thread stays readable. Each part ends with a poll: keep it, make it stronger, make it weaker, or drop it. When you vote, please reply with a short message: start with the part number (e.g. “Part 2”), say why you voted that way, and, if you can, propose a fix or a better parameter. Simulator codes are welcome: tune a simulator, copy your settings code and paste it in your reply so others can load it. The vision: ATOM has to pay the people who believe in it. Today the protocol pays everyone the same, whether they sell every reward on the day they get it, or restake for years with a small validator that votes and never goes down. The result is what Gauntlet measured: a large share of rewards ends up on exchanges, stake concentrates in a few validators, and Hub decentralization has become a meme. Foundations ",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Tokenomics : one staker incentive plan for the Hub",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T09:20:21Z",
-      "source_id": "cosmos_governance",
-      "source_ids": [
-        "cosmos_governance"
-      ],
-      "url": "https://forum.cosmos.network/t/tokenomics-one-staker-incentive-plan-for-the-hub/17700"
-    },
-    {
-      "cmc_ids": [
-        6636
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "869b0bd6b5f5fcd5917963f6",
-      "excerpt": "Hello i would like to know how can i create a polkadot token withtou code please ? Thank you 3 posts - 2 participants Read full topic",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "How to create Polkadot token without code?",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {
-        "6636": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T09:17:39Z",
-      "source_id": "polkadot_governance",
-      "source_ids": [
-        "polkadot_governance"
-      ],
-      "url": "https://forum.polkadot.network/t/how-to-create-polkadot-token-without-code/19879"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6425e7f47af590f0befa7e5c",
-      "excerpt": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "first_observed_utc": "2026-12-07T20:50:55Z",
-      "headline": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "last_observed_utc": "2026-12-19T20:16:04Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T08:30:00Z",
-      "source_id": "boe_press",
-      "source_ids": [
-        "boe_press"
-      ],
-      "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d46886757902f8d6781075dd",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-07T20:50:47Z",
-      "headline": "Harness Adapters for All, Now!",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-07T00:00:00Z",
-      "source_id": "huggingface_blog",
-      "source_ids": [
-        "huggingface_blog"
-      ],
-      "url": "https://huggingface.co/blog/harness-adapters-for-all"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b4e8a581183892657a5ad7bd",
-      "excerpt": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
-      "first_observed_utc": "2026-12-07T20:50:52Z",
-      "headline": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
-      "last_observed_utc": "2026-12-19T20:16:02Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-06T19:43:58Z",
-      "source_id": "vllm_releases",
-      "source_ids": [
-        "vllm_releases"
-      ],
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c76018c01677d189cc059015",
-      "excerpt": "Soaring earnings are confounding the usual gauges",
-      "first_observed_utc": "2026-12-07T20:50:57Z",
-      "headline": "The stock market has become impossible to value",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-06T18:19:02Z",
-      "source_id": "economist_finance",
-      "source_ids": [
-        "economist_finance"
-      ],
-      "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "874bf2f68725633edc7742f9",
-      "excerpt": "A plain run continued any unfinished run that agreed with block_compression, so a stopped --compression none run could uncompress the whole cache unasked. Only unfinished runs that compress are continued now, and uncompressing always needs --compression none.",
-      "first_observed_utc": "2026-12-07T20:50:49Z",
-      "headline": "canary-c308140: fix(node): never let a plain compress-blocks run uncompress the cache",
-      "last_observed_utc": "2026-12-19T20:16:00Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-06T12:43:52Z",
-      "source_id": "graph_releases",
-      "source_ids": [
-        "graph_releases"
-      ],
-      "url": "https://github.com/graphprotocol/graph-node/releases/tag/canary-c308140"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GOVERNANCE"
-      ],
-      "event_id": "797407fe439b6ee6fac0c53f",
-      "excerpt": "A high-availability Ethereum validator signer for cloud and on-prem TEEs, from the Lodestar team at ChainSafe. Response to RFP 12209 . Summary Lodestar Signer keeps validator keys and every signing decision inside a hardware boundary. Root on the host yields neither the key nor a slashable signature. Support for major TEEs. One codebase for AMD SEV-SNP and Intel TDX, both on-prem and in the cloud, plus AWS Nitro Enclaves and Nitro Sandboxes, GCP Confidential Space and Azure confidential containers. Built for institutions. Designed to handle 10,000 validators per deployment. N identical signers behind a load balancer; any one of them can carry the full load. Or threshold signing with N of M shares. Full keys and threshold keys. High availability does not depend on threshold signing, so the design carries over to post-quantum keys as currently specified. Threshold BLS will also ship for operators who want to use split key shares. Any validator client. Fully compatible with the Web3Signer API and every validator client that implements it. We run it ourselves. ChainSafe will run this signer in production for its own validator fleet. A team that stays. Built and maintained by the team that ships Lodestar under Apache-2.0. Ask: $50,000 . 30 days of live duties on Hoodi: second week of ",
-      "first_observed_utc": "2026-12-07T20:50:45Z",
-      "headline": "LEGO Grant Proposal: Lodestar Remote-Signer",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-06T05:11:25Z",
-      "source_id": "lido_governance",
-      "source_ids": [
-        "lido_governance"
-      ],
-      "url": "https://research.lido.fi/t/lego-grant-proposal-lodestar-remote-signer/12265"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9a43e5ed744d40a6bf4b63e8",
-      "excerpt": "2026 is coming to a close. What are some of Polkadot achievements or recent institutional integrations? Some noticeable outside achievements as a benchmark: 1.) Ripple have been integrated with X money. 2.) Chainlink has solidified its role as core infrastructure for tokenized capital markets by launching CCIP 2.0 connecting major banks to Swift’s blockchain ledger. 3.) Solana with Zelle demonstrated its first confidential transfer ($1.25M in ZelleUSD) live on Solana at Breakpoint, while Western Union, MoneyGram, Ramp, and South Korean payment giant KSNET (330,000+ merchants) integrated Solana payment rails. 4.) Cardano has launched regulated ADA futures on CME Group alongside the Circle (USDCx) native stablecoin integration. Polkadot has more developer commits than all of these benchmark chains listed above, implying more work and development. It also boasts a higher Nakamoto coefficient. Where has this translated into value in 2026? 1 post - 1 participant Read full topic",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "2026 - What Are Some Accomplishment's",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-06T01:24:24Z",
-      "source_id": "polkadot_governance",
-      "source_ids": [
-        "polkadot_governance"
-      ],
-      "url": "https://forum.polkadot.network/t/2026-what-are-some-accomplishments/19859"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1999da63f4d54f0637dd9abd",
-      "excerpt": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now be treated as insecure, including against classical, non-quantum attackers. Ethereum L1 is not at risk. ETH and tokens held in ordinary wallets are...",
-      "first_observed_utc": "2026-12-07T20:50:37Z",
-      "headline": "A security warning about the BN254 curve",
-      "last_observed_utc": "2026-12-19T20:15:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-06T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning"
-    },
-    {
-      "cmc_ids": [
-        6636
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "44469b4e95e77c089ff144ac",
-      "excerpt": "Where is the Polkadot app? Release was promised over 1 year ago and then disregarded. Communication from those that received funding via DOT dilution has been misleading to nonexistent since then. This was funded by DOT holders. The lack of communication is highly disrespectful and is eroding/permanently damaging trust everyday the silence is allowed to continue. These are not the actions of a successful system or ecosystem. @Birdo @gavofyork 3 posts - 3 participants Read full topic",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Polkadot App - Still No Results",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {
-        "6636": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-05T23:40:14Z",
-      "source_id": "polkadot_governance",
-      "source_ids": [
-        "polkadot_governance"
-      ],
-      "url": "https://forum.polkadot.network/t/polkadot-app-still-no-results/19857"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GOVERNANCE",
-        "SECURITY"
-      ],
-      "event_id": "9c1e6f1ca24ebc2a933a8c04",
-      "excerpt": "Through Grove and others we have access to offchain financial instruments such as JAAA. This allows us to have a ledger such that if a hack occurs we can rollback without funds actually being stolen. Proposed product: Sky High Security Real World Asset backed vault Timelock: 48 hours to withdraw Liquidity: 5% of deposits Max loss if hacked/exploited: 5% SR offered: RWA rate-0.25 This allows depositors to pay a 0.25 premium in return for having their risk reduced to 5%, reduced liquidity that would require a wait should more than 5% be withdrawn at a time while Sky cashes out short-term instruments, and a timelock to withdraw so if a hack occurs the withdrawal can be halted mirroring one reason the DAO hack was able to be reversed. The reason many use Sky for deposits over instruments paying higher APR is security. We should take advantage of our reputation and the recent desire for enhanced security by offering a product to cater to this market. Taking this a step further, I’d suggest people be able to register an account on the forum and submit their deposit on a post (originating wallet, amount, and signed message) before making the deposit such that if ETH itself is hacked Sky can work to reimburse depositors offchain via their forum accounts which will serve as a backup to th",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "Product Proposal: Hack-secure stablecoin deposits via RWA backing",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-05T20:22:16Z",
-      "source_id": "sky_governance",
-      "source_ids": [
-        "maker_governance",
-        "sky_governance"
-      ],
-      "url": "https://forum.skyeco.com/t/product-proposal-hack-secure-stablecoin-deposits-via-rwa-backing/28580"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7ce9c790218bdd3c9f6e7ade",
-      "excerpt": "[December 17, 2026] Proposed Changes to Spark for Upcoming Spell Introduction Goal of this update This update proposes ten items across Ethereum, Arbitrum, X Layer and Base: [Ethereum] Spark Savings - Move Spark Savings USDC (spUSDC) on Ethereum from the Spark Liquidity Layer to the existing spUSDC Diamond PAU, backed by sUSDC. [Ethereum, Arbitrum] Spark Savings - Raise the spUSDT Rate Limits set at deployment for the December 3, 2026 spell. [X Layer] Spark Savings - Let X Layer spUSDT deposit into the Spark Blue Chip USDT0 Morpho vault. [Ethereum, Base, Arbitrum, X Layer] Spark Liquidity Layer - Remove the Rate Limits on risk-reducing exits and raise the routes that fund Spark Savings withdrawals. [Base] Spark Liquidity Layer - Raise the CCTP V2 Rate Limit for USDC sent from Base to Ethereum. [Ethereum] Spark Liquidity Layer - Onboard the Sentora x Spark PYUSD Morpho vault. [Ethereum] SparkLend - Add stablecoin borrow cap automator configurations and update the non-stablecoin configurations. [Ethereum] SparkLend - Claim accrued SparkLend reserves and route them to the Spark Liquidity Layer and the Spark Operations Multisig (recurring). [Ethereum] Spark Treasury - Transfer the January 2027 grants to the Spark Foundation and the Spark Assets Foundation (recurring). [Ethereum] Spar",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "[December 17, 2026] Proposed Changes to Spark for Upcoming Spell",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-05T20:13:20Z",
-      "source_id": "sky_governance",
-      "source_ids": [
-        "maker_governance",
-        "sky_governance"
-      ],
-      "url": "https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-spark-for-upcoming-spell/28579"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "afec8a697577dfbacd7a375d",
-      "excerpt": "Merge branch 'mb9/pause-compressing-blocks-when-unsafe' into mb9/give…",
-      "first_observed_utc": "2026-12-07T20:50:49Z",
-      "headline": "canary-dc84864",
-      "last_observed_utc": "2026-12-19T20:16:00Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-05T14:55:29Z",
-      "source_id": "graph_releases",
-      "source_ids": [
-        "graph_releases"
-      ],
-      "url": "https://github.com/graphprotocol/graph-node/releases/tag/canary-dc84864"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GOVERNANCE"
-      ],
-      "event_id": "7998a17af37deda9bf651ec8",
-      "excerpt": "I created a new account just to test something. I manually typed one sentence questioning W3F in an existing thread, and my account was restricted. One sentence. No spam, no AI, no personal attacks. It’s been 23 days and my account is still restricted. What’s the point of having a governance forum if people can’t even question W3F? 23 posts - 7 participants Read full topic",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Decentralization with centralized censorship. Is this a governance forum or a W3F fan club?",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-05T00:22:45Z",
-      "source_id": "polkadot_governance",
-      "source_ids": [
-        "polkadot_governance"
-      ],
-      "url": "https://forum.polkadot.network/t/decentralization-with-centralized-censorship-is-this-a-governance-forum-or-a-w3f-fan-club/19851"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GOVERNANCE"
-      ],
-      "event_id": "e46e8b72f2d3c844cc6fd8ef",
-      "excerpt": "On behalf of Core GovOps, we are submitting the Atlas Edit Weekly Cycle proposal below. This proposal includes the following edits: Add The CRR Phase-In Plan And The CORE CRR — Replaces the Temporary Capital Ratio Requirements with a plan that raises Prime Agent CRRs monthly through April 2027, and replaces the Instance Financial RRC process for lending markets with the CORE CRR. Add SKY Holdings, Voting And Disclosure Rules For Ecosystem Entities — Bars the Sky Frontier Foundation and the Fortification Foundation from selling their SKY and from voting or delegating it outside a confirmed governance attack, from December 10, 2026, and requires them to disclose SKY transactions. Add A Prime Agent SubProxy Balance Requirement And Allocation Instance Fund Rules — Bars Genesis Agent Prime Agents from reducing the USDS, Dai and sUSDS in their SubProxy below their Eligible Genesis Capital except for transfers the Sky Core Atlas requires or specifies, and limits funds sent to an Allocation Instance to use for that Instance. Authorize The January 2027 Spark Foundation Grant — Authorizes grants of 865,000 USDS to the Spark Foundation and 45,000 USDS to the Spark Asset Foundation. Authorize The December 2026 Grove Foundation Grant — Authorizes a grant of 800,000 USDS to the Grove Foundatio",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-07",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-05T00:19:42Z",
-      "source_id": "sky_governance",
-      "source_ids": [
-        "maker_governance",
-        "sky_governance"
-      ],
-      "url": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-07/28578"
-    },
-    {
-      "cmc_ids": [
-        6636
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d485d28798d68bb47d140fef",
-      "excerpt": "Technical & Security Hydration upgraded its runtime to address the Frontier-related root cause and said lender liquidity and borrow rates have been restored, with EVM, deposits and outbound transfers planned to resume under reduced limits during monitoring (via hydration_net ). Polkadot Hub was reported as unaffected by the Hydration incident, with Parity noting Hub uses a different EVM compatibility layer (via BSCNews , iseungh89354068 ). Kusama highlighted ZK Bounty-funded work on a trustless Polkadot–Kusama bridge using aggregate public key proofs to verify Polkadot validator signatures; the proof logic now also supports Ethereum’s BLS curve and is open source (via kusamanetwork , KoreanCryptoKOR ). Polkadot’s post-quantum roadmap remained in focus, with community posts pointing to Polkadot/JAM roadmap work and hybrid post-quantum accounts, highlighting forkless runtime upgrades and on-chain governance as coordination advantages (via Biz_R_ , UniverseCzar , 0xgoku_ ). PROCESSING LOG Report Generated: 2026-12-04 10:05:02 Total X posts curated: 1907 Posts Filtered and Analysed: 1859 Data Source: X (Twitter) This report is auto-generated and provided for informational purposes only by OpenShore, a Pala Labs initiative. The content is based on posts from X and may contain inaccura",
-      "first_observed_utc": "2026-12-07T20:50:41Z",
-      "headline": "Polkadot Socials Daily Digest: 2026-12-04",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {
-        "6636": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T23:25:37Z",
-      "source_id": "polkadot_governance",
-      "source_ids": [
-        "polkadot_governance"
-      ],
-      "url": "https://forum.polkadot.network/t/polkadot-socials-daily-digest-2026-12-04/19850"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1554186ce22a7582e39addc5",
-      "excerpt": "What's Changed See our blog post with the full release notes . Unfiltered Changes feat: Support key rotation in MPTokenIssuanceSet by @yinyiqian1 in #7915 feat: Add fixCleanup3_5_0 amendment placeholder by @mvadari in #8174 ci: [DEPENDABOT] bump actions/deploy-pages from 5.0.0 to 5.0.1 in the github-actions group across 1 directory by @dependabot [bot] in #8180 build: Fix test installation on debian:11 due to EOL by @mathbunnyru in #8200 ci: Add nightly Rust toolchain to the CI image by @kuznetsss in #8182 feat: Register featureLendingProtocolV1_2 amendment by @Tapanito in #8185 feat: Apply .macro changes from ripple/smart-escrow by @mvadari in #8157 ci: Exclude Rust unit tests from code coverage by @kuznetsss in #8203 feat: Support mirror key epochs in confidential MPT transactions for Key Rotation amendment by @yinyiqian1 in #8210 fix: Update noripple_check to exclude transactions field on error responses by @mvadari in #6303 fix: Set the peer limit total when per-direction limits are configured by @bthomee in #8220 refactor: Extract common tx-building helpers for ConfidentialMPT in MPTTester by @PeterChen13579 in #8135 refactor: Add Cluster::isMember, a membership query that copies nothing by @bthomee in #8221 refactor: Build the RPC dispatch and command-line tables at compile",
-      "first_observed_utc": "2026-12-15T13:18:58Z",
-      "headline": "3.5.0",
-      "last_observed_utc": "2026-12-19T20:15:53Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T22:22:15Z",
-      "source_id": "xrp_releases",
-      "source_ids": [
-        "xrp_releases"
-      ],
-      "url": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "REGULATION"
-      ],
-      "event_id": "f2cef3cdd1efe5a09058d290",
-      "excerpt": "Federal Reserve Board announces approval of application by First Bancorp",
-      "first_observed_utc": "2026-12-07T20:50:37Z",
-      "headline": "Federal Reserve Board announces approval of application by First Bancorp",
-      "last_observed_utc": "2026-12-19T20:15:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T21:30:00Z",
-      "source_id": "fed_press",
-      "source_ids": [
-        "fed_press"
-      ],
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5124b6785ac17cf01c9be9ba",
-      "excerpt": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-      "first_observed_utc": "2026-12-07T20:50:56Z",
-      "headline": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T20:39:25Z",
-      "source_id": "darkreading_news",
-      "source_ids": [
-        "darkreading_news"
-      ],
-      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f9567415758333a70db128df",
-      "excerpt": "TL;DR This proposal seeks community approval for amending the Lido Alliance BORG Foundation’s (the Foundation) Bylaws to align the requirements for Supervisor appointment, directors’ compensation and certain Community Module Approvals with those of Lido Labs Foundation and Lido Ecosystem Foundation (Labs and Ecosystem for short). Rationale The Lido Alliance BORG Bylaws currently require additional approvals in circumstances where the Labs and Ecosystem Bylaws provide a simpler process. Aligning these provisions would establish consistent approval requirements across the Foundations, reduce overlapping approvals and help avoid delays in operational decisions. Bylaws Amendments The original Lido Alliance Bylaws are available here , and the latest amendment in effect is available here . 1. Appointment of a Supervisor — Clause 2.5.3 Allow a Supervisor of the Foundation to be appointed with approval from either the Board or the Community Module, rather than requiring both. A Supervisor’s role is to oversee Lido Alliance BORG Personnel and enforce the applicable governance requirements. Giving either body the authority to appoint a Supervisor would help prevent this role from remaining vacant while a second approval is sought. 2. Directors’ compensation — Clause 2.2.8 Allow the Board t",
-      "first_observed_utc": "2026-12-07T20:50:45Z",
-      "headline": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T18:59:32Z",
-      "source_id": "lido_governance",
-      "source_ids": [
-        "lido_governance"
-      ],
-      "url": "https://research.lido.fi/t/align-lido-alliance-borg-bylaws-with-other-lido-foundations/12262"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "298b72143006360a364171af",
-      "excerpt": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-      "first_observed_utc": "2026-12-07T20:50:56Z",
-      "headline": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T18:59:17Z",
-      "source_id": "darkreading_news",
-      "source_ids": [
-        "darkreading_news"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "fcb380240d181ee9357727d6",
-      "excerpt": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
-      "first_observed_utc": "2026-12-07T20:50:56Z",
-      "headline": "A Security Skeptic's Guide to Frontier Model Speculation",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T18:15:04Z",
-      "source_id": "darkreading_news",
-      "source_ids": [
-        "darkreading_news"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "01e92a3dfad5a1dd226946b8",
-      "excerpt": "Protocol This release introduces protocol version 42 On devnet , this protocol version can be enabled no earlier than 2026-12-04 16:36 UTC (start of epoch 108). Please ensure that you update your validators before this epoch change. Otherwise, if the upgrade threshold is reached, the protocol will remove you from the committee, and both you and your delegators will lose rewards. #13768 : Add the enable_builtin_move_authenticators and enable_smart_accounts feature flags, enabled on devnet, and the gas cost parameters of the new Move natives. #13769 : Add the validity checks of the ClaimAccount transaction kind: its public key must derive the sender and its gas budget must cover the claim. The kind is rejected while enable_claim_account_transaction is off. #13770 : Move can read the chain identifier (the digest of the genesis checkpoint) with tx_context::chain_identifier and the nonce of the transaction with tx_context::tx_nonce . #13771 : Add the Move modules iota::public_key and iota::signature_scheme , with natives that validate a public key, derive its address and verify a personal message signature. #13772 : Add the built-in Move authenticators, iota::builtin_authenticator_functions , which authenticate an account with the public key attached to it, enabled on devnet. #13773 :",
-      "first_observed_utc": "2026-12-07T20:50:51Z",
-      "headline": "[Devnet] v1.38.0-alpha",
-      "last_observed_utc": "2026-12-19T20:16:01Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T17:49:35Z",
-      "source_id": "iota_releases",
-      "source_ids": [
-        "iota_releases"
-      ],
-      "url": "https://github.com/iotaledger/iota/releases/tag/v1.38.0-alpha"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GOVERNANCE"
-      ],
-      "event_id": "d1aa7a74becf260717470229",
-      "excerpt": "TL;DR This proposal seeks LDO holders’ approval to authorize the use of the Optimistic Off-Chain Governance Framework (the “Framework”) for corporate actions concerning Lido Labs Foundation , Lido Ecosystem Foundation and Lido Alliance BORG Foundation (each a “Foundation”; together, the “Foundations”) where community approval is required under each Foundation’s Bylaws. The aim is to reduce voter fatigue and improve operational efficiency while retaining community oversight. This proposal seeks approval for the following actions: Authorization for the three Foundations to apply the optimistic approval process for eligible corporate actions within the scope defined in this proposal. The establishment of the committee and its mandate authorizing the committee to submit eligible proposals through the Framework. Amendments to all three Foundations’ Bylaws recognizing optimistic approval as a valid form of Community Module Approval for eligible decisions. Rationale The Foundations’ Bylaws require community approval (i.e., approval by LDO tokenholders via Snapshot vote), referred to as “Community Module Approval”, for certain decisions. These include decisions concerning the appointment and removal of directors and supervisors. Community participation in these matters is an important pa",
-      "first_observed_utc": "2026-12-07T20:50:45Z",
-      "headline": "No Drama DAO: Foundations Optimistic Governance Committee",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T17:29:57Z",
-      "source_id": "lido_governance",
-      "source_ids": [
-        "lido_governance"
-      ],
-      "url": "https://research.lido.fi/t/no-drama-dao-foundations-optimistic-governance-committee/12261"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e04eeddcc8f5d952a7eb6664",
-      "excerpt": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
-      "first_observed_utc": "2026-12-07T20:50:52Z",
-      "headline": "v0.35.0rc1",
-      "last_observed_utc": "2026-12-19T20:16:02Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T17:25:36Z",
-      "source_id": "vllm_releases",
-      "source_ids": [
-        "vllm_releases"
-      ],
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "DEFI_ACTIVITY"
-      ],
-      "event_id": "46f25435c262c9be31ff9147",
-      "excerpt": "AEP#: 13 Author(s): Definitely_not_Chris Contributors: Status: RFC Date Proposed: 2025-12-04 Date Ratified: Forum URL: https://forum.skyeco.com/t/aep-12-adjusting-abc-turbo-floor-to-1-5-target-to-2x-staking-and-2x-buybacks/28576 Motivation Rune’s Sky Expenses and the Treasury Management Function: Current Framework and Proposed Updates specifies that The ABC’s ultimate target remains 1.5% of total USDS supply Back when this goal was set, USDS issued by Sky was around 10B leading to the ultimate goal of $150M. A simplified model that does not adjust the turbo floor was instituted. The situation since has changed. There is now 6.77B in USDS issuance, making $100M more representative of this 1.5% goal. In addition, with the current market, we have an opportunity to buyback Sky at a 33% discount to our average buyback price. I will note that 2x more staking income also makes it much easier for Sky holders to payback stusds loans, something that we should be encouraging long-term and it gives the SFF more income (~$4.8M annually) to deal with issues or chase opportunities via their staked Sky. I will note that Galaxy itself maintains it’s similar emergency fund at 100M. ABC currently sits at $95.8M and given that we contribute 7M+ a month on average, a 100M target will mean it is fille",
-      "first_observed_utc": "2026-12-07T20:50:46Z",
-      "headline": "AEP-13 Adjusting ABC Turbo Floor to 1.5% target to 2x staking and 2x buybacks",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T16:38:13Z",
-      "source_id": "sky_governance",
-      "source_ids": [
-        "maker_governance",
-        "sky_governance"
-      ],
-      "url": "https://forum.skyeco.com/t/aep-13-adjusting-abc-turbo-floor-to-1-5-target-to-2x-staking-and-2x-buybacks/28576"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1a7c66caa54029a84ed7f1cc",
-      "excerpt": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-      "first_observed_utc": "2026-12-07T20:50:56Z",
-      "headline": "November's Outages Are a Resilience Wake-up Call",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T16:25:19Z",
-      "source_id": "darkreading_news",
-      "source_ids": [
-        "darkreading_news"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ad17c1ad4f12fd053589c519",
-      "excerpt": "See kubernetes-announce@ . Additional binary downloads are linked in the CHANGELOG . See the CHANGELOG for more details.",
-      "first_observed_utc": "2026-12-07T20:50:52Z",
-      "headline": "v1.38.0-rc.0",
-      "last_observed_utc": "2026-12-19T20:16:03Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T16:19:04Z",
-      "source_id": "kubernetes_releases",
-      "source_ids": [
-        "kubernetes_releases"
-      ],
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e294ebf26c6f2b4c8c1fcbaf",
-      "excerpt": "EBA E-mail alert 4 December, 2026 Date 04/12/2026 Anonymous (not verified) Fri, 12/04/2026 - 17:00 News & Press The EBA publishes its 2027 calendar for key EBA statistical products",
-      "first_observed_utc": "2026-12-07T20:50:55Z",
-      "headline": "EBA E-mail alert 4 December, 2026",
-      "last_observed_utc": "2026-12-19T20:16:04Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T16:00:02Z",
-      "source_id": "eba_press",
-      "source_ids": [
-        "eba_press"
-      ],
-      "url": "https://www.eba.europa.eu/node/20328"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7f7d5d6ca6012ec4e0808b08",
-      "excerpt": "fix(execution): skip freezing threshold check in management canister …",
-      "first_observed_utc": "2026-12-07T20:50:42Z",
-      "headline": "archive/master-before-history-rewrite",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T15:58:40Z",
-      "source_id": "icp_releases",
-      "source_ids": [
-        "icp_releases"
-      ],
-      "url": "https://github.com/dfinity/ic/releases/tag/archive%2Fmaster-before-history-rewrite"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9c51d022284fd82e4001b6e7",
-      "excerpt": "TL;DR OracleReportSanityChecker caps how much ETH an Accounting Oracle report may attribute to validator consolidations per day. The live value, consolidationEthAmountPerDayLimit = 93,375 ETH , was sized for 44M ETH of total active stake on the beacon chain. Total active stake is now about 44.38M ETH (finalized state, 2026-12-04). The network consolidation churn is 94,725 ETH per day, above the Lido limit. If Lido consolidations consume the full network churn inside one accounting frame, the daily Accounting Oracle report fails the sanity check and cannot be submitted until the DAO raises the limit. We propose to include in the upcoming vote an item that raises the limit to 148,275 ETH per day , the consolidation churn at 60M ETH of total active stake. No contract code changes. Why now The limit was set in July 2026 with core v4.0.0 ( LIP-35 ) and was expected to be re-sized in the Lido release prepared for Glamsterdam. Glamsterdam has no mainnet date, and total active stake passed 44M ETH in autumn 2026. The migration of Curated Module v1 stake into Curated Module v2 runs through consolidations, so the scenario is realistic. Proposed value floor(60,000,000 / 65,536) = 915 ETH per epoch # balance churn 915 − 256 = 659 ETH per epoch # consolidation churn 659 × 225 epochs per day =",
-      "first_observed_utc": "2026-12-07T20:50:45Z",
-      "headline": "Raising the consolidation sanity limit",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-04T15:47:06Z",
-      "source_id": "lido_governance",
-      "source_ids": [
-        "lido_governance"
-      ],
-      "url": "https://research.lido.fi/t/raising-the-consolidation-sanity-limit/12260"
-    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -837,7 +12,7 @@
       "excerpt": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Who's Responsible for the AI Agents Running in Your Network?",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T15:00:00Z",
@@ -858,7 +33,7 @@
       "excerpt": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T14:14:58Z",
@@ -880,7 +55,7 @@
       "excerpt": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
       "first_observed_utc": "2026-12-07T20:50:37Z",
       "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "last_observed_utc": "2026-12-19T20:15:50Z",
+      "last_observed_utc": "2026-12-19T23:52:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T13:55:00Z",
@@ -901,7 +76,7 @@
       "excerpt": "Kubernetes rc release v1.39.0-alpha.0",
       "first_observed_utc": "2026-12-07T20:50:52Z",
       "headline": "v1.39.0-alpha.0",
-      "last_observed_utc": "2026-12-19T20:16:03Z",
+      "last_observed_utc": "2026-12-19T23:52:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T13:48:51Z",
@@ -922,7 +97,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:38Z",
       "headline": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "last_observed_utc": "2026-12-19T20:15:51Z",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T13:00:00Z",
@@ -943,7 +118,7 @@
       "excerpt": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The documentation shows usage with the Qwen/Qwen4-27B checkpoint. Links: Documentation Add qwen4 ( #51678 ) by @vasqu in #51678 Qwen4 MoE Qwen4 MoE uses the mixture-of-experts and per-layer embedding architecture described in Qwen4-Exp. Qwen4MoeForCausalLM handles text generation, and Qwen4MoeForConditionalGeneration handles image and video inputs. The documentation gives no further detail on the model's capabilities, training, or sizes. Links: Documentation Add qwen4 ( #51678 ) by @vasqu in #51678 Molmo3 Molmo3 is a family of open vision-language models from the Allen Institute for AI (Ai2), focused on spatial and 3D understanding and grounding. It accepts single images, multiple images and videos. It uses the Molmo2 architecture: a SigLIP 2-initialized vision transformer, an adapter that pools patch features into image tokens, and a Qwen3-initialized text decoder. A grounding head, introduced by MolmoPoint, generates grounding tokens instead of text coordinates. With it, the ",
       "first_observed_utc": "2026-12-07T20:50:51Z",
       "headline": "Release v5.26.0",
-      "last_observed_utc": "2026-12-19T20:16:02Z",
+      "last_observed_utc": "2026-12-19T23:52:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T12:19:57Z",
@@ -964,7 +139,7 @@
       "excerpt": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
       "first_observed_utc": "2026-12-07T20:50:55Z",
       "headline": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-      "last_observed_utc": "2026-12-19T20:16:04Z",
+      "last_observed_utc": "2026-12-19T23:52:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T12:00:00Z",
@@ -985,7 +160,7 @@
       "excerpt": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
       "first_observed_utc": "2026-12-07T20:50:37Z",
       "headline": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "last_observed_utc": "2026-12-19T20:15:50Z",
+      "last_observed_utc": "2026-12-19T23:52:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T11:47:02Z",
@@ -1006,7 +181,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:38Z",
       "headline": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "last_observed_utc": "2026-12-19T20:15:51Z",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T08:15:00Z",
@@ -1027,7 +202,7 @@
       "excerpt": "MetaInfo Update Recommendation: Recommended, especially for public P2P nodes. Target Audience: BSC public P2P node operators. Procedure: replace the binary and restart. Changelog Fix a BlobPool deadlock that can block transaction processing and stall block synchronization. Transaction events are now sent after releasing the pool lock. #3915 Improve history-sync source selection by randomizing eligible peers instead of always selecting the peer with the highest advertised TD. #3842 Remove a deprecated field from the chain-status script. #3914 Assets Assets SHA-256 Checksum mainnet.zip 522cb9902437df2368008b28bebb6b5c35ec026bf2ec41af40117ff507f53fa7 testnet.zip 0d9de8b7f1bafc36711eed80e97bf33f906fadc2ceb5457361645941d7ad19f7 geth_linux a718cb4adadd66bb313b0ad7092dfcff4ede5d2c252c6c7a2e66fac4c200ce6f geth_macos 336c7bf36eaa0f8034c5544c95c9acfee083edf81f832c91fb5698e0b537a4c6 geth_windows.exe 49d84594eb36e8ac04bf7b9cbcdd74c7f294ae9b7264ffcb1287d75560934f61 geth-linux-arm64 41a39755f6f0b3980914cd847de6222acd7acaebdd6a646b6be52c3c93f91c81",
       "first_observed_utc": "2026-12-07T20:50:48Z",
       "headline": "v1.8.2-hotfix",
-      "last_observed_utc": "2026-12-19T20:15:59Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T02:20:24Z",
@@ -1048,7 +223,7 @@
       "excerpt": "All remarks & suggestions below are in a personal capacity based upon current information. Actually what actions Parity takes and when depend upon many outside factors. We’ve experienced remarkable advanced in mathematics during 2026, due largely to Lean 4 plus mathlib, the large language models (LLMs) especially Mythos and Astra, and their human operators, aka AI. We expect mathematics and related disciplines like cryptography shall become more like experimental sciences, increasingly dependent upon computational resources and/or human dedication to applying new computational tools. Aside from upending our work methodologies, yes this shakes our understanding of intelligence and mathematics. At some level though, mathematics was always a machine of sorts, albeit one run on human brains until Lean, so automation should be expected to increase, which then becomes somewhat self reinforcing and accelerates mathematics. All reasonable cryptographic primitives involve mathematical hardness assumptions, which cannot be proven using existing mathematical technology. We wish to avoid wasting cycles on unnecessary rounds or layers in cryptography. Yet otoh, if mathematical technology moves faster, then we maybe expected to move faster too, which could become uncomfortable, like by forcing",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Our post-quantum and AI resilience transition after the advances in Nov 2026",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T00:38:05Z",
@@ -1069,7 +244,7 @@
       "excerpt": "Conditional approval by the OCC advances plans to give Kraken Prime clients a federally chartered custody option alongside execution, settlement and yield.",
       "first_observed_utc": "2026-12-07T20:50:38Z",
       "headline": "Kraken Prime to add federally chartered custody through Payward National Trust Company",
-      "last_observed_utc": "2026-12-19T20:15:51Z",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T00:00:00Z",
@@ -1090,7 +265,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:47Z",
       "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T00:00:00Z",
@@ -1111,7 +286,7 @@
       "excerpt": "Take either side of Tesla, Nvidia, SpaceX, and seven more US stocks in contracts as small as 0.01 share, commission-free for 90 days.",
       "first_observed_utc": "2026-12-09T02:37:55Z",
       "headline": "Stock perps are live on Kraken Pro: trade with leverage, even after 4pm",
-      "last_observed_utc": "2026-12-19T20:15:51Z",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-04T00:00:00Z",
@@ -1132,7 +307,7 @@
       "excerpt": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. Scale-across, with NVIDIA Spectrum-XGS , links distant data centers so they can run a single workload. Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs . Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage. NVIDIA may not be done a",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T23:53:06Z",
@@ -1153,7 +328,7 @@
       "excerpt": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available. Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how NVIDIA DSX makes that possible Thursday at GTC Washington, D.C., in a spotlight session titled “Powering SI Factories: Unlocking Grid Capacity, Innovation and Energy Independence.” They organized the talk around three resources every community cares about: the grid, the power that reaches the data center and the water used to cool it. The goal, Troy said, is for every data center to be “a terrific grid citizen, not just a passive resource.” With that kind of flexibility, Barkley said, about 100 gigawatts of capacity could open up on the U.S. grid if data centers curtailed power just 0.5% of the time, or about 44 hours a year. Troy put that in perspective: about 50 Hoover Dams, or 100 nuclear power plants. “That’s a lot of transmission. That’s a lot of investment,” Troy said. “And that’s already right there.” Flexibility doesn’t have to cost productivity, Barkley sa",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T23:41:53Z",
@@ -1176,7 +351,7 @@
       "excerpt": "Proposal: Five-Layer Adaptive Security Architecture Using Polkadot and JAM Introduction I would like to propose an adaptive security architecture built around five alternating security layers: three stronger layers and two lighter layers. The objective is to create a security system that is difficult to predict, difficult to penetrate and capable of adapting when threats emerge. 1. Five Security Layers The architecture consists of five complementary layers: Layer 1 – Strong Security: A primary, robust security barrier. Layer 2 – Lightweight Security: An additional security barrier with a different approach. Layer 3 – Strong Security: A second major protection layer. Layer 4 – Lightweight Security: Another complementary barrier to make attack patterns less predictable. Layer 5 – Strong Security: A final major protection layer. The alternating structure is intended to make it more difficult for an attacker to exploit a single weakness or use one predictable method to penetrate the entire system. The layers should be designed to work together rather than depend on one single security mechanism. 2. Adaptive Security Security should not depend on keeping the architecture secret. Even if an attacker knows how the system is structured, the architecture should remain robust. The objectiv",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Proposal: Five-Layer Adaptive Security Using Polkadot JAM",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1199,7 +374,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-11-13T07:07:05Z",
       "headline": "v24.0.1-rc1",
-      "last_observed_utc": "2026-12-19T20:15:59Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T23:31:19Z",
@@ -1220,7 +395,7 @@
       "excerpt": "Hi everyone! We’re Pala Labs, the team behind OpenShore . If you’ve used OpenShore before, you know it as an analytics site for Polkadot governance: treasury charts, voting stats, delegate numbers. Useful, but read-only. Today we’re launching a version 2.0 for OpenShore, and it’s a complete overhaul. You can now vote, comment, delegate, propose, and analyse Polkadot governance from one place, from your own wallet, with no account. We’ve built it to run on a funding model that doesn’t depend on OpenGov but on validator earnings. Here’s the tour. What’s new in v2 Every referendum, live, with a plain-language summary Every referendum and bounty with its live tally, approval and support thresholds, deadlines, and an AI digest so you can scan the queue in minutes. Summaries are written by GPT 5.6 Luna. Filter by status, track, or category. The full history is there too, including everything from before OpenGov moved to Asset Hub. Vote and delegate from your own wallet This is the big one. Connect Talisman, SubWallet, Polkadot.js, or Nova and vote aye, nay, split, or abstain with conviction, straight from the referendum page. Proxy and multisig voting aren’t supported yet but are in the pipeline. Batch votes on several referenda into one signature. Delegate per track to people with pub",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "OpenShore V2: From analytics to a workbench, powered by a validator node",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T23:30:22Z",
@@ -1241,7 +416,7 @@
       "excerpt": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T22:51:31Z",
@@ -1264,7 +439,7 @@
       "excerpt": "Authors: Quantitative Mathematics & Market Microstructure Research Group (LiquidityShield Labs) Contact: research@liquidityshield.io Interactive Observatories: https://liquidityshield.io/research/ Repository: https://github.com/LiquidityShield-Labs/liquidityshield-v4-hook Executive Summary We are pleased to share with the Uniswap governance and research community the completion of our five-part quantitative research series ( Papers I–V ), backed by 7,281,940 certified state transitions ( 6,495,498 Ethereum Mainnet L1 swaps + 549,155 Arbitrum One L2 swaps + 237,287 continuous 7-day cross-stratum telemetry samples), 348 / 348 passing Foundry & invariant test suites ( 32,768 stateful calls, 0 reverts; Slither v0.11.6 : 0 High / 0 Medium ), and live Ethereum Mainnet deployment. Live Mainnet Contract Registry (Chain ID 1 ) LiquidityShieldV4Hook ( 0x00C4 ): 0x2aceC20899F7C7a75d4a9950912B41c5Fb3640c4 AdaptiveFeeHookVerifier : 0x10FaEd56CB65f126932E8daEBC6Af459a0C9708e Key Empirical & Theoretical Milestones ( Papers I–V ) Paper I — Sub-Block Execution Latency & Banach Contraction (k < 1) ( DOI 10.5281/zenodo.24729226 · Interactive ) Proves why Proposer-Builder Separation (PBS) subordinates post-facto keeper rebalances behind top-of-block arbitrageurs, and demonstrates 99.638% mean toxic ",
       "first_observed_utc": "2026-12-09T19:12:01Z",
       "headline": "[Research & Mainnet Release] LiquidityShield Labs Releases 5-Part Quantitative Monograph Series (Papers I–V), 256-Bit Empirical Enclosures, and Non-Custodial Uniswap v4 Hook Ruleset Alignment",
-      "last_observed_utc": "2026-12-19T20:15:56Z",
+      "last_observed_utc": "2026-12-19T23:52:43Z",
       "match_methods": {
         "7083": "FULL_NAME"
       },
@@ -1287,7 +462,7 @@
       "excerpt": "v2.13.0-beta5 adds one fix on top of v2.13.0-beta4 and replaces it: after a chain rewind, a node could keep a deleted block in its in-memory block cache and then fail to import that block again until it was restarted ( #2608 ). What went wrong. A rewind deletes the rewound blocks and then clears the block cache. A read of one of those blocks that finished just before the delete could put the block back into the cache just after the clear. The import then took the block for one it already had and failed with missing td . Every retry failed the same way, so the node stayed at that height while its peers moved on. The fix. After caching a block it has just read, the node checks that the block is still stored and drops the cache entry if it is not. Who is affected. This is not new in v2.13.0 : earlier releases have the same cache code. It needs a chain rewind and a read of the rewound block at the same moment, so it is rare, and a restart clears it. This is a pre-release for testnet validation. Mainnet operators should wait for the stable v2.13.0 . There is no schema change and no resync. Salvador hardfork Unchanged from v2.13.0-beta . Network Fork block Time Amoy 54483500 Activated Thu 2026-12-03, 13:58 UTC Mainnet 98803800 Thu 2026-12-10, ~14:00 UTC (estimated) Amoy nodes need to r",
       "first_observed_utc": "2026-12-07T20:50:48Z",
       "headline": "v2.13.0-beta5",
-      "last_observed_utc": "2026-12-19T20:15:59Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T21:19:29Z",
@@ -1309,7 +484,7 @@
       "excerpt": "This is the twenty-sixth Hub Weekly Thursday recap, straight from the Hub Unit team, per the cadence we committed to in the From Chaos to Stability to Growth post. Every Thursday, we will call out significant Cosmos Hub updates on the forum, with a short companion thread on X, recapping announcements, live events like validator or community calls, and ecosystem updates! For more info, see the linked posts, and contact @RoboMcGobo on Telegram to submit news for the weekly. This week: the emergency upgrade to Gaia v29.2.0, the Governance Roadmap and Tokenomics Proposal 1, a recap of Wednesday’s Space with Cybernetics, and the latest USDC figures. There was no issue last Thursday, since the roadmap post took its place, so this one covers two weeks. Emergency upgrade to Gaia v29.2.0 : validators halted the Hub at block 34,125,530 on November 30 as a precaution, and the chain has been live again since December 1 The Governance Roadmap : four tokenomics proposals between December and February, each with its own discussion and vote, and Proposal 1 is on the forum Space with Cybernetics : 310 tuned in on Wednesday as Robo and Nico walked through the four proposals and took questions USDC migration : dYdX’s move is complete, and 11.36M USDC.n remains on Noble as of Thursday, down from 55.",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Hub Weekly Update #26: December 3, 2026",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T20:57:02Z",
@@ -1330,7 +505,7 @@
       "excerpt": "(answer to the RFP: open Ethereum validator signers for on-prem and isolated hardware ) Summary A validator signer that runs inside the secure element of a Ledger Nano S Plus. The device computes every signing root itself, keeps its slashing record in its own flash, and refuses anything slashable even if the host is fully compromised. A small open daemon exposes it through the standard remote-signing API. A key can also be split 2-of-3 across three devices: two of them sign, and none ever holds the key. It is meant for operators with few keys: CSM, home stakers, and Curated operators as they consolidate to 0x02 validators. Three proposals are already in the thread: eth-dvt-signer , a threshold signer across SEV-SNP nodes; DVTEE , Obol’s SEV-SNP signer for distributed validator clusters; and eth-hw-signer , on STM32U5 boards, aiming at about 500 validators on ten of them. This one is the hardware wallet case of the RFP: a secure element with its own screen and buttons, bought off the shelf, for a handful of keys. I ask for $30,000 , and expect the 30-day mark by the end of April 2027. What already works Prototype: ledger-validator-signer . The app is in C, on top of Ledger’s own Apache-2.0 BTEC app , with a small Rust daemon in front of it. It runs in Ledger’s emulator (Speculos) ",
       "first_observed_utc": "2026-12-07T20:50:45Z",
       "headline": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T20:54:40Z",
@@ -1353,7 +528,7 @@
       "excerpt": "Technical Polkadot SDK activity included pov-reclaim incremental storage-root estimation, spec-msg PVF Provides / Requires changes for SPMS, ordered GRANDPA warp hard-fork handling, and revive revert-event charging updates (via JMiaozi ). Parity’s Smoldot light-client model was highlighted for enabling Polkadot apps to verify blockchain data inside host applications via finality proofs (via TTT_News_ ). Polkadot’s Nakamoto Coefficient has reportedly stayed above 50 for 348 consecutive days, approaching a full year at that decentralization level (via chainspect_app ). Ecosystem & General A community call for a dedicated Polkadot App user-acquisition budget was posted on X, echoing a forum post that asks the PCF to submit a marketing proposal for app launch (via KingTofCrypto ). Polkadot Blockchain Academy shared Web3 Foundation research on smart TV privacy, covering how Automatic Content Recognition can infer household viewing behavior (via Blockcastcc ). Substrate’s broader open-source impact was spotlighted through Bittensor, which was built using the same Parity-developed framework that underpins Polkadot (via ShizzyUnchained ). PROCESSING LOG Report Generated: 2026-12-03 10:05:14 Total X posts curated: 1957 Posts Filtered and Analysed: 1923 Data Source: X (Twitter) This report",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Polkadot Socials Daily Digest: 2026-12-03",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1376,7 +551,7 @@
       "excerpt": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, materials science and physics. “The good news here is there’s tremendous potential to compress this timeline in both directions,” he said. Read All NVIDIA GTC Washington, D.C., News He announced NVIDIA Groq 3 LPX systems taking on quantum error correction ; autonomous calibration from Atom Computing; and Infleqtion’s plans to bring a quantum processor to the NVIDIA Accelerated Quantum Research Center. “AI is going to be instrumental to the design, development, realization of quantum computers at every level — from the algorithm to the architecture to the hardware itself — and in fact, that’s already happening,” Stanwyck said. Making Qubits Reliable Delivering useful quantum computing depends on quantum bits, or qubits — the building blocks of quantum processors. Their quantum properties offer computational possibilities beyond classical computing, but also make them vulnerable to noise. Stanwyck put today",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T17:43:50Z",
@@ -1397,7 +572,7 @@
       "excerpt": "Sky is nearing the end of the Laniakea plan following its transition from Maker. The pace of that transition has left parts of the community and organizational structure underdeveloped. Recent high-profile events have created an opening to correct that. This proposal sets out concrete changes in leadership, communication, transparency, and financial policy so Sky can operate with clearer direction and stronger accountability. Sky needs to transition into a profit machine that is focused on supplying the most value to Sky holders while aggressively expanding it’s business via offering higher SSR’s that are competitive with alternative options and I believe the below accomplishes this with staking emissions increasing almost 100% a few months into this plan. 1. Leadership and Ecosystem Coordination Central Speaker and Vice-Speaker Nominate and elect a Central Speaker and a Vice-Speaker to lead Sky. If either is not already a member of the Sky Foundation, they should join it. These roles would be responsible for: Coordinating work across projects Keeping the community informed Aligning employees and stakeholders Serving, in practice, a function similar to the one Rune has filled Sky Foundation seats are already compensated, so this should not require additional funding. Stronger Dir",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Revitalizing Sky as a DAO and making it a profit machine",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T17:42:23Z",
@@ -1419,7 +594,7 @@
       "excerpt": "Ecosystem Actor Ethereum address: 0x3a119944DdD3df23e9D1Ad80E02C39E9b7264A44 Ethereum Address of Delegation Contract: 0xfbfa3905fd60f0e2db82cc99a6c76e2b6e7686c2 Ecosystem actor https://etherscan.io/verifySig/344127 Delegation contract https://etherscan.io/verifySig/344126 6 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Definitely not Chris AD Recognition Submission",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T17:00:42Z",
@@ -1441,7 +616,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:42Z",
       "headline": "release-2026-12-03_11-52-base",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T16:29:36Z",
@@ -1462,7 +637,7 @@
       "excerpt": "December 3 Executive Vote – Publication Delay At the suggestion of the Core Facilitator, the December 3 Executive Vote has been postponed and is anticipated to be published tomorrow, Friday, December 4. This decision reflects a confluence of factors, including the uncertainty of recent weeks, the prioritization of last week’s out-of-schedule Executive Vote, and additional governance requirements that needed to be accommodated in this week’s spell. Given these circumstances, the Core Facilitator determined that allowing an additional day for preparation and coordination was the most prudent course of action. Thank you to all contributing teams for their continued efforts and flexibility in accommodating the evolving needs of the Sky Ecosystem. 2 posts - 1 participant Read full topic",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Executive Spell Delay - Anticipated Publication December 4",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T16:28:14Z",
@@ -1484,7 +659,7 @@
       "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home. “At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.” Read All NVIDIA GTC Washington, D.C., News Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations. Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are: Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools. cuPotential , a library that accelerates molecular dynamics computat",
       "first_observed_utc": "2026-12-07T20:50:56Z",
       "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T16:00:33Z",
@@ -1505,7 +680,7 @@
       "excerpt": "Decouple Optimism stETH rate updates from Accounting Oracle report execution We propose moving Optimism’s stETH rate updates to a separate automated workflow. The source of the rate would remain unchanged, and holders would not need to take any action. Proposed change Under LIP-22 , each Lido Accounting Oracle report triggers a cross-chain message carrying the latest stETH per wstETH exchange rate to Optimism. The proposed workflow, supported by the Network Expansion Committee (NEC) , would call pushTokenRate() independently of Accounting Oracle report execution. Motivation As of 3 December 2026, 62.59 of the 14,404 wstETH bridged to Optimism (0.43%) backed rebasing stETH. Given this limited uptake, we propose maintaining rate updates through separate automation rather than sending a cross-chain message as part of every oracle report. Decoupling Optimism rate updates would make Accounting Oracle report execution safer by removing its dependency on the Optimism cross-chain messaging path. It would also move the associated gas costs outside the report transaction as Ethereum prepares to reprice gas in Glamsterdam . Implementation The DAO would make one call on Ethereum mainnet to remove the Optimism rate pusher from the TokenRateNotifier observer list: Contract: TokenRateNotifier a",
       "first_observed_utc": "2026-12-07T20:50:45Z",
       "headline": "Decouple Optimism stETH rate updates from Accounting Oracle report execution",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T15:44:34Z",
@@ -1526,7 +701,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:43Z",
       "headline": "v2.23.0-rc.1",
-      "last_observed_utc": "2026-12-19T20:15:55Z",
+      "last_observed_utc": "2026-12-19T23:52:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T14:46:42Z",
@@ -1547,7 +722,7 @@
       "excerpt": "Scarf founder Avi Press joins the Linux Foundation as the organization transfers core platform assets from Scarf Systems, Inc. to help maintainers better understand and support open source adoption.",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T14:00:02Z",
@@ -1568,7 +743,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-07T20:50:43Z",
       "headline": "sierra-v1.10.1",
-      "last_observed_utc": "2026-12-19T20:15:55Z",
+      "last_observed_utc": "2026-12-19T23:52:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T13:45:47Z",
@@ -1589,7 +764,7 @@
       "excerpt": "TL;DR This proposal introduces an optimistic off-chain voting framework for routine, low-risk decisions. Under this framework, the DAO may, through a regular DAO-wide Snapshot vote, grant designated committees authority to make recurring decisions within a clearly defined scope. Once such a mandate is in place, eligible decisions would no longer require a full DAO-wide Snapshot vote by default. Instead, the authorized committee would publish the proposal on the forum, allow time for public discussion, and then launch an objection vote outside the regular voting cadence. If the objection threshold is not reached, the proposal may proceed. This proposal aims to reduce voting fatigue, execution delays, and decision latency, while preserving auditability and DAO oversight through a clearly defined veto mechanism. Background Some DAO decisions are recurring and low-risk by nature, such as renewing established programs without material changes or modifying existing arrangements (such as mandates, policies, or frameworks) within clearly defined bounds . Today, these decisions still require a full DAO-wide Snapshot vote. For routine matters, this creates unnecessary operational friction: voting fatigue, reliance on the regular voting cadence, and slower execution. The proposed off-chain ",
       "first_observed_utc": "2026-12-07T20:50:45Z",
       "headline": "No Drama DAO: Optimistic Off-Chain Governance Framework",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T13:44:14Z",
@@ -1610,7 +785,7 @@
       "excerpt": "Trouble may have started with Zoom, not ChatGPT",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "Is AI to blame for the graduate recession?",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T12:15:43Z",
@@ -1631,7 +806,7 @@
       "excerpt": "Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS . Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption . Three years ago we made post-quantum encryption available to all customers , for free. You can read the full ten-year history of Cloudflare’s leadership, research and industry experimentation via our many blog posts on the subject . We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority . Part of Cloudflare’s promise to our customers and to the Internet at large is that we believe our motto: helping build a better Internet. O",
       "first_observed_utc": "2026-12-07T20:50:46Z",
       "headline": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "last_observed_utc": "2026-12-19T20:15:58Z",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T12:13:29Z",
@@ -1652,7 +827,7 @@
       "excerpt": "Disclosure: I work in support at Gem Wallet. Gem holds UNI but doesn’t have delegation built in, so this isn’t a pitch. It’s about questions we get from holders who wanted to take part in governance and didn’t. A fair number of UNI holders we hear from assume that holding UNI in a self-custody wallet means they can vote. When they find out it doesn’t, the same misunderstandings come up: Delegation is a separate step. Voting power only exists once the tokens are delegated, to yourself or to someone else, and it has to happen before a vote becomes active. Delegating doesn’t move or lock anything. Several people held off because they assumed it worked like staking, with the tokens leaving their wallet. It costs gas on Ethereum. Holders with a small balance often decide it isn’t worth it, so their voting power stays inactive. UNI on an exchange has no voting weight. People who keep UNI on an exchange are often surprised by that. The process lives in places they’ve never heard of. Agora, Tally and Snapshot are familiar here, but for an everyday holder “go to a dashboard, connect your wallet and self-delegate” is a lot of unfamiliar steps. A few questions for people here: Is undelegated UNI in retail wallets something governance actively wants to activate, or is the current delegate mo",
       "first_observed_utc": "2026-12-07T20:50:44Z",
       "headline": "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side",
-      "last_observed_utc": "2026-12-19T20:15:56Z",
+      "last_observed_utc": "2026-12-19T23:52:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T11:58:28Z",
@@ -1673,7 +848,7 @@
       "excerpt": "Hydration’s SPY oracle exploit raises some serious questions about its security practices. According to the reported incident, a vulnerability in the Substrate EVM compatibility layer, Frontier, was exploited to attack the SPY oracle. The contract’s ownership had reportedly been renounced, with the owner set to the zero address — a measure commonly presented as a way to ensure that nobody can exercise privileged control. Yet the exploit still happened. @jakub @lolmcshizz Renouncing ownership is not a security audit. Setting an owner to 0x000…000 does not make a contract immune to vulnerabilities in its logic, its dependencies, or the way it interacts with the underlying runtime. Even more concerning, the rate limiters only stopped further withdrawals after funds had already been taken out. A security mechanism that activates after an attacker has successfully extracted funds is a last line of defense — not proof that the system was secure. And while Hydration has been promoting “Squeeze the Yield,” users are left wondering whether the protocol’s security has received the same level of attention as its marketing. The team reportedly sent an on-chain message offering to treat the incident as a white-hat operation if the funds were returned in time. That may be a reasonable attempt ",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Hydration’s SPY Oracle Hack: Squeeze the Yield, Not the Security",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T11:48:08Z",
@@ -1694,7 +869,7 @@
       "excerpt": "Je ne comprends pas pourquoi le prix de l atom en deux ans a été divisé par 20 … En fait il ne vaut presque plus rien pour ceux qui avaient acheté à cette époque. Quand je lis les conversations, j ai l impression que c est inéluctable et que rien ne peut éviter ce naufrage perpétuel. Ma question est simple. Quel intérêt de garder un atom qui se perd de sa valeur et est dans une courbe descendante que rien ne semble arrêter. Bonne journée 2 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-07T20:50:41Z",
       "headline": "Sorry because i prefer to speak french",
-      "last_observed_utc": "2026-12-19T20:15:54Z",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T10:40:27Z",
@@ -1715,7 +890,7 @@
       "excerpt": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
       "first_observed_utc": "2026-12-07T20:50:57Z",
       "headline": "Is OPEC about to implode?",
-      "last_observed_utc": "2026-12-19T20:16:05Z",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-03T10:23:19Z",
@@ -1724,6 +899,824 @@
         "economist_finance"
       ],
       "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "TOKEN_SUPPLY"
+      ],
+      "event_id": "798948703c31328390428487",
+      "excerpt": "The EU is trying to reduce its economic dependencies on China",
+      "first_observed_utc": "2026-12-07T20:50:57Z",
+      "headline": "Diversifying supply chains is hard—just ask Europe",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T10:19:15Z",
+      "source_id": "economist_finance",
+      "source_ids": [
+        "economist_finance"
+      ],
+      "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "07e6c555358da7e036661c5a",
+      "excerpt": "The Financial Stability Board (FSB) Regional Consultative Group for the Middle East and North Africa (RCG MENA) met on 2 December 2026 in Cairo, hosted by the Central Bank of Egypt. The meeting brought together senior officials from central banks, financial authorities and regulatory bodies across the region to discuss key financial stability issues. The meeting was co-chaired by Hassan… Source",
+      "first_observed_utc": "2026-12-07T20:50:54Z",
+      "headline": "FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo",
+      "last_observed_utc": "2026-12-19T23:52:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T08:00:00Z",
+      "source_id": "fsb_press",
+      "source_ids": [
+        "fsb_press"
+      ],
+      "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-middle-east-and-north-africa-meets-in-cairo/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "60ba8be1a963d160dbd38fc9",
+      "excerpt": "This is a maintenance release with a number of performance improvements and have Amsterdam scheduled on Hoodi. Hoodi node operators should upgrade before December 15, 2026 at 19:12:24 UTC (timestamp 1797361944 , epoch 143616). Fork Implementation Add EIP-8297 partitioned binary trees for chains configured to use them from genesis, including support in evm t8n . ( #35955 , #35960 ) Remove the experimental unified binary trie and EIP-4762. ( #36091 , #36138 ) Allow custom chains to schedule the EIP-170 contract code size limit by block or timestamp. ( #35675 ) Apply the EIP-7702 sender-code exemption starting at Prague. ( #36178 ) Apply Amsterdam SSTORE state-gas refills after the execution-gas charge succeeds. ( #36089 ) Core & State Stop canceled eth_getLogs searches promptly and reduce lock contention with the log indexer. ( #35983 ) Reject invalid log index snapshot ranges. ( #35702 ) Compute the state root in parallel with other block commitments. ( #36040 ) Speed up block-level access list validation. ( #36152 ) Speed up path-based state updates and lookups with Bloom-filtered buffers and indexes. ( #35951 , #35973 ) Reduce shutdown time by buffering state journal writes. ( #36042 ) Discard stale state journals after rollback. ( #36041 ) Fix state snapshot generation when reo",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "Small Power Core (v1.17.11)",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T04:16:02Z",
+      "source_id": "eth_geth_releases",
+      "source_ids": [
+        "eth_geth_releases"
+      ],
+      "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.11"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1d478b026ffe4b0371ed4e4b",
+      "excerpt": "Background On September 2, 2026, a security report was submitted through the Immunefi bug bounty program regarding delegate voting power data shown by Sky (app.sky.money and vote.sky.money). Most Staking Engine events identify a position by owner and index rather than by its address, and the indexer resolved that address with a contract read at the latest block. When the RPC node was behind the block being processed, the read returned the zero address and the result was cached. Unrelated positions were then written into one shared zero- address record whose balance was attributed to the selected delegate. On production, one delegate’s published total exceeded its Chief.deposits() balance by about 31.8 million SKY. Executive voting weight is read from Chief and was not affected, and no user funds were ever at risk. Actions taken The Skybase team confirmed the finding on production, measuring 103 lock records pointing at the zero address and 70 of the 361 positions opened since July 1 affected. The team also identified a user-facing effect not described in the report: an active staking position could appear as inactive in the app’s staking overview, because that view reads from the indexer, while the funds remained correctly locked on chain. The trigger depended on RPC lag outside ",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Post-Mortem for Immunefi bug report #91504",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T03:41:33Z",
+      "source_id": "sky_governance",
+      "source_ids": [
+        "maker_governance",
+        "sky_governance"
+      ],
+      "url": "https://forum.skyeco.com/t/post-mortem-for-immunefi-bug-report-91504/28570"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "170579943cd4523da4bb8553",
+      "excerpt": "Background On August 23, 2026, a security report was submitted through the Immunefi bug bounty program regarding the Sky Governance Portal (vote.sky.money). The queries that load poll ballots were issued as a single request without pagination, while the indexer silently caps every response at 1,000 rows and returns no error or pagination metadata. A poll with more than 1,000 ballots would therefore have been tallied using only the earliest 1,000, allowing someone who cast a large number of early ballots to influence the published result. Pagination for these queries had been on the team’s backlog but had not been implemented when the report arrived. No published poll result was affected, as no poll served by the portal had more than about 42 votes at the time of the report. No user funds were ever at risk. Actions taken The whitehat’s demonstration that a poll result could be changed was a simulation: it recreated the tally outside the production system using test voters, and no real poll was affected. The Skybase governance team then confirmed the underlying defect with a read-only test against production data: for one Arbitrum poll with 1,583 ballots in the indexer, the portal’s query returned exactly 1,000. Reviewing other queries showed the same cap affected data beyond ballo",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Post-Mortem for Immunefi bug report #90100",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T03:40:03Z",
+      "source_id": "sky_governance",
+      "source_ids": [
+        "maker_governance",
+        "sky_governance"
+      ],
+      "url": "https://forum.skyeco.com/t/post-mortem-for-immunefi-bug-report-90100/28569"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f4d6f9c9c11f123fff55346f",
+      "excerpt": "Background On July 21, 2026, a security report was submitted through the Immunefi bug bounty program regarding the Sky Governance Portal (vote.sky.money). The portal determined a voter’s SKY weight at the end of a poll by reading the most recent Chief balance change, ordered by block timestamp only. A Lock and a Free in the same transaction share a timestamp, so which row was selected was undefined, and the portal could return an intermediate balance instead of the voter’s final one. By locking, voting and freeing within one transaction across several contracts, the same SKY could in principle be counted for multiple voters that each ended with a zero deposit, changing the winner of an active poll. Binding executive votes are counted on chain by Chief and were not affected. No user funds were ever at risk. Actions taken The Skybase governance team confirmed the undefined ordering against the production indexer. For an existing voter who had locked and freed in the same transaction, timestamp-only ordering returned the intermediate balance rather than the final balance of zero, without any attack being involved. The proof of concept did not show end to end that every attacker-controlled voter would resolve to the inflated row, but the root cause was confirmed and treated as valid.",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Post-Mortem for Immunefi bug report #85721",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T03:38:14Z",
+      "source_id": "sky_governance",
+      "source_ids": [
+        "maker_governance",
+        "sky_governance"
+      ],
+      "url": "https://forum.skyeco.com/t/post-mortem-for-immunefi-bug-report-85721/28568"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "dd886f46dec79b773de51c06",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:48Z",
+      "headline": "pre-v1.8.2-hotfix-build2",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T02:20:16Z",
+      "source_id": "bnb_chain_releases",
+      "source_ids": [
+        "bnb_chain_releases"
+      ],
+      "url": "https://github.com/bnb-chain/bsc/releases/tag/pre-v1.8.2-hotfix-build2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ba02bc4d8a056a9d1574216a",
+      "excerpt": "core/txpool/blobpool: emit tx events after unlocking ( #3915 )",
+      "first_observed_utc": "2026-12-07T20:50:48Z",
+      "headline": "pre-v1.8.2-hotfix",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T02:11:32Z",
+      "source_id": "bnb_chain_releases",
+      "source_ids": [
+        "bnb_chain_releases"
+      ],
+      "url": "https://github.com/bnb-chain/bsc/releases/tag/pre-v1.8.2-hotfix"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e28a56e9c0c69094abd25ae0",
+      "excerpt": "Open only to eligible traders in mainland China and Taiwan. Trade Kraken Futures from December 3 to 18, 2026, on a leaderboard ranked purely by volume.",
+      "first_observed_utc": "2026-12-07T20:50:38Z",
+      "headline": "The APAC Trading Challenge: VIP concert suite tickets in Singapore, Kraken VIP invites, and $10,000 USDG to share",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T00:00:00Z",
+      "source_id": "kraken_blog",
+      "source_ids": [
+        "kraken_blog"
+      ],
+      "url": "https://blog.kraken.com/product/promotions/apac-trading-challenge-vip-concert-tickets-10000-usdg"
+    },
+    {
+      "cmc_ids": [
+        5426,
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "34b9f202a15b8290ca0664c1",
+      "excerpt": "The Aave mobile app now supports USDC and USDT deposits from Solana.",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Aave App Launches Support for Solana Deposits",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
+      "match_methods": {
+        "5426": "FULL_NAME",
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-03T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-app-solana"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "546ea678779445e7b1b7e303",
+      "excerpt": "He knew what to value. Usually, the market came to agree",
+      "first_observed_utc": "2026-12-07T20:50:57Z",
+      "headline": "Unpacking Warren Buffett’s remarkable record",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T22:49:25Z",
+      "source_id": "economist_finance",
+      "source_ids": [
+        "economist_finance"
+      ],
+      "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0570db0b3beb70ac2e0fd192",
+      "excerpt": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis Mission’s first year Wednesday at GTC Washington, D.C., in a fireside chat titled “How Emerging Technologies Are Driving Scientific Breakthroughs.” “The central thesis of Genesis is that this [computing] revolution is going to transform the practice of science and engineering in America,” Gil said. Read All NVIDIA GTC Washington, D.C., News The DOE-led national push to speed up American science with super intelligence has kicked off hundreds of projects drawn from more than 5,000 proposals. Gil called it the biggest response in the department’s history. A consortium of 70 partners, including NVIDIA, has committed $2.5 billion in compute, model access and other resources. NVIDIA is involved in more than 170 of the phase one projects and all 14 phase two grand challenges, Buck said. That builds on the $1 billion in compute, people and expertise NVIDIA committed to the mission in July, to be delivered over five years. Open models are central to t",
+      "first_observed_utc": "2026-12-07T20:50:56Z",
+      "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "last_observed_utc": "2026-12-19T23:52:50Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T21:58:18Z",
+      "source_id": "nvidia_blog",
+      "source_ids": [
+        "nvidia_blog"
+      ],
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "06477ceadeba23c765ba3cce",
+      "excerpt": "v2.13.0-beta4 adds one change on top of v2.13.0-beta3 and replaces it: /health can report a node that has fallen behind its peers, and can answer with HTTP 503 when its status is critical ( #2586 ). Both are off by default, so a node that doesn't set the new options behaves as on v2.13.0-beta3 . Head age check. With health.max-head-age set, /health turns critical when peers hold a newer block than the node's head and that head is older than the configured age. A stale head alone doesn't count: when the chain itself stops producing blocks no peer is ahead, and the node stays healthy. catching_up doesn't cover this case, because it only reflects the initial sync. HTTP 503 on a critical status. The [health] thresholds only change the status in the response body, and the HTTP status stays 200. With health.critical-returns-503 set, a critical status answers HTTP 503, so a load balancer that only reads the HTTP status can take the node out of rotation. New fields. node_info in the /health response gains latest_block_age_ms , highest_known_block and blocks_behind . This is a pre-release for testnet validation. Mainnet operators should wait for the stable v2.13.0 . There is no schema change and no resync. Salvador hardfork Unchanged from v2.13.0-beta . Network Fork block Estimated time A",
+      "first_observed_utc": "2026-12-07T20:50:48Z",
+      "headline": "v2.13.0-beta4",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T21:42:20Z",
+      "source_id": "polygon_core_releases",
+      "source_ids": [
+        "polygon_bor_releases",
+        "polygon_core_releases"
+      ],
+      "url": "https://github.com/0xPolygon/bor/releases/tag/v2.13.0-beta4"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GOVERNANCE"
+      ],
+      "event_id": "dd319888922527fb7f6725d2",
+      "excerpt": "The Linux Foundation published the fifth annual State of Open Source in Europe report this October, timed to land alongside Open Source Summit Europe. This year's edition draws on survey responses from 367 European organisations and ten structured interviews with maintainers, policymakers and practitioners. Across five editions the focus of the series gradually moved up the stack: 2022 and 2023 measured basic adoption, 2024 turned to organisational maturity and the arrival of the Cyber Resilience Act, 2025 found open source already functioning as critical infrastructure, and 2026 adds artificial intelligence and governance capacity to that list.",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T20:39:43Z",
+      "source_id": "linuxfoundation",
+      "source_ids": [
+        "linuxfoundation"
+      ],
+      "url": "https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "18673b16cd8293ab8b886c49",
+      "excerpt": "new rc tag polkadot-weekly2026w49-rc1",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "polkadot-weekly2026w49-rc1",
+      "last_observed_utc": "2026-12-19T23:52:40Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T20:39:28Z",
+      "source_id": "polkadot_releases",
+      "source_ids": [
+        "polkadot_releases"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/releases/tag/polkadot-weekly2026w49-rc1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "0a8bf82b127124dc1be574a7",
+      "excerpt": "This is an alpha update and may not be ready for production use. This software was prepared by the Digital History Association, in cooperation with the wider Arweave ecosystem. Peer to peer communication: The performance and stability of peer to peer communication have improved. Special thanks to Olotu Olelalekan Oluwatosin for his help. Coordinated mining: Fixed a mining cache accounting bug in coordinated mining. A miner could see a constant stream of mining_worker_failed_to_process_chunk1 errors with the reason cache_limit_exceeded , even with plenty of free memory. The node now reserves cache space for the recall ranges it reads on behalf of its peers. Thanks to Discord user Qwinn for reporting the bug. New API: Added GET /tx/{id}/ecdsa_owner returning the Base64URL-encoded public key of an ECDSA transaction. Other highlights: When the same data is uploaded in multiple transactions, the disk pool avoids redundant writes. This reduces unnecessary storage work and can reduce related invalidating_bad_data_record warnings. When joining the network, the node now compares the ECDSA settled set it downloads with what its other trusted peers report. If they disagree, the node keeps its stored set and stops with a console message. Added the ecdsa_settled_checksum metric, which shows w",
+      "first_observed_utc": "2026-12-07T20:50:49Z",
+      "headline": "Release N.2.9.9-alpha1",
+      "last_observed_utc": "2026-12-19T23:52:46Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T19:16:45Z",
+      "source_id": "arweave_releases",
+      "source_ids": [
+        "arweave_releases"
+      ],
+      "url": "https://github.com/ArweaveTeam/arweave/releases/tag/N.2.9.9-alpha1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "da989f7e8ae0676406f24bd0",
+      "excerpt": "This thread holds Grove’s monthly reports on the A.6.1.1.2.3.7 - GROVE Purchase Plan , as A.6.1.1.2.3.7.3 - Reporting requires. Each month’s report is a reply below. They are reports and are not polled. Under the plan, which GROVE holders approved on November 12, 2026, the Grove Foundation buys GROVE through FalconX and transfers it to the Grove SubProxy, in two Purchase Tranches: Purchase Tranche 1: 100,000.00 USDS of the Grove Foundation’s own funds; purchase period November 12 to December 12, 2026 Purchase Tranche 2: 300,000.00 USDS from the Grove SubProxy; purchase period December 12, 2026 to March 12, 2027 Each report covers the funds sent to FalconX, the purchases and average price, the fees, the GROVE transferred to the Grove SubProxy, and the balances held at the end of the month. Reports go up within fifteen days after the month ends. 2 posts - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "GROVE Purchase Plan: Monthly Reports",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T18:22:19Z",
+      "source_id": "sky_governance",
+      "source_ids": [
+        "maker_governance",
+        "sky_governance"
+      ],
+      "url": "https://forum.skyeco.com/t/grove-purchase-plan-monthly-reports/28567"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "85e47cd61dacc1c77fd4c5e4",
+      "excerpt": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+      "first_observed_utc": "2026-12-07T20:50:37Z",
+      "headline": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "last_observed_utc": "2026-12-19T23:52:38Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T18:15:00Z",
+      "source_id": "sec",
+      "source_ids": [
+        "sec"
+      ],
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "de93606c67073cccf394d5d8",
+      "excerpt": "Grove — December 17, 2026 Spell — Technical Scope Summary [Ethereum] Treasury Distribution — 800,000 USDS to the Grove Foundation Multisig for December 2026 [Ethereum] Lower the swap rate limits for USDC and AUSD on the Uniswap v3 AUSD/USDC Swaps Instance Introduction Goal of this update [Ethereum] Transfer 800,000 USDS, the Grove Foundation’s operating grant for December 2026, from the Grove SubProxy to the Grove Foundation Multisig. [Ethereum] Grove Liquidity Layer: Lower the swap rate limits for USDC and AUSD on the Uniswap v3 AUSD/USDC Swaps Instance, each: maxAmount : 5,000,000, unchanged slope : 100,000,000 → 10,000,000 per day Required context Item 2. The ALM Proxy (Mainnet) swaps USDC and AUSD in the Uniswap v3 AUSD/USDC pool through the Uniswap v3 AUSD/USDC Swaps Instance ( A.6.1.1.2.2.6.1.3.1.12.1 ). On each swap, the ALM Controller (MainnetController) decreases the input token’s swap rate limit on the ALM Rate Limits (Mainnet) by the amount swapped. There is one for each input token: A.6.1.1.2.2.6.1.3.1.12.1.2.3.1 - Inflow RateLimitID (USDC) and A.6.1.1.2.2.6.1.3.1.12.1.2.3.2 - Outflow RateLimitID (AUSD) . A.6.1.1.2.2.6.1.3.1.12.1.2.4.3 - Swap Rate Limit records maxAmount 5,000,000 and slope 100,000,000 per day for each. The Uniswap v3 AUSD/USDC LP Instance’s rate limi",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "[December 17, 2026] - Proposed Changes to Grove for Upcoming Spell",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T18:02:15Z",
+      "source_id": "sky_governance",
+      "source_ids": [
+        "maker_governance",
+        "sky_governance"
+      ],
+      "url": "https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-grove-for-upcoming-spell/28566"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "df4d582138149c8644421363",
+      "excerpt": "Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: Honor tokenizer-configured control-token sanitization in chat templates ( #51599 ) by @younggyoseo Fix Gemma 4 per-layer inputs under tensor parallelism ( #51566 ) by @dacorvo Fix activate_past_recording default value ( #51640 ) by @Cyrilvallez [kernels] Use mamba-ssm v6 and flash-attn4 v2 ( #51587 ) by @kashif [Kernels] Adjust kernels compat ( #51621 ) by @vasqu Full Changelog : v5.25.0...v5.25.1",
+      "first_observed_utc": "2026-12-07T20:50:51Z",
+      "headline": "Patch release v5.25.1",
+      "last_observed_utc": "2026-12-19T23:52:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T17:30:34Z",
+      "source_id": "huggingface_transformers_releases",
+      "source_ids": [
+        "huggingface_transformers_releases"
+      ],
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "8b8076f20ed9f649536913c1",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:38Z",
+      "headline": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T17:30:00Z",
+      "source_id": "ecb_press",
+      "source_ids": [
+        "ecb_press"
+      ],
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "93d60be348abdac9d1a45c5e",
+      "excerpt": "What's changed Changed /network/options reports the version of the Rosetta API specification the implementation adheres to, 1.4.13, as rosetta_version . It previously reported the release of ICRC Rosetta there, which is still reported as node_version ( #12392 ) Fixed Reject transactions that call a canister other than the ledger of the requested network, or a method that /construction/payloads does not produce, or that do not set created_at_time , in /construction/parse , /construction/hash , /construction/combine and /construction/submit . Previously, parse, hash and combine accepted a call to any canister and parse described it in the token of the requested network. Without created_at_time , the ledger does not deduplicate the envelopes of a transaction, so it could be executed once per envelope ( #12362 ) Reject transactions whose envelopes carry different calls in /construction/parse , /construction/hash , /construction/combine and /construction/submit . Previously, parse described only the first envelope while submit sent the currently valid envelope that expires last, so the call that was sent need not be the one that was described ( #12361 ) Bound the cardinality of HTTP metric labels: requests are labelled with their route template, requests to unknown paths are recorded ",
+      "first_observed_utc": "2026-12-07T20:50:42Z",
+      "headline": "rosetta-icrc-1.2.11",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T17:05:45Z",
+      "source_id": "icp_releases",
+      "source_ids": [
+        "icp_releases"
+      ],
+      "url": "https://github.com/dfinity/ic/releases/tag/rosetta-icrc-release-1.2.11"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4a9607b7f936421399ea3bcb",
+      "excerpt": "Fixed Bound the Candid decoding of canister method arguments in construction/parse and construction/submit ( #12108 ). construction/payloads now addresses neuron management to the governance canister this instance was configured with ( --governance-canister-id ), as construction/derive already did, instead of always to the mainnet one ( #12294 ). Require the envelopes of a signed transaction to differ only in their ingress expiry, and each of them to pair an update with the read-state call that reads that update's own result. construction/submit also refuses a transaction, before submitting any of it, if the IC would reject the read-state call of any of its unexpired envelopes; of a read-state call that carries a delegation or uses a canister signature, only that its sender is derived from its public key is checked, and its signature and any delegation chain are left to the IC, so that no transaction the IC accepts is refused. Of the envelopes valid at submission, construction/submit now sends the one that expires last, so that its read-state call stays valid while it polls for the result. construction/parse , construction/hash and construction/submit described the first envelope while the submit path broadcasts whichever one is currently valid, and a mismatched or rejected read-",
+      "first_observed_utc": "2026-12-07T20:50:42Z",
+      "headline": "rosetta-icp-2.1.11",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T16:59:47Z",
+      "source_id": "icp_releases",
+      "source_ids": [
+        "icp_releases"
+      ],
+      "url": "https://github.com/dfinity/ic/releases/tag/rosetta-icp-2.1.11"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9a583012b76fe4b9ddffba0a",
+      "excerpt": "Technical & Governance Polkadot runtime upgrade v2.7.0 is up for community vote, with changes including referenda deposit slashing and EVM-related enhancements; enactment is targeted for December 8 (via popmemecoin ). Polkadot SDK updates included a GRANDPA finality-sync fix for restart stalls, fatxpool watcher leak/log-spam fixes, stopping persistence of concluded rounds, and Bulletin Westend moving to 1010 (via JMiaozi ). Chainspect reported Polkadot’s weekly average transaction fee at $0.00329, equivalent to roughly 304 transactions per $1 (via chainspect_app ). Ecosystem & Adoption Polkadot App discussion focused on consumer privacy features including private messaging, encrypted voice/video calls, private payments, no phone number or email requirement, no ads, and no tracking. Product-specific accounts derived from one root key were also highlighted, with iOS under review and Android still upcoming (via staking4all , iseungh89354068 , BitcoinStrat ). Web3 Foundation published research on Automatic Content Recognition in smart TVs, examining how household viewing behaviour can be profiled over time (via AcademyPolkadot ). Klever Wallet highlighted DOT swap functionality, including the ability to review networks, quotes, and fees before confirming transactions (via klever_io )",
+      "first_observed_utc": "2026-12-07T20:50:41Z",
+      "headline": "Polkadot Socials Daily Digest: 2026-12-02",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T16:55:40Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/polkadot-socials-daily-digest-2026-12-02/19805"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "008c2204d4fd5f47bf13f9b3",
+      "excerpt": "This release contains security and reliability fixes. What's Changed chore(deps): [medium] bump the patch-updates group with 2 updates by @dependabot [bot] in #5399 test: [low] fuzz untrusted decoders and add fuzz, mutation, and complexity CI by @rootulp in #5392 fix(blob): [high] tighten CommitmentProof verification by @rootulp in #5393 fix(cmd): [high] refine blob submit inputs and RPC authentication by @jcstein in #5366 fix(share/shwap/p2p/shrex/peers): [high] bound unvalidated shrex-sub pools per peer by @rootulp in #5395 fix(das): [high] synchronize catch-up completion state by @vgonkivs in #5405 fix(share/eds): [medium] keep accumulator in proofsCache.Shares for parity halves by @vgonkivs in #5402 fix(share/shrex/peers): [high] use header height for validated shrexsub pools by @vgonkivs in #5403 ci: [low] stop Codecov comments on pull requests by @rootulp in #5406 ci: [high] let auto-approve cover changes under .github/ by @walldiss in #5407 chore(deps): [high] support celestia-app v11 (emergency release from v10.x) by @rach-id in #5410 fix(core): [high] guard core.Exchange range request against underflow by @walldiss in #5408 ci(dependabot): [low] ignore cosmossdk.io modules tied to the cosmos-sdk fork by @rootulp in #5415 chore(deps): [medium] bump the patch-updates group",
+      "first_observed_utc": "2026-12-07T20:50:48Z",
+      "headline": "v0.36.1-mocha",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T16:27:31Z",
+      "source_id": "celestia_releases",
+      "source_ids": [
+        "celestia_releases"
+      ],
+      "url": "https://github.com/celestiaorg/celestia-node/releases/tag/v0.36.1-mocha"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "01a5c416ba7047a46d097dfc",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:38Z",
+      "headline": "Philip R. Lane: Interview with Die Zeit",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T16:00:00Z",
+      "source_id": "ecb_press",
+      "source_ids": [
+        "ecb_press"
+      ],
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a762b66eb17d09ee4356e5eb",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "graft/subnet-evm/v1.15.4-rc.0",
+      "last_observed_utc": "2026-12-19T23:52:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:58:20Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fsubnet-evm%2Fv1.15.4-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5b7a79090c324097d0e10319",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "graft/simplex/v1.15.4-rc.0",
+      "last_observed_utc": "2026-12-19T23:52:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:58:19Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fsimplex%2Fv1.15.4-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3f38556a58111e20121f74ad",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "graft/evm/v1.15.4-rc.0",
+      "last_observed_utc": "2026-12-19T23:52:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:58:17Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fevm%2Fv1.15.4-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "843e3f4bab36c7ac864bb1fd",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "graft/coreth/v1.15.4-rc.0",
+      "last_observed_utc": "2026-12-19T23:52:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:58:10Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fcoreth%2Fv1.15.4-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "12c1f2d11d8e75aa0cc9f829",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:39Z",
+      "headline": "v1.15.4-rc.0",
+      "last_observed_utc": "2026-12-19T23:52:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:57:35Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/v1.15.4-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "b8ca30c9c65b91f23ae957c3",
+      "excerpt": "Release ICRC Rosetta v1.2.11. Changed: /network/options now reports the Rosetta API specification version (1.4.13) as rosetta_version instead of the ICRC Rosetta release, which is still reported as node_version ( #12392 ). Clients that read the release from rosetta_version should read node_version instead. Fixed, all hardening: /construction/parse , /construction/hash , /construction/combine and /construction/submit now only accept a transaction whose envelopes all carry the same call, addressed to the ledger of the requested network. Bounds on memos, amounts, ledger method arguments, envelopes, signatures, request bodies and Candid decoding in the construction API. /account/balance no longer answers above the highest block for which balances have been computed. Caps /search/transactions to 10,000 transactions per request, and bounds the cardinality of HTTP metric labels. Also adds the missing PR links to the changelog entries of #12361 and #12362 . See rs/rosetta-api/icrc1/CHANGELOG.md for the full list. 🤖 Generated with Claude Code Co-authored-by: Claude Opus 5.5 noreply@anthropic.com",
+      "first_observed_utc": "2026-12-07T20:50:42Z",
+      "headline": "rosetta-icrc-1.2.11: feat(ICRC_Rosetta): Release ICRC Rosetta 1.2.11 (#12390)",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:52:51Z",
+      "source_id": "icp_releases",
+      "source_ids": [
+        "icp_releases"
+      ],
+      "url": "https://github.com/dfinity/ic/releases/tag/rosetta-icrc-1.2.11"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "d81c32db6523c57d88a85ba5",
+      "excerpt": "Release ICP Rosetta v2.1.11. All changes are hardening fixes, mostly in the construction API: construction/parse , construction/hash and construction/submit now only accept a signed transaction whose envelopes all carry the same update, addressed to the configured ledger or governance canister, with neuron and transfer metadata that matches the signed payload. Bounds on the number and size of signing payloads, canister updates, signatures and Candid arguments in the construction API. construction/payloads addresses neuron management to the configured governance canister. Caps /search/transactions to 10,000 transactions per request, and bounds the cardinality of HTTP metric labels. See rs/rosetta-api/icp/CHANGELOG.md for the full list. 🤖 Generated with Claude Code Co-authored-by: Claude Opus 5.5 noreply@anthropic.com",
+      "first_observed_utc": "2026-12-07T20:50:42Z",
+      "headline": "rosetta-release-2.1.11: feat(ICP_Rosetta): Release ICP Rosetta 2.1.11 (#12389)",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:29:45Z",
+      "source_id": "icp_releases",
+      "source_ids": [
+        "icp_releases"
+      ],
+      "url": "https://github.com/dfinity/ic/releases/tag/rosetta-release-2.1.11"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "03939c1340568b5b8a7e85fd",
+      "excerpt": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators. A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX). In a letter (PDF) sent last week to IDScan.net, Clear Secure , Intellicheck , ID.me and Persona Identities , a bipartisan group of legislators from both houses of Congress quizzed executives on their data security, sharing and retention practices. “This breach’s scale warrants additional attention to the data-handling practices of companies like yours,” the letter reads, referencing our breaking report on the IDScan.net breach. “Companies like yours should reduce these risks by employing zero-trust a",
+      "first_observed_utc": "2026-12-07T20:50:46Z",
+      "headline": "Lawmakers Probe Data Security at ID Verification Firms",
+      "last_observed_utc": "2026-12-19T23:52:44Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:17:48Z",
+      "source_id": "krebsonsecurity",
+      "source_ids": [
+        "krebsonsecurity"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "02e2ad919a21af9a28009c81",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:47Z",
+      "headline": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:06:47Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5070fbb0b4ec611392977aab",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-07T20:50:38Z",
+      "headline": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "last_observed_utc": "2026-12-19T23:52:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T15:00:00Z",
+      "source_id": "ecb_press",
+      "source_ids": [
+        "ecb_press"
+      ],
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5323287806e9077db6683913",
+      "excerpt": "This release contains security and reliability fixes. What's Changed chore(deps): [medium] bump the patch-updates group with 2 updates by @dependabot [bot] in #5399 test: [low] fuzz untrusted decoders and add fuzz, mutation, and complexity CI by @rootulp in #5392 fix(blob): [high] tighten CommitmentProof verification by @rootulp in #5393 fix(cmd): [high] refine blob submit inputs and RPC authentication by @jcstein in #5366 fix(share/shwap/p2p/shrex/peers): [high] bound unvalidated shrex-sub pools per peer by @rootulp in #5395 fix(das): [high] synchronize catch-up completion state by @vgonkivs in #5405 fix(share/eds): [medium] keep accumulator in proofsCache.Shares for parity halves by @vgonkivs in #5402 fix(share/shrex/peers): [high] use header height for validated shrexsub pools by @vgonkivs in #5403 ci: [low] stop Codecov comments on pull requests by @rootulp in #5406 ci: [high] let auto-approve cover changes under .github/ by @walldiss in #5407 chore(deps): [high] support celestia-app v11 (emergency release from v10.x) by @rach-id in #5410 fix(core): [high] guard core.Exchange range request against underflow by @walldiss in #5408 ci(dependabot): [low] ignore cosmossdk.io modules tied to the cosmos-sdk fork by @rootulp in #5415 chore(deps): [medium] bump the patch-updates group",
+      "first_observed_utc": "2026-12-07T20:50:48Z",
+      "headline": "v0.36.1-corto",
+      "last_observed_utc": "2026-12-19T23:52:45Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T14:30:20Z",
+      "source_id": "celestia_releases",
+      "source_ids": [
+        "celestia_releases"
+      ],
+      "url": "https://github.com/celestiaorg/celestia-node/releases/tag/v0.36.1-corto"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "420da93b960560bf7384cb93",
+      "excerpt": "We had our hosted AI systems read this forum, 20,660 posts from August 2022 to November 2026 (all but five public threads), and asked what people here have learned. We then drafted 43 possible lessons, had separate models try to prove each one wrong, and chose ten. Ten lessons from the Polkadot forum (draft) Said outright A few large accounts decide the votes. Pay for work when it is delivered. People who back validators do not watch them. A test network is not the live network. Felt early, argued later Better technology does not bring users. Too many new tokens weigh on DOT. Kusama needs a purpose of its own. Rarely said, but it shows in the counts Posting is not the same as being heard. 16% of new threads got no reply in 2022, 36% in 2026. The talk moved from building to money. Twelve core engineers wrote 894 posts here in 2023 and 75 in 2026. Each year’s newcomers leave sooner. 61% of 2022’s newcomers posted again the next year, 14% of 2025’s. Each lesson links to the posts behind it and gives the case against it. All 43 are listed, with the reasons for leaving out the other 33. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-07T20:50:41Z",
+      "headline": "Ten lessons from four years of this forum",
+      "last_observed_utc": "2026-12-19T23:52:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-02T14:02:44Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/ten-lessons-from-four-years-of-this-forum/19804"
     }
   ]
 }
