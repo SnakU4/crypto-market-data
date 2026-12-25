@@ -2,8 +2,8 @@
   "audit": {
     "all_100_substantive_background": false,
     "assets": 100,
-    "calls": 98,
-    "coins_with_cross_exchange_market_observations": 12,
+    "calls": 120,
+    "coins_with_cross_exchange_market_observations": 58,
     "coins_with_dated_third_party_events": 0,
     "coins_with_substantive_dated_event_details": 0,
     "configured_sources": [
@@ -14,30 +14,52 @@
     ],
     "disclaimer": "Third-party descriptive context is not independently verified, current news, or token-price causality.",
     "errors": [
-      "coinpaprika_events:VVV:HTTP_402",
-      "coinpaprika_events:PI:HTTP_402",
-      "coinpaprika_events:ASTER:HTTP_402",
-      "coinpaprika_events:PUMP:HTTP_402",
-      "coinpaprika_events:XPL:HTTP_402",
-      "coinpaprika_events:FF:HTTP_402",
-      "coinpaprika_events:币安人生:HTTP_402",
-      "coinpaprika_events:KITE:HTTP_402",
-      "coinpaprika_events:PIEVERSE:HTTP_402",
-      "coinpaprika_events:STABLE:HTTP_402",
-      "coinpaprika_events:NIGHT:HTTP_402",
-      "coinpaprika_events:LIT:HTTP_402",
-      "coinpaprika_markets:BTC:HTTP_402",
-      "coinpaprika_markets:LTC:HTTP_402",
-      "coinpaprika_markets:XRP:HTTP_402"
+      "coinpaprika_markets:BTT:HTTP_402",
+      "coinpaprika_markets:KAS:HTTP_402",
+      "coinpaprika_markets:SUI:HTTP_402",
+      "coinpaprika_markets:ONDO:HTTP_402",
+      "coinpaprika_markets:APT:HTTP_402",
+      "coinpaprika_markets:STRK:HTTP_402",
+      "coinpaprika_markets:TIA:HTTP_402",
+      "coinpaprika_markets:TAO:HTTP_402",
+      "coinpaprika_markets:SEI:HTTP_402",
+      "coinpaprika_markets:ZRO:HTTP_402",
+      "coinpaprika_markets:MNT:HTTP_402",
+      "coinpaprika_markets:SPX:HTTP_402",
+      "coinpaprika_markets:PYTH:HTTP_402",
+      "coinpaprika_markets:JUP:HTTP_402",
+      "coinpaprika_markets:VIRTUAL:HTTP_402",
+      "coinpaprika_markets:ETHFI:HTTP_402",
+      "coinpaprika_markets:ENA:HTTP_402",
+      "coinpaprika_markets:MON:HTTP_402",
+      "coinpaprika_markets:HYPE:HTTP_402",
+      "coinpaprika_markets:SKY:HTTP_402",
+      "coinpaprika_markets:WLFI:HTTP_402",
+      "coinpaprika_markets:MORPHO:HTTP_402",
+      "coinpaprika_markets:PENGU:HTTP_402",
+      "coinpaprika_markets:TRUMP:HTTP_402",
+      "coinpaprika_markets:M:HTTP_402",
+      "coinpaprika_markets:VVV:HTTP_402",
+      "coinpaprika_markets:PI:HTTP_402",
+      "coinpaprika_markets:ASTER:HTTP_402",
+      "coinpaprika_markets:PUMP:HTTP_402",
+      "coinpaprika_markets:XPL:HTTP_402",
+      "coinpaprika_markets:FF:HTTP_402",
+      "coinpaprika_markets:币安人生:HTTP_402",
+      "coinpaprika_markets:KITE:HTTP_402",
+      "coinpaprika_markets:PIEVERSE:HTTP_402",
+      "coinpaprika_markets:STABLE:HTTP_402",
+      "coinpaprika_markets:NIGHT:HTTP_402",
+      "coinpaprika_markets:LIT:HTTP_402"
     ],
-    "extra_calls": 95,
+    "extra_calls": 107,
     "extra_endpoint_state": {
       "events": "PROBES_ACCEPTED_CONTINUE",
-      "markets": "DISABLED_AFTER_THREE_HTTP_FAILURES"
+      "markets": "PROBES_ACCEPTED_CONTINUE"
     },
     "extra_ok": {
-      "events": 80,
-      "markets": 0
+      "events": 14,
+      "markets": 56
     },
     "historical_network_disabled": false,
     "profile_gaps": [
@@ -74,10 +96,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:43Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 1742,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "TRX/BTC",
+            "volume_24h_usd": 82825155830.24
+          },
+          {
+            "exchange": "",
+            "pair": "XAUT/BTC",
+            "volume_24h_usd": 57798331214.63
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/BTC",
+            "volume_24h_usd": 24464620889.18
+          },
+          {
+            "exchange": "",
+            "pair": "BTC/USDT",
+            "volume_24h_usd": 13078414161.41
+          },
+          {
+            "exchange": "",
+            "pair": "BTC/USDT",
+            "volume_24h_usd": 12514353934.96
+          },
+          {
+            "exchange": "",
+            "pair": "TUSD/BTC",
+            "volume_24h_usd": 3773191680.41
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 234966347142.5
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Bitcoin (BTC) is a decentralized digital currency that enables peer-to-peer transactions without intermediaries, using blockchain technology to ensure security and transparency. It was created in 2009 by an anonymous entity known as Satoshi Nakamoto.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Bitcoin",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -144,10 +206,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1027,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 2098,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ETH/USDT",
+            "volume_24h_usd": 9790238567.29
+          },
+          {
+            "exchange": "",
+            "pair": "ETH/USDT",
+            "volume_24h_usd": 7535978802.09
+          },
+          {
+            "exchange": "",
+            "pair": "ETH/USDT",
+            "volume_24h_usd": 1967791352.97
+          },
+          {
+            "exchange": "",
+            "pair": "ETH/USDC",
+            "volume_24h_usd": 1784804302.89
+          },
+          {
+            "exchange": "",
+            "pair": "TRX/ETH",
+            "volume_24h_usd": 1725413068.08
+          },
+          {
+            "exchange": "",
+            "pair": "ETH/USDT",
+            "volume_24h_usd": 1403910582.8
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 34438364625.37
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Ethereum (ETH) is a decentralized platform that enables developers to build and deploy smart contracts and decentralized applications (dApps) using blockchain technology. It facilitates peer-to-peer transactions and applications without a central authority.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Ethereum",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -224,10 +326,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 10529,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 32,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "SUN/USDT",
+            "volume_24h_usd": 5261101.39
+          },
+          {
+            "exchange": "",
+            "pair": "SUN/USDT",
+            "volume_24h_usd": 4553858.93
+          },
+          {
+            "exchange": "",
+            "pair": "SUN/USDT",
+            "volume_24h_usd": 738558.37
+          },
+          {
+            "exchange": "",
+            "pair": "SUN/USDT",
+            "volume_24h_usd": 649511.86
+          },
+          {
+            "exchange": "",
+            "pair": "SUN/USDT",
+            "volume_24h_usd": 135367.1
+          },
+          {
+            "exchange": "",
+            "pair": "SUN/USDT",
+            "volume_24h_usd": 75774.82
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 11659066.42
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "SUN is a cryptocurrency that serves as the native token for the TRON blockchain ecosystem, primarily aimed at incentivizing content creators and enhancing the decentralized finance (DeFi) space. It allows users to engage in various activities such as staking, participating in governance, and accessing DeFi services.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Sun [New]",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -266,10 +408,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 11092,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 13,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "BGB/USDT",
+            "volume_24h_usd": 4073750.19
+          },
+          {
+            "exchange": "",
+            "pair": "BGB/USDC",
+            "volume_24h_usd": 67500.99
+          },
+          {
+            "exchange": "",
+            "pair": "BGB/USDT",
+            "volume_24h_usd": 60276.7
+          },
+          {
+            "exchange": "",
+            "pair": "BGB/WETH",
+            "volume_24h_usd": 12689.66
+          },
+          {
+            "exchange": "",
+            "pair": "BGB/BTC",
+            "volume_24h_usd": 3510.94
+          },
+          {
+            "exchange": "",
+            "pair": "BGB/BRL",
+            "volume_24h_usd": 2981.32
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 4227637.85
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Bitget Token (BGB) is the native utility token of the Bitget exchange, used for fee discounts, trading rewards, and participating in token sales. It aims to enhance user experience and engagement on the platform.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Bitget Token",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -309,10 +491,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 11419,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:49Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 112,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "GRAM/USDT",
+            "volume_24h_usd": 3640238.24
+          },
+          {
+            "exchange": "",
+            "pair": "GRAM/USDT",
+            "volume_24h_usd": 3242526.75
+          },
+          {
+            "exchange": "",
+            "pair": "GRAM/USDT",
+            "volume_24h_usd": 3066819.86
+          },
+          {
+            "exchange": "",
+            "pair": "GRAM/USDT",
+            "volume_24h_usd": 1685776.19
+          },
+          {
+            "exchange": "",
+            "pair": "GRAM/USDT",
+            "volume_24h_usd": 1580763.62
+          },
+          {
+            "exchange": "",
+            "pair": "GRAM/USDC",
+            "volume_24h_usd": 1068271.13
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 18508067.57
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Toncoin (TON) is the native cryptocurrency of the Telegram Open Network, designed to facilitate fast and secure transactions within the Telegram ecosystem. It aims to support a broad range of decentralized applications and services.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:49Z",
       "name": "Gram (prev. Toncoin)",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -350,10 +572,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 11841,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:49Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 180,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ARB/USDT",
+            "volume_24h_usd": 33844720.9
+          },
+          {
+            "exchange": "",
+            "pair": "ARB/USDT",
+            "volume_24h_usd": 14630833.57
+          },
+          {
+            "exchange": "",
+            "pair": "ARB/USDT",
+            "volume_24h_usd": 9350154.32
+          },
+          {
+            "exchange": "",
+            "pair": "ARB/BTC",
+            "volume_24h_usd": 5847797.87
+          },
+          {
+            "exchange": "",
+            "pair": "ARB/USDT",
+            "volume_24h_usd": 5431765.67
+          },
+          {
+            "exchange": "",
+            "pair": "ARB/USDT",
+            "volume_24h_usd": 2921598.16
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 104493455.68
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Arbitrum (ARB) is a layer-2 scaling solution for Ethereum that enhances transaction speed and reduces costs by utilizing optimistic rollups. It enables decentralized applications to operate more efficiently on the Ethereum network.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:49Z",
       "name": "Arbitrum",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -393,10 +655,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 131,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 102,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "DASH/USDT",
+            "volume_24h_usd": 18718357.85
+          },
+          {
+            "exchange": "",
+            "pair": "DASH/BTC",
+            "volume_24h_usd": 16951527.41
+          },
+          {
+            "exchange": "",
+            "pair": "DASH/USDT",
+            "volume_24h_usd": 6436554.53
+          },
+          {
+            "exchange": "",
+            "pair": "DASH/USDT",
+            "volume_24h_usd": 5199637.73
+          },
+          {
+            "exchange": "",
+            "pair": "DASH/USDT",
+            "volume_24h_usd": 4107829.16
+          },
+          {
+            "exchange": "",
+            "pair": "DASH/BTC",
+            "volume_24h_usd": 1771898.05
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 71485187.78
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Dash (DASH) is a digital currency that enables fast, low-cost transactions and enhanced privacy features through its unique two-tier network. It aims to provide a user-friendly experience for everyday transactions.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Dash",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -480,10 +782,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1321,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 130,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ETC/BTC",
+            "volume_24h_usd": 3555715774.7
+          },
+          {
+            "exchange": "",
+            "pair": "ETC/BTC",
+            "volume_24h_usd": 29070844.56
+          },
+          {
+            "exchange": "",
+            "pair": "ETC/ETH",
+            "volume_24h_usd": 24948374.35
+          },
+          {
+            "exchange": "",
+            "pair": "ETC/USDT",
+            "volume_24h_usd": 11479157.13
+          },
+          {
+            "exchange": "",
+            "pair": "ETC/USDT",
+            "volume_24h_usd": 8099709.5
+          },
+          {
+            "exchange": "",
+            "pair": "ETC/USDT",
+            "volume_24h_usd": 4522907.71
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 3663943158.14
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Ethereum Classic (ETC) is a decentralized blockchain platform that enables smart contracts and decentralized applications, originating from a split of the original Ethereum network in 2016. It maintains the original Ethereum blockchain's principles, promoting immutability and resistance to censorship.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Ethereum Classic",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -563,10 +905,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 13502,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:49Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 107,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "WLD/USDT",
+            "volume_24h_usd": 84889601.15
+          },
+          {
+            "exchange": "",
+            "pair": "WLD/USDT",
+            "volume_24h_usd": 33586359.38
+          },
+          {
+            "exchange": "",
+            "pair": "WLD/USDT",
+            "volume_24h_usd": 24952060.98
+          },
+          {
+            "exchange": "",
+            "pair": "WLD/USDT",
+            "volume_24h_usd": 15642511.34
+          },
+          {
+            "exchange": "",
+            "pair": "WLD/KRW",
+            "volume_24h_usd": 14734493.32
+          },
+          {
+            "exchange": "",
+            "pair": "WLD/USDT",
+            "volume_24h_usd": 8332208.35
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 246999413.09
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Worldcoin (WLD) is a cryptocurrency designed to create a globally inclusive financial network by distributing digital currency to individuals through a unique biometric identification system. It aims to promote economic equity and secure identities in the digital economy.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:49Z",
       "name": "Worldcoin",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -603,10 +985,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1437,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 96,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ZEC/USDT",
+            "volume_24h_usd": 1921187736.81
+          },
+          {
+            "exchange": "",
+            "pair": "ZEC/USDT",
+            "volume_24h_usd": 282792715.33
+          },
+          {
+            "exchange": "",
+            "pair": "ZEC/USDT",
+            "volume_24h_usd": 152621359.05
+          },
+          {
+            "exchange": "",
+            "pair": "ZEC/USDC",
+            "volume_24h_usd": 133779031.51
+          },
+          {
+            "exchange": "",
+            "pair": "ZEC/USD",
+            "volume_24h_usd": 133756801.56
+          },
+          {
+            "exchange": "",
+            "pair": "ZEC/USDT",
+            "volume_24h_usd": 99688147.78
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 3426629719.05
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Zcash (ZEC) is a cryptocurrency that offers enhanced privacy features through zero-knowledge proofs, allowing users to make transactions without revealing their identities. It aims to provide secure and anonymous digital transactions while maintaining the transparency of the blockchain.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Zcash",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -733,10 +1155,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1659,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 26,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "GNO/USDT",
+            "volume_24h_usd": 294228.45
+          },
+          {
+            "exchange": "",
+            "pair": "GNO/KRW",
+            "volume_24h_usd": 273969.41
+          },
+          {
+            "exchange": "",
+            "pair": "GNO/USDT",
+            "volume_24h_usd": 205754.89
+          },
+          {
+            "exchange": "",
+            "pair": "GNO/USDT",
+            "volume_24h_usd": 184590.63
+          },
+          {
+            "exchange": "",
+            "pair": "GNO/USDT",
+            "volume_24h_usd": 60924.51
+          },
+          {
+            "exchange": "",
+            "pair": "GNO/USDT",
+            "volume_24h_usd": 22435.31
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 1137690.59
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Gnosis (GNO) is a decentralized platform that enables users to create and manage prediction markets and decentralized applications, utilizing blockchain technology for secure and transparent transactions. Its native token, GNO, is used for governance and incentivizing participation in the Gnosis ecosystem.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Gnosis",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -816,10 +1278,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1831,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 193,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "BCH/BTC",
+            "volume_24h_usd": 40670087.41
+          },
+          {
+            "exchange": "",
+            "pair": "BCH/USDT",
+            "volume_24h_usd": 37867962.02
+          },
+          {
+            "exchange": "",
+            "pair": "BCH/USDT",
+            "volume_24h_usd": 29506839.36
+          },
+          {
+            "exchange": "",
+            "pair": "BCH/USDT",
+            "volume_24h_usd": 20771142.72
+          },
+          {
+            "exchange": "",
+            "pair": "BCH/USDT",
+            "volume_24h_usd": 20049260.15
+          },
+          {
+            "exchange": "",
+            "pair": "BCH/USDT",
+            "volume_24h_usd": 13264433.71
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 240623063.98
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Bitcoin Cash (BCH) is a cryptocurrency that was created as a fork of Bitcoin in 2017, aiming to enable faster and cheaper transactions by increasing block size limits. It seeks to provide a more practical digital cash solution for everyday transactions.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Bitcoin Cash",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -897,10 +1399,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1839,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 408,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "TRX/BNB",
+            "volume_24h_usd": 852952432.3
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/BNB",
+            "volume_24h_usd": 304804636.63
+          },
+          {
+            "exchange": "",
+            "pair": "USDT/BNB",
+            "volume_24h_usd": 263102459.68
+          },
+          {
+            "exchange": "",
+            "pair": "USDC/BNB",
+            "volume_24h_usd": 239569608.88
+          },
+          {
+            "exchange": "",
+            "pair": "TUSD/BNB",
+            "volume_24h_usd": 234844302.4
+          },
+          {
+            "exchange": "",
+            "pair": "BNB/USDT",
+            "volume_24h_usd": 204810608.43
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 2726398065.87
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "BNB is the native cryptocurrency of the Binance exchange, used for trading fee discounts and various decentralized applications within the Binance ecosystem. Additionally, it plays a key role in the Binance Smart Chain, supporting smart contracts and decentralized finance (DeFi) applications.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "BNB",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -985,10 +1527,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1958,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 258,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "TRX/BTC",
+            "volume_24h_usd": 82681048579.83
+          },
+          {
+            "exchange": "",
+            "pair": "TRX/ETH",
+            "volume_24h_usd": 1725413068.08
+          },
+          {
+            "exchange": "",
+            "pair": "TRX/BNB",
+            "volume_24h_usd": 852952432.3
+          },
+          {
+            "exchange": "",
+            "pair": "TRX/USDT",
+            "volume_24h_usd": 50792155.54
+          },
+          {
+            "exchange": "",
+            "pair": "TRX/USDT",
+            "volume_24h_usd": 36710843.6
+          },
+          {
+            "exchange": "",
+            "pair": "TRX/USDT",
+            "volume_24h_usd": 24875721.92
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 85564977582.05
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "TRON (TRX) is a decentralized platform designed to build and deploy decentralized applications (dApps) and smart contracts on its blockchain. It aims to revolutionize the digital content ecosystem by enabling direct sharing and distribution without intermediaries.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "TRON",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1073,10 +1655,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 1975,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 375,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "LINK/USDT",
+            "volume_24h_usd": 66472923.52
+          },
+          {
+            "exchange": "",
+            "pair": "LINK/USDT",
+            "volume_24h_usd": 39312185.14
+          },
+          {
+            "exchange": "",
+            "pair": "LINK/USDT",
+            "volume_24h_usd": 20121154.6
+          },
+          {
+            "exchange": "",
+            "pair": "LINK/USDT",
+            "volume_24h_usd": 18036769.5
+          },
+          {
+            "exchange": "",
+            "pair": "LINK/CHF",
+            "volume_24h_usd": 12529720.92
+          },
+          {
+            "exchange": "",
+            "pair": "LINK/USDT",
+            "volume_24h_usd": 8672241.52
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 285024387.49
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Chainlink (LINK) is a decentralized oracle network that enables smart contracts to securely interact with real-world data and off-chain resources. It aims to bridge the gap between blockchain technology and external data sources for enhanced functionality.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Chainlink",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1159,10 +1781,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 357,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "LTC/BTC",
+            "volume_24h_usd": 421126826.57
+          },
+          {
+            "exchange": "",
+            "pair": "LTC/USDT",
+            "volume_24h_usd": 127781829.31
+          },
+          {
+            "exchange": "",
+            "pair": "LTC/USDT",
+            "volume_24h_usd": 46162662.44
+          },
+          {
+            "exchange": "",
+            "pair": "BTC/LTC",
+            "volume_24h_usd": 42181249.28
+          },
+          {
+            "exchange": "",
+            "pair": "LTC/USDT",
+            "volume_24h_usd": 19678483.47
+          },
+          {
+            "exchange": "",
+            "pair": "LTC/USDT",
+            "volume_24h_usd": 17487160.6
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 870248978.54
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Litecoin (LTC) is a peer-to-peer cryptocurrency designed for fast and low-cost transactions, often referred to as the \"silver to Bitcoin's gold.\" It was created in 2011 by Charlie Lee to improve upon Bitcoin's technology with faster block generation times.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Litecoin",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1243,10 +1905,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2010,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 200,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ADA/USDT",
+            "volume_24h_usd": 126493632.89
+          },
+          {
+            "exchange": "",
+            "pair": "ADA/USDT",
+            "volume_24h_usd": 90368346.9
+          },
+          {
+            "exchange": "",
+            "pair": "ADA/USDT",
+            "volume_24h_usd": 47401365.66
+          },
+          {
+            "exchange": "",
+            "pair": "ADA/USDT",
+            "volume_24h_usd": 38300435.64
+          },
+          {
+            "exchange": "",
+            "pair": "ADA/BTC",
+            "volume_24h_usd": 26585957.21
+          },
+          {
+            "exchange": "",
+            "pair": "ADA/BTC",
+            "volume_24h_usd": 22455853.77
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 547355008.42
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Cardano (ADA) is a decentralized platform that enables the development and execution of smart contracts and decentralized applications with a focus on scalability, sustainability, and interoperability. It utilizes a unique proof-of-stake consensus mechanism called Ouroboros to enhance energy efficiency.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Cardano",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1327,10 +2029,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2011,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 87,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "XTZ/USDT",
+            "volume_24h_usd": 3083365.51
+          },
+          {
+            "exchange": "",
+            "pair": "XTZ/USDT",
+            "volume_24h_usd": 1549152.02
+          },
+          {
+            "exchange": "",
+            "pair": "XTZ/USD",
+            "volume_24h_usd": 1464097
+          },
+          {
+            "exchange": "",
+            "pair": "XTZ/USDT",
+            "volume_24h_usd": 1313788.64
+          },
+          {
+            "exchange": "",
+            "pair": "XTZ/USDT",
+            "volume_24h_usd": 646282.32
+          },
+          {
+            "exchange": "",
+            "pair": "XTZ/USDT",
+            "volume_24h_usd": 645537.93
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 12541994.21
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Tezos (XTZ) is a decentralized blockchain platform that enables smart contracts and decentralized applications while allowing users to participate in its governance through a formal voting process. Its self-amending protocol facilitates upgrades without the need for hard forks.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Tezos",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1455,10 +2197,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2087,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 14,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "KCS/USDT",
+            "volume_24h_usd": 15032320.23
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/KCS",
+            "volume_24h_usd": 258859.33
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/KCS",
+            "volume_24h_usd": 227975.25
+          },
+          {
+            "exchange": "",
+            "pair": "KCS/BTC",
+            "volume_24h_usd": 177225.81
+          },
+          {
+            "exchange": "",
+            "pair": "BNB/KCS",
+            "volume_24h_usd": 165202.91
+          },
+          {
+            "exchange": "",
+            "pair": "KCS/ETH",
+            "volume_24h_usd": 163169.02
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 16501571.17
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "KuCoin Token (KCS) is the native cryptocurrency of the KuCoin exchange, enabling users to receive trading fee discounts, participate in token sales, and earn rewards. Holding KCS also allows users to benefit from the exchange's profit-sharing model.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "KuCoin Token",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1697,10 +2479,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2280,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:45Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 108,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "FIL/USDT",
+            "volume_24h_usd": 34830870.24
+          },
+          {
+            "exchange": "",
+            "pair": "FIL/USDT",
+            "volume_24h_usd": 20193689.6
+          },
+          {
+            "exchange": "",
+            "pair": "FIL/USDT",
+            "volume_24h_usd": 10156197.31
+          },
+          {
+            "exchange": "",
+            "pair": "FIL/USDT",
+            "volume_24h_usd": 2992062.42
+          },
+          {
+            "exchange": "",
+            "pair": "FIL/USDT",
+            "volume_24h_usd": 2056938.99
+          },
+          {
+            "exchange": "",
+            "pair": "FIL/USDC",
+            "volume_24h_usd": 1980924.67
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 84239903.37
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Filecoin (FIL) is a decentralized storage network that enables users to rent out their unused hard drive space in exchange for Filecoin tokens. It incentivizes file storage and retrieval on the blockchain, ensuring data can be stored reliably and efficiently.",
       "events_observed_utc": "2026-12-25T12:37:55Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:45Z",
       "name": "Filecoin",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1875,10 +2697,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2394,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 13,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "TEL/USDT",
+            "volume_24h_usd": 118851.13
+          },
+          {
+            "exchange": "",
+            "pair": "TEL/USDT",
+            "volume_24h_usd": 71392.88
+          },
+          {
+            "exchange": "",
+            "pair": "TEL/USDT",
+            "volume_24h_usd": 53937.37
+          },
+          {
+            "exchange": "",
+            "pair": "WETH/TEL",
+            "volume_24h_usd": 50731.09
+          },
+          {
+            "exchange": "",
+            "pair": "ETH/TEL",
+            "volume_24h_usd": 16520.6
+          },
+          {
+            "exchange": "",
+            "pair": "ETH/TEL",
+            "volume_24h_usd": 11908.45
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 345157.91
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Telcoin (TEL) is a cryptocurrency designed to facilitate seamless and low-cost remittances and mobile money transfers globally, leveraging existing telecommunications infrastructure. It aims to enhance financial accessibility for users, particularly in underbanked regions.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Telcoin",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -1991,10 +2853,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2634,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 38,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "XDC/USDT",
+            "volume_24h_usd": 4291499.58
+          },
+          {
+            "exchange": "",
+            "pair": "XDC/USDT",
+            "volume_24h_usd": 383302.81
+          },
+          {
+            "exchange": "",
+            "pair": "XDC/USDT",
+            "volume_24h_usd": 303819.97
+          },
+          {
+            "exchange": "",
+            "pair": "XDC/USDC",
+            "volume_24h_usd": 178421.2
+          },
+          {
+            "exchange": "",
+            "pair": "XDC/USDT",
+            "volume_24h_usd": 177464.5
+          },
+          {
+            "exchange": "",
+            "pair": "XDC/USDT",
+            "volume_24h_usd": 124813.23
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 6114613.18
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "XDC Network (XDC) is a hybrid blockchain platform designed for enterprise use, enabling fast and low-cost transactions while providing smart contract functionalities. It aims to improve cross-border trade and streamline processes in various industries.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "XDC Network",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -2059,10 +2961,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 2694,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 44,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "NEXO/USDT",
+            "volume_24h_usd": 320171.74
+          },
+          {
+            "exchange": "",
+            "pair": "NEXO/USDT",
+            "volume_24h_usd": 229272.41
+          },
+          {
+            "exchange": "",
+            "pair": "NEXO/USDT",
+            "volume_24h_usd": 151710.91
+          },
+          {
+            "exchange": "",
+            "pair": "NEXO/USDT",
+            "volume_24h_usd": 135668.21
+          },
+          {
+            "exchange": "",
+            "pair": "NEXO/BTC",
+            "volume_24h_usd": 134623.58
+          },
+          {
+            "exchange": "",
+            "pair": "NEXO/USDT",
+            "volume_24h_usd": 113795.47
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 1457726.72
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Nexo (NEXO) is a cryptocurrency platform that provides instant crypto credit lines and earn interest on digital assets, allowing users to leverage their crypto holdings. It combines traditional finance with blockchain technology to offer services like borrowing and interest-earning accounts.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Nexo",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -2516,10 +3458,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3077,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 62,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "VET/USDT",
+            "volume_24h_usd": 5602124.74
+          },
+          {
+            "exchange": "",
+            "pair": "VET/USDT",
+            "volume_24h_usd": 826611.84
+          },
+          {
+            "exchange": "",
+            "pair": "VET/USDT",
+            "volume_24h_usd": 599337.78
+          },
+          {
+            "exchange": "",
+            "pair": "VET/EUR",
+            "volume_24h_usd": 443046.96
+          },
+          {
+            "exchange": "",
+            "pair": "VET/CHF",
+            "volume_24h_usd": 267115.45
+          },
+          {
+            "exchange": "",
+            "pair": "VET/USDT",
+            "volume_24h_usd": 221802.09
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 10031318.71
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "VeChain (VET) is a blockchain platform designed to enhance supply chain and business processes by providing secure data sharing and tracking through its decentralized applications. It aims to improve transparency and efficiency in various industries using smart contracts and IoT technology.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "VeChain",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -2596,10 +3578,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3155,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 65,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "QNT/USDT",
+            "volume_24h_usd": 13836529.51
+          },
+          {
+            "exchange": "",
+            "pair": "QNT/USDT",
+            "volume_24h_usd": 2063150.99
+          },
+          {
+            "exchange": "",
+            "pair": "QNT/USDT",
+            "volume_24h_usd": 1645745.18
+          },
+          {
+            "exchange": "",
+            "pair": "QNT/USDC",
+            "volume_24h_usd": 1638440.0
+          },
+          {
+            "exchange": "",
+            "pair": "QNT/USD",
+            "volume_24h_usd": 1638326.64
+          },
+          {
+            "exchange": "",
+            "pair": "QNT/USDT",
+            "volume_24h_usd": 1302494.7
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 30829583.84
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Quant (QNT) is a blockchain platform designed to enable interoperability between various blockchains and networks, facilitating the seamless transfer of data and assets. It aims to connect different systems and improve their functionality through its Overledger technology.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Quant",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -2690,10 +3712,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 328,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 54,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "XMR/USDT",
+            "volume_24h_usd": 62195232.29
+          },
+          {
+            "exchange": "",
+            "pair": "XMR/USDT",
+            "volume_24h_usd": 61157997.07
+          },
+          {
+            "exchange": "",
+            "pair": "XMR/USDT",
+            "volume_24h_usd": 10950361.71
+          },
+          {
+            "exchange": "",
+            "pair": "XMR/USDT",
+            "volume_24h_usd": 9336533.27
+          },
+          {
+            "exchange": "",
+            "pair": "XMR/USDT",
+            "volume_24h_usd": 8008114.43
+          },
+          {
+            "exchange": "",
+            "pair": "XMR/USD",
+            "volume_24h_usd": 7522541.81
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 178163879.91
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Monero (XMR) is a privacy-focused cryptocurrency that utilizes advanced cryptographic techniques to ensure secure and anonymous transactions. It aims to provide users with complete control over their financial privacy.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Monero",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -2811,7 +3873,7 @@
       },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "World Liberty Financial (WLFI) is a digital asset designed to facilitate global financial transactions and services. It aims to enhance financial accessibility and inclusivity for users worldwide.",
-      "events_observed_utc": "2026-12-24T12:48:45Z",
+      "events_observed_utc": "2026-12-25T22:11:42Z",
       "has_substantive_descriptive_context": true,
       "markets_observed_utc": "2026-12-23T12:41:46Z",
       "name": "World Liberty Financial",
@@ -2984,8 +4046,10 @@
       ],
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 35509,
+      "coin_events": [],
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Venice Token (VVV) is a cryptocurrency designed to facilitate transactions and interactions within the Venice ecosystem, promoting community engagement and collaboration. It aims to provide users with a secure and innovative platform for various digital activities.",
+      "events_observed_utc": "2026-12-25T22:11:42Z",
       "has_substantive_descriptive_context": true,
       "name": "Venice Token",
       "observed_utc": "2026-12-24T22:12:09Z",
@@ -3017,8 +4081,10 @@
       ],
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 35697,
+      "coin_events": [],
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Pi Network is a digital currency that aims to provide users with an accessible way to mine cryptocurrency on their mobile devices without consuming significant resources. It leverages a unique consensus algorithm to secure the network while enabling users to earn Pi coins through participation.",
+      "events_observed_utc": "2026-12-25T22:11:42Z",
       "has_substantive_descriptive_context": true,
       "name": "Pi",
       "observed_utc": "2026-12-24T22:12:09Z",
@@ -3060,10 +4126,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3602,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 44,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "BSV/BTC",
+            "volume_24h_usd": 1198585827.48
+          },
+          {
+            "exchange": "",
+            "pair": "BSV/BNB",
+            "volume_24h_usd": 19831318.83
+          },
+          {
+            "exchange": "",
+            "pair": "BSV/ETH",
+            "volume_24h_usd": 10701210.7
+          },
+          {
+            "exchange": "",
+            "pair": "BSV/BTC",
+            "volume_24h_usd": 9350735.74
+          },
+          {
+            "exchange": "",
+            "pair": "BSV/USDT",
+            "volume_24h_usd": 4963079.96
+          },
+          {
+            "exchange": "",
+            "pair": "BSV/USDT",
+            "volume_24h_usd": 2199403.51
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 1253390931.2
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Bitcoin SV (BSV) is a cryptocurrency that emerged from a hard fork of Bitcoin Cash (BCH) aimed at restoring the original Bitcoin protocol and increasing its scaling capabilities. It emphasizes larger block sizes and aims to fulfill Bitcoin's original vision as a peer-to-peer electronic cash system.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Bitcoin SV",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -3112,52 +4218,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 36341,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:46Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 68,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "ASTER/USDT",
-            "volume_24h_usd": 18407747.41
-          },
-          {
-            "exchange": "",
-            "pair": "ASTER/USDT",
-            "volume_24h_usd": 14796765.35
-          },
-          {
-            "exchange": "",
-            "pair": "ASTER/USDT",
-            "volume_24h_usd": 5474922.29
-          },
-          {
-            "exchange": "",
-            "pair": "ASTER/USDT",
-            "volume_24h_usd": 2410226.47
-          },
-          {
-            "exchange": "",
-            "pair": "ASTER/USDT",
-            "volume_24h_usd": 1769606.37
-          },
-          {
-            "exchange": "",
-            "pair": "ASTER/USDT",
-            "volume_24h_usd": 982273.55
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 50403787.25
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Aster (ASTER) is a decentralized platform designed to enable the easy development and deployment of decentralized applications (dApps) and smart contracts. It aims to enhance scalability and interoperability within the blockchain ecosystem.",
-      "events_observed_utc": "2026-12-23T22:12:52Z",
+      "events_observed_utc": "2026-12-25T22:11:42Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:46Z",
       "name": "Aster",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "explorer": [
           "https://app.nansen.ai/token-god-mode?chain=bnb&tab=transactions&tokenAddress=0x000Ae314E2A2172a039B26378814C252734f556A",
@@ -3190,10 +4256,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3635,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 36,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "CRO/USD",
+            "volume_24h_usd": 595089.87
+          },
+          {
+            "exchange": "",
+            "pair": "CRO/BTC",
+            "volume_24h_usd": 209426.19
+          },
+          {
+            "exchange": "",
+            "pair": "CRO/USDT",
+            "volume_24h_usd": 131355.0
+          },
+          {
+            "exchange": "",
+            "pair": "CRO/USDT",
+            "volume_24h_usd": 127102.82
+          },
+          {
+            "exchange": "",
+            "pair": "CRO/USDT",
+            "volume_24h_usd": 79473.57
+          },
+          {
+            "exchange": "",
+            "pair": "CRO/USDT",
+            "volume_24h_usd": 73319.76
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 1550377.47
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Cronos (CRO) is the native cryptocurrency of the Cronos blockchain, designed to facilitate fast and efficient transactions in the Crypto.com ecosystem. It aims to provide a seamless experience for users engaging in decentralized finance and payments.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Cronos",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -3231,52 +4337,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 36507,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:46Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 78,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "PUMP/USDT",
-            "volume_24h_usd": 11817673.51
-          },
-          {
-            "exchange": "",
-            "pair": "PUMP/USDT",
-            "volume_24h_usd": 7578811.5
-          },
-          {
-            "exchange": "",
-            "pair": "SOL/PUMP",
-            "volume_24h_usd": 3181484.05
-          },
-          {
-            "exchange": "",
-            "pair": "PUMP/USDT",
-            "volume_24h_usd": 3007015.04
-          },
-          {
-            "exchange": "",
-            "pair": "PUMP/USDT",
-            "volume_24h_usd": 2406129.55
-          },
-          {
-            "exchange": "",
-            "pair": "PUMP/USDC",
-            "volume_24h_usd": 2359490.49
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 48042876.36
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Pump.fun (PUMP) is a platform designed for fostering community engagement through incentivized participation in various activities, often centered around gaming and cryptocurrency. It aims to bring together users in a fun and rewarding environment.",
-      "events_observed_utc": "2026-12-23T22:12:52Z",
+      "events_observed_utc": "2026-12-25T22:11:42Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:46Z",
       "name": "Pump.fun",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "website": [
           "https://www.pump.fun/board"
@@ -3304,52 +4370,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 36645,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:46Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 44,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "XPL/USDT",
-            "volume_24h_usd": 18971105.05
-          },
-          {
-            "exchange": "",
-            "pair": "XPL/USDT",
-            "volume_24h_usd": 8119863.93
-          },
-          {
-            "exchange": "",
-            "pair": "XPL/USDT",
-            "volume_24h_usd": 6321194.68
-          },
-          {
-            "exchange": "",
-            "pair": "XPL/USDT",
-            "volume_24h_usd": 5628478.65
-          },
-          {
-            "exchange": "",
-            "pair": "XPL/USDT",
-            "volume_24h_usd": 2464209.0
-          },
-          {
-            "exchange": "",
-            "pair": "XPL/USDT",
-            "volume_24h_usd": 2175827.63
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 48443495.6
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Plasma (XPL) is a cryptocurrency designed to facilitate fast and secure transactions while providing a decentralized platform for developers to build applications. It aims to enhance scalability and privacy within the blockchain ecosystem.",
-      "events_observed_utc": "2026-12-23T22:12:52Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:46Z",
       "name": "Plasma",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "website": [
           "https://www.plasma.to"
@@ -3417,10 +4443,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3773,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 94,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "FET/USDT",
+            "volume_24h_usd": 17031794.45
+          },
+          {
+            "exchange": "",
+            "pair": "FET/USDT",
+            "volume_24h_usd": 11655701.23
+          },
+          {
+            "exchange": "",
+            "pair": "FET/USD",
+            "volume_24h_usd": 10344681
+          },
+          {
+            "exchange": "",
+            "pair": "FET/USDT",
+            "volume_24h_usd": 3111529.81
+          },
+          {
+            "exchange": "",
+            "pair": "FET/USDT",
+            "volume_24h_usd": 1601724.04
+          },
+          {
+            "exchange": "",
+            "pair": "FET/USDT",
+            "volume_24h_usd": 1361844.89
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 57808927.06
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Artificial Superintelligence Alliance (FET) aims to advance research and development in artificial superintelligence, promoting collaboration among experts to ensure its safe and beneficial implementation.",
       "events_observed_utc": "2026-12-25T12:37:56Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Artificial Superintelligence Alliance",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -3470,10 +4536,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3794,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 112,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ATOM/USDT",
+            "volume_24h_usd": 9707704.84
+          },
+          {
+            "exchange": "",
+            "pair": "ATOM/USDT",
+            "volume_24h_usd": 7041217.3
+          },
+          {
+            "exchange": "",
+            "pair": "ATOM/USDT",
+            "volume_24h_usd": 843415.97
+          },
+          {
+            "exchange": "",
+            "pair": "ATOM/USDT",
+            "volume_24h_usd": 837451.3
+          },
+          {
+            "exchange": "",
+            "pair": "ATOM/USDT",
+            "volume_24h_usd": 796232.92
+          },
+          {
+            "exchange": "",
+            "pair": "ATOM/USDT",
+            "volume_24h_usd": 492008.48
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 24754618.21
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Cosmos (ATOM) is a decentralized network enabling multiple blockchains to interoperate and communicate through a shared protocol. It aims to create an \"Internet of Blockchains\" for scalable, secure, and efficient blockchain ecosystems.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Cosmos",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -3525,52 +4631,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 38482,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:46Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 23,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "FF/USDT",
-            "volume_24h_usd": 2472834.57
-          },
-          {
-            "exchange": "",
-            "pair": "FF/USDT",
-            "volume_24h_usd": 1863734.16
-          },
-          {
-            "exchange": "",
-            "pair": "FF/USDT",
-            "volume_24h_usd": 704118.57
-          },
-          {
-            "exchange": "",
-            "pair": "FF/KRW",
-            "volume_24h_usd": 488258.14
-          },
-          {
-            "exchange": "",
-            "pair": "FF/TRY",
-            "volume_24h_usd": 366054.8
-          },
-          {
-            "exchange": "",
-            "pair": "FF/USDT",
-            "volume_24h_usd": 336555.93
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 6816086.72
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Falcon Finance (FF) is a decentralized finance platform that aims to provide users with a suite of financial services, including yield farming and staking. It focuses on enhancing liquidity and utility within the cryptocurrency ecosystem.",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:46Z",
       "name": "Falcon Finance",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "website": [
           "https://app.falcon.finance/swap/mint"
@@ -3596,52 +4662,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 38590,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:46Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 20,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "币安人生/USDT",
-            "volume_24h_usd": 10998025.91
-          },
-          {
-            "exchange": "",
-            "pair": "币安人生/USDT",
-            "volume_24h_usd": 4373380.59
-          },
-          {
-            "exchange": "",
-            "pair": "币安人生/WBNB",
-            "volume_24h_usd": 1122278.45
-          },
-          {
-            "exchange": "",
-            "pair": "币安人生/USDT",
-            "volume_24h_usd": 1082850.53
-          },
-          {
-            "exchange": "",
-            "pair": "币安人生/USDT",
-            "volume_24h_usd": 811333.9
-          },
-          {
-            "exchange": "",
-            "pair": "币安人生/USDT",
-            "volume_24h_usd": 337193.45
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 19108101.51
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "币安人生 is a digital currency associated with the Binance platform, designed to enhance user experience and engagement within the Binance ecosystem.",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:46Z",
       "name": "币安人生",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {},
       "project_team_unverified": [],
       "provider": "coinpaprika",
@@ -3665,52 +4691,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 38828,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:47Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 25,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "KITE/USDT",
-            "volume_24h_usd": 3023911.99
-          },
-          {
-            "exchange": "",
-            "pair": "KITE/USDT",
-            "volume_24h_usd": 1491773.85
-          },
-          {
-            "exchange": "",
-            "pair": "KITE/USDT",
-            "volume_24h_usd": 767743.53
-          },
-          {
-            "exchange": "",
-            "pair": "KITE/USDT",
-            "volume_24h_usd": 467036.67
-          },
-          {
-            "exchange": "",
-            "pair": "KITE/USDT",
-            "volume_24h_usd": 207418.06
-          },
-          {
-            "exchange": "",
-            "pair": "KITE/KRW",
-            "volume_24h_usd": 202476.02
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 6801476.23
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Kite (KITE) is a cryptocurrency designed to facilitate secure and efficient peer-to-peer transactions within its ecosystem. It aims to enhance user experience through innovative features and strong community engagement.",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:47Z",
       "name": "Kite",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "website": [
           "https://www.gokite.ai"
@@ -3739,52 +4725,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 38849,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:47Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 19,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "PIEVERSE/USDT",
-            "volume_24h_usd": 37088060.26
-          },
-          {
-            "exchange": "",
-            "pair": "PIEVERSE/USDT",
-            "volume_24h_usd": 13337239.3
-          },
-          {
-            "exchange": "",
-            "pair": "PIEVERSE/USDT",
-            "volume_24h_usd": 3655914.65
-          },
-          {
-            "exchange": "",
-            "pair": "PIEVERSE/USDT",
-            "volume_24h_usd": 1284278.84
-          },
-          {
-            "exchange": "",
-            "pair": "PIEVERSE/KRW",
-            "volume_24h_usd": 1233334.34
-          },
-          {
-            "exchange": "",
-            "pair": "PIEVERSE/USDT",
-            "volume_24h_usd": 627009.29
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 58616389.3
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Pieverse (PIEVERSE) is a blockchain-based platform designed to provide a decentralized ecosystem for digital assets and gaming, enabling users to create, share, and monetize their content. Its goal is to empower creators and gamers through innovative technology and community-driven initiatives.",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:47Z",
       "name": "Pieverse",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "explorer": [
           "https://bscscan.com/token/0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
@@ -3818,52 +4764,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 38892,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:47Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 23,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "STABLE/USDT",
-            "volume_24h_usd": 2750826.75
-          },
-          {
-            "exchange": "",
-            "pair": "STABLE/USDT",
-            "volume_24h_usd": 1465394.73
-          },
-          {
-            "exchange": "",
-            "pair": "STABLE/USDT",
-            "volume_24h_usd": 642656.18
-          },
-          {
-            "exchange": "",
-            "pair": "STABLE/USDT",
-            "volume_24h_usd": 295096.94
-          },
-          {
-            "exchange": "",
-            "pair": "STABLE/USDT",
-            "volume_24h_usd": 119244.17
-          },
-          {
-            "exchange": "",
-            "pair": "STABLE/USDT",
-            "volume_24h_usd": 108196.2
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 5848680.22
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "What is Stable? Stable (STABLE) is a cryptocurrency project designed to provide stability in the digital asset market. Launched on the Ethereum blockchain, Stable aims to address the volatility commonly associated with cryptocurrencies. It achieves this by pegging its value to a stable asset or basket of assets, ensuring minimal price fluctuations. The native token, STABLE, serves as a medium for transactions within the network and is primarily u",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:47Z",
       "name": "Stable",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "source_code": [
           "https://github.com/stablelabs/stable"
@@ -3893,10 +4799,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3897,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 25,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "OKB/USDT",
+            "volume_24h_usd": 6799797.88
+          },
+          {
+            "exchange": "",
+            "pair": "OKB/USDT",
+            "volume_24h_usd": 2517462.93
+          },
+          {
+            "exchange": "",
+            "pair": "OKB/USDT",
+            "volume_24h_usd": 1993366.72
+          },
+          {
+            "exchange": "",
+            "pair": "OKB/USDT",
+            "volume_24h_usd": 749442.79
+          },
+          {
+            "exchange": "",
+            "pair": "OKB/USDT",
+            "volume_24h_usd": 732160.1
+          },
+          {
+            "exchange": "",
+            "pair": "OKB/USDT",
+            "volume_24h_usd": 316714.83
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 14143265.61
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "OKB is a utility token issued by the OK Blockchain Foundation, primarily used within the OKEx exchange ecosystem for trading fee discounts, participation in token sales, and other services. It aims to enhance user engagement and provide a variety of benefits for its holders.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "OKB",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -3934,52 +4880,12 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 39064,
       "coin_events": [],
-      "coin_markets": {
-        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-22T22:27:47Z",
-        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 27,
-        "top_markets_by_reported_24h_volume": [
-          {
-            "exchange": "",
-            "pair": "NIGHT/USDT",
-            "volume_24h_usd": 7685812.65
-          },
-          {
-            "exchange": "",
-            "pair": "NIGHT/USD",
-            "volume_24h_usd": 2798945.01
-          },
-          {
-            "exchange": "",
-            "pair": "NIGHT/USDT",
-            "volume_24h_usd": 1497154.45
-          },
-          {
-            "exchange": "",
-            "pair": "NIGHT/USDT",
-            "volume_24h_usd": 1450281.14
-          },
-          {
-            "exchange": "",
-            "pair": "NIGHT/USDT",
-            "volume_24h_usd": 832110.86
-          },
-          {
-            "exchange": "",
-            "pair": "NIGHT/USDT",
-            "volume_24h_usd": 594039.08
-          }
-        ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 17384982.81
-      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "What is Midnight? Midnight (NIGHT) is a privacy-focused blockchain project designed to enhance data protection and confidentiality for its users. The project is built on a Layer 1 blockchain, emphasizing secure and private transactions. Midnight aims to address the growing demand for privacy in the digital age by offering a platform where sensitive information can be securely managed and transferred. The native token, NIGHT, plays a crucial role",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-22T22:27:47Z",
       "name": "Midnight",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "source_code": [
           "https://github.com/midnightntwrk"
@@ -4053,7 +4959,7 @@
       },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Lighter is a decentralized trading platform built for unmatched security and scale. It’s the first exchange to offer verifiable order matching and liquidations while delivering best-in-class performance on par with traditional exchanges.",
-      "events_observed_utc": "2026-12-23T22:12:53Z",
+      "events_observed_utc": "2026-12-25T22:11:43Z",
       "has_substantive_descriptive_context": true,
       "markets_observed_utc": "2026-12-22T22:27:47Z",
       "name": "Lighter",
@@ -4092,10 +4998,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 3957,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 12,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "LEO/USD",
+            "volume_24h_usd": 151373.49
+          },
+          {
+            "exchange": "",
+            "pair": "LEO/BTC",
+            "volume_24h_usd": 1758.05
+          },
+          {
+            "exchange": "",
+            "pair": "LEO/USDT",
+            "volume_24h_usd": 1259.08
+          },
+          {
+            "exchange": "",
+            "pair": "LEO/USDT",
+            "volume_24h_usd": 595.65
+          },
+          {
+            "exchange": "",
+            "pair": "LEO/USDT",
+            "volume_24h_usd": 198.57
+          },
+          {
+            "exchange": "",
+            "pair": "LEO/USDC",
+            "volume_24h_usd": 123.95
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 155368.43
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "LEO Token is a utility token used on the Bitfinex exchange to reduce trading fees and access various services within the platform. It aims to enhance liquidity and support the overall ecosystem of Bitfinex and its users.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "UNUS SED LEO",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4141,10 +5087,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 4030,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:46Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 96,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ALGO/USDT",
+            "volume_24h_usd": 23458317.76
+          },
+          {
+            "exchange": "",
+            "pair": "ALGO/USDT",
+            "volume_24h_usd": 5731543.22
+          },
+          {
+            "exchange": "",
+            "pair": "ALGO/USDT",
+            "volume_24h_usd": 3767043.58
+          },
+          {
+            "exchange": "",
+            "pair": "ALGO/USD",
+            "volume_24h_usd": 3114810.79
+          },
+          {
+            "exchange": "",
+            "pair": "ALGO/USDT",
+            "volume_24h_usd": 2936412.81
+          },
+          {
+            "exchange": "",
+            "pair": "ALGO/USDT",
+            "volume_24h_usd": 2749278.71
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 61262311.62
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Algorand (ALGO) is a decentralized blockchain platform designed for speed and efficiency, enabling the creation of secure and scalable applications. It uses a unique consensus mechanism called Pure Proof-of-Stake to facilitate fast transactions and maintain network security.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:46Z",
       "name": "Algorand",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4188,10 +5174,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 4172,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 31,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "LUNC/USDT",
+            "volume_24h_usd": 1660915.48
+          },
+          {
+            "exchange": "",
+            "pair": "LUNC/USDT",
+            "volume_24h_usd": 540502.51
+          },
+          {
+            "exchange": "",
+            "pair": "LUNC/TRY",
+            "volume_24h_usd": 307892.4
+          },
+          {
+            "exchange": "",
+            "pair": "LUNC/USDT",
+            "volume_24h_usd": 196429.44
+          },
+          {
+            "exchange": "",
+            "pair": "LUNC/USDT",
+            "volume_24h_usd": 188170.0
+          },
+          {
+            "exchange": "",
+            "pair": "LUNC/USD",
+            "volume_24h_usd": 109568.03
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 3391022.24
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Terra Classic (LUNC) is a cryptocurrency that operates on the Terra blockchain, originally designed for stablecoin issuance and decentralized finance applications. It came into prominence following the collapse of its algorithmic stablecoin, UST, leading to a restructuring of the ecosystem.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "Terra Classic",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4233,10 +5259,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 4269,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 13,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "GT/USDT",
+            "volume_24h_usd": 5246649.89
+          },
+          {
+            "exchange": "",
+            "pair": "GT/USDT",
+            "volume_24h_usd": 1429258.35
+          },
+          {
+            "exchange": "",
+            "pair": "GT/USDT",
+            "volume_24h_usd": 317084.64
+          },
+          {
+            "exchange": "",
+            "pair": "GT/USDT",
+            "volume_24h_usd": 165670.29
+          },
+          {
+            "exchange": "",
+            "pair": "USDT/GT",
+            "volume_24h_usd": 15662.23
+          },
+          {
+            "exchange": "",
+            "pair": "GT/GUSD",
+            "volume_24h_usd": 11651.53
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 7202716.81
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "GateToken (GT) is the native utility token of the Gate.io exchange, designed to be used for trading fee discounts, participation in token sales, and other platform perks. It aims to enhance user experience and promote engagement within the Gate.io ecosystem.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "GateToken",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4320,10 +5386,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 4705,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 117,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "PAXG/USDT",
+            "volume_24h_usd": 8355290.54
+          },
+          {
+            "exchange": "",
+            "pair": "PAXG/USDT",
+            "volume_24h_usd": 1646898.89
+          },
+          {
+            "exchange": "",
+            "pair": "PAXG/USDT",
+            "volume_24h_usd": 1140350.88
+          },
+          {
+            "exchange": "",
+            "pair": "PAXG/WBT",
+            "volume_24h_usd": 1015047.08
+          },
+          {
+            "exchange": "",
+            "pair": "PAXG/USDT",
+            "volume_24h_usd": 807399.01
+          },
+          {
+            "exchange": "",
+            "pair": "PAXG/USDT",
+            "volume_24h_usd": 726693.9
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 22401356.21
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "PAX Gold (PAXG) is a digital asset backed by physical gold, designed to combine the stability of gold with the flexibility of blockchain technology. Each PAXG token is equivalent to one troy ounce of gold stored in professional vaults.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "PAX Gold",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4365,10 +5471,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 4847,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 41,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "STX/USDT",
+            "volume_24h_usd": 8113473.57
+          },
+          {
+            "exchange": "",
+            "pair": "STX/USDT",
+            "volume_24h_usd": 4524063.91
+          },
+          {
+            "exchange": "",
+            "pair": "STX/USDT",
+            "volume_24h_usd": 1242324.81
+          },
+          {
+            "exchange": "",
+            "pair": "STX/USDT",
+            "volume_24h_usd": 770102.19
+          },
+          {
+            "exchange": "",
+            "pair": "STX/USDT",
+            "volume_24h_usd": 267103.25
+          },
+          {
+            "exchange": "",
+            "pair": "STX/USDT",
+            "volume_24h_usd": 247450.73
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 16552740.48
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Stacks (STX) is a blockchain network that aims to bring smart contracts and decentralized applications to Bitcoin, allowing developers to create applications while leveraging Bitcoin's security. It utilizes a unique consensus mechanism called Proof of Transfer (PoX) to enable this functionality.",
       "events_observed_utc": "2026-12-25T12:37:57Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "Stacks",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4414,10 +5560,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 512,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 135,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "XLM/USDT",
+            "volume_24h_usd": 26143757.65
+          },
+          {
+            "exchange": "",
+            "pair": "XLM/USDT",
+            "volume_24h_usd": 21506072.2
+          },
+          {
+            "exchange": "",
+            "pair": "XLM/USD",
+            "volume_24h_usd": 19320311
+          },
+          {
+            "exchange": "",
+            "pair": "XLM/USDT",
+            "volume_24h_usd": 15294779.55
+          },
+          {
+            "exchange": "",
+            "pair": "XLM/CHF",
+            "volume_24h_usd": 11526566.51
+          },
+          {
+            "exchange": "",
+            "pair": "XLM/USDT",
+            "volume_24h_usd": 7881827.53
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 185668341.26
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Stellar (XLM) is a decentralized blockchain platform designed to facilitate cross-border transactions and provide financial services to the unbanked. It uses its native cryptocurrency, Lumens (XLM), to enable fast and low-cost transfers.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Stellar",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4495,10 +5681,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 5176,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 92,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "XAUT/BTC",
+            "volume_24h_usd": 57697768064.38
+          },
+          {
+            "exchange": "",
+            "pair": "XAUT/USDT",
+            "volume_24h_usd": 73442617.81
+          },
+          {
+            "exchange": "",
+            "pair": "XAUT/USDT",
+            "volume_24h_usd": 10786145.44
+          },
+          {
+            "exchange": "",
+            "pair": "XAUT/USDT",
+            "volume_24h_usd": 8146572.02
+          },
+          {
+            "exchange": "",
+            "pair": "XAUT/USDT",
+            "volume_24h_usd": 6912870.12
+          },
+          {
+            "exchange": "",
+            "pair": "XAUT/USDT",
+            "volume_24h_usd": 2637847.31
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 57815260209.02
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Tether Gold (XAUT) is a digital asset backed by physical gold, allowing users to trade and hold a representation of gold in a blockchain-based form. It combines the stability of gold with the efficiency of blockchain technology.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "Tether Gold",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4538,10 +5764,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 52,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 320,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "XRP/BTC",
+            "volume_24h_usd": 24485378250.16
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/ETH",
+            "volume_24h_usd": 543144001.52
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/USDT",
+            "volume_24h_usd": 492597362.51
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/BNB",
+            "volume_24h_usd": 305330590.27
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/USDT",
+            "volume_24h_usd": 241450022.13
+          },
+          {
+            "exchange": "",
+            "pair": "XRP/CHF",
+            "volume_24h_usd": 221674742.29
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 27851492976.59
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "XRP is a digital currency designed for fast and low-cost international money transfers, primarily used by the Ripple payment network. It aims to facilitate secure cross-border transactions and improve the efficiency of global banking systems.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "XRP",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4625,10 +5891,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 5426,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 228,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "SOL/USDT",
+            "volume_24h_usd": 1190191822.88
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/USDT",
+            "volume_24h_usd": 995355873.97
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/USDT",
+            "volume_24h_usd": 295569318.98
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/USDT",
+            "volume_24h_usd": 176433639.69
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/USDT",
+            "volume_24h_usd": 161270289.95
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/USDC",
+            "volume_24h_usd": 141843240.18
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 4296365434.78
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Solana (SOL) is a high-performance blockchain platform designed for decentralized applications and crypto projects, featuring fast transaction speeds and low costs. It aims to provide scalable solutions for developers while maintaining high security and decentralization.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "Solana",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4672,10 +5978,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 5488,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 33,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "JST/USDT",
+            "volume_24h_usd": 15325045.88
+          },
+          {
+            "exchange": "",
+            "pair": "JST/USDT",
+            "volume_24h_usd": 5091476.98
+          },
+          {
+            "exchange": "",
+            "pair": "JST/USDT",
+            "volume_24h_usd": 3293420.88
+          },
+          {
+            "exchange": "",
+            "pair": "JST/USDT",
+            "volume_24h_usd": 831012.7
+          },
+          {
+            "exchange": "",
+            "pair": "JST/USDT",
+            "volume_24h_usd": 525783.34
+          },
+          {
+            "exchange": "",
+            "pair": "JST/USDT",
+            "volume_24h_usd": 166651.94
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 25782556.19
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "JUST (JST) is a blockchain-based platform that aims to provide a decentralized stablecoin ecosystem, enabling users to create and manage collateralized tokens. It focuses on empowering various decentralized financial services within the TRON network.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:47Z",
       "name": "JUST",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4717,10 +6063,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 5690,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 79,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "RENDER/USDT",
+            "volume_24h_usd": 4803209.36
+          },
+          {
+            "exchange": "",
+            "pair": "RENDER/USDT",
+            "volume_24h_usd": 2104776.87
+          },
+          {
+            "exchange": "",
+            "pair": "RENDER/USDT",
+            "volume_24h_usd": 1168567.29
+          },
+          {
+            "exchange": "",
+            "pair": "RENDER/USDT",
+            "volume_24h_usd": 879624.21
+          },
+          {
+            "exchange": "",
+            "pair": "RENDER/USDT",
+            "volume_24h_usd": 459131.9
+          },
+          {
+            "exchange": "",
+            "pair": "RENDER/USDT",
+            "volume_24h_usd": 442657.08
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 12825671.42
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Render (RENDER) is a decentralized rendering network that connects users who require rendering services with miners who provide computing power for rendering graphics and visual content. It aims to facilitate efficient and cost-effective rendering solutions in the digital space.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Render",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4761,10 +6147,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 5805,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 245,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "AVAX/USDT",
+            "volume_24h_usd": 50345926.4
+          },
+          {
+            "exchange": "",
+            "pair": "AVAX/USDT",
+            "volume_24h_usd": 43540881.39
+          },
+          {
+            "exchange": "",
+            "pair": "AVAX/USDT",
+            "volume_24h_usd": 16131326.21
+          },
+          {
+            "exchange": "",
+            "pair": "AVAX/USDT",
+            "volume_24h_usd": 14690374.73
+          },
+          {
+            "exchange": "",
+            "pair": "AVAX/USDT",
+            "volume_24h_usd": 13993374.75
+          },
+          {
+            "exchange": "",
+            "pair": "AVAX/USDT",
+            "volume_24h_usd": 10041217.01
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 230600147.56
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Avalanche (AVAX) is a decentralized platform designed for launching applications and custom blockchain networks, integrating high throughput with sub-second finality. It aims to provide a scalable and efficient solution for DeFi, enterprise applications, and more.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Avalanche",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4810,10 +6236,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 5994,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 177,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "SHIB/USDT",
+            "volume_24h_usd": 7897008.37
+          },
+          {
+            "exchange": "",
+            "pair": "SHIB/USDT",
+            "volume_24h_usd": 5951493.96
+          },
+          {
+            "exchange": "",
+            "pair": "SHIB/USDT",
+            "volume_24h_usd": 5688975.23
+          },
+          {
+            "exchange": "",
+            "pair": "SHIB/USDT",
+            "volume_24h_usd": 1648153.77
+          },
+          {
+            "exchange": "",
+            "pair": "SHIB/USDC",
+            "volume_24h_usd": 1545629.02
+          },
+          {
+            "exchange": "",
+            "pair": "SHIB/USDT",
+            "volume_24h_usd": 1139303.09
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 41161362.01
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Shiba Inu (SHIB) is a meme-based cryptocurrency that aims to be an experiment in decentralized community building, inspired by the Shiba Inu dog breed. It operates on the Ethereum network and aims to create a fun and engaging ecosystem for its users.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Shiba Inu",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4852,10 +6318,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 6535,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:47Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 116,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "NEAR/USDT",
+            "volume_24h_usd": 139223941.62
+          },
+          {
+            "exchange": "",
+            "pair": "NEAR/USDT",
+            "volume_24h_usd": 23162739.6
+          },
+          {
+            "exchange": "",
+            "pair": "NEAR/USDT",
+            "volume_24h_usd": 20398399.72
+          },
+          {
+            "exchange": "",
+            "pair": "NEAR/USDT",
+            "volume_24h_usd": 11025310.96
+          },
+          {
+            "exchange": "",
+            "pair": "NEAR/USDT",
+            "volume_24h_usd": 10789534.7
+          },
+          {
+            "exchange": "",
+            "pair": "NEAR/USDT",
+            "volume_24h_usd": 9318440.5
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 332284050.66
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Near Protocol (NEAR) is a scalable, developer-friendly blockchain platform designed to provide high-performance decentralized applications and smart contracts. It utilizes a unique sharding technology to optimize throughput and user experience.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "NEAR Protocol",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4902,10 +6408,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 6538,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 154,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "CRV/USDT",
+            "volume_24h_usd": 12812087.44
+          },
+          {
+            "exchange": "",
+            "pair": "CRV/USDT",
+            "volume_24h_usd": 8845783.86
+          },
+          {
+            "exchange": "",
+            "pair": "CRV/USDT",
+            "volume_24h_usd": 8146659.76
+          },
+          {
+            "exchange": "",
+            "pair": "CRV/USDT",
+            "volume_24h_usd": 2551077.77
+          },
+          {
+            "exchange": "",
+            "pair": "CRV/USD",
+            "volume_24h_usd": 2144115
+          },
+          {
+            "exchange": "",
+            "pair": "CRV/CHF",
+            "volume_24h_usd": 1299934.09
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 48632913.26
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Curve DAO Token (CRV) is the native governance token of the Curve Finance platform, which is designed for efficient stablecoin trading and liquidity provision. It enables users to participate in decision-making processes and earn rewards within the Curve ecosystem.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Curve DAO Token",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4949,10 +6495,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 6636,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 155,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "DOT/USDT",
+            "volume_24h_usd": 29935184.71
+          },
+          {
+            "exchange": "",
+            "pair": "DOT/USDT",
+            "volume_24h_usd": 10971666.56
+          },
+          {
+            "exchange": "",
+            "pair": "DOT/USDT",
+            "volume_24h_usd": 9635272.82
+          },
+          {
+            "exchange": "",
+            "pair": "DOT/USDT",
+            "volume_24h_usd": 9056452.1
+          },
+          {
+            "exchange": "",
+            "pair": "DOT/USDT",
+            "volume_24h_usd": 8823048.05
+          },
+          {
+            "exchange": "",
+            "pair": "DOT/USDT",
+            "volume_24h_usd": 7312875.65
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 105596020.4
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Polkadot (DOT) is a next-generation blockchain protocol that enables interconnectivity between multiple blockchains, allowing them to share information and transactions in a secure and scalable manner. This ecosystem promotes seamless communication and innovation across various blockchain networks.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Polkadot",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -4998,10 +6584,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 7083,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 302,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "UNI/USDT",
+            "volume_24h_usd": 186976882.55
+          },
+          {
+            "exchange": "",
+            "pair": "UNI/USDT",
+            "volume_24h_usd": 66334449.87
+          },
+          {
+            "exchange": "",
+            "pair": "UNI/USDT",
+            "volume_24h_usd": 20527765.81
+          },
+          {
+            "exchange": "",
+            "pair": "UNI/USDT",
+            "volume_24h_usd": 19326374.39
+          },
+          {
+            "exchange": "",
+            "pair": "UNI/USDT",
+            "volume_24h_usd": 14145920.41
+          },
+          {
+            "exchange": "",
+            "pair": "UNI/USDT",
+            "volume_24h_usd": 11334503.27
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 435389339.7
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Uniswap (UNI) is a decentralized exchange protocol enabling users to swap various cryptocurrencies without the need for a centralized intermediary. It operates on the Ethereum blockchain and uses an automated liquidity protocol.",
       "events_observed_utc": "2026-12-25T12:37:58Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Uniswap",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -5042,50 +6668,50 @@
       "coin_events": [],
       "coin_markets": {
         "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
-        "observed_utc": "2026-12-23T22:12:58Z",
+        "observed_utc": "2026-12-25T22:11:48Z",
         "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
-        "reported_pair_count_with_usd_volume": 279,
+        "reported_pair_count_with_usd_volume": 336,
         "top_markets_by_reported_24h_volume": [
           {
             "exchange": "",
             "pair": "CAKE/USDT",
-            "volume_24h_usd": 2886839.1
+            "volume_24h_usd": 3427561.6
           },
           {
             "exchange": "",
             "pair": "CAKE/USDT",
-            "volume_24h_usd": 1966405.76
+            "volume_24h_usd": 2065381.12
           },
           {
             "exchange": "",
             "pair": "CAKE/USDT",
-            "volume_24h_usd": 960836.53
-          },
-          {
-            "exchange": "",
-            "pair": "CAKE/USDT",
-            "volume_24h_usd": 783965.03
-          },
-          {
-            "exchange": "",
-            "pair": "CAKE/USDT",
-            "volume_24h_usd": 775626.1
+            "volume_24h_usd": 964204.05
           },
           {
             "exchange": "",
             "pair": "CAKE/WBNB",
-            "volume_24h_usd": 518933.01
+            "volume_24h_usd": 788608.6
+          },
+          {
+            "exchange": "",
+            "pair": "CAKE/USDT",
+            "volume_24h_usd": 737645.77
+          },
+          {
+            "exchange": "",
+            "pair": "CAKE/USDT",
+            "volume_24h_usd": 566958.38
           }
         ],
-        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 12219408.44
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 13183689.07
       },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "PancakeSwap (CAKE) is a decentralized exchange built on the Binance Smart Chain, allowing users to swap BEP-20 tokens, provide liquidity, and earn rewards through yield farming and staking. It features an automated market maker (AMM) model, making trading accessible without a central authority.",
-      "events_observed_utc": "2026-12-25T12:37:59Z",
+      "events_observed_utc": "2026-12-25T22:11:42Z",
       "has_substantive_descriptive_context": true,
-      "markets_observed_utc": "2026-12-23T22:12:58Z",
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Pancake",
-      "observed_utc": "2026-12-22T12:58:24Z",
+      "observed_utc": "2026-12-25T22:11:39Z",
       "primary_links_unverified": {
         "explorer": [
           "https://bscscan.com/token/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
@@ -5183,10 +6809,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 7278,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 237,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "AAVE/USDT",
+            "volume_24h_usd": 63582898.3
+          },
+          {
+            "exchange": "",
+            "pair": "AAVE/USDT",
+            "volume_24h_usd": 22040008.63
+          },
+          {
+            "exchange": "",
+            "pair": "AAVE/USDT",
+            "volume_24h_usd": 19493667.34
+          },
+          {
+            "exchange": "",
+            "pair": "AAVE/USDT",
+            "volume_24h_usd": 15681141.98
+          },
+          {
+            "exchange": "",
+            "pair": "AAVE/USDT",
+            "volume_24h_usd": 7269083.94
+          },
+          {
+            "exchange": "",
+            "pair": "AAVE/USDT",
+            "volume_24h_usd": 6442612.61
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 214761787.68
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Aave (AAVE) is a decentralized finance (DeFi) protocol that allows users to lend and borrow cryptocurrencies without intermediaries, utilizing smart contracts on the Ethereum blockchain. Its native token, AAVE, is used for governance and incentivizing the platform's ecosystem.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Aave",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -5266,10 +6932,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 74,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:44Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 551,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "DOGE/USDT",
+            "volume_24h_usd": 307695122.11
+          },
+          {
+            "exchange": "",
+            "pair": "DOGE/USDT",
+            "volume_24h_usd": 201802561.51
+          },
+          {
+            "exchange": "",
+            "pair": "DOGE/USDT",
+            "volume_24h_usd": 76256048.86
+          },
+          {
+            "exchange": "",
+            "pair": "DOGE/USDT",
+            "volume_24h_usd": 73489695.34
+          },
+          {
+            "exchange": "",
+            "pair": "DOGE/USDT",
+            "volume_24h_usd": 60966202.86
+          },
+          {
+            "exchange": "",
+            "pair": "DOGE/USDT",
+            "volume_24h_usd": 37233740.58
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 1098079526.06
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Dogecoin (DOGE) is a cryptocurrency that started as a joke featuring the Shiba Inu dog from the popular meme, but it has grown into a widely used digital currency for tipping, charity, and online transactions. Initially created for fun, Dogecoin has gained a large community and significant market presence.",
       "events_observed_utc": "2026-12-25T12:37:54Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:44Z",
       "name": "Dogecoin",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -5358,10 +7064,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 8000,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 128,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "LDO/USDT",
+            "volume_24h_usd": 11092038.21
+          },
+          {
+            "exchange": "",
+            "pair": "LDO/USDT",
+            "volume_24h_usd": 7002392.69
+          },
+          {
+            "exchange": "",
+            "pair": "LDO/USDT",
+            "volume_24h_usd": 6160308.05
+          },
+          {
+            "exchange": "",
+            "pair": "LDO/USDT",
+            "volume_24h_usd": 1462355.44
+          },
+          {
+            "exchange": "",
+            "pair": "LDO/USDT",
+            "volume_24h_usd": 766016.02
+          },
+          {
+            "exchange": "",
+            "pair": "LDO/USDT",
+            "volume_24h_usd": 650293.97
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 33812181.25
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Lido DAO (LDO) is a decentralized autonomous organization that governs the Lido protocol, enabling users to stake their assets on Ethereum and other PoS networks with liquidity. It allows participants to earn staking rewards while maintaining the flexibility to trade their staked assets.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Lido DAO",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -5400,10 +7146,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 8526,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 159,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "RAY/USDT",
+            "volume_24h_usd": 9565607.14
+          },
+          {
+            "exchange": "",
+            "pair": "RAY/USDT",
+            "volume_24h_usd": 4611720.2
+          },
+          {
+            "exchange": "",
+            "pair": "RAY/USDT",
+            "volume_24h_usd": 2578930.47
+          },
+          {
+            "exchange": "",
+            "pair": "SOL/RAY",
+            "volume_24h_usd": 2405135.95
+          },
+          {
+            "exchange": "",
+            "pair": "RAY/USDT",
+            "volume_24h_usd": 1936766.13
+          },
+          {
+            "exchange": "",
+            "pair": "RAY/EUR",
+            "volume_24h_usd": 904504.99
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 31102581.35
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Raydium (RAY) is a decentralized finance (DeFi) protocol built on the Solana blockchain, facilitating high-speed trading and liquidity provision for various cryptocurrencies. It combines an automated market maker (AMM) with an order book model, enabling efficient and cost-effective transactions.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Raydium",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -5442,10 +7228,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 8916,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 73,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "ICP/USDT",
+            "volume_24h_usd": 12523894.79
+          },
+          {
+            "exchange": "",
+            "pair": "ICP/USDT",
+            "volume_24h_usd": 10840864.72
+          },
+          {
+            "exchange": "",
+            "pair": "ICP/USDT",
+            "volume_24h_usd": 8458431.42
+          },
+          {
+            "exchange": "",
+            "pair": "ICP/USDT",
+            "volume_24h_usd": 1886768.62
+          },
+          {
+            "exchange": "",
+            "pair": "ICP/USDT",
+            "volume_24h_usd": 1757613.21
+          },
+          {
+            "exchange": "",
+            "pair": "ICP/USDC",
+            "volume_24h_usd": 1391328.46
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 45633202.95
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Internet Computer (ICP) is a blockchain-based platform that enables developers to build and deploy decentralized applications and services on the internet, aiming to extend the functionality of the web. It provides a scalable and efficient environment for running smart contracts and hosting software.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Internet Computer",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
@@ -5511,10 +7337,50 @@
       "claim_status": "THIRD_PARTY_DESCRIPTION_NOT_INDEPENDENTLY_FACT_CHECKED",
       "cmc_id": 9481,
       "coin_events": [],
+      "coin_markets": {
+        "disclaimer": "Reported 24h volumes across pairs may double-count activity.",
+        "observed_utc": "2026-12-25T22:11:48Z",
+        "relation_status": "THIRD_PARTY_MARKET_AGGREGATE_NOT_EXECUTION_LIQUIDITY",
+        "reported_pair_count_with_usd_volume": 110,
+        "top_markets_by_reported_24h_volume": [
+          {
+            "exchange": "",
+            "pair": "PENDLE/USDT",
+            "volume_24h_usd": 8269000.91
+          },
+          {
+            "exchange": "",
+            "pair": "PENDLE/USDT",
+            "volume_24h_usd": 7691649.53
+          },
+          {
+            "exchange": "",
+            "pair": "PENDLE/USDT",
+            "volume_24h_usd": 1827862.11
+          },
+          {
+            "exchange": "",
+            "pair": "PENDLE/USDT",
+            "volume_24h_usd": 1820965.21
+          },
+          {
+            "exchange": "",
+            "pair": "PENDLE/USDT",
+            "volume_24h_usd": 1171338.75
+          },
+          {
+            "exchange": "",
+            "pair": "PENDLE/USDT",
+            "volume_24h_usd": 1129089.23
+          }
+        ],
+        "total_reported_volume_across_pairs_usd_NOT_UNIQUE_TRADING_VOLUME": 27129367.82
+      },
       "context_type": "EVERGREEN_PROJECT_BACKGROUND_NOT_DATED_CATALYST",
       "description_excerpt": "Pendle is a decentralized finance protocol that enables users to tokenize, trade, and manage yield-generating assets. It allows for the separation of asset ownership and yield generation, creating new opportunities for liquidity and investment.",
       "events_observed_utc": "2026-12-25T12:37:59Z",
       "has_substantive_descriptive_context": true,
+      "markets_observed_utc": "2026-12-25T22:11:48Z",
       "name": "Pendle",
       "observed_utc": "2026-12-24T22:12:09Z",
       "primary_links_unverified": {
