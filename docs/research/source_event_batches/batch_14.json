@@ -1,656 +1,6 @@
 {
-  "capture_utc": "2026-12-24T21:59:21Z",
+  "capture_utc": "2026-12-25T02:35:24Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "LEGAL_CORPORATE"
-      ],
-      "event_id": "912dd2beac6598ee39ace009",
-      "excerpt": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
-      "first_observed_utc": "2026-12-22T21:57:25Z",
-      "headline": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "last_observed_utc": "2026-12-24T21:59:21Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:56:57Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a3436c91ac3f49456579400a",
-      "excerpt": "Post-quantum signatures change Ethereum’s networking in two ways. Signatures are much larger . A hash-based signature is about 2.4 KB in the PQ-Gasper slot we simulate, where a BLS signature is 96 bytes. And they no longer aggregate for free . With BLS, thousands of signatures fold into one 96-byte signature. With hash-based signatures, a design either keeps every signature and makes its committees much smaller (as PQ-Orbit, EIP-8558 , does), or aggregates the signatures into proofs, at a real cost in computation (as both PQ-Gasper and PQ-Decoupled Consensus do). Author: @cskiraly In this post we look at what a slot asks of the network in PQ-Gasper and in PQ-Orbit, and how the network can keep up. TL;DR We simulated 1,000 nodes, from 10 Gbps staking operators down to 50/25 Mbps home links. Of the four main setups we ran with PQ-Gasper, only SEACAST delivered every kind of message to every tier in time , in every slot. SEACAST also met every deadline at both estimated worst-case payload sizes, 1.68 and 5.6 MB. In slots 2–4 of the base case (1 MiB payload), the median 50/25 node received about a quarter as many bytes under SEACAST as under each of the other three setups. In the PQ-Gasper base case, Gossipsub-Plus, our stopgap proposal, got the block to almost every 50/25 node in ti",
-      "first_observed_utc": "2026-12-22T21:57:35Z",
-      "headline": "Efficient networking for a post-quantum slot",
-      "last_observed_utc": "2026-12-24T21:59:31Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:50:01Z",
-      "source_id": "eth_research",
-      "source_ids": [
-        "eth_research"
-      ],
-      "url": "https://ethresear.ch/t/efficient-networking-for-a-post-quantum-slot/26514"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0bbc4def728070529748f112",
-      "excerpt": "Discussion topic for EIP-XXXX: System Contract For Default Frame Transaction Account Delegation TLDR: Definition of the System Contract Default Account\" for Frame Trasnactions that acts as a small and simple Smart Contract Account to all other contracts and tooling. Extracts the rapidly evolving “default account” section from the more mature EIP-8141 Frame Transactions EIP. Provides users with PQAI safety without the extra risk associated with rolling your own account abstraction configuration. Compatible with some important ERCs and allows future smart contracts to avoid the if (signer.code.length == 0) {...} carve-outs by avoiding the EXTCODESIZE == 0 trick the “default account” would need to pretend to still be an EOA. Features: Implements ERC-165, ERC-721, ERC-1155 and ERC-1271. Can verify signatures both on-chain and off-chain, receive NFT tokens. Reports true EXTCODE* and eth_getCode with 23 bytes of 0xef0101 || DEFAULT_PQ_ACCOUNT_DELEGATE Can be upgraded to a different implementation with a SENDER frame to setDelegate(address) Can “VOUCH” for ECRECOVER checked signatures with a SENDER frame to vouch(bytes32,bytes32) , both in sender’s own or relayed transactions Uses the Keystore format and can be easily configured as 2-out-of-2 hybrid for SECP256K1 and LEANSPHINCS or any ",
-      "first_observed_utc": "2026-12-22T21:57:31Z",
-      "headline": "New EIP: System Contract For Default Frame Transaction Account Delegation",
-      "last_observed_utc": "2026-12-24T21:59:28Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:46:47Z",
-      "source_id": "ethereum_governance",
-      "source_ids": [
-        "ethereum_governance"
-      ],
-      "url": "https://ethereum-magicians.org/t/new-eip-system-contract-for-default-frame-transaction-account-delegation/30893"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5e185ac0949851a16b5e12e5",
-      "excerpt": "Britain's tax collector knowingly left a nearly six-year-old security vulnerability unpatched because it was planning to move out of a legacy datacenter – a move that didn't happen quickly enough to stop hackers making off with millions of people's personal data. The Information Commission (ICO) has reprimanded HM Revenue and Customs (HMRC) over the 2023 intrusion, which saw an attacker steal customer contact data relating to 8,500,001 people. The vulnerability in question, CVE-2017-10271, affects Oracle's WebLogic Server and carries a CVSS severity score of 7.5. A patch had been available since October 19, 2017, though it wasn't until a third party alerted HMRC to the presence of the flaw in March 2023 that the tax collector became aware of it. Even then, HMRC decided not to patch it, telling the ICO that \"the risk was first assessed in March 2023 and deemed acceptable given the proximity of imminent migration.\" By \"imminent,\" HMRC meant December 2023, when it expected to have completed its exit from the datacenter housing the vulnerable server. The tax collector said patching its aging infrastructure \"required a high degree of planning\" and risked disrupting critical customer-facing applications. As is often the case with government IT projects, things didn't quite go to plan. ",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:32:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8ab360fc718ba1bd64e1ca1b",
-      "excerpt": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:30:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/the-best-android-tablets/"
-    },
-    {
-      "cmc_ids": [
-        1437
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9f75391dcabe39f4b697f552",
-      "excerpt": "GitHub Grant Application: Grant Application - Zcash PQC Conformance, CBOM & Fuzzing Suite (librustzcash & Zebra) · Issue #690 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Applicant: William Tyler Beltz ( @easybandz777 ), Founder & Principal Systems/Cryptography Engineer, QUANT LAB USA INC Requested Budget: $48,500 USD ( $6,500 startup + 3 milestones over 16 weeks; MIT license) Summary Following the community’s December 2026 governance mandate for post-quantum network readiness — including hash-based transparent signatures ( Bonsai / NU8 ), Ironwood privacy pool safeguards, and NU9 post-quantum note encryption — this grant builds zcash-pqc-verify , an MIT-licensed Rust verification toolkit tailored specifically for librustzcash and Zebra . Distinct Scope & Complementarity Across the Ecosystem Rather than duplicating standalone signature-only testing, this grant targets full-stack workspace cryptographic assurance across both librustzcash and Zebra : Milestone 1 ( $14,000 — Feb 28, 2027) — Automated CycloneDX 1.6 CBOM Scanner ( zcash-cbom ): Workspace-level AST + Cargo dependency graph scanner generating reproducible CycloneDX 1.6 JSON & Markdown cryptographic inventories across librustzcash ( zcash_primitives , zcash_note_encryption , orchard , sapling-crypto , reddsa ) an",
-      "first_observed_utc": "2026-12-22T21:57:30Z",
-      "headline": "Zcash PQC Conformance, CBOM & Fuzzing Suite (librustzcash & Zebra) — $48,500",
-      "last_observed_utc": "2026-12-24T21:59:26Z",
-      "match_methods": {
-        "1437": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:22:09Z",
-      "source_id": "zcash_governance",
-      "source_ids": [
-        "zcash_governance"
-      ],
-      "url": "https://forum.zcashcommunity.com/t/zcash-pqc-conformance-cbom-fuzzing-suite-librustzcash-zebra-48-500/60401"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ea0dc1f6631912c4c9eb9bdc",
-      "excerpt": "Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks. Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component. The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process. An attacker could take advantage of this behavior using a specially crafted database. Apple's fix places tighter restrictions on where in the filesystem those databases can be processed. The iPhone maker warned that the vulnerability may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw. The latter organization has been instrumental in uncovering the use of commercial spyware against journalists, human rights defenders, and other members of civil society, though Apple hasn't said whether spyware was involved in this instance. The company also hasn't disclosed who was targeted, who was behind the attacks, or how long",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:18:08Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "TOKEN_SUPPLY"
-      ],
-      "event_id": "3ba1b5b5eb5ceb2a33f9358f",
-      "excerpt": "Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Aave V3 Core: Increase borrow cap for USDT from 2,100,000,000 to 2,200,000,000. Reduce supply cap for weETH from 1,400,000 to 1,350,000. Reduce supply cap for USDC from 5,000,000,000 to 4,000,000,000. Aave V3 Base: Increase supply cap for weETH from 14,000 to 17,500. Aave V3 X Layer: Increase supply cap for USDC from 25,000,000 to 40,000,000. Increase borrow cap for USDC from 20,000,000 to 30,000,000. Aave V3 Plasma: Reduce borrow cap for USDe from 35,000,000 to 10,000,000. USDT (Aave V3 Core) USDT sits at 92.1% borrow cap utilization (1.93B / 2.10B) on the Aave V3 Core instance. Borrow Distribution Source: LlamaRisk, December 22, 2026 The top twenty USDT borrowers hold 41.5% of USDT debt and run health factors between 1.02 and 2.31 with a median of 1.46. Their collateral is mainly WETH and wstETH, with smaller BTC and stablecoin positions, so the HF of most of the cohort tracks the ETH price. Recommendation We recommend raising the borrow cap from 2,100,000,000 to 2,200,000,000 on Aave V3 Core, which places the reserve at approximately 87.9% post-change borrow cap utilization. weETH (Aave V3 Base) weETH ha",
-      "first_observed_utc": "2026-12-22T21:57:31Z",
-      "headline": "Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.22",
-      "last_observed_utc": "2026-12-24T21:59:27Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:02:33Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-22/26824"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0927a9cbabed618a0d246fa3",
-      "excerpt": "SpaceX has caught its first V3 Super Heavy Booster, and it might repeat the crowd-pleasing catch of a Starship later today. The launch from Starbase Pad 2 occurred at 2114 UTC on Monday, December 21, a day late because a propellant leak from ground support equipment forced a scrub minutes before launch. One goal of the previous mission, Flight 15 , was to catch the Super Heavy Booster, but according to SpaceX, low fuel mass meant the booster was dumped in the Gulf after a brief hover. The second stage, Starship, was, however, caught successfully by the launch tower. Elon Musk's rocketeers had no such problems this time. All 33 Raptor engines worked as expected during the ascent, although one failed to relight during the booster's return to the launch tower. The failure did not present an issue, and the booster was captured by the launch tower's \"chopsticks\" – a first since Flight Test 8. Unlike Flight Test 8, where the second stage Starship failed, the Starship of Flight Test 16 then headed to orbit to deploy 24 Starlink V3 satellites. According to SpaceX, each satellite will add 1 terabit of capacity to the constellation. As with Flight Test 15, some satellites will be equipped with cameras to let the vehicle's operators check Starship's heat shield ahead of reentry. SpaceX modi",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "SpaceX launches Starship and catches a Super Heavy Booster",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:02:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a1b12d394ca586744befba43",
-      "excerpt": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "I Don’t Have to Touch My Toilet, and Neither Should You",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:00:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a05aa314a345085b062543b6",
-      "excerpt": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediati",
-      "first_observed_utc": "2026-12-22T21:57:36Z",
-      "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "last_observed_utc": "2026-12-24T21:59:31Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:00:00Z",
-      "source_id": "cisa_advisories",
-      "source_ids": [
-        "cisa_advisories"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2a432754e0f4ece6adfba692",
-      "excerpt": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my VictoriaMetrics teammates for the week. Over those few days, I finally got to meet maintainers, contributors, and users from around the world in person, whether in the keynote hall, on the expo floor, or in plenty of hallway conversations. The first part of this post covers some of those moments. Observability, of course, is still what I care about most. The OpenTelemetry, Prometheus, and other communities brought a packed lineup of talks and discussions, so I’ve picked a handful worth watching and grouped them by audience. Feel free to jump to whatever fits you: Platform maintainers / DevOps : Community and Project Updates New to observability : Getting Started in Practice Going deeper : Under the Hood Everyone : End-User Stories And as a first-time visitor, I was blown away by Utah’s scenery. Between sessions, I spent some time exploring this city surrounded by mountains, so I’ll close the post with a few views and stories from Salt Lake City and beyond. 1. KubeCon + CloudNativeCon North America: Impressions Sessions aside, I’m a sucker for swag and stickers. If there’s a project or",
-      "first_observed_utc": "2026-12-22T21:57:36Z",
-      "headline": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
-      "last_observed_utc": "2026-12-24T21:59:32Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T12:00:00Z",
-      "source_id": "cncf_blog",
-      "source_ids": [
-        "cncf_blog"
-      ],
-      "url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/"
-    },
-    {
-      "cmc_ids": [
-        2010
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "91ec5943750faf5b5318f240",
-      "excerpt": "OpenAI's GPT-Ada now shares a name with Cardano's ADA, but Charles Hoskinson has long wanted a different kind of AI: open and decentralized.",
-      "first_observed_utc": "2026-12-22T21:57:43Z",
-      "headline": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
-      "match_methods": {
-        "2010": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:51:05Z",
-      "source_id": "utoday_news",
-      "source_ids": [
-        "utoday_news"
-      ],
-      "url": "https://u.today/we-got-gpt-to-run-on-ada-cardano-ada-founders-gpt-ada-joke-backfires-with-crypto-holders"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "ed39c776303dbba1b886fdd7",
-      "excerpt": "Runtime release notification Hello, This is to advise you that the Polkadot community is currently voting to upgrade the Polkadot system to the v2.8.0 release . This is a runtime upgrade that delivers the last pieces of infrastructure needed to enable the Metanode v.0.1 logic which was previously shipped in the v2.7.1 release, but remains disabled. Metanode is set out to consolidate node services so that validators can run the nodes that underpin the Polkadot Products Platform and get paid accordingly. This new feature will be fully enabled at a later date by a separate referendum. More details on the exact timeline will be shared in this forum post . Important note for Ecosystem builders: This release also contains a PR that adds the Fellowship’s kill switch tracks and a proxy type track on the Collectives chain to allow for the permission-less deactivation of certain functionalities on Polkadot Network for a set duration (1 hour, 12 hours, or 2 days). You can find more details about this change here . The projected enactment date for this runtime upgrade is around 26th December 2026. Many thanks. 1 post - 1 participant Read full topic",
-      "first_observed_utc": "2026-12-22T21:57:31Z",
-      "headline": "Runtime release notification for v2.8.0 [22.12.2026]",
-      "last_observed_utc": "2026-12-24T21:59:27Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:44:06Z",
-      "source_id": "polkadot_governance",
-      "source_ids": [
-        "polkadot_governance"
-      ],
-      "url": "https://forum.polkadot.network/t/runtime-release-notification-for-v2-8-0-22-12-2026/20051"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3db3beb943813480795361ef",
-      "excerpt": "XRP may have faced a very challenging year following persistent market volatility, but its adoption has grown significantly over the period.",
-      "first_observed_utc": "2026-12-22T21:57:43Z",
-      "headline": "XRP Holder Count Adds Over 1 Million Despite Difficult Year",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:35:34Z",
-      "source_id": "utoday_news",
-      "source_ids": [
-        "utoday_news"
-      ],
-      "url": "https://u.today/xrp-holder-count-adds-over-1-million-despite-difficult-year"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "4e9c38d4ec30aee600ccd698",
-      "excerpt": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:30:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "SECURITY"
-      ],
-      "event_id": "fc32a7a3ef01fe04b58c211b",
-      "excerpt": "Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. \"This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality,\" Ivanti said. \"At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks.\" Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a \"handful\" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said ",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:26:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "caac78aaa3918b855176614e",
-      "excerpt": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:15:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0563c380ee2524dba151788e",
-      "excerpt": "Ether (ETH) traded at $1,477 at 11:09 UTC on Tuesday, December 22, according to CoinGecko, 6.2% below the $1,575 it reached at 08:00 UTC on Saturday at the top of last week’s rebound. The pullback came after Bitmine Immersion Technologies (NYSE: BMNR), the largest corporate holder of Ether, said on Monday that it now owns 5% of the token’s supply. Executive chairman Tom Lee told CoinDesk that the 6,548 ETH bought last week was the company’s final purchase. On CoinGecko’s hourly data, ETH fell as low as $1,452 at 08:00 UTC on Tuesday before recovering 1.8% by 11:00 UTC. Over 24 hours it was down 0.7%, while Bitcoin (BTC) was up 1.0% at $45,595. Key takeaways Bitmine holds 6,115,953 ETH, worth about $9.03 billion at Tuesday’s price. The company has staked 5,227,037 ETH, about 85% of its holdings. Total crypto market value stood at $1.69 trillion on Tuesday, down from the $1.8 trillion CoinGecko reported on Saturday. Bitmine reaches its 5% target Bitmine said in a press release on Monday that it held 6,115,953 ETH as of 9 p.m. ET on December 20, equal to 5% of a supply of 122.3 million ETH. The company valued the tokens at $1,518 each, using Coinbase prices. “Bitmine has bought ETH for 76 consecutive weeks since the inception of the ETH Treasury Strategy on June 30, 2025,” Lee said ",
-      "first_observed_utc": "2026-12-22T21:57:43Z",
-      "headline": "Ether falls 6.2% from weekend high as Bitmine ends 76 weeks of buying",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:12:18Z",
-      "source_id": "cryptonews_news",
-      "source_ids": [
-        "cryptonews_news"
-      ],
-      "url": "https://cryptonews.com/news/ether-falls-bitmine-ends-eth-buying/"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "86a4f481b425afc0f65e9294",
-      "excerpt": "Active loans on Aave V4, the newest version of the lending protocol, rose to $778.8 million on December 21, up from $402.5 million at the end of September, according to data Token Terminal posted on X late on Monday. That is an increase of $376.3 million, or about 93%, with the quarter not yet closed. Aave V4 active loans have nearly doubled in Q4, from $402.5M at the end of September to $778.8M pic.twitter.com/qpymdommvF — Token Terminal 📊 (@tokenterminal) December 21, 2026 Active loans count money that users have actually borrowed. Deposits sitting idle in the pools are left out, so the series tracks credit in use rather than total value locked. The figures cover V4 only. Loans on Aave’s older versions are not in them, and no all-versions figure was published alongside the post. How the quarter built up V4 crossed $400 million in active loans on September 29, reached $450 million on October 16 and $500 million on October 27, based on Token Terminal’s data. The last leg was the biggest: about $279 million was added between October 27 and December 21, in 55 days, against $100 million in the 28 days before it. The chart attached to Token Terminal’s post shows the series starting in April 2026 and a steep jump in the final days of the reading, after several weeks in which active lo",
-      "first_observed_utc": "2026-12-22T21:57:43Z",
-      "headline": "Aave V4 active loans near $779M as Q4 growth hits 93%, Token Terminal data show",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:09:00Z",
-      "source_id": "coinspeaker_news",
-      "source_ids": [
-        "coinspeaker_news"
-      ],
-      "url": "https://www.coinspeaker.com/aave-v4-active-loans-double-q4/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b94ad2dcb49f4208f4c7b0f1",
-      "excerpt": "Is Ethereum quietly setting up for a comeback? Perplexity thinks the idea is not crazy. In a speculative scenario, the AI model sees ETH climbing toward $2,800 by December 31, 2027, if a string of key chart levels breaks the right way. Right now, the picture is far from euphoric. As of 11:06 UTC on December 22, 2026, ETH trades at $1,477 , up 6.6% over seven days but still down 13.5% over 30 days. That is a long way from the $2,800 Perplexity floats. SOURCE: Perplexity response to Cryptonews, Dec. 22, 2026 So how did the model get there? On December 22, 2026, Cryptonews asked Perplexity whether Ethereum is close to a major trend reversal, which levels matter, and where the price could land if the turn plays out. It was given the latest market data and asked to finish with one final number. Is Ethereum Really Close to a Trend Reversal? Perplexity does not hype it. Its opening line is a cautious one: a major reversal is possible, but not confirmed. A major reversal is possible but not confirmed. The model points out that ETH sits below its 50-day average of $1,707 and that an RSI of 44 reads neutral to weak. It also says recent technical coverage describes the daily structure as bearish, with resistance around $1,500 and then the $1,707 to $1,800 zone. The nearest floor, in its vie",
-      "first_observed_utc": "2026-12-22T21:57:43Z",
-      "headline": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen?",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:08:46Z",
-      "source_id": "cryptonews_news",
-      "source_ids": [
-        "cryptonews_news"
-      ],
-      "url": "https://cryptonews.com/news/perplexity-ai-predicts-eth-price-reversal-2800/"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0d3434815535ff7a4485cc85",
-      "excerpt": "Summary This proposal seeks to have the Aave DAO formally ratify a support policy for the Aave software stack. Under this policy: Aave V1, Aave V2, and any Aave V3 version earlier than V3.8, across all of their deployments, are designated as Legacy versions, no longer supported or technically maintained by the Aave DAO or its service providers. Active maintenance is limited to the Aave V3 line from V3.8 onwards, the Aave V4 line and its successors, their ancillary and periphery contracts, and GHO infrastructure. Forks and deployments by third parties that run custom code, or that do not honour the terms of the applicable Aave licences, will not receive security updates from Aave DAO service providers, except where an issue is fundamentally important to the overall security of the ecosystem. In those cases, implementing any fix remains the responsibility of the respective team. Support for deployments approved by the Aave DAO, such as whitelabel instances, is as set out in their respective governance proposals. Where a fork does not comply with the terms of an applicable Aave licence or other arrangement approved by the DAO, service providers are authorised to enforce the DAO’s rights and to limit any harm to the Aave ecosystem. Motivation Aave V1 and V2 laid the foundations for w",
-      "first_observed_utc": "2026-12-22T21:57:31Z",
-      "headline": "[ARFC] Legacy Aave Versions and Fork Support Policy",
-      "last_observed_utc": "2026-12-24T21:59:27Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:02:52Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/arfc-legacy-aave-versions-and-fork-support-policy/26823"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f03ba4420d27b5096df3d578",
-      "excerpt": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:00:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "18e4b181a3c3b1c47acdadd4",
-      "excerpt": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T11:00:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "33b261cf9c4232bd02358de8",
-      "excerpt": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T10:45:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/review/amflow-tl-carbon/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b3fb68b7902558c9320db13d",
-      "excerpt": "XRP community reflects on XRPL's earliest days, with a particular date in December 2012 standing out.",
-      "first_observed_utc": "2026-12-22T21:57:43Z",
-      "headline": "XRP History: Jed McCaleb’s Ledger Reset Happened on This Day 14 Years Ago",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T10:40:09Z",
-      "source_id": "utoday_news",
-      "source_ids": [
-        "utoday_news"
-      ],
-      "url": "https://u.today/xrp-history-jed-mccalebs-ledger-reset-happened-on-this-day-14-years-ago"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e2479a960bd89604d792f277",
-      "excerpt": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T10:35:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/best-multi-use-air-purifier/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d06c006b756dfb359d136baa",
-      "excerpt": "Open source software will have a long-term advantage over its proprietary equivalent in finding and responding to security vulnerabilities with AI, according to a core contributor to PostgreSQL, the open source database system. Recent months have seen waves of vulnerability disclosures, with one IBM estimate suggesting they are up 578 percent in 2026 across major software vendors. However, Dave Page, CTO at open source vendor pgEdge and PostgreSQL Core Team member told The Register that open source projects like PostgreSQL have an inherent advantage over proprietary systems when it comes to finding and acting on security vulnerabilities ahead of nefarious actors. \"Oracle database, Microsoft SQL Server, or IBM — and whatever they are investing in Db2 — [are] likely still doing the same thing and they will benefit from AI technologies. PostgreSQL is really going to benefit from the fact it is open source, because it comes back to that 20-something-year-old argument of 'more eyes on the code'.\" Page argues that the advent of AI bug and vulnerability hunting amplifies this advantage open source software has over its closed-source equivalent, because a more or less limitless number of developers have access to open source code. \"That really does matter now because all these security r",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T10:34:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e74400513628a384251e35d4",
-      "excerpt": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
-      "first_observed_utc": "2026-12-22T21:57:25Z",
-      "headline": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "last_observed_utc": "2026-12-24T21:59:21Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T10:05:07Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ee131ac7c032ff09ef014a4d",
-      "excerpt": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation , crime , nature , engineering , kids , and impossible ideas . We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold, let’s take a brief look back at the year that was—and some of the stories that resonated the most with our readers. 10 Breakthrough Technologies 2026 An icon, a legend, a staple of our newsroom. We’ve published the list for over 20 years, and readers love tearing into our carefully considered selection of technologies that will shape the future. This year, we deemed sodium-ion batteries, mechanistic interpretability, and embryo scoring as worthy items. Don’t worry: The 2027 edition is dropping on January 12, so you won’t be in suspense for long. Data centers are amazing. Everyone hates them. “Behold, the hyperscale data center!” editor in chief Mat Honan wrote. And boy, did we. The hyperscale data center is a marvel of our age. A masterstroke of engineering in multiple disciplines. They are nothing short of a technological wonder. People hate them. People hate them in Virginia, which leads the nation in",
-      "first_observed_utc": "2026-12-22T21:57:36Z",
-      "headline": "MIT Technology Review’s most popular stories of 2026",
-      "last_observed_utc": "2026-12-24T21:59:32Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T10:00:00Z",
-      "source_id": "mit_tech_review",
-      "source_ids": [
-        "mit_tech_review"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
-    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -662,7 +12,7 @@
       "excerpt": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
       "first_observed_utc": "2026-12-22T21:57:44Z",
       "headline": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T10:00:00Z",
@@ -683,7 +33,7 @@
       "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge , an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an ",
       "first_observed_utc": "2026-12-22T21:57:36Z",
       "headline": "AI in science: 5 existential questions, answered",
-      "last_observed_utc": "2026-12-24T21:59:32Z",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T10:00:00Z",
@@ -706,7 +56,7 @@
       "excerpt": "Fidelity’s Jurrien Timmer is using historical market patterns from 2015 and 2018 to outline the potential risks that Federal Reserve policy, inflation and global liquidity could pose to Bitcoin and the broader crypto market in 2027.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Fidelity’s Jurrien Timmer’s 2027 Market Warning: What It Could Mean for Bitcoin (BTC) and Crypto",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -729,7 +79,7 @@
       "excerpt": "David Schwartz knew he shouldn't post it, but his XRPL hub hit 589 peers, the number behind XRP's long-running $589 price prophecy.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "$589 XRP Conspiracy Theory Returns as Ripple’s David Schwartz Shares His XRPL Node Data",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T09:33:33Z",
@@ -738,27 +88,6 @@
         "utoday_news"
       ],
       "url": "https://u.today/589-xrp-conspiracy-theory-returns-as-ripples-david-schwartz-shares-his-xrpl-node-data"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f172ada0dfc2160885c1fbf5",
-      "excerpt": "Strip away the festive magic, and Christmas is really just a massive data problem. Someone has to control the ingestion of billions of messy wish lists, keep the naughty-or-nice ledger consistent, and run split-second predictions from a super-fast sleigh. The Register asked a few top database experts how they would build the North Pole's system. Yesterday we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Today we have the spirited calculations of Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune, a leading company driving advancements in AI. ________________________________________________________________________ Santa has a big job. This is the ultimate SLA: one night, every child, no second chances. You want to try to make it as smooth as possible. You might have around 2 billion children, but that is not really the scary part. It is the seasonality. All year, Santa receives signals saying whether children are behaving well or not, and the workshop builds toys to a forecast, because it can't wait for the final list. Then in December the analytics peak: scores are settled, the list is checked twice, and every present is assigned. The final",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Zero coal in prod: Nine nines SLA uptime for Santa",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T09:30:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636"
     },
     {
       "cmc_ids": [
@@ -773,7 +102,7 @@
       "excerpt": "Anthony Scaramucci has poked holes in the argument that nine years of holding Bitcoin would have left investors worse off than simply buying gold or the S&P 500.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Scaramucci Challenges Popular Bitcoin Underperformance Narrative",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -798,7 +127,7 @@
       "excerpt": "The new DOT DAO strategy (Ref. 1954 and the PCF’s “Unified Strategy” post) treats Proof of Personhood as a supporting tool: onboarding, per-person limits, protecting incentives from farming. I’d argue it should be Polkadot’s main product. Why it’s going to be central The web is no longer mostly human. According to Imperva’s 2026 Bad Bot Report, bots generated 53% of web traffic in 2025, and 40% came from malicious bots. AI-driven bot attacks grew 12.5x in a year. Fake profiles are now cheap. AI can generate a face, a voice and a full posting history in minutes. In December, the European Commission said millions of scam ads had generated billions of impressions on Meta in the EU, and criticized Meta for not dealing with the fake accounts behind them. Meta says it removed 16 million accounts linked to scam centres. Advertisers pay for it. Estimates of 2025 ad fraud losses range from $33B (Spider Labs) to $165B (Anura). AI agents make it urgent. Agents will soon book, buy and post on our behalf. Platforms will need to know not only “is this a bot?” but “is there a real person behind this agent?” The current fix is worse than the problem. CAPTCHAs are losing to AI, so platforms ask for passports, selfies and home addresses. Whoever becomes the default answer to “is this a real, uniqu",
       "first_observed_utc": "2026-12-22T21:57:31Z",
       "headline": "Proof of Personhood should be Polkadot's main product",
-      "last_observed_utc": "2026-12-24T21:59:27Z",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -821,7 +150,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-22T21:57:44Z",
       "headline": "Bank of England statement: Persia International Bank Plc",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T09:10:00Z",
@@ -838,32 +167,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "a2757ec5e39eed78c05678e6",
-      "excerpt": "The AI pilot worked. Now the business wants it available to everyone, connected to internal systems and running throughout the working day. Somewhere in IT, somebody has inherited a production service. That is where the infrastructure questions become harder to defer. How much will usage cost? Which data can leave the organization? What happens when several departments need capacity at once? Cloud APIs are often the quickest route into production, and for many workloads they will remain a sensible choice. But sustained demand, data-handling requirements and the need for greater control can make local inference worth considering. The obstacle is not always the price of the compute. A business may be willing to buy hardware without being willing - or able -to build a suitable facility around it. This is the missing middle xFusion addressed at GITEX Global 2026 with its Token Factory architecture and TokenBox™ inference appliance. Local AI systems already exist. The opportunity is to make them practical for organizations whose premises and IT teams were not built around running AI infrastructure. Owning the capacity means owning the job Cloud inference turns consumption into a bill. Local infrastructure turns it into a capacity-planning exercise, with maintenance attached. Neither a",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "The missing middle of AI infrastructure",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T09:00:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "855b3d939dc0107b53dd76af",
       "excerpt": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "MoonPay launches MoonPay Cards, offering stablecoin payments",
-      "last_observed_utc": "2026-12-24T21:59:40Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T09:00:00Z",
@@ -886,7 +194,7 @@
       "excerpt": "Key takeaways Ethereum (ETH) declined 4% over the past 24 hours after facing renewed selling pressure around $1,500. The futures market is pricing in two Federal Reserve interest rate hikes during the first quarter of 2027. Ethereum’s bearish technical structure could expose the cryptocurrency to further losses toward $1,243 and $1,200. Ethereum (ETH) declined approximately 4% over the past 24 hours after failing to sustain its recovery above the psychological $1,500 threshold. The second-largest cryptocurrency by market capitalization recently rallied following encouraging developments surrounding Ethereum’s post-quantum security roadmap. However, persistent macroeconomic uncertainty and renewed selling pressure have erased part of those gains. Investors are now looking ahead to additional US inflation data, which could influence expectations surrounding the Federal Reserve’s monetary policy heading into 2027. Ethereum’s post-quantum security developments fail to sustain rally Ethereum’s recent recovery gained momentum following comments from co-founder Vitalik Buterin regarding the blockchain’s ongoing transition toward quantum-resistant cryptography. On December 17, Buterin acknowledged the contributions of developers and researchers working on Ethereum’s PQAI transition while",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Ethereum drops 4% after rejection at $1,500, bears eye the $1,200 support",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -911,7 +219,7 @@
       "excerpt": "Bitcoin traded at $44,830 at 08:07 UTC on Tuesday, down 2.3% over 24 hours, after giving back an overnight bounce to $45,777. Ether fell harder, losing 4.6% to $1,449, with a US inflation print due on Wednesday and the Federal Reserve two weeks past a rate hike. Bitcoin has not closed an hour above $46,000 since 02:00 UTC on Monday, according to CoinGecko’s hourly data. It hit $44,671 at 21:00 UTC on Monday, the low of the past two days, bounced to $45,777 by 04:00 UTC on Tuesday, then gave it back within two hours. Bitcoin (BTC) 24h 7d 30d 1y All time Key takeaways Bitcoin was at $44,830 at 08:07 UTC Tuesday, down 2.3% in 24 hours, after a bounce to $45,777 faded. Ether fell 4.6% to $1,449; Solana lost 3.9% and XRP 3.6%. November’s PCE inflation data, the Fed’s preferred gauge, is due Wednesday at 8:30 a.m. Eastern time. Ether leads the losses The drop was wider than Bitcoin. Ether was at $1,448.90 at 08:07 UTC, down 4.6% over 24 hours, Solana at $56.78 (down 3.9%) and XRP at $0.7411 (down 3.6%), CoinGecko data show. Bitcoin’s market value stood at $902 billion. The selling ran through a news-heavy Monday. Brigadier General Hossein Mohebi, spokesman for Iran’s Islamic Revolution Guards Corps, told reporters that “we will break the naval blockade soon; this is a combined and mult",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -934,7 +242,7 @@
       "excerpt": "The US House passed the DEATH BETS Act by voice vote on Monday, sending President Donald Trump a bill that bars US-regulated prediction markets from listing contracts on terrorism, assassination, war, US military operations or a person’s death. The ban is narrow. The fight is over what it leaves out: the bill says nothing on sports contracts, the business that exchanges, state regulators and the Commodity Futures Trading Commission (CFTC) are contesting in court. Key takeaways The House passed S. 4035 by voice vote on December 21, a month after the Senate, so the bill goes to President Trump. It bans CFTC-registered platforms from listing contracts on terrorism, assassination, war, US military operations or a person’s death. A rule of construction says the bill does not change the legal status of sports or other gaming contracts. What the House passed Representative Zach Nunn, an Iowa Republican, moved to suspend the rules and pass S. 4035 at 12:38 p.m. Eastern time on Monday, and the motion was agreed to by voice vote at 12:57 p.m. after debate, the House Clerk’s floor summary for December 21 shows. Suspension is the House’s fast-track route for bills that need a two-thirds majority and no amendments. Because the House took the Senate’s version unchanged, no second Senate vote i",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "House clears DEATH BETS Act; war and death ban leaves sports bets out",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T08:06:53Z",
@@ -956,7 +264,7 @@
       "excerpt": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
       "first_observed_utc": "2026-12-22T21:57:25Z",
       "headline": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-      "last_observed_utc": "2026-12-24T21:59:21Z",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T07:43:19Z",
@@ -979,7 +287,7 @@
       "excerpt": "South Korea's largest publicly traded Bitcoin holder has seen its shares skyrocket by 30% after announcing plans to part ways with all of its 551.5 BTC.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "South Korea's Largest Bitcoin Treasury Firm Soars 30% on Plans to Sell All BTC",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1002,7 +310,7 @@
       "excerpt": "Locked content, live on Polygon. Owner anchors WOTS pattern per NFT, transfer zeroes it, new owner re-anchors, key released only when ownership, WOTS line, and permission align. Gumroad, but the content is locked inside the platform. Scrutiny welcome; mechanism disclosed, merchandise protected. 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-12-22T21:57:31Z",
       "headline": "Post-Quantum Content Access: WOTS-Gated Key Release for Encrypted Media NFTs",
-      "last_observed_utc": "2026-12-24T21:59:28Z",
+      "last_observed_utc": "2026-12-25T02:35:30Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T04:54:44Z",
@@ -1026,7 +334,7 @@
       "excerpt": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
       "first_observed_utc": "2026-12-22T21:57:25Z",
       "headline": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-      "last_observed_utc": "2026-12-24T21:59:21Z",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
       "match_methods": {
         "1": "FULL_NAME",
         "1027": "FULL_NAME"
@@ -1050,7 +358,7 @@
       "excerpt": "Register validator post-quantum keys at genesis and sign consensus bl…",
       "first_observed_utc": "2026-12-22T21:57:27Z",
       "headline": "sui_v1.87.0_1797924587_ci",
-      "last_observed_utc": "2026-12-24T21:59:23Z",
+      "last_observed_utc": "2026-12-25T02:35:26Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T04:29:11Z",
@@ -1071,7 +379,7 @@
       "excerpt": "Agenda Editor - @SamWilsn Live analytics: EIP Editing Office Hours · EIPsInsight Zoom: Link Note for Authors - Please Review (click for more details) 1. Author Questions (Live Q&A) (PRs where authors are joining with a specific question) Author question (requires / Stagnant interaction): Comment 2. ACD related Upgrade related Update EIP-4758: send to the beneficiary and halt by tcoratger · Pull Request #12823 · ethereum/EIPs · GitHub Update EIP-8272: place the recent root verifier frame after the proof frames by tcoratger · Pull Request #12822 · ethereum/EIPs · GitHub Update EIP-8141: fix the data efficiency tables by tcoratger · Pull Request #12820 · ethereum/EIPs · GitHub Update EIP-8141: treat SETCODEFROM code as mutable in the CALL trace rule by tcoratger · Pull Request #12819 · ethereum/EIPs · GitHub PQ related Update EIP-8298: lock to a delegation indicator with a key hash by nerolation · Pull Request #12794 · ethereum/EIPs · GitHub Comment Add EIP: Remove P256VERIFY Precompile by nconsigny · Pull Request #12811 · ethereum/EIPs · GitHub (new) 3. Quick Actions (Administrative updates, or other straightforward PRs that can be resolved quickly) Add EIP Coordinator to EIP-1 for Call for Input: Add @poojaranjan as EIP Coordinator · Issue #414 · ethcatherders/EIPIP · GitHub 4. Re",
       "first_observed_utc": "2026-12-22T21:57:31Z",
       "headline": "EIP Editing Office Hour (EIP + ERC ) Meeting #123, December 22, 2026",
-      "last_observed_utc": "2026-12-24T21:59:28Z",
+      "last_observed_utc": "2026-12-25T02:35:30Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T03:21:54Z",
@@ -1092,7 +400,7 @@
       "excerpt": "Office of Arshad Khalil Redd — DBPrecept Clearing House. Proof first, claim second. What I’m doing: Stork Wallet is a PQ vault for idle funds — a bank-visit vault, not a daily wallet. Immutable, no seed words, per-spend WOTS key rotation, Default-Deny permits: bounded, expiring, revocable, cap drawn down until exhausted. It is the custody half of the DBPrecept Standard. Operational dates: factory deployed Polygon mainnet December 10, 2026. Three vault pairs created by December 11, 2026. First verified USDC spend with rotation wotsIndex 0 to 1, block 98871048, December 11, 2026. WOTS suite independently replayed 76/76 with mutant control December 20, 2026. Dependency pinning vendored December 20, 2026. Honest state: only partially tested. Factory 0x4a33F5ed8eB1B6A3c135b3d280D06163aa6F0e57, Foundry 162/162. Swap/NFT paths, PolygonScan source verification, and audit are unfinished — Stork is waiting while Bolted Audio Vault, the locked-content half under the same Standard, finishes first. It is too late to catch Stork up to BAV, so I am posting its real state now instead of pretending otherwise. DBPrecept carefully monitors the access it provides across both its MIT and proprietary code. Bolted Audio Vault is proprietary. Stork Wallet is proprietary, published for scrutiny. The Stan",
       "first_observed_utc": "2026-12-22T21:57:31Z",
       "headline": "Stork Wallet: a post-quantum WOTS vault live on Polygon — scrutiny requested",
-      "last_observed_utc": "2026-12-24T21:59:28Z",
+      "last_observed_utc": "2026-12-25T02:35:30Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T03:10:04Z",
@@ -1113,7 +421,7 @@
       "excerpt": "sui-benchmark: sign a configurable fraction of accounts with ML-DSA-6…",
       "first_observed_utc": "2026-12-22T21:57:27Z",
       "headline": "sui_v1.87.0_1797914440_ci",
-      "last_observed_utc": "2026-12-24T21:59:23Z",
+      "last_observed_utc": "2026-12-25T02:35:26Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T02:48:48Z",
@@ -1136,7 +444,7 @@
       "excerpt": "The Zcash Mexico team is requesting a grant to expand its work in 2027. You can read the full application here . Below, we share some photos that reflect the in-person work carried out between May and November 2026, followed by a description of the project. Project Summary This proposal aims to request funding to continue and grow the work of the Zcash Mexico in order to expand and cover in-person events in the main cities of the country with the purpose of accelerating the adoption and use of Zcash and ZEC within the Mexican context. Project Description Zcash México. First stage: The Zcash Mexico community began on November 24, 2024, as the Club Zcash Querétaro. During that phase, we organized private, invitation-only in-person gatherings every few months, until May 2026, when we decided to grow the community and expand our presence by hosting regular, monthly meetups that are open to the general public. You can view the reports for this stage here: Zcash Club Querétaro-Mexico: advancing financial privacy in Mexico - #8 by palmar Second stage: In September 2026, we applied for a grant from ZecHub, which allowed us to grow the team to three people and hold monthly meetings in various cities across Mexico. During this period we delivered the following: Meetups: We organized 4 meet",
       "first_observed_utc": "2026-12-22T21:57:30Z",
       "headline": "Grant Application - Zcash México - 2027",
-      "last_observed_utc": "2026-12-24T21:59:26Z",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1147,27 +455,6 @@
         "zcash_governance"
       ],
       "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-mexico-2027/60386"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9921b1688f8a4f426fe611bd",
-      "excerpt": "A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a se",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T00:02:45Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
     },
     {
       "cmc_ids": [
@@ -1184,7 +471,7 @@
       "excerpt": "Bitcoin's potential descending triangle, Shiba Inu's persistent weakness and Hyperliquid's recovery attempt suggest that the cryptocurrency market could be approaching a major volatility expansion as trading volumes continue to decline.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Bitcoin (BTC), Shiba Inu (SHIB) and Hyperliquid (HYPE) Price Analysis for December 22: Volatility Surge Is Around the Corner",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
       "match_methods": {
         "1": "FULL_NAME",
         "32196": "FULL_NAME",
@@ -1209,7 +496,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "Spider bites in the spotlight",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1230,7 +517,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "Journals mustn’t penalize authors who use AI for language support",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1251,7 +538,7 @@
       "excerpt": "We’re thrilled to announce that WTIC is available for trading on Kraken!",
       "first_observed_utc": "2026-12-22T21:57:26Z",
       "headline": "WTIC is available for trading!",
-      "last_observed_utc": "2026-12-24T21:59:22Z",
+      "last_observed_utc": "2026-12-25T02:35:26Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1272,7 +559,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "What is the function of consciousness? The answer could shape AI",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1293,7 +580,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "Scientific responsibility does not end at publication",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1314,7 +601,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6 Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1335,7 +622,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "Job satisfaction trends need a closer look",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1356,7 +643,7 @@
       "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "Fixing a hole in vertebrate evolution",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1377,7 +664,7 @@
       "excerpt": "Eligible clients can soon buy tokens backed by shares in both companies while they’re still private. Sales are expected to begin January 4, 2027, on Kraken Launch.",
       "first_observed_utc": "2026-12-22T21:57:26Z",
       "headline": "First xPOs coming soon: Virgo and Abra",
-      "last_observed_utc": "2026-12-24T21:59:22Z",
+      "last_observed_utc": "2026-12-25T02:35:26Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T00:00:00Z",
@@ -1398,7 +685,7 @@
       "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "first_observed_utc": "2026-12-22T21:57:46Z",
       "headline": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T23:18:38Z",
@@ -1419,7 +706,7 @@
       "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters , a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google. First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to publish the stolen information unless an extortion payment is made. Most of the group’s core founding members are believed to hail from France, and today the DOJ unsealed an indictment (PDF) against two alleged ShinyHunters founders who were arrested by French authorities on cybercrime charges in June 2025. The U.S. government alleges that Adel Zohair El Mainy , 23, of Bolbec, France, and 28-year-old Raphael Lenoir , a.k.a. “Hollow,” “Clown Piece,” and “Trihash,” played an integral role in the group’s initial operations and recent resurgence. The indictment charges that both men were founders of the cybercrime community BreachForums , where ShinyHunters would routinely recruit affiliates and sell or publish",
       "first_observed_utc": "2026-12-21T23:34:56Z",
       "headline": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "last_observed_utc": "2026-12-24T21:59:31Z",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T23:05:56Z",
@@ -1442,7 +729,7 @@
       "excerpt": "Hello everyone, we just posted the Zcash Ghana 2027 grant application, do go through it and make your comment. Thank you. Open issue ZcashCommunityGrants/zcashcommunitygrants Zcash Ghana 2027 opened 10:48PM - 21 Dec 26 UTC ogasky ### Terms and Conditions - [x] I agree to the [Grant Agreement](https://9ba4718 … c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) terms if funded - [x] I agree to [Provide KYC information](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) if funded above $50,000 USD - [x] I agree to disclose conflicts of interest - [x] I agree to adhere to the [Code of Conduct](https://forum.zcashcommunity.com/t/zcg-code-of-conduct/41787) and [Communication Guidelines](https://forum.zcashcommunity.com/t/zcg-communication-guidelines/44284) - [x] I understand all milestone deliverables will be validated and accepted by their intended users or their representatives, who will confirm that the deliverables meet the required quality, functionality, and usability for each user story. - [x] I agree that for any new open-source software, I will create a `CONTRIBUTING.md` file that reflects the high standards of Zcash development, using the [`librustzcash` style guides](https://git",
       "first_observed_utc": "2026-12-21T23:34:52Z",
       "headline": "Zcash Ghana 2027",
-      "last_observed_utc": "2026-12-24T21:59:26Z",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1465,7 +752,7 @@
       "excerpt": "Fixes the C-chain pool of import and export transactions. The upgrade is recommended for every node, validators in particular. It is compatible with v1.15.3 and schedules no new fork times; nodes on v1.15.1 or later can be updated directly.",
       "first_observed_utc": "2026-12-21T23:34:58Z",
       "headline": "v1.15.4",
-      "last_observed_utc": "2026-12-24T21:59:34Z",
+      "last_observed_utc": "2026-12-25T02:35:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T22:58:47Z",
@@ -1486,7 +773,7 @@
       "excerpt": "In South Park, the art style of the in-universe Canadians was ultimately a joke about cheap animation done on a shoestring budget. And if you did want to create an animation with very little money, that style would let you do so. The interesting thing, as Ben Eagen discovered, is that you can follow the same strategy to build animatronic characters on a tight budget . When you see one of Eagen’s animatronic characters, you’ll immediately recognize why I made the South Park comparison. Each character’s head is just a printed image on a frame, with a big flapping mouth and several sets of eyes that it can switch between. From both a mechanical standpoint and a control standpoint, it is hard to imagine a simpler way to build an animatronic face. And yet, despite the simplicity, these faces are surprisingly expressive — just like Terrance’s and Phillip’s faces. There may be some deep lesson there, but all we need to know is that this is a valid way to make a cheap animatronic. On the hardware side, this doesn’t take much. You’ll need an M5Stack Atom Echo (an ESP32-PICO-D4-based “smart speaker” kit), a USB-C power supply and breakout board, a speaker, and a couple of small servo motors. Optionally, a custom PCB will help tie everything together. The frame that is roughly equivalent to",
       "first_observed_utc": "2026-12-22T21:57:46Z",
       "headline": "South Park-Style Animatronics on a Tiny Budget",
-      "last_observed_utc": "2026-12-24T21:59:42Z",
+      "last_observed_utc": "2026-12-25T02:35:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T22:51:15Z",
@@ -1507,7 +794,7 @@
       "excerpt": "The U.S. Department of Justice has seized 48 websites allegedly used to promote a cryptocurrency investment scheme that prosecutors say operated like a Ponzi scheme and targeted American victims.",
       "first_observed_utc": "2026-12-21T23:35:02Z",
       "headline": "DOJ Shuts Down 48 Websites Linked to Crypto Ponzi Scheme",
-      "last_observed_utc": "2026-12-24T21:59:39Z",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T22:48:38Z",
@@ -1530,7 +817,7 @@
       "excerpt": "Hi all — I have submitted a ZCG grant application and am posting here for community feedback, per the application requirements. GitHub application: Grant Application - ZecLink POS Indonesia: shielded Zcash payment links for Indonesian small merchants ($21,000) · Issue #686 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Project: ZecLink POS Indonesia — non-custodial shielded ZEC payment links + QR for Indonesian small merchants, IDR-denominated invoices, viewing-key payment confirmation, Bahasa Indonesia + English. Ask: $21,000 (below the $50,000 KYC threshold) · Timeline: ~9 months, startup ($3,000) + 4 milestones ($4,500 each, Mar–Sep 2027). This is a new, independent project. It complements, and does not duplicate, ZecPOS (counter POS, Egypt pilot, #667 ), zip321-kit (developer URI library, #623 ), or the earlier closed ZecLink application ( #512 ): the focus here is chat/social payment links and merchant onboarding in Indonesia. Full details, budget, milestones, and risk assessment are in the GitHub issue. Monthly progress updates will be posted here for the duration. Feedback welcome. Best regards, jikala 5 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-21T23:34:52Z",
       "headline": "Grant Application - ZecLink POS Indonesia: shielded Zcash payment links for Indonesian small merchants ($21,000)",
-      "last_observed_utc": "2026-12-24T21:59:26Z",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1553,7 +840,7 @@
       "excerpt": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees working across 24 different Graduated, Incubating, and Sandbox projects, including HAMi, Headlamp, Jaeger, KubeEdge, Kubernetes, OpenTelemetry, Volcano, and many more. Our mentors and mentees have worked tirelessly over the past three months to improve code, documentation, and community engagement. The LFX Mentorship program continues to be a vital pipeline for new contributors to the cloud native ecosystem, fostering the next generation of open source leaders. Below, you’ll find highlights from some of our graduating mentees, followed by a full list of all the successful projects and participants from this term. The next term of CNCF LFX Mentorship, 2027 Term 1 (March – May), opens for project proposals on January 6, 2027, and for mentee applications on February 3, 2027. Keep an eye on the term page for the list of projects to apply to: https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship/2027/01-Mar-May Mentee applications close February 16, 2027. Mentee Profile Highlights Kubescape My LFX Mentorship project focused on External VEX (V",
       "first_observed_utc": "2026-12-21T23:34:57Z",
       "headline": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
-      "last_observed_utc": "2026-12-24T21:59:32Z",
+      "last_observed_utc": "2026-12-25T02:35:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T22:26:26Z",
@@ -1576,7 +863,7 @@
       "excerpt": "Does Zcash have what it takes to be the world’s next reserve currency? Bitcoin has the brand name recognition, but, in the age of AI, its pseudonymity has an increasingly short shelf-life. It would seem obvious that any blockchain-based global reserve currency would have to offer true privacy, and Zcash has the lead here. For Zcash privacy is true privacy – it is mathematical – not the paper-thin privacy of a banker’s promise, or a government’s decree. Zcash is also on the cusp, thanks to the great and noble and brilliant efforts of its team, of fully implementing quantum-resistance. At a time when cyber-attacks are growing ever more pervasive, and the NSA is warning that AI may soon provide dramatic encryption-cracking shortcuts, we face the prospect of Q-Day without the Q. Zcash was already working on the implementation of quantum-resistant encryption and has wisely accelerated those efforts, positioning it to potentially be the first and possibly only popular blockchain to actually be secure on Q-Day, or AI-Day, or AIQ-Day (Ache-Day). What happens if Zcash is shortly the only secure digital store of value? What will its value to the world be on that day? Technical excellence and foresight would seem to be putting Zcash in the catbird’s seat as the next reserve currency. There ",
       "first_observed_utc": "2026-12-21T23:34:52Z",
       "headline": "Zcash Reserve Currency - Privacy in the Service of Freedom - Can the Social Layer Match the Protocol?",
-      "last_observed_utc": "2026-12-24T21:59:26Z",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1599,7 +886,7 @@
       "excerpt": "Dec 20, 2026 · Authors: Kushal Babel and Jan Camenisch (Category Labs) It seems that the currently favored approach to move Ethereum accounts to PQAI-secure is to require them to delegate to contract code. This is problematic for two reasons. Firstly, it breaks popular mechanisms such as EIP-7702 and, secondly, it is overly complex and requires trust in the code to which authentication is delegated. We propose a simpler mechanism that essentially replaces ECDSA with a new signature scheme. We propose to address the problem in the simplest possible way: how can we replace ECDSA with a post-quantum signature scheme. Our design gives Ethereum plain accounts post-quantum keys without contract code. New accounts take their address from a post-quantum key. Existing accounts keep their address and store a new key in a simple protocol keystore. The design builds on frame transactions ( EIP-8141 ) to carry the signatures in PROOF frames. Importantly, the design does not require accounts to use a delegation mechanism to switch off their ECDSA authentication and to move to post-quantum authentication. This means that the EIP-7702 delegation mechanism is unchanged and can still be used. We describe both how new accounts can be generated with post-quantum cryptography and how existing account",
       "first_observed_utc": "2026-12-21T23:34:56Z",
       "headline": "Post-quantum codeless EOAs and a simple, clean migration path for existing accounts",
-      "last_observed_utc": "2026-12-24T21:59:31Z",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T22:17:31Z",
@@ -1616,32 +903,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "b4a940a106e13d86be862357",
-      "excerpt": "Anthropic’s initial foray into writing a programming language for the AIs to use has left some programmers cold. With a Rust-like syntax and a compiler that asks for formal verification of each action with a contract attached, Rattle has something for everyone to dislike. </snark> Anthropic released the language as open source on Thursday, and the reaction leaned negative. “Rust and C++ developers are finally about to agree on something,” wrote Rust developer Francesco Ciulla on X . “Hating Rattle.” One expert in formal verification submitted a tongue-in-cheek pull request , titled simply “No Thanks,” to delete all 13 million lines of code in the project, displeased that Anthropic did not consult the experts in the formal methods community. As of press time, the PR had nearly 5,000 upvotes. But it's the agent slinging the code these days, and formal verification may help shelter us from the current bugpocalypse . No one is going to review all the code agents are generating, but we can at least have the compiler make sure the code follows the rules we create for it beforehand. It doesn’t prevent bugs entirely, but it does lower the blast radius considerably, eliminating whole classes of errors, and even making some apps faster. Contracts at scale Rattle itself is a very Rust-like ",
-      "first_observed_utc": "2026-12-21T23:34:57Z",
-      "headline": "Anthropic's AI-first language rattles suspicious programmers",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-21T22:07:38Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "d5ed2dfb937b54aac5e79b20",
       "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
       "first_observed_utc": "2026-12-21T23:35:03Z",
       "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T21:52:38Z",
@@ -1662,7 +928,7 @@
       "excerpt": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
       "first_observed_utc": "2026-12-21T23:35:03Z",
       "headline": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "last_observed_utc": "2026-12-24T21:59:41Z",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T21:48:37Z",
@@ -1683,7 +949,7 @@
       "excerpt": "Description zkLogin needs an on-chain record of active guardian enclave public keys. The registry assigns each key a fixed slot so removing one key leaves the indices of the others unchanged. The configured operator can register a key with a valid Nitro attestation that matches the network’s approved PCRs. Changing the PCR policy leaves existing keys active until the operator removes them. Test plan Move tests cover slot reuse, the 128-key limit, duplicate and empty keys, PCR matching, and rejection of a non-system parent. Simulacrum tests cover registry creation, registration and removal events, invalid or expired attestations, disabled policies, and operator and PCR rotation. Release notes Protocol: Protocol version 148 enables the zkLogin guardian registry on devnet. Anyone can create the registry once. The configured operator can register up to 128 active enclave public keys with valid attestations and remove them. No user action is required. Nodes (Validators and Full nodes): gRPC: JSON-RPC: GraphQL: CLI: Rust SDK: Indexing Framework:",
       "first_observed_utc": "2026-12-22T21:57:27Z",
       "headline": "sui_v1.87.0_1797903035_ci: [framework] add zklogin guardian module (#28946)",
-      "last_observed_utc": "2026-12-24T21:59:23Z",
+      "last_observed_utc": "2026-12-25T02:35:26Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T21:46:49Z",
@@ -1704,7 +970,7 @@
       "excerpt": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
       "first_observed_utc": "2026-12-21T23:34:49Z",
       "headline": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-      "last_observed_utc": "2026-12-24T21:59:21Z",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T21:46:39Z",
@@ -1725,7 +991,7 @@
       "excerpt": "Splits the leaves of a leanXMSS key into ranges, one per kind of signer, and sets how signers pick their leaves 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-12-21T23:34:53Z",
       "headline": "ERC-8570: leanXMSS Leaf Management- #2401",
-      "last_observed_utc": "2026-12-24T21:59:28Z",
+      "last_observed_utc": "2026-12-25T02:35:30Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T21:45:02Z",
@@ -1746,7 +1012,7 @@
       "excerpt": "Release Notes Node version 11.3.0 is a pre-release version of cardano-node that is not intended to be run on mainnet. The headline change is a feature-complete Dijkstra era and protocol version 12 for use on upgraded testnets, including nested transactions and Leios: blocks announce endorser blocks, a committee of stake pools votes on them with BLS keys, and later blocks certify them. Both Dijkstra and Leios stay behind experimental flags. The release also changes the ledger snapshot format, moves the configuration to cardano-config format 4, makes tx-submission V2 configurable, prepares blocks one slot ahead, and updates the networking stack to ouroboros-network 3.0 and consensus to ouroboros-consensus 6.0. Highlights: New ledger snapshot format. The first start after upgrading replays the chain from genesis (see above). Configuration format 4. The bundled mainnet, preprod and preview configurations use cardano-config format 4 and require node 11.3.0 or later. Older envelopes still load with a warning, and cardano-node config migrate updates them. Prepared forging. Block producers prepare each block one slot before the slot they lead ( Consensus.PreparedForging , on by default). Leadership checks and their traces come one slot early. High throughput mempool. Forging re-applies t",
       "first_observed_utc": "2026-12-20T20:34:57Z",
       "headline": "11.3.0",
-      "last_observed_utc": "2026-12-24T21:59:33Z",
+      "last_observed_utc": "2026-12-25T02:35:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-21T21:40:57Z",
@@ -1755,6 +1021,749 @@
         "cardano_node_releases"
       ],
       "url": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.3.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "047ba2ef1ddd0029524442d2",
+      "excerpt": "What do you do with your old smartphones after you replace them? If they’re still relatively new, they might have decent value and are worth selling. But once they reach a certain age, they really aren’t worth much. However, they still have powerful hardware inside, which is why you might want to follow Mike Warren’s lead and turn your old smartphone into an AI-powered robotic desk pal . This is Orbit and it is similar to those little desktop AI assistants that are everywhere right now. It can see you and listen to you (when you want it to) in order to perform basic tasks, like an unusually sedentary secretary. Those tasks include the basics that you would expect, like providing reminders. There are also some more interesting functions, such as the ability to recognize a specific person and relay a message to them. Tackling this project requires an Android smartphone or tablet. Warren doesn’t list any requirements, other than that it must have Android 9 or newer. But though it isn’t any requirement, he does say that OLED screens look best. For the basic setup, which is entirely software-based, you just need some sort of mount or stand for the phone and a charger. But the “Level 2” setup is much more interesting. That adds a motorized “neck” for panning and tilting, which help Orb",
+      "first_observed_utc": "2026-12-22T21:57:46Z",
+      "headline": "Turn Your Old Smartphone Into an AI-Powered Robotic Desk Pal",
+      "last_observed_utc": "2026-12-25T02:35:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:18:16Z",
+      "source_id": "hackster_news",
+      "source_ids": [
+        "hackster_news"
+      ],
+      "url": "https://hackster.imgix.net/uploads/attachments/2041639/_9gDaqqB58j.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "cc1d6b3217217258ce0731f4",
+      "excerpt": "Merge pull request #32251 from hashicorp/ryan/sync-release/2.2.x-122126 Synchronize release/2.2.x with enterprise ce/release/2.2.x",
+      "first_observed_utc": "2026-12-21T23:35:01Z",
+      "headline": "v2.2.3",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:05:55Z",
+      "source_id": "hashicorp_vault_releases",
+      "source_ids": [
+        "hashicorp_vault_releases"
+      ],
+      "url": "https://github.com/hashicorp/vault/releases/tag/v2.2.3"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "fd7ace6b1c8ff1c09cc19f4b",
+      "excerpt": "Important links: Approved proposal: https://polkadot.subsquare.io/referenda/1957 Dedicated X handle for the conference: https://x.com/dotAssemble Luma: https://luma.com/mgxg6ko8 Livestream: https://www.youtube.com/live/1C_Q77qbCjc Content monofolder: https://drive.google.com/drive/folders/1Ph0xVHRoNnRAH2YbVCBsWfyffbiMXXme Invoices: https://drive.google.com/drive/folders/1bkU6D5dH_yOgUdywok8IHgRN7LmqUNtv Budget sheet: https://docs.google.com/spreadsheets/d/1gIiv_DCIVzlIi9nEpecOQThGgyz8IB8OeblPB2h8wKc Unused buffer returned to the treasury: https://assethub-polkadot.subscan.io/extrinsic/24137033-2 Video recap: https://x.com/dotAssemble/status/2120515195093340376 Pictorial recap: https://x.com/TeamGRYD/status/2129990653983773042 The stats: Registrations: 619 Check-ins: 159 9 Community Partners & 1 Wallet Partner (not sponsored, for amplification) 6 MoU signing ceremonies with the Academic Partners Sessions-based quizzes followed by a main quiz A roundtable discussion to explore tokenised Carbon Credits with Madhav M 8 Talks across the main stage and side stage Changes appended to the proposal: Venue changed from ‘WeWork Raheja Platinum’ to ‘Bharat Ratnam - Mega CFC’ for following reasons: More capacity Better suitable for the full day conference AV, mics, projector and stage setup i",
+      "first_observed_utc": "2026-12-21T23:34:52Z",
+      "headline": "Report - Polkadot Assemble Conference 2026",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:04:13Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/report-polkadot-assemble-conference-2026/20043"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "74775371bbd92ef72bcddeb6",
+      "excerpt": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:00:00Z",
+      "source_id": "fed_press",
+      "source_ids": [
+        "fed_press"
+      ],
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f3c7ad6d6508f3a10952d23a",
+      "excerpt": "XRP options traders are bracing for a weekly price swing nearly twice as large as usual, but Bitcoin has managed to steal the show.",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "XRP Options Traders Price In 90% Bigger Move than Usual",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T20:44:29Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/xrp-options-traders-price-in-90-bigger-move-than-usual"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5d5a72b924585bc9821f0937",
+      "excerpt": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T20:15:00Z",
+      "source_id": "wired_news",
+      "source_ids": [
+        "wired_news"
+      ],
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "1d1d94558f98c4a8d429e0dd",
+      "excerpt": "Another weekend of crypto hacks has seen 12 separate projects lose a total of over $19 million worth of crypto assets since Friday. Even in a year that’s been brutal for crypto security — not to mention cybersecurity at large — this late uptick is impressive. Publicly disclosed cyber incidents over the last 90 days By @nigelwalsh pic.twitter.com/stOqdUYT5A — Simon Taylor (@sytaylor) December 21, 2026 Read more: Crypto survived cybersecurity awareness month… just Friday Friday saw three incidents, two of which involved projects that Protos has previously covered. An exploit of Supra’s “native automation” led to unauthorized withdrawals from “25 accounts, including ecosystem pools and our bridge vault.” The damage was over 2.07 billion SUPRA, worth around $200,000, plus “smaller amounts of other tokens.” Previously , $9 million was lost from Hedera-based Bonzo Lend after a vulnerable Supra oracle was left exposed, despite being fixed on other chains. Gala Bridge was exploited for $5.8M. My investigation suggests that the same attacker may have been responsible for the @fusionistio bridge exploit on November 22, which resulted in over $1.8M in losses. pic.twitter.com/vGkmwJPDFs — Specter (@SpecterAnalyst) December 19, 2026 Read more: Supra patched oracle on 11 other chains before $9",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Weekend wipeout: 12 crypto projects hacked for nearly $20M",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T19:45:46Z",
+      "source_id": "protos",
+      "source_ids": [
+        "protos"
+      ],
+      "url": "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1b99554eb5634b2d98a472a9",
+      "excerpt": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T19:31:58Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9ac25fc99c0443376c410ea4",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X. But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me. He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still ",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Why biologists sense an AI reckoning ahead",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T19:26:41Z",
+      "source_id": "mit_tech_review",
+      "source_ids": [
+        "mit_tech_review"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0f98f5e8ae844e3d593bb608",
+      "excerpt": "The deferred prosecution agreement (DPA) between Block and the Department of Justice revealed that Cash App’s then-head of Bitcoin messaged ‘Executive-2’ in 2020 to say, “we were FRAUD BOOSTING. Hundo p.” ‘Executive-2’ for Block responded to this message by saying, “Fraud boost me And CARES 2.0 me… More customers and more profit per customer me… ALL DAY.” The head of Bitcoin in question is likely Miles Suter, described by The Bitcoin Conference in 2022 as the “Bitcoin product lead” for Cash App, a role he’d apparently fulfilled since 2017. Announcing Bitcoin product lead at Cash App, Miles Suter, as a #Bitcoin2022 speaker! @milessuter joined Cash App in 2017 to launch the initial bitcoin product within Cash App. Since then he has grown the team and brought bitcoin to millions of customers around the U.S. pic.twitter.com/HI40CwQkZu — The Bitcoin Conference (@TheBitcoinConf) April 1, 2022 Read more: Cash App facilitates donations for extremist groups This DPA includes a forfeiture of over $764 million and a criminal penalty of $200 million, which is then offset because it’s “credited by $200 million that the company previously paid to resolve certain regulatory investigations in 2025.” Broadly, the DPA focuses on Block’s willful failure to maintain an effective anti-money-launderin",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Cash App’s head of Bitcoin admits ‘FRAUD BOOSTING’",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T19:16:01Z",
+      "source_id": "protos",
+      "source_ids": [
+        "protos"
+      ],
+      "url": "https://protos.com/cash-apps-head-of-bitcoin-admits-fraud-boosting/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f699ef6e80779cea54529c8e",
+      "excerpt": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Top 10 Best-Performing Crypto Assets of 2026",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T19:01:03Z",
+      "source_id": "decrypt",
+      "source_ids": [
+        "decrypt"
+      ],
+      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e8c483d14ac213d039e967f9",
+      "excerpt": "Carlyle Group (Nasdaq: CG) has disclosed a six-year compensation package for CEO Harvey Schwartz worth approximately $391 million at Friday’s closing share price, following a year in which the private equity firm’s stock has fallen 37%. The agreement, disclosed in a filing with the SEC at 5:01pm on Friday, includes 10.5 million shares and stock units scheduled to be awarded between 2027 and 2032. This announcement comes after Carlyle spent $490 million repurchasing 10.55 million shares during the first nine months of 2026, according to its third-quarter filing . Carlyle Group stock buybacks from Q1-Q3, 2026 contrasted against six-year CEO compensation. Read more: Chipotle market cap loses billions after going viral for nonstick grills The size of Schwartz’s compensation package has raised questions about the value of those repurchases for existing shareholders, as the number of shares involved in his award is almost equivalent to the total number Carlyle bought back during the first three quarters of the year. At Friday’s closing price of $37.27, the 10.5 million-share package was worth approximately $391 million, equivalent to about 3% of Carlyle’s outstanding shares. The company’s stock has fallen 37% since the beginning of the year, wiping more than $7 billion from its market ",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Carlyle CEO handed $391M package despite 37% stock slump",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:40:57Z",
+      "source_id": "protos",
+      "source_ids": [
+        "protos"
+      ],
+      "url": "https://protos.com/carlyle-ceo-handed-391m-package-despite-37-stock-slump/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2a69a4ec76b0d727671c802e",
+      "excerpt": "Ripple's RLUSD already meets Dubai's new stablecoin reserve requirements, but $27 billion worth of Bitcoin and gold could complicate matters for Tether.",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "Ripple's RLUSD Gains Edge Over Tether With New Dubai Rules",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:33:58Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/ripples-rlusd-gains-edge-over-tether-with-new-dubai-rules"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e20282e16a56fbaa5cf86f24",
+      "excerpt": "Mashreq, a leading financial institution in the MENA region, has launched cryptocurrency trading within the Mashreq Mobile App in partnership with Aquanow, a virtual asset service provider (VASP) regulated by Dubai’s Virtual Assets Regulatory Authority (VARA).",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:13:00Z",
+      "source_id": "finextra_news",
+      "source_ids": [
+        "finextra_news"
+      ],
+      "url": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2841d113c2486c0aff2cd4e7",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "last_observed_utc": "2026-12-25T02:35:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:12:39Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7188a236852a69f21bb7fc0f",
+      "excerpt": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:11:26Z",
+      "source_id": "wired_news",
+      "source_ids": [
+        "wired_news"
+      ],
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3ba625743c011d3dcb07def4",
+      "excerpt": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol (MCP) tool server, spends most of its life waiting. It waits for model inference, external tool calls, or a human reply, executes for a few seconds, and then goes idle again for minutes or hours. At the same time, it holds in-memory session state and local filesystem changes that users expect to persist across turns, and it frequently executes untrusted, model-generated code. Giving every agent session its own Kubernetes Pod runs into four problems: Idle compute waste: Always-on Pods reserve memory, CPU, and node Pod slots while doing nothing. API server and etcd pressure: Kubernetes excels at reconciling tens of thousands of long-lived resources asynchronously, not storing millions of short-lived agent states or absorbing hundreds of state transitions per second. Cold-start latency: Scheduling a fresh Pod, pulling images, and waiting for controllers to converge takes seconds. That is acceptable for a service running all week, but painful when a user is waiting on a single agent turn. Volume churn: Kubernetes PersistentVolume attach/detach",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "last_observed_utc": "2026-12-25T02:35:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:59:47Z",
+      "source_id": "cncf_blog",
+      "source_ids": [
+        "cncf_blog"
+      ],
+      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5b8646aae9fbb0fccb6e0f54",
+      "excerpt": "WIP — opening for discussion. Draft EIP PR: Add EIP: Native Authenticator EOAs and Delegation by chunter-cb · Pull Request #13002 · ethereum/EIPs · GitHub Related: EIP-8130 , EIP-8430 , EIP-8141 Derives counterfactual EOAs directly from any stateless EIP-8130 IAuthenticator (no secp256k1 key at birth), authenticates unsalted derived EOAs ( salt == bytes32(0) ) with empty code and zero setup writes, and defines the 0xef0101 || commitment [|| codeDelegate] designator for salted claims, key rotation, secp256k1 EOA migration, and optional code delegation. 4 posts - 4 participants Read full topic",
+      "first_observed_utc": "2026-12-21T23:34:53Z",
+      "headline": "EIP: Native Authenticator EOAs and Delegation",
+      "last_observed_utc": "2026-12-25T02:35:30Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:32:07Z",
+      "source_id": "ethereum_governance",
+      "source_ids": [
+        "ethereum_governance"
+      ],
+      "url": "https://ethereum-magicians.org/t/eip-native-authenticator-eoas-and-delegation/30876"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "48857fa8de9b8c021da70159",
+      "excerpt": "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose. Why 2.98? Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching. The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users. At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source. The plan as it currently stands is this: Today's release of v2.98.0 is a regular feature release. The next release, v2.99.0, will also be a regular feature release. The release after that will be a bug-fix release that comes in two flavors: v3.0.0 will include all bug fixes since v2.99.0 and will change the defaults that merit the major version number change. v2.99.1 will include the",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Highlights from Git 2.98",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:30:16Z",
+      "source_id": "github_blog",
+      "source_ids": [
+        "github_blog"
+      ],
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d5e289480a44d46e52447144",
+      "excerpt": "Several EIPs now propose native signature verifiers for frame transactions, each with a gas charge set from hash counts or benchmarks. I have been timing those verifiers against ECRECOVER on several CPUs. This post puts the charges, the signature sizes and those timings in one table, to see what a user would pay and what the verification charge actually controls. The rule EIP-8141 (master at 19ca3ab , 21 December) charges a frame transaction the larger of two amounts in the execution dimension: the standard side: FRAME_TX_INTRINSIC_COST (9,000), 16 gas per byte of a proof, and the frames’ execution limits, which for a proof frame must cover the verifier’s charge; the floor side: 9,000 plus 64 gas for every byte of every frame, except that since 19 December the proof bytes of EIP-8141’s own two verifiers (secp256k1 and leanSPHINCS) count 48 ( PROOF_FLOOR_GAS_PER_BYTE ). An EIP that adds a verifier is to state its own rate; none of the open ones does yet, so the table uses 64 for them, which is what the formula in master gives. So a verifier’s charge shows in the fee only when it is more than 32 gas per proof byte at the 48 rate, or 48 gas per proof byte at the 64 rate. Below that the transaction is floor-bound and the charge is absorbed. This is the general behaviour @Nero_eth des",
+      "first_observed_utc": "2026-12-21T23:34:56Z",
+      "headline": "What does a post-quantum transfer cost under EIP-8141, and how much of it is verification?",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:25:40Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501"
+    },
+    {
+      "cmc_ids": [
+        2
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5f8e036698dab119d3059371",
+      "excerpt": "Lead MWEB developer David Burkett ties Litecoin's core quantum defense to Bitcoin and readies an exit-only mode for MWEB coins.",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
+      "match_methods": {
+        "2": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:21:15Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/litecoins-ltc-flip-the-switch-plan-for-quantum-threats-is-now-live-on-github"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "52890464b930b8e67fe19c59",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "last_observed_utc": "2026-12-25T02:35:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:08:49Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3aa56716f1cce93450a45876",
+      "excerpt": "Cash App linked nearly half of peer-to-peer Bitcoin volume to customers with suspended or blocked accounts. The estimate covers January 2022 through February 2023. Block admitted it failed to maintain an effective anti-money laundering program and agreed to forfeit $764.4 million. A Cash App employee linked about 47% of the platform’s peer-to-peer Bitcoin volume between January 2022 and February 2023 to customers with suspended or blocked accounts. US prosecutors made the internal estimate public on December 17. It appears in a statement of facts that Cash App’s parent company, Block, accepted as part of a three-year deferred prosecution agreement. Cash App restricted those accounts over suspicious or illegal activity. The estimate measures the value of transfers linked to those customers. It doesn’t establish how much of that activity was illegal. Block admitted that it willfully failed to maintain an effective anti-money laundering program at Cash App, violating the Bank Secrecy Act. The case covers conduct from November 2019 to March 2023. How blocked users could return In November 2019, Cash App removed a safeguard that prevented banned customers from opening new accounts, according to federal prosecutors in Manhattan . It also stopped automatically closing other accounts lin",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Cash App linked 47% of peer-to-peer Bitcoin volume to flagged users",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:02:52Z",
+      "source_id": "dlnews",
+      "source_ids": [
+        "dlnews"
+      ],
+      "url": "https://www.dlnews.com/articles/regulation/cash-app-linked-47percent-of-bitcoin-p2p-volume-to-flagged-users/"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "14d56298d05d9ae788e514a2",
+      "excerpt": "Ethereum developers selected two proposals for the Hegotá upgrade. Testing on a new developer network could begin as early as December 21. Wallet holders could keep their addresses when switching to quantum-resistant signatures. Ethereum’s core developers backed a plan on December 17 that would let users switch to quantum-resistant signatures without changing their wallet addresses. During a public call, the group agreed to include two proposals in Hegotá, a planned upgrade to Ethereum. Together, the changes would let users retire the private key that controls an account and choose a new way to approve transactions. A sufficiently powerful quantum computer could one day forge a signature and authorize a transfer without the owner’s consent. The Ethereum Foundation says no publicly known machine can do that today. What happens to the old key? A typical wallet uses a private key to sign a payment when its owner sends Ether. Ethereum checks the signature before processing the transfer. One proposal, known as EIP-7851 , would let users transfer control of an existing account to software that sets the rules for approving payments. The original key would permanently lose its ability to authorize transactions on its own. Some apps also ask users to sign messages that give the app permis",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Ethereum developers back quantum-resistant wallet upgrades",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:02:19Z",
+      "source_id": "dlnews",
+      "source_ids": [
+        "dlnews"
+      ],
+      "url": "https://www.dlnews.com/articles/defi/ethereum-developers-back-quantum-resistant-wallet-upgrades/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a14d392ccd41a10148deb0c4",
+      "excerpt": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:01:03Z",
+      "source_id": "decrypt",
+      "source_ids": [
+        "decrypt"
+      ],
+      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a5f589e1561ad172c9740892",
+      "excerpt": "I’m seeking partners (three) to create DVT Cluster with Obol (Charon). Hope these topic will also help others to find partners. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-21T23:34:55Z",
+      "headline": "Seeking IDVTC (Obol) Partners",
+      "last_observed_utc": "2026-12-25T02:35:33Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:58:49Z",
+      "source_id": "lido_governance",
+      "source_ids": [
+        "lido_governance"
+      ],
+      "url": "https://research.lido.fi/t/seeking-idvtc-obol-partners/12332"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GOVERNANCE"
+      ],
+      "event_id": "6221344308d0abb0e624c921",
+      "excerpt": "I ran the Proposal 2 long-term staking incentive against twelve months of Cosmos Hub history to see what the rule would have done if it had been live. Every number below is what the rule would have produced with every staker behaving as they actually did. No staker in this data was responding to the incentive. Background Proposal 2 would create an incentive for long-term stakers. Under the terms in the roadmap post , 2% of new staking rewards goes into a pool every 30 days, and the pool is paid to stakers who did not unstake and grew their staked balance by at least 0.5% in that period. Feedback in that thread asked for changes to those terms and for evidence before the parameters are set. @Guinch_Roze , @Tagu , @Govmos and @Max7730 asked for a larger pool. @Guinch_Roze and @klendhaar asked for a higher threshold, and @klendhaar asked for a backtest on twelve months of chain data. @Wandering_Cosmonaut and @MIPEnode asked whether exchanges and the largest holders would take most of the pool. Thank you to everyone who gave feedback. This backtest runs those suggestions against what stakers actually did. The results will inform the Proposal 2 draft and the questions brought to its discussion period. Nothing in this post is a final decision. This is simply data to inform the upcoming",
+      "first_observed_utc": "2026-12-21T23:34:52Z",
+      "headline": "Tokenomics Proposal 2 backtest: twelve months of chain data",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:58:11Z",
+      "source_id": "cosmos_governance",
+      "source_ids": [
+        "cosmos_governance"
+      ],
+      "url": "https://forum.cosmos.network/t/tokenomics-proposal-2-backtest-twelve-months-of-chain-data/17795"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3fd76de8d1cea0d1668c64ff",
+      "excerpt": "Coinbase has upgraded 100% of its Bitcoin cold wallets to single-use keys, hitting 92% quantum resistance before its final Jan. 19, 2027 cutoff.",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "Coinbase ‘Big Guns’ Confirm Jan. 19 Target to Shield $250 Billion in Bitcoin From Quantum Risk",
+      "last_observed_utc": "2026-12-25T02:35:38Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:56:45Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/coinbase-big-guns-confirm-jan-19-target-to-shield-250-billion-in-bitcoin-from-quantum-risk"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a0466c7df4339517214f61d8",
+      "excerpt": "Key takeaways BitMine has reached its goal of owning 5% of Ethereum’s supply. Almost all of the treasury was built after ETH set its record high. Staking income is small next to the treasury’s daily price swings. Cash is now going to share buybacks while ETH purchases slow down. BitMine Immersion Technologies said on December 21 that it holds 6,115,953 ETH, which is 5% of Ethereum’s supply. It got there after buying 6,548 ETH in its 76th week of buying in a row. That completes the target chairman Tom Lee set when the company moved from Bitcoin mining into an Ethereum treasury in June 2025. The milestone comes with Ether trading near $1,475, about 70% below its August 2025 record. Earlier this month a sell-off pushed the price as low as $1,243, which took the drop from the peak to 75%. Eight weeks before the top BitMine launched its treasury strategy on June 30, 2025, less than two months before Ether set its all-time high near $4,957 on Binance in late August, about 16 months ago. By August 31, 2025, BitMine held 1,874,927 ETH. It bought the other 4.24 million coins later , while the price was falling. Many of those purchases still came at roughly $2,900 to $4,500 in late 2025, which kept the cost basis high even as the market fell. The company’s fiscal 2026 annual report covers ",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "BitMine Hits Its 5% ETH Goal After a 75% Slide From the Peak",
+      "last_observed_utc": "2026-12-25T02:35:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:55:47Z",
+      "source_id": "crypto_news_flash",
+      "source_ids": [
+        "crypto_news_flash"
+      ],
+      "url": "https://www.crypto-news-flash.com/bitmine-5-eth-goal-75-slide/?utm_source=rss&utm_medium=rss&utm_campaign=bitmine-5-eth-goal-75-slide"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e0497e606b86cb253b26ba66",
+      "excerpt": "v2.13.2-beta is a pre-release for testnet validation. It is v2.13.1 plus a single change, #2703 , and is cut from the v2.13.1 tag, not develop . Changes State: the trie prefetcher hands each consuming state its own copy of a prefetched trie, so a state copy and its original no longer share one trie instance. The pending state returned to RPC callers no longer carries the miner's prefetcher. Computed state roots are unchanged ( #2703 ). Operator notes Not consensus-affecting: no hardfork, no coordinated upgrade. Nodes can be upgraded one at a time, in any order. No config changes. bor version reports 2.13.2-beta . Amoy only. The v2.13.2 stable for mainnet follows after the testnet soak. Full Changelog: v2.13.1...v2.13.2-beta",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "v2.13.2-beta",
+      "last_observed_utc": "2026-12-25T02:35:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:54:27Z",
+      "source_id": "polygon_core_releases",
+      "source_ids": [
+        "polygon_bor_releases",
+        "polygon_core_releases"
+      ],
+      "url": "https://github.com/0xPolygon/bor/releases/tag/v2.13.2-beta"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "7827b5695f58c12f666eea9f",
+      "excerpt": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "last_observed_utc": "2026-12-25T02:35:25Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:52:41Z",
+      "source_id": "sec",
+      "source_ids": [
+        "sec"
+      ],
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "cae6e9833a79f29968948fc0",
+      "excerpt": "Technical & Developer Updates Polkadot’s SignerManager API/interface was highlighted as an open-source way for apps to connect wallets, request signatures, and submit transactions without directly accessing users’ private keys (via cointalkmarket ). Dot Studio is expected to launch on December 21 as an AI-powered production environment for building applications in the Polkadot ecosystem (via iiam_Akshay ). A proposed Polkadot Enterprise concept was shared: an open-source fork of Polkadot Desktop aimed at organizational/private-layer use cases, paired with the existing Polkadot mobile app (via sergejns_ ). A Polkadot product deployment guide was promoted, covering how to package a build folder, upload it, and assign a .dot address for testing in a clean host (via VRCI_Global ). General Ecosystem Polkadot Cloud Pools encouraged long-term DOT holders to stake with validators aligned around reward retention and accountability (via TheWeb3Cloud ). A validator-count comparison showed Polkadot rising from 297 validators in Jan 2024 to 320 today, while several other major networks saw declines over the same period (via r2Jamong ). PROCESSING LOG Report Generated: 2026-12-21 10:05:44 Total X posts curated: 1011 Posts Filtered and Analysed: 1001 Data Source: X (Twitter) This report is auto",
+      "first_observed_utc": "2026-12-21T23:34:52Z",
+      "headline": "Polkadot Socials Daily Digest: 2026-12-21",
+      "last_observed_utc": "2026-12-25T02:35:29Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:40:23Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/polkadot-socials-daily-digest-2026-12-21/20042"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "21362afd352e77eb5cc37cff",
+      "excerpt": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "Raiffeisen Bank International pilots cross-border stablecoin payments",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:34:00Z",
+      "source_id": "finextra_news",
+      "source_ids": [
+        "finextra_news"
+      ],
+      "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f3907eeeace10f94dfc4929c",
+      "excerpt": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "last_observed_utc": "2026-12-25T02:35:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:23:31Z",
+      "source_id": "wired_news",
+      "source_ids": [
+        "wired_news"
+      ],
+      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
     }
   ]
 }
