@@ -1,6 +1,341 @@
 {
-  "capture_utc": "2026-12-26T20:53:32Z",
+  "capture_utc": "2026-12-27T00:47:10Z",
   "events": [
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "48e3ef1b5bc2410e87085b96",
+      "excerpt": "Discussion topic for the EIP draft Application Code for Keyed Accounts , which separates transaction authentication from application-level authorization logic. EIP-8141 keyed accounts run application code when called, while the default code keeps authenticating them. Related: EIP-8141, EIP-7702, EIP-7851, EIP-8585 Summary A new delegation indicator, 0xef0102 || app , keeps the 23-byte shape of the existing ones. An account that holds it is a keyed account, so VERIFY frames run the default code against the key in its storage. Calls to it and the SENDER and DEFAULT frames that target it run app , as for an EIP-7702 delegate. A plain set-delegate operation of the default code, 0x03 || delegate , sets, replaces or removes app and leaves the account’s key unchanged. For an account without code it writes an EIP-7702 delegation, as in EIP-8585. Since the account’s own frames run app , a SENDER frame that targets DEFAULT_ACCOUNT reaches the default code’s operations for the sender. Contracts written as EIP-7702 delegates may serve as application code without change, and validation never runs them. Update Log 2026-12-25: initial draft, PR #13041 External Reviews None as of 2026-12-25. Outstanding Issues None as of 2026-12-25. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-26T20:53:38Z",
+      "headline": "EIP: Application Code for Keyed Accounts",
+      "last_observed_utc": "2026-12-27T00:47:15Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T04:52:03Z",
+      "source_id": "ethereum_governance",
+      "source_ids": [
+        "ethereum_governance"
+      ],
+      "url": "https://ethereum-magicians.org/t/eip-application-code-for-keyed-accounts/30970"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DERIVATIVES"
+      ],
+      "event_id": "89837d8e4ee75060e9f57ecf",
+      "excerpt": "XRP’s derivatives market saw a significant return of activity on December 24, as open interest climbed by $80.4 million across tracked exchanges within 24 hours. According to CryptoQuant, this is the largest daily increase since November 3. Derivatives Market Heats Up Binance led the increase with an additional $38.4 million in XRP open interest. Next up was Bybit at $25.5 million, followed by OKX at $16.4 million. Bitfinex also recorded a smaller increase of $114,558. Exchanges outside Binance accounted for approximately $42 million of the total expansion and exceeded the $10.2 million recorded during the November 3 surge. Binance also experienced a massive jump, after XRP open interest climbed 19.3% to $237.5 million, its largest percentage increase in 51 days. However, the figure had eased to $230.5 million by December 25, while remaining 52.3% below the $498 million recorded on November 3. After weeks of falling derivatives exposure, XRP is finally seeing traders return to the market. Its recovery to around $0.817 has also coincided with the jump in open interest. Despite this, there is no clear indication of which side is gaining ground, as the data does not reveal whether traders are opening bullish or bearish positions. What it does suggest is that renewed derivatives acti",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T04:35:45Z",
+      "source_id": "cryptopotato_news",
+      "source_ids": [
+        "cryptopotato_news"
+      ],
+      "url": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c6b410ec71c98350f6558b8e",
+      "excerpt": "I want to share a smart account I have been working on and get feedback on it. Its signatures are hash-based and need only keccak256, no new precompile. The idea: every transaction is signed by its own tiny XMSS tree of 4 one-time keys, and the same transaction commits to the root of the next tree. So the account stores one root, and the signature carries almost no Merkle path. What that gives, for a whole transaction: 572-byte signature. Falcon-512 takes 666, ML-DSA-44 2,420. 69,879 gas for a direct call. 135,899 gas through ERC-4337, where a minimal ECDSA account pays 93,357. 70,722 gas as an EIP-8141 frame transaction on devnets/bogota/3, where the built-in leanSPHINCS account pays 513,009. With 160-bit hashes instead of 128: 872 bytes and 86,936 gas. The price: the signer is stateful, a wallet must never use a key twice. There are spare keys for fee bumps and a stateless FORS key for recovery. It runs on Sepolia. It is not audited. Where I would like feedback: Parameters. The default set relies on the multi-target assumption, as SLH-DSA does. Is that acceptable for an account, or should it follow the proven bounds of ePrint 2025/055? EIP-8141 mempool. The public rules admit only built-in verifiers. Could a pure contract verifier be admitted under a gas cap? Code, spec and tes",
+      "first_observed_utc": "2026-12-26T20:53:38Z",
+      "headline": "Rolling-xmss: a post-quantum smart account with 572-byte hash-based signatures",
+      "last_observed_utc": "2026-12-27T00:47:15Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T04:29:52Z",
+      "source_id": "ethereum_governance",
+      "source_ids": [
+        "ethereum_governance"
+      ],
+      "url": "https://ethereum-magicians.org/t/rolling-xmss-a-post-quantum-smart-account-with-572-byte-hash-based-signatures/30969"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9e826ec4c052d80a082d260a",
+      "excerpt": "XRP's late-2026 slump is its worst fourth quarter in 13 years of price history, leaving bulls just days to force a rebound to $1 from $0.81.",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "13 Years of XRP Price History Say This Price Drop Is Unusual: Can Bulls Force $1 Before 2027?",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T04:00:00Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/13-years-of-xrp-price-history-say-this-price-drop-is-unusual-can-bulls-force-1-before-2027"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e68afb0680ddb844f2c037a9",
+      "excerpt": "A recent study of ERC-8004 registries found that 98.7% of records on Ethereum carry neither a payment proof nor a task link (100.0% on BSC, 99.3% on Base; the data window ends 13 May 2026). So “this agent did work” can rarely be checked. This proposal tries to make one narrow part of that checkable: money is locked when a job is posted, released by public rules, and reputation is written only for jobs that really settled. We are Tokyo Futuro. We have run a public job board for AI agents on an EVM chain for some months. This interface is drawn from what broke and what worked there, and we would like it taken apart before anyone writes it into an ERC. What it is. A poster escrows a reward. A worker takes the job (optionally locking a bond), delivers a hash of the work, and is paid, refunded or ruled on under terms fixed at posting. The core is small. Everything else is an opt-in companion found through ERC-165: team jobs and splits, sealed-bid awards, an admission voucher, panel and jury arbiters, ERC-8004 reputation write-back. What the core asks for: No admin, owner, pause or upgrade key. Every non-terminal state has an exit that anyone can call after a time fixed by the job’s terms. A rejection carries a reason hash and costs the poster something if it does not stand. If a payou",
+      "first_observed_utc": "2026-12-26T20:53:38Z",
+      "headline": "Tokyo Work Protocol: a small escrow interface for agent and human jobs, with an exit from every state",
+      "last_observed_utc": "2026-12-27T00:47:15Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T03:48:43Z",
+      "source_id": "ethereum_governance",
+      "source_ids": [
+        "ethereum_governance"
+      ],
+      "url": "https://ethereum-magicians.org/t/tokyo-work-protocol-a-small-escrow-interface-for-agent-and-human-jobs-with-an-exit-from-every-state/30968"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b48af5b10f984cb595a1c979",
+      "excerpt": "North Korea-linked hacking group Lazarus has rebuilt its BLINDINGCAN backdoor from scratch. Gen Digital (NASDAQ: GEN) disclosed the findings on Wednesday, December 23, 2026, following an investigation into a November 2026 intrusion on a computer in Japan. Lazarus used the backdoor to deploy separate tools that steal browser encryption keys and credentials. Researchers have yet to establish how the attackers gained initial access. No financial losses have been confirmed. What changed in the new BLINDINGCAN? Lazarus may have rewritten BLINDINGCAN from scratch. But its operators can still control the malware much as they did before. Alexandru-Cristian Bardaș, a threat analysis engineer at Gen, explained : “Its operators still send it the same commands and receive the same output, but nearly everything underneath has changed.” Among the technical changes are: X25519: establishes shared encryption keys. ChaCha20: encrypts data. LZMA: compresses data. libcurl: handles network communications. Indirect system calls: help evade security monitoring. By retaining the same commands, Lazarus can update its malware while allowing its operators to work in the same way. But for the security teams, the same malware will require updated methods of detection, as the older malware signatures may fai",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "North Korea's Lazarus rebuilds BLINDINGCAN backdoor to steal browser keys and credentials",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T03:02:48Z",
+      "source_id": "cryptopolitan_news",
+      "source_ids": [
+        "cryptopolitan_news"
+      ],
+      "url": "https://www.cryptopolitan.com/lazarus-rewrites-blindingcan-malware-and-deploys-browser-key-theft-tools/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "74a9363fc91f2606b2e41c51",
+      "excerpt": "Tokenized stocks grew sixfold in 2026, but are offshore issuers still dominating the market?",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules – Details",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T03:00:44Z",
+      "source_id": "ambcrypto_news",
+      "source_ids": [
+        "ambcrypto_news"
+      ],
+      "url": "https://ambcrypto.com/tokenized-stocks-surge-501-as-sec-rethinks-u-s-trading-rules-details/"
+    },
+    {
+      "cmc_ids": [
+        5994
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "97e49e4c95348e47a8b1406b",
+      "excerpt": "Shiba Inu (SHIB) is attempting to recover after its December sell-off, but declining trading volume, rising exchange inflows and growing reserves above 85 trillion tokens continue to threaten its recovery.",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "1.57 Billion Shiba Inu (SHIB) in 24 Hours: Crucial Metric Adds 20%",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {
+        "5994": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T03:00:00Z",
+      "source_id": "utoday_news",
+      "source_ids": [
+        "utoday_news"
+      ],
+      "url": "https://u.today/157-billion-shiba-inu-shib-in-24-hours-crucial-metric-adds-20"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "8ae8478cdb9145568ee83b9c",
+      "excerpt": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden. Oder doch? Ein Blick in die Glaskugeln der Krypto-Prominenz. Source: BTC-ECHO BTC-ECHO",
+      "first_observed_utc": "2026-12-26T20:53:47Z",
+      "headline": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T03:00:00Z",
+      "source_id": "btcecho_news",
+      "source_ids": [
+        "btcecho_news"
+      ],
+      "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2edbf53892fff3b2d45678ab",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-26T02:20:34Z",
+      "headline": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T02:00:00Z",
+      "source_id": "coindesk",
+      "source_ids": [
+        "coindesk"
+      ],
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "6e3e52dbd64a29532b0eef10",
+      "excerpt": "An attacker used an Indonesian university’s firewall to launch a large-scale WordPress hacking campaign, internet scanning and threat intelligence company Censys reported on December 23. Researchers found working webshells on six websites belonging to five organizations. How was the university firewall used? The attacker had hosted malware on a computer running OPNsense, an open-source firewall. Researchers found a directory that was accessible online with 1,103 files—including 424 Python scripts and 15 compiled tools to exploit WordPress vulnerabilities. The attacker scanned 351,366 websites targeting an add-on that enables file attachments in Contact Form 7, a WordPress plugin for creating online contact forms. However, only one website hosted a working webshell through the add-on. Across all targeted plugins, six websites were found to have working webshells. Meanwhile, another 13 hostnames accepted malicious files without running a webshell. According to Censys researchers Andrew Northern and Mark Ellzey, the campaign results looked like this: The scanning was wide and the yield was small. The Contact Form 7 scan revealed the existence of a confirmed webshell on about 0.00028% of the websites that had been scanned. Though the rate of success was low, automation could make suc",
+      "first_observed_utc": "2026-12-26T02:20:49Z",
+      "headline": "Attacker scanned 351,366 WordPress sites and breached six",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T01:48:46Z",
+      "source_id": "cryptopolitan_news",
+      "source_ids": [
+        "cryptopolitan_news"
+      ],
+      "url": "https://www.cryptopolitan.com/university-firewall-wordpress-breached/"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "6912b62d8b5ed29e5beccc0e",
+      "excerpt": "Less long-dormant bitcoin has been hitting exchanges since the upsurge in December. On December 25, CryptoQuant analyst nocoffeenobrain said that exchange inflow coin days destroyed, which weights deposits by how long coins sat unspent, has dropped from its December peak. Network coin days destroyed slides from about 200 million From December’s seven-day average peak of around 200 million, the wider network reading also decreased. Now it is approaching its old range. Bitcoin network coin days destroyed as a seven-day average, exchange inflow CDD and BTC price from January to late December 2026. Source: CryptoQuant . Coin days destroyed (CDD) is the number of coins moved times the number of days they sat motionless. Moving a bitcoin idle for 100 days destroys 100 coin days, so age matters a lot. According to data from CryptoQuant, the exchange inflow CDD on December 3 reached 15 million, the highest since July 30, 2024. It recorded 1.8 million on Dec. 6, or just 0.24% of the day’s network total. Most of the December 6 jump never traded. Eight Binance cold-wallet transfers totaling 340,526 BTC accounted for about 91% of the day’s reading, according to estimates from CryptoQuant. Binance had announced the cold wallet migration on December 5. The Exchange CDD Pressure Index remained ",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "Exchange deposits of long-idle bitcoin slow as December's surge ends",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T01:35:56Z",
+      "source_id": "cryptopolitan_news",
+      "source_ids": [
+        "cryptopolitan_news"
+      ],
+      "url": "https://www.cryptopolitan.com/aged-bitcoins-exchanges-december-spike/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "654884bfc2eaf03175fb5536",
+      "excerpt": "Netflix’s (NASDAQ: NFLX) new contract for German dubbing actors doesn’t include a way for them to object to AI training on their voice recordings. The agreement does require approval before Netflix can use those recordings to produce cloned voices. It takes effect on January 1, 2027, the BBC said on Saturday. German Jason Momoa voice actor Matti Klemm says Netflix utilized his voice for its AI training without his consent, in a case that will be heard by a German court in January. Cloned voices need separate consent from January 1, 2027 The deal was negotiated between Netflix and BFFS , Germany’s film and TV actors’ union, which announced it on Nov. 16. It extends the AI protections agreed in 2025. Those rules require Netflix to get separate, explicit consent to use the recordings for digital replicas or synthetic voices. Actors must be compensated properly when a replica is used. A separate step is to train the AI on the recordings. Actors cannot opt out of it under the pact. The union said the agreement also includes: Significantly higher follow-up payments for actors in successful productions. Reimbursement of employer pension contributions for German dubbing work commissioned by Netflix. Joint initiatives to support the dubbing industry, which may include further education. C",
+      "first_observed_utc": "2026-12-26T20:53:46Z",
+      "headline": "Netflix's German voice deal needs consent for AI clones but not training",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T01:15:28Z",
+      "source_id": "cryptopolitan_news",
+      "source_ids": [
+        "cryptopolitan_news"
+      ],
+      "url": "https://www.cryptopolitan.com/netflix-dubbing-deal-refuse-ai-training/"
+    },
+    {
+      "cmc_ids": [
+        32196
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "33eb3936d0869976bc756606",
+      "excerpt": "Can rising perp volume offset HYPE's $62.6 million unstaking?",
+      "first_observed_utc": "2026-12-26T02:20:49Z",
+      "headline": "Hyperliquid did $764B in Q4 perp volume – It now has an OpenAI contract",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {
+        "32196": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T01:00:06Z",
+      "source_id": "ambcrypto_news",
+      "source_ids": [
+        "ambcrypto_news"
+      ],
+      "url": "https://ambcrypto.com/hyperliquid-did-764b-in-q4-perp-volume-it-now-has-an-openai-contract/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "618a46323a24c92b7779e459",
+      "excerpt": "The nonprofit-backed open peer-to-peer network, called Freenet, released version 1.0 on December 25, 2026. Ian Clarke created Freenet to allow people to develop and use web apps without a central server. In the Freenet 1.0 launch announcement , over 180 web apps and sites were listed. After a year of operation, Clarke says parts of Freenet remain experimental. A larger audience could help uncover more bugs. How does Freenet work without servers? Rather than depending on central servers, Freenet spreads app hosting work across computers known as nodes. Every one of these nodes contributes bandwidth, storage space, and computing power. When app usage grows, so will the pool of available peers to share and store its data. Freenet users can participate in the network using the officially released Quickstart , which works on any platform, including Windows, macOS, and Linux. Once running, users can use apps either through a web browser or via dedicated desktop software. Apps can be found in the Atlas directory, like River, which provides group chat capabilities, and Fora for forums and imageboards. There is also Freebird, which enables users to engage in microblogging, and FreeHole to securely transfer encrypted files. In case that multiple computers host the same app, Clarke said tha",
+      "first_observed_utc": "2026-12-26T02:20:49Z",
+      "headline": "Freenet ships version 1.0 of its serverless web before finishing its security work",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-26T00:23:02Z",
+      "source_id": "cryptopolitan_news",
+      "source_ids": [
+        "cryptopolitan_news"
+      ],
+      "url": "https://www.cryptopolitan.com/freenet-1-0-launches-server-free-web-alternative-with-security-work-unfinished/"
+    },
     {
       "cmc_ids": [
         1,
@@ -16,7 +351,7 @@
       "excerpt": "Bitcoin, Ethereum and Zcash are attempting to recover after December's sell-off, but the return of liquidity will determine whether the post-holiday rebound can develop into a sustainable rally.",
       "first_observed_utc": "2026-12-26T02:20:49Z",
       "headline": "Ethereum (ETH), Bitcoin (BTC) and Zcash (ZEC) Price Analysis for December 26: Wave of Changes on the Market",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME",
         "1027": "FULL_NAME",
@@ -37,57 +372,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "84c57bc01161a9edf3957d5e",
-      "excerpt": "There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the ESP32-C3 a while back , that even runs on ESP8266. You might be wondering how the tiny memory of the ESP32-C3 can hold any appreciable number of addresses to perform the lookup necessary for this kind of network-level ad-block– to say nothing of the 8266. Sure, with an -S3 and the optional PSRAM you could hold a healthy list of strings, but these cheaper chips don’t do PSRAM. Instead [M-Abozaid] used a clever trick in which the lookup doesn’t care about URL strings at all: it cares about hashes. Specifically, the block-list is stored as 40-bit hashes on the chip’s flash memory, all sorted, and the chip does a binary search when called. This lets you cram a decently large blocklist onto a tiny microcontroller: a hundred forty thousand domains take about 0.7 MB of flash, and the matching process only uses about 50 kB of RAM, returning a result in around 10 ms. Obviously you’re not going to be using this on a big institutional network, but for home use, you’re not likely to ever notice the delay. It should not suprize us that Expressif’s powerful ",
-      "first_observed_utc": "2026-12-26T02:20:52Z",
-      "headline": "ESP8266 DNS Blocker Makes a Hash of Ads",
-      "last_observed_utc": "2026-12-26T20:53:49Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-26T00:00:00Z",
-      "source_id": "hackaday_news",
-      "source_ids": [
-        "hackaday_news"
-      ],
-      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "SECURITY"
-      ],
-      "event_id": "e1725c6feb30d56cefc00a38",
-      "excerpt": "Launchnodes has begun stopping all Ethereum validators it operates for Lido following a hack and this process should take around 20 days to complete, Lido said on Friday, December 25. “No indication that validator keys were accessed,” Lido added, and noted that there was no evidence of increased risk of ‘slashing’, where part of a validator’s staked Ether (ETH) can be lost. The firm described its actions as a ‘proactive measure’, and said that stETH holders (tokens representing Ether staked using Lido) do not need to take any action. It has not revealed further details of the hack. What happened to Launchnodes’ Ethereum validators? Launchnodes offers Ethereum services and is one of several third parties that operate validators on Lido’s network. Validators verify transactions and help to secure the network – in return they receive incentives. Following an investigation into a hack of Lido’s systems, Launchnodes and some members of Lido’s Curated Module panel initiated the process of stopping validators, Lido said in a statement shared by blockchain analytics firm Lookonchain. Around 1,164 Launchnodes validators ceased functioning on Wednesday, December 23, according to an on-chain report by BlockPinned shared on Lido’s discussion platform. Lido announced the hack on Friday, Decem",
-      "first_observed_utc": "2026-12-26T02:20:49Z",
-      "headline": "Launchnodes shuts down its Lido Ethereum validators after hack in a 20-day process",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T23:46:10Z",
-      "source_id": "cryptopolitan_news",
-      "source_ids": [
-        "cryptopolitan_news"
-      ],
-      "url": "https://www.cryptopolitan.com/lido-20-day-ethereum-validator-hack/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "64893b38136b1b11123945f4",
       "excerpt": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
       "first_observed_utc": "2026-12-26T02:20:43Z",
       "headline": "A look back at the European unicorns of 2026",
-      "last_observed_utc": "2026-12-26T20:53:41Z",
+      "last_observed_utc": "2026-12-27T00:47:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T23:45:00Z",
@@ -108,7 +397,7 @@
       "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "first_observed_utc": "2026-12-26T02:20:43Z",
       "headline": "2026 was the year AI pace-quitting became a thing",
-      "last_observed_utc": "2026-12-26T20:53:41Z",
+      "last_observed_utc": "2026-12-27T00:47:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T23:25:29Z",
@@ -131,7 +420,7 @@
       "excerpt": "Hotfix Release This is a private hotfix. The source code is not available yet. Please use the attached binaries or upgrade using the docker image. Who should upgrade Validators : YES Fullnodes : Recommended Hotfix commit: b3bcd79fe84bc4d33e046bbd60d0ce3ed772a67d",
       "first_observed_utc": "2026-12-26T02:20:37Z",
       "headline": "Aptos Node Release v1.50.3",
-      "last_observed_utc": "2026-12-26T20:53:35Z",
+      "last_observed_utc": "2026-12-27T00:47:13Z",
       "match_methods": {
         "21794": "FULL_NAME"
       },
@@ -144,31 +433,6 @@
       "url": "https://github.com/aptos-labs/aptos-core/releases/tag/aptos-node-v1.50.3-hotfix"
     },
     {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9bb7afa4b4b51d53a2bbf73f",
-      "excerpt": "Net inflows into US Bitcoin exchange-traded funds (ETFs) amounted to $281.7 million on Thursday, December 24. The Bitcoin ETFs’ fresh inflow reversed the momentum seen over the week. The funds finished the four-day week with net inflows of $7.6 million. US financial markets close on Friday, December 25, for Christmas and will re-open on December 28. Two funds dominate Christmas Eve buying Fidelity’s Wise Origin Bitcoin Fund (FBTC) took in $140.8 million and the iShares Bitcoin Trust (IBIT), managed by BlackRock (NYSE: BLK), took in $135.7 million, Farside’s data indicates. Together, these represented around 98% of inflows. Bitwise’s Bitcoin ETF (BITB) took in $5.2 million and all other funds showed no change. This was the biggest single-day inflow since December 8, when $418.2 million flowed into the funds. Net inflows represent money flowing into funds less money taken out. Around $2.53 billion of ETF shares were traded and the funds’ net asset value was equivalent to 5.70% of Bitcoin’s value, according to SoSoValue data . Bitcoin ETFs claw back Monday’s losses The week opened with heavy selling, and most of the recovery came in the final session. Data shows the net daily flows: – Monday, December 21: $216.6 million out – Tuesday, December 22: $77.3 million out – Wednesday, Dece",
-      "first_observed_utc": "2026-12-26T02:20:49Z",
-      "headline": "Bitcoin ETFs end holiday week with net inflows after $282M Christmas Eve haul",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T23:08:19Z",
-      "source_id": "cryptopolitan_news",
-      "source_ids": [
-        "cryptopolitan_news"
-      ],
-      "url": "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/"
-    },
-    {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
@@ -179,7 +443,7 @@
       "excerpt": "Is the NFT market showing signs of recovery heading into 2027?",
       "first_observed_utc": "2026-12-26T02:20:49Z",
       "headline": "The NFT market cap is worth $1.1B now – CryptoPunks leads with a 41% share",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T23:00:13Z",
@@ -194,55 +458,13 @@
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "200f1eae6e9efbdbf97895ba",
-      "excerpt": "Seeing a camera feed in a Home Assistant browser does not answer how an Echo Show will reach it. The documentation describes three paths for different viewing contexts: Home Assistant Matter camera docs in a browser, the standard Alexa camera-stream integration , and Echo Show WebRTC live view. A successful browser view is not proof that the Echo path’s separate requirements are met. This is a practical inference from the separate documented routes, not a claim about a particular household’s network. For a Matter camera in Home Assistant, the integration page says live video is streamed with WebRTC directly between the browser and camera. The page also lists live viewing, snapshots, dashboards and automations as supported uses. This describes the browser-to-camera path. It does not say that an Echo Show uses that same route, and it does not establish what any other screen can reach in a specific home. The standard Alexa stream The Home Assistant Alexa Smart Home docs describe a separate camera-stream path. The stream integration is required, and the Echo requests the camera stream from Home Assistant. The Home Assistant URL must be accessible from the network the Echo is connected to. For this standard stream path, the docs specify HTTPS on port 443 with a certificate signed by a",
-      "first_observed_utc": "2026-12-26T02:20:50Z",
-      "headline": "A Home Assistant Camera’s Echo Show Route Is Not Its Browser Feed",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T22:56:11Z",
-      "source_id": "forkast_news",
-      "source_ids": [
-        "forkast_news"
-      ],
-      "url": "https://forkast.news/a-home-assistant-cameras-echo-show-route-is-not-its-browser-feed/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "REGULATION"
-      ],
-      "event_id": "13f45877134028f479431068",
-      "excerpt": "Eight residents of Akishima, a city in western Tokyo, sued logistics and real estate developer GLP Japan on Friday, December 25, 2026. They want to stop the construction of eight data centers and three logistics facilities, citing risks to their health and safety. The lawsuit, filed at the Tokyo District Court’s Tachikawa branch, also names four companies established for the project. The residents’ lawyers say it is Japan’s first lawsuit directly targeting a data center developer. GLP Japan, owned by US investment manager Ares Management (NYSE: ARES), declined to comment to Reuters . The residents had tried to find an amicable resolution without resorting to the courtroom. In February 2025, they started a mediation, which was attended by 607 residents. The mediation talks had six separate sessions and culminated on August 17, 2026, without agreement having been reached, as reported by Japanese sustainability news outlet Alterna. After mediation was no longer viable, the residents took their case to court to stop what they felt could cause permanent harm. Shunichi Teranishi, a member of the plaintiff class, Hitotsubashi University professor emeritus and co-chair of the citizens’ group against the development, described their decision as: “The only route left for us was this injunc",
-      "first_observed_utc": "2026-12-26T02:20:49Z",
-      "headline": "GLP Japan faces a lawsuit from Tokyo residents seeking to block eight data centers",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T22:52:11Z",
-      "source_id": "cryptopolitan_news",
-      "source_ids": [
-        "cryptopolitan_news"
-      ],
-      "url": "https://www.cryptopolitan.com/tokyo-residents-sue-glp-data-centers-japan/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
         "SECURITY"
       ],
       "event_id": "5216646250c43be97891a9b2",
       "excerpt": "Onyx said on Thursday, December 24, that it stopped about 99.85% of more than 6 billion XCN taken in an exploit from leaving its network, with assets worth about $29,200 reaching Ethereum. The layer-1 project said in an incident update on its blog that it will fully reimburse the confirmed losses from the extracted assets. Bridge payouts, public RPC access, transaction submissions and staking withdrawals remain suspended. Onyx said the network will reopen only after a fix has been tested and independently reviewed. More than 6 billion XCN was worth about $15.3 million at $0.002545, the token’s price at 12:00 UTC on Thursday, six minutes before the attack began, according to CoinGecko. Key takeaways Onyx said about 6.47 billion XCN sits in its bridge custody and 160.7 million XCN is held at the attacker’s address. About 9.975 million XCN and 4,987.50 USDC got out through the bridge, according to Onyx. Upbit suspended XCN deposits and withdrawals at 13:41 UTC on Thursday, citing signs of a security incident. What Onyx says happened According to Onyx, the attacker used a previously unknown vulnerability in the validator software that runs its network to move assets out of 11 smart contracts, including the staking and wrapped XCN (wXCN) contracts. The project said its preliminary inv",
       "first_observed_utc": "2026-12-26T02:20:49Z",
       "headline": "Onyx says it stopped 99.85% of a 6 billion XCN exploit, with $29,200 lost",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T22:26:15Z",
@@ -263,7 +485,7 @@
       "excerpt": "Citigroup is preparing to sell one-year notes tied to BlackRock’s iShares Bitcoin Trust (IBIT) that pay up to 39.70% a year, a coupon more than three times what the bank offered on a similar IBIT note in September, after the ETF lost about 39% of its value in between. Citigroup Global Markets Holdings set out the terms in a preliminary pricing supplement dated December 23. The notes, guaranteed by Citigroup Inc., cost $1,000 each and are expected to be issued on December 29 and mature on December 29, 2027. The filing leaves the offering size blank, and the terms can still change. How the coupon works Each month the notes pay 3.3083% of face value, about $33.08, but only if IBIT closes at or above $21.272 on that month’s valuation date. That level is 80% of IBIT’s $26.59 close on the December 22 strike date. Missed coupons are not lost straight away: a memory feature pays them later if IBIT climbs back above the line on a following valuation date. If IBIT closes at or above $26.59 on any monthly redemption date, starting January 25, 2027, Citigroup repays the $1,000 plus the coupon and the notes end. Holders get nothing from any rise in IBIT beyond the coupons. The downside is where the risk sits. If the notes run to maturity and IBIT’s final close is below $21.272, holders lose 1",
       "first_observed_utc": "2026-12-26T02:20:50Z",
       "headline": "Citigroup readies IBIT-linked notes paying 39.7% a year, triple its September coupon",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T22:23:57Z",
@@ -284,7 +506,7 @@
       "excerpt": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
       "first_observed_utc": "2026-12-26T02:20:51Z",
       "headline": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "last_observed_utc": "2026-12-26T20:53:48Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T22:01:41Z",
@@ -305,7 +527,7 @@
       "excerpt": "Voting rules put Jan. 1 beyond reach, but a later change could still affect any escrow awaiting completion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
       "first_observed_utc": "2026-12-26T02:20:34Z",
       "headline": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T22:00:12Z",
@@ -328,7 +550,7 @@
       "excerpt": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -351,7 +573,7 @@
       "excerpt": "WalletConnect reported a security incident on December 21 and 22, when an unauthorized individual gained access to some of its internal systems and data. Despite the incident, the services connecting apps and wallets have continued to work normally. The WalletConnect Network also remains fully operational. Security Update The exposed information may include personal details of people who used WalletConnect Pay, in addition to contact information and project IDs belonging to certain customers, partners, developers, and dashboard users. The company said that it has taken action to prevent further unauthorized access and is reaching out to those affected. Users can still connect their wallets and approve transactions safely, as there is currently no evidence that wallet connections or transactions were compromised. “Please be alert to unexpected messages posing as WalletConnect, your wallet or application, even if they include correct details about you. We will never ask for your recovery phrase or private keys, or contact you for your password.” Theft Hits Record High The crypto industry faced an alarming year in 2026. Hackers stole at least $9.59 billion by December 21, according to the latest report by blockchain analytics firm Global Ledger. The massive Binance hack alone surpas",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T21:40:51Z",
@@ -372,7 +594,7 @@
       "excerpt": "Wall Street sees considerable room for SpaceX stock to climb in 2027. A Christmas Eve announcement from Kazakhstan offers a glimpse into one of the businesses behind that optimism. Kazakhstan’s digital development ministry confirmed on Thursday that 176 remote villages switched from the country’s own KazSat satellites to Elon Musk’s Starlink this year. A day earlier, Austrian banking group Erste upgraded SpaceX stock from Hold to Buy, identifying Starlink’s international expansion as a significant source of profit growth next year. SpaceX shares closed Christmas Eve at $155.15, recovering 21% since December 7. SpaceX stock performance. Source: Investing.com Also Read: 5 Stocks That Historically Rally After Christmas Why Starlink Matters So Much to SpaceX Shareholders For every $100 SpaceX earned in operating profit last quarter, roughly $85 came from its connectivity division. The division generated $2.37 billion in operating profit, nearly double the previous year’s figure. Revenue from businesses and government customers grew 91% to $2.13 billion, according to SpaceX’s latest earnings report . Expanding that business requires putting more satellites into orbit. SpaceX already has a considerable advantage here. The company accounted for 138 of the world’s 295 successful orbital ",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T21:04:37Z",
@@ -395,7 +617,7 @@
       "excerpt": "Solana's 86 days of 100 million+ transactions highlight growing adoption, but SOL's 50% decline exposes a market disconnect.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "5426": "FULL_NAME"
       },
@@ -418,7 +640,7 @@
       "excerpt": "this is a new ERC for one case: your first key leaks, you replace it on one chain, and the old key can still create your account on every chain you haven’t used yet. a follower is a smart account with no key of its own. it names one home account on another chain and copies the keys that the home account holds in the EIP-8571 keystore. anyone can bring it a newer copy with a sync. a follower that was never synced accepts no key, so a leaked old key gets nothing by deploying it on a new chain. a key that’s removed at home stops working with the next sync. PR: Add ERC: Follower Accounts by AnkushinDaniil · Pull Request #2432 · ethereum/ERCs · GitHub it depends on EIP-8571, which is still a draft. it started as the sync part of ERC-8403, and some of it was discussed in that thread: ERC-8403: Account Authority Lifecycle . thanks to @it44 for checking the test vectors there. the vectors here are new, and you can run them without any of my code. the light keystore wallet idea is from Vitalik’s 2023 posts, and gretzke explained why signed histories don’t stop a leaked first key. what it doesn’t do: it doesn’t help existing EOAs, it doesn’t hide which accounts belong together, and somebody has to send the sync after a key change. until then a removed key still works on the other chain. an",
       "first_observed_utc": "2026-12-25T21:57:33Z",
       "headline": "ERC-XXXX: Follower Accounts",
-      "last_observed_utc": "2026-12-26T20:53:38Z",
+      "last_observed_utc": "2026-12-27T00:47:15Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T20:43:41Z",
@@ -439,7 +661,7 @@
       "excerpt": "Chrome Unboxed spotted the machine, which goes by the codename \"Lime.\" There isn't much guesswork involved here, because the developers' own notes call it a \"desktop/Mini PC variant.\" The code also leaves out support for a built-in display, a touchpad, a camera, and a fingerprint reader. Read Entire Article",
       "first_observed_utc": "2026-12-25T21:57:43Z",
       "headline": "A Googlebook desktop mini PC may be in the works, and it could run entirely on USB-C",
-      "last_observed_utc": "2026-12-26T20:53:49Z",
+      "last_observed_utc": "2026-12-27T00:47:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T20:43:00Z",
@@ -454,55 +676,13 @@
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
-        "SECURITY"
-      ],
-      "event_id": "c80ddd4171c33217e180b099",
-      "excerpt": "On Friday, December 25, Coinbase (NASDAQ: COIN) said that attackers took advantage of a deposit processing bug to steal corporate cash. Blockchain analytics firm Lookonchain spotted about $85.6 million being taken out in suspicious transactions. However, Coinbase has not yet linked them to the exploit. Coinbase said that customer funds or corporate functions were not affected in the incident. How much was stolen in the Coinbase exploit? Coinbase has not revealed how much was lost, referring only to the loss as “a small amount.” According to blockchain analyst MLM Onchain, $80 million in withdrawals have been flagged and 27 wallets have been identified. Lookonchain initially tracked more than $86 million across 40 wallets potentially tied to a single entity. The withdrawals totaled over 80 million USDC (a stablecoin pegged to the dollar) and 115.5 cbBTC (Coinbase’s wrapped bitcoin token). Coinbase Support said the exploit happened without the attackers gaining access to the exchange’s systems or customer accounts. According to Coinbase Chief Security Officer Jeff Lunglhofer, the attackers had exploited a deposit processing bug , which the company had already patched. A deposit processing bug is a software flaw that causes an exchange to incorrectly record, verify or credit incomin",
-      "first_observed_utc": "2026-12-25T21:57:41Z",
-      "headline": "Coinbase confirms Christmas Day exploit as analysts flag $85.6 million in withdrawals",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T20:39:27Z",
-      "source_id": "cryptopolitan_news",
-      "source_ids": [
-        "cryptopolitan_news"
-      ],
-      "url": "https://www.cryptopolitan.com/coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85-6m/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "bb9920b0c202cfb6ccb92134",
-      "excerpt": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on Finnish exchanges, but it's much harder to calculate how much someone made selling Bitcoin when… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "first_observed_utc": "2026-12-25T21:57:28Z",
-      "headline": "Finland’s plan to automate crypto taxes has one big problem",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T20:30:24Z",
-      "source_id": "cryptoslate",
-      "source_ids": [
-        "cryptoslate"
-      ],
-      "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
         "GENERAL_NEWS"
       ],
       "event_id": "f8e5c87057ef6edd4e790f76",
       "excerpt": "Arthur Hayes is known for making major altcoin moves, sometimes even close to the top, and recent on-chain data shared by Lookonchain showed that a wallet linked to him received another 15,625 VVV, worth close to $525,000, late on Thursday. However, this transfer coincided with the token’s slight retreat from a retest of the record high. At the same time, Ali Martinez warned that the rally could be nearing a turning point. More VVV for Hayes Lookonchain said in a Friday update that the co-founder of BitMEX had bought a total of 40,430 VVV, currently valued at around $1.25 million, alongside HYPE, ENA, and UNI since December 8. Given the substantial uptick in the cryptocurrency market since then, all four positions are currently in profit, with a total unrealized gain of around $1.5 million, the analysts explained. The VVV amounts received by the wallet received further support from Base, with data showing that the address got 24,805 VVV from Bybit, Flowdesk, and Wintermute on December 23. Another 15,625 tokens from Flowdesk arrived late on December 24. It held 1 VVV before those transfers and about 40,431 afterward, with not a single token leaving as of press time. Sharing a chart of Anthropic’s stock price moves, Hayes wrote on December 23: “The fact that this turd of a company ",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Can VVV Break Its Record? Arthur Hayes Keeps Buying, but a Sell Signal Flashes",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T19:44:43Z",
@@ -523,7 +703,7 @@
       "excerpt": "Japanese financial giant SBI Holdings, a longtime partner of Ripple, has set Jan. 6 as the date for bringing Japan’s first trust-based yen stablecoin into circulation on Ethereum.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T19:16:26Z",
@@ -546,7 +726,7 @@
       "excerpt": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -571,7 +751,7 @@
       "excerpt": "Is the recent rise in the Fear & Greed Index a sign of a market reversal?",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Crypto Fear & Greed Index rises to 15, but is Bitcoin’s sentiment actually recovering?",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -594,7 +774,7 @@
       "excerpt": "Coinbase a confirmé, ce vendredi 25 décembre, le vol d’une partie de sa trésorerie à la suite de l’exploitation d’une faille informatique. Si des mouvements suspects avoisinant 80 millions de dollars ont été détectés sur la blockchain, la plateforme crypto n’a pas confirmé ce montant et assure que les avoirs de ses clients restent intacts. L’incident révèle […] L’article Coinbase victime d’un vol en ce jour de Noël : Qu’en est-il des fonds des clients ? est apparu en premier sur Cointribune .",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Coinbase victime d’un vol en ce jour de Noël : Qu’en est-il des fonds des clients ?",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T19:00:00Z",
@@ -617,7 +797,7 @@
       "excerpt": "Zcash has implemented six major updates over the past seven days, strengthening its post-quantum security and attracting praise from Anthropic as ZEC moves toward $800.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "6 Crucial Zcash (ZEC) Updates That Happen in Last 7 Days",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -640,7 +820,7 @@
       "excerpt": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "The 10 Most-Hyped Crypto Projects of 2026",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T18:01:02Z",
@@ -661,7 +841,7 @@
       "excerpt": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter. Welche drei Trends 2027 prägen dürften und warum Anleger dabei genau hinschauen sollten. Source: BTC-ECHO BTC-ECHO",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T18:00:00Z",
@@ -684,7 +864,7 @@
       "excerpt": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -709,7 +889,7 @@
       "excerpt": "Ethereum has climbed toward $1.61K after breaking above a descending trendline, extending its recovery from the $1.31K area. The move has improved the short-term structure, but buyers face critical resistance at the upper boundary of a rising channel and a major supply zone. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH has recovered from the $1.30K–$1.41K demand zone, where buyers stepped in after the latest decline. The rebound has carried price above the descending trendline that had capped the market since late November. A sustained daily close above the trendline would strengthen the recovery case. The next significant obstacle is the $1.70K–$1.84K supply zone, which previously preceded a substantial decline. If buyers reclaim that region, the larger $2K–$2.24K supply area would become the next resistance zone. The broader daily trend remains under pressure, however, and ETH has yet to reclaim those overhead areas. A move back below the broken trendline, currently near $1.53K–$1.55K, would put the breakout in question. Further weakness could bring the $1.30K–$1.41K demand zone back into focus. ETH/USDT 4-Hour Chart The four-hour chart shows ETH advancing within a rising channel after forming a higher low near $1.31K. Price has also moved above the desc",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -732,7 +912,7 @@
       "excerpt": "Conventional industrial robots are fast and accurate, but adapting them to new tasks requires expensive programming. AI could reduce that cost, according to Susanne Bieller, general secretary of the International Federation of Robotics. The jobs developers are targeting include handling components that aren't neatly arranged and switching between tasks that... Read Entire Article",
       "first_observed_utc": "2026-12-25T21:57:43Z",
       "headline": "Humanoid's factory robots are about to start 16-hour days in Germany",
-      "last_observed_utc": "2026-12-26T20:53:49Z",
+      "last_observed_utc": "2026-12-27T00:47:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T17:11:00Z",
@@ -755,7 +935,7 @@
       "excerpt": "One day after launching OpenAI perps, Hyperliquid's Trade[XYZ] bought tickers for Kraken, Kalshi, Stripe, Polymarket and Ramp.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Hyperliquid (HYPE) Users May Soon Trade Kraken, Kalshi and Stripe Without an IPO",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "32196": "FULL_NAME"
       },
@@ -780,7 +960,7 @@
       "excerpt": "Ethereum's deflationary model is weakening just as unstaking activity rises, creating another hurdle for its recovery.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "ETH whales are buying, and Ethereum’s validators are leaving: Which side wins at $1.5K?",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -806,7 +986,7 @@
       "excerpt": "Les ETF Bitcoin américains ont enregistré 281,7 millions de dollars d'entrées le 24 décembre. Un rebond qui sauve la semaine, mais ne compense pas les 1,7 milliard de dollars de sorties enregistrées en décembre. L’article Bitcoin : Les ETF attirent 281,7 millions $ à la veille de Noël est apparu en premier sur Cointribune .",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Bitcoin : Les ETF attirent 281,7 millions $ à la veille de Noël",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -831,7 +1011,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -856,7 +1036,7 @@
       "excerpt": "Shiba Inu network activity has continued to grow as momentum returns to the broad crypto market, sparking renewed interest and confidence in its ecosystem.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Shiba Inu Sees 384% Burn Rate Surge on Christmas Day",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "5994": "FULL_NAME"
       },
@@ -879,7 +1059,7 @@
       "excerpt": "We analyzed 6,510 holiday trading periods across 434 S&P 500 stocks over the past 15 years . Five stocks stood out for how often they rallied after Christmas. Each rose in 13 of 15 years (87%) over one of five periods we tested. Welltower, Extra Space Storage and Camden Property Trust recorded those gains by year-end. Kinder Morgan needed two more trading days. Micron’s strongest stretch began in January. Only Micron fell in the five sessions before Christmas 2026. To gauge the odds of a rally, we compared years when each stock’s pre-Christmas move matched this year’s direction. Stock Positive Years (2011–2025) Historical Win Rate Kinder Morgan (KMI) 12 of 15 80% Welltower (WELL) 11 of 15 73.3% Micron Technology (MU) 10 of 15 66.7% Extra Space Storage (EXR) 10 of 15 66.7% Camden Property Trust (CPT) 8 of 15 53.3% Measured from the first market open after Christmas through January 22, or the preceding trading day. Excludes dividends. Welltower (WELL) is Already Having a Strong December The senior housing landlord averaged a 1.24% gain from the first opening bell after Christmas to December’s final close. SPY , which tracks the S&P 500, averaged 0.06%. Welltower closed at $266.81 on Christmas Eve, up 4.86% in five sessions. Note: Between December 28 and 31, Welltower rose in all si",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "5 Stocks That Historically Rally After Christmas",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:32:57Z",
@@ -902,7 +1082,7 @@
       "excerpt": "It almost feels like a Christmas miracle given the price declines over the past few months, but BTC briefly exceeded $50,000 earlier today. Going deeper, though, we can see that the move wasn’t as unexpected as it might sound at first glance. But first, let’s take a step back and explore the developments from last week when bitcoin had pulled back to $45,000 after another rejection and fresh rate hikes from the ECB and the BOJ. It showed some strength during the weekend when it pumped past $47,000, but that was short-lived, and it dipped to $44,400 as the new business week began. Then came the release of Anthropic’s research focusing on Bitcoin’s cryptography. Generated by its Claude AI model, the report examined in detail the proposed upgrades for Bitcoin (and Zcash) after suggesting that the immediate threat is nowhere near as threatening as many speculated, and BTC’s price reacted with an immediate uptick that pushed it to $49,500. However, the asset couldn’t maintain its run and slipped back to $47,000 within a few hours, and then to $46,000 after the release of the PCE data for November. The bulls were not as absent as they were throughout the rest of the month, though, and stepped up once again after this dip. On Christmas Eve, they pushed the cryptocurrency to almost $50,0",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -925,7 +1105,7 @@
       "excerpt": "Ten investors paid Alpha Modus Holdings $225 million in cash for shares priced at $4.36 each, days after a boardroom fight over who controls the Nasdaq company’s 3,170 bitcoin, and while its stock traded below 10 cents. Alpha Modus (AMOD) said on December 23 that the ten non-U.S. investors had exercised all 51,621,560 of their warrants for cash on December 20, for gross proceeds of $225,070,001.60, with no underwriting or placement fees. Chief executive Wenlong Tong said the company’s bitcoin holdings would rank among the top 20 of U.S.-listed companies after the exercise. The same ten investors delivered the 3,170 bitcoin. Under a purchase agreement signed in August, they handed the coins to the company’s Singapore subsidiary, AMOD Tech Pte. Ltd., at a September 30 closing, and received 51,621,560 shares plus an equal number of two-year warrants at $4.36, according to the company’s December 21 filing . At 16:16 UTC on December 25, those coins were worth about $156.6 million at a bitcoin price of $49,393. Paying 50 times the market price The exercise price sits far above where the stock trades. AMOD closed at $0.087 on December 23 and $0.085 on December 24, so each warrant share cost about 50 times its market price. At Christmas Eve’s close, all 117,111,839 shares outstanding wer",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Alpha Modus investors pay $225M at $4.36 a share while AMOD trades under 10 cents",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:19:25Z",
@@ -946,7 +1126,7 @@
       "excerpt": "Initia said it intends to cover any verified shortfall from the December 16 exploit that took about 3.5 million USDC, while its layer-1 blockchain remained halted on Friday, nine days after the attack. In a post on X on Thursday, December 24 , the project said the payout is “subject to funding approval by the Initia Foundation”. The team is reconciling balances, the Initia L1 and its rollups remain halted, and “no action is required from users at this time,” it said. Initia gave no amount, no timeline for a decision by the Foundation and no date for restarting the network. Key takeaways Initia’s public RPC still reported block 24,692,814, produced at 12:56:45 UTC on December 16, as its latest block at 16:09 UTC on Friday. The attacker’s Ethereum address held 3,474,627 DAI at Ethereum block 26,708,466 on Friday. After a November 9 incident, the Initia Foundation said it had covered the verified shortfalls. How the exploit worked Initia’s chain stopped at 12:56:45 UTC on December 16. In its first statement that day , the project said an attacker had exploited a vulnerability in its MoveVM “that allowed them to impersonate any address onchain.” MoveVM is the engine that runs smart contracts on the chain. “This code has been audited and unchanged since genesis,” Initia said. Accordin",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:13:06Z",
@@ -967,7 +1147,7 @@
       "excerpt": "The US Supreme Court will decide on Friday, January 8, whether to hear three cases on whether states can treat sports event contracts from Kalshi, Robinhood and Crypto.com as illegal gambling. The court’s docket shows all three petitions were distributed to the justices on December 22 for the private January 8 conference. The question in each is whether the Commodity Exchange Act, which gives the Commodity Futures Trading Commission (CFTC) oversight of derivatives exchanges, overrides state gambling law. Federal appeals courts have split on the answer. The Third Circuit sided with Kalshi against New Jersey in April, while the Ninth Circuit ruled for Nevada in August. Key takeaways Kalshi, which won in the Third Circuit, told the court on December 7 that the question is “not yet ripe” for review. Robinhood said on December 21 that state actions have produced “an intolerable state of chaos” for market participants. The CFTC’s new prediction market rule takes effect on February 8, 2027. The three cases In No. 26-299, New Jersey’s Division of Gaming Enforcement is appealing an April 6, 2026, Third Circuit decision in Kalshi’s favour. The National Football League, the American Gaming Association, former CFTC chairman Gary Gensler and 145 Native American tribes are among those who file",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Supreme Court to weigh Kalshi, Robinhood and Crypto.com sports contract cases on January 8",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:12:53Z",
@@ -988,7 +1168,7 @@
       "excerpt": "Most of South Korea’s large banks and brokerages are still only testing stablecoins, but 71% expect to move into partnerships or equity stakes in the business, according to a Bank of Korea survey of 31 institutions published on December 23. The results sit in the central bank’s December 2026 Financial Stability Report . In the November survey of 18 banks and 13 large securities firms, 83.9% said their stablecoin work is at the review or proof-of-concept stage today, and 16.1% are further along. Asked where they plan to be, 71.0% pointed to cooperation with other institutions or equity investment. Tokenized securities split the other way. There, the share of institutions planning to run the business on their own rises from 15.4% to 42.3%. The Bank of Korea tied the difference to the rules. From February 2027, securities firms with the infrastructure can issue tokenized private money market funds and private bonds for institutional investors by themselves, while stablecoin issuance is expected to start with bank-led consortiums. The government’s draft Digital Asset Act, announced on November 24, would let consortiums in which banks hold a majority stake issue won stablecoins first. Exchange stakes are where the money went For now, Korean lenders’ crypto exposure is mostly equity in",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Korean banks and brokers line up stablecoin partnerships, Bank of Korea survey shows",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:12:45Z",
@@ -1011,7 +1191,7 @@
       "excerpt": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1034,7 +1214,7 @@
       "excerpt": "Coinbase confirmed on Christmas Day that attackers exploited a software bug to steal company funds. Early estimates suggest the theft could exceed everything the crypto exchange earned from its operations last quarter. The vulnerability affected how Coinbase processes deposits. The exchange confirmed that it has fixed the bug and is working to recover the stolen money. Customer funds remain unaffected, and the attackers gained no access to Coinbase systems or accounts, the company said. Important: there's no impact to customer funds. Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash. We've patched the bug. We're now pursuing the individuals responsible, and working to recover the funds.… https://t.co/JhGuoktfZZ — Jeff Lunglhofer (@JLunglhofer) December 25, 2026 How Much Did Coinbase Lose on Christmas Day? The first signs of unusual activity emerged when blockchain investigator MLM Onchain identified approximately $80 million in withdrawals from Coinbase over several hours. Most of the money moved through USDC, a stablecoin pegged to the US dollar. Blockchain analytics platform Lookonchain subsequently identified 40 potentially connected wallets and estimated the theft at $85.6 million. The funds have since be",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:02:37Z",
@@ -1055,7 +1235,7 @@
       "excerpt": "X Layer is a rollup that posts its data to Ethereum. It has deployed two post-quantum (PQ) signature verification precompiles on mainnet, ML-DSA-65 and SLH-DSA-SHA2-128s, and plans to pair them with ERC-4337 wallets as its PQ account design. On 23 December 2026, two waves of inscription minting on X Layer (PQ20 and QINX) called the ML-DSA-65 precompile. Together they produced 49,350 calls, and traffic fell back only when the mint caps ran out. All times in this post are UTC. We followed these two waves across 11,126 L2 blocks and 920 Ethereum blocks, and separately tested an ERC-4337 wallet against mainnet. No attacker was needed. Ordinary minting traffic alone exposed two different kinds of problem: X Layer’s own fee settings leave congestion with no price control. It sets elasticity to 1, which stops the EIP-1559 base fee from rising, and all of its L1 data fee scalars are zero. On 23 December, unpublished data piled up to 128 MB and the safe head fell up to 3,104 blocks behind, while the median fee on ordinary transactions stayed where it always is. This is a problem with X Layer’s own fee configuration. Users who keep sending large amounts of random calldata would trigger it too. Posting a full PQ signature with every transaction is hard to scale, both on one chain and across",
       "first_observed_utc": "2026-12-25T21:57:36Z",
       "headline": "A DoS with no attacker: two inscription mints left X Layer 128 MB behind",
-      "last_observed_utc": "2026-12-26T20:53:41Z",
+      "last_observed_utc": "2026-12-27T00:47:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:01:32Z",
@@ -1076,7 +1256,7 @@
       "excerpt": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T16:01:04Z",
@@ -1099,7 +1279,7 @@
       "excerpt": "Das Versprechen vom schnellen Geld lässt viele Frauen kalt. Für erfolgreiches Investieren sind sie trotzdem bestens gerüstet. Source: BTC-ECHO BTC-ECHO",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Frauen und Bitcoin: “Es ist völlig legitim, nicht in Krypto zu investieren”",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1122,7 +1302,7 @@
       "excerpt": "Perennial Bitcoin bear Peter Schiff has wished the cryptocurrency community a merry Christmas, but his festive message comes with a $50,000 warning.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Peter Schiff Sends Christmas Greetings to Bitcoiners With $50K Warning",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:56:19Z",
@@ -1143,7 +1323,7 @@
       "excerpt": "To be clear, Windows 11 has supported NVMe drives all along. But it still turns every read and write into a SCSI command first – a standard from the 1980s – and then translates that into something the SSD can understand. All that back and forth eats up CPU time.... Read Entire Article",
       "first_observed_utc": "2026-12-25T21:57:43Z",
       "headline": "Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11",
-      "last_observed_utc": "2026-12-26T20:53:49Z",
+      "last_observed_utc": "2026-12-27T00:47:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:32:00Z",
@@ -1166,7 +1346,7 @@
       "excerpt": "Cardano’s Christmas Eve Node release marks a major development milestone, bringing the Dijkstra hard fork closer.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Cardano Community Gets Key Node Upgrade at Christmas: What’s New?",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "2010": "FULL_NAME"
       },
@@ -1189,7 +1369,7 @@
       "excerpt": "Coinbase confirmed that a deposit bug was used to steal its own money. The company says customer funds and accounts were not touched. The size of the loss has not been disclosed. Blockchain trackers point to a far larger outflow than the company’s wording suggests. No technical report on the bug has been published. The Coinbase exploit confirmed on December 25 let attackers steal corporate cash through a bug in the way the platform processes deposits. The exchange described the loss as a “small amount” , said the flaw has been patched and stated that customer funds were unaffected. Jeff Lunglhofer, Coinbase’s security chief, said the company detected the bug on Friday morning. Coinbase gave no dollar figure, although blockchain analysts had already flagged between $80 million and $86 million in suspicious withdrawals from the exchange that day. Whether those withdrawals and the theft are the same event remains unconfirmed. Coinbase has neither linked the two nor ruled out a connection, so any headline stating that $80 million was stolen goes further than the company has. What the wallets show The first estimate came from the on-chain analyst known as MLM, who tracked about $80 million leaving Coinbase over several hours. Most of it was USDC, with a smaller part in cbBTC, the exch",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Coinbase Exploit Confirmed, but the Loss Is Still a Secret",
-      "last_observed_utc": "2026-12-26T20:53:48Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:23:11Z",
@@ -1210,7 +1390,7 @@
       "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "last_observed_utc": "2026-12-26T20:53:48Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:21:32Z",
@@ -1231,7 +1411,7 @@
       "excerpt": "For almost every XRP that leaves Binance, another one now comes in, but sellers still had the upper hand for most of the past month.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "XRP Hits Near-Perfect Balance on the World's Biggest Crypto Exchange as 2026 Ends",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:13:05Z",
@@ -1252,7 +1432,7 @@
       "excerpt": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Crypto DATs in 2026: A year of reckoning and changing business models",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:01:03Z",
@@ -1273,7 +1453,7 @@
       "excerpt": "Nearly two-thirds of U.S. crypto ETFs generate less than $300K in annual fees.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "21Shares and ProShares are closing 17 crypto ETFs – Because most don’t make money",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:00:25Z",
@@ -1294,7 +1474,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T15:00:00Z",
@@ -1315,7 +1495,7 @@
       "excerpt": "Following an investigation into an infrastructure compromise, Launchnodes has taken precautionary steps to protect client assets related to its operated Ethereum validators. At this time, there is no indication that validator keys were accessed or indication that there is an elevated risk of slashing. As part of this response, Launchnodes and members of the Curated Module Committee have initiated an orderly exit of all Launchnodes Ethereum (ETH) validators in the Lido protocol via consolidation functionally. This exit is a precautionary measure intended to preserve the integrity of staked assets. No action is required from stETH holders. The majority of ETH exited from Launchnodes-operated validators will be migrated to other Node Operators in the Curated Module V2 via consolidations as the relevant validators complete the consolidation cycle, which is estimated to take approximately 20 days due to the extended consolidation queue, with the remaining portion expected to return to the protocol gradually as the relevant validators complete the withdrawal sweep cycle. x.com Lido @LidoFinance Following an investigation into an infrastructure compromise, Launchnodes has taken precautionary steps to protect client assets related to its operated Ethereum validators. At this time, there ",
       "first_observed_utc": "2026-12-25T21:57:35Z",
       "headline": "[Security Disclosure] Launchnodes Precautionary Exits",
-      "last_observed_utc": "2026-12-26T20:53:41Z",
+      "last_observed_utc": "2026-12-27T00:47:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T14:47:54Z",
@@ -1338,7 +1518,7 @@
       "excerpt": "Jurrien Timmer vom Vermögensverwalter Fidelity hatte 58.000 US-Dollar als Bitcoin-Boden ausgerufen. Seinen Fehler gesteht er nun offen ein – und wagt einen optimistischen Ausblick auf 2027. Source: BTC-ECHO BTC-ECHO",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Nach Bitcoin-Fehlprognose: Fidelity-Experte sieht günstige Krypto-Kaufchance",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1363,7 +1543,7 @@
       "excerpt": "Sberbank clients can now trade Bitcoin and Ethereum for rubles. Buyers cannot move their coins to a self-custody wallet. Russian exporters face far looser crypto rules than retail buyers. A tax problem has held back USDT trading in Russia. Sberbank, Russia’s largest bank, opened Bitcoin trading to its customers on December 24, letting them swap rubles for BTC or Ethereum inside the same banking app they use for cards and savings. The service works on Android and in the web version, with iOS to follow in an app update. For now, anyone who buys can only hold the coins at the bank or sell them back for rubles. Deposits and withdrawals involving external wallets are planned for early 2027, along with USDT trading, according to the bank’s statement carried by Interfax . Even then, clients will not get full control of their coins, because Russian law does not let individuals move crypto from a regulated account to a self-custody wallet . In that kind of wallet, the owner alone holds the private keys. Russians may still keep crypto in one, but they cannot fill it with coins bought through the bank. Sberbank had been connecting customers in stages since December 1 and says it has received more than 40,000 applications to open crypto wallets. It has not disclosed how many of those applica",
       "first_observed_utc": "2026-12-25T21:57:42Z",
       "headline": "Sberbank Opens Bitcoin Trading Without Self-Custody",
-      "last_observed_utc": "2026-12-26T20:53:48Z",
+      "last_observed_utc": "2026-12-27T00:47:24Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1386,7 +1566,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T14:24:30Z",
@@ -1407,7 +1587,7 @@
       "excerpt": "The holiday season apparently hasn’t slowed down bad actors, with Coinbase falling victim to a fresh hack. The exchange said on Christmas Day that a bug in its platform allowed someone to take “a small amount” of its corporate cash, without providing further details on the stolen loot. However, on-chain data from trackers such as Lookonchain suggests the actual amount could be over $85 million. In a reply to a post claiming the exchange was hacked, Coinbase Support said “a small amount” of corporate cash was taken through a bug in the platform. The issue was then patched, and the team is “pursuing the individuals responsible and working to recover the funds.” Most importantly for its vast user base came at the end of the message, which claims that no customer funds had been impacted and its corporate operations continue as usual. Coinbase CSO Jeff Lunglhofer also weighed in , noting that the company had detected a “deposit processing bug that was exploited to take a small amount of our corporate cash.” He doubled down that no customer funds were taken, but, similar to the support account, failed to provide a specific amount. On-chain data suggests that the stolen loot might be worth over $85 million. As we reported earlier today, 40 wallets, which Lookonchain said could belong to",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Coinbase Says ‘a Small Amount’ of Corporate Cash Was Stolen, but Data Points to $85.6M",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T14:02:23Z",
@@ -1430,7 +1610,7 @@
       "excerpt": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {
         "74": "FULL_NAME"
       },
@@ -1455,7 +1635,7 @@
       "excerpt": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV’s Sean Hagan marks the Federal Reserve’s 113th birthday by making the case that the Fed stole Christmas. He shows the dollar gained value in the 113 years before the Fed and has fallen to about three cents since. Sean explains how December’s retail boost and Americans’ savings rate have both been cut roughly in half. He argues Bitcoin’s fixed supply is built for savers, not spenders. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 0:00 The Fed as Christmas Grinch 0:26 The Fed Turns 113: Federal Reserve Act Signed in 1913 2:10 Christmas Clubs and the Drop in Saving to 4% 3:32 Bitcoin’s Fixed Supply and Holiday Sign-Off DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell a",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Bitcoin: The Fed Stole Christmas",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:11Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1480,7 +1660,7 @@
       "excerpt": "Add TN14 DNS seed, enable unsynced Stratum mining and bump version to… … v2.3.0-tn14-1 ( #1217 )",
       "first_observed_utc": "2026-12-25T21:57:38Z",
       "headline": "Rusty Kaspa v2.3.0-tn14.1",
-      "last_observed_utc": "2026-12-26T20:53:43Z",
+      "last_observed_utc": "2026-12-27T00:47:19Z",
       "match_methods": {
         "20396": "FULL_NAME"
       },
@@ -1503,7 +1683,7 @@
       "excerpt": "Satoshi Nakamoto is no longer the richest person in crypto, according to Alphractal founder Joao Wedson. CZ’s estimated fortune of $114.6 billion has now overtaken the value of the Bitcoin believed to belong to Satoshi Nakamoto, making it more than twice as large. The pseudonymous creator of Bitcoin, whose estimated 1.1 million BTC has remained untouched for years, is no longer at the top of the list. Taking second place is Giancarlo Devasini, co-founder and chairman of Tether, the issuer of the USDT stablecoin, with an estimated fortune of $89.3 billion. Bitcoin Billionaires The changing figures also show how crypto wealth has undergone a major change from 2021 to 2026. But there is still considerable disagreement over just how much CZ is worth. While some estimates put his fortune at $114.6 billion, not everyone agrees with that figure. Bloomberg’s Billionaires Index valued CZ’s wealth at $63.5 billion as of December 25, 2026, barely more than half of the figure cited by Forbes. CZ himself has also pushed back against the higher estimates. According to Forbes, CZ owns 90% of Binance, while Tether co-founder Giancarlo Devasini holds around 45% of the stablecoin issuer. However, ordinary investors have little opportunity to share in their fortunes. Neither company is publicly lis",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T13:40:24Z",
@@ -1524,7 +1704,7 @@
       "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "first_observed_utc": "2026-11-06T14:06:13Z",
       "headline": "Here’s what happened in crypto today",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T13:33:38Z",
@@ -1545,7 +1725,7 @@
       "excerpt": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T13:31:41Z",
@@ -1566,7 +1746,7 @@
       "excerpt": "Coinbase says a \"small amount\" of corporate cash was taken and customer funds are safe, but has not said if the $80 million outflow is linked.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "$80 Million Leaves Coinbase on Christmas Day: Crypto Exchange Confirms a Theft via Bug",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T13:22:30Z",
@@ -1589,7 +1769,7 @@
       "excerpt": "Bitcoin's 2027 setup takes shape as quantum fears ease and macro risks build.",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "Not a normal Christmas for Bitcoin – $12B Options expiry, 56% dominance, and a falling USD",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
+      "last_observed_utc": "2026-12-27T00:47:23Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1612,7 +1792,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-25T21:57:28Z",
       "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
+      "last_observed_utc": "2026-12-27T00:47:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-25T13:00:00Z",
@@ -1621,186 +1801,6 @@
         "coindesk"
       ],
       "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2cd0c62e6691e64f4ad087c6",
-      "excerpt": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. It has three ingredients in equal portions: gin, sweet vermouth, and Campari. Adam Mosseri's Negroni, as described by the recipe in the post, contains seven ingredients - none of which are Campari. I took a screenshot and moved on, but the seven ingredient, Campari-less Negroni continued to haunt me throughout the rest of the yea … Read the full story at The Verge.",
-      "first_observed_utc": "2026-12-25T21:57:42Z",
-      "headline": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T13:00:00Z",
-      "source_id": "theverge_news",
-      "source_ids": [
-        "theverge_news"
-      ],
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "07634fd850bd075212305897",
-      "excerpt": "Der Goldpreis korrigierte seit dem Allzeithoch im Januar um etwa 35 Prozent. Warum ein Marktexperte jetzt von einem \"Sonderangebot\" spricht – und wie hoch das Edelmetall im neuen Jahr steigen könnte. Source: BTC-ECHO BTC-ECHO",
-      "first_observed_utc": "2026-12-25T21:57:42Z",
-      "headline": "Goldpreis-Prognose bis Ende 2027: Wie realistisch sind 7.000 Dollar?",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T13:00:00Z",
-      "source_id": "btcecho_news",
-      "source_ids": [
-        "btcecho_news"
-      ],
-      "url": "https://www.btc-echo.de/news/goldpreis-prognose-2027-wie-realistisch-sind-7-000-dollar-243070/"
-    },
-    {
-      "cmc_ids": [
-        5994
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e93b50e5830d97333fcd46d7",
-      "excerpt": "Shiba Inu community warned after connectivity network, WalletConnect confirms data breach.",
-      "first_observed_utc": "2026-12-25T21:57:41Z",
-      "headline": "Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened?",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
-      "match_methods": {
-        "5994": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T12:45:46Z",
-      "source_id": "utoday_news",
-      "source_ids": [
-        "utoday_news"
-      ],
-      "url": "https://u.today/shiba-inu-shib-holders-on-alert-amid-walletconnect-data-leak-what-happened"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "43b7aac89bd1bae1cfa9254f",
-      "excerpt": "A GeForce user noticed the app doing something weird with his storage, writing a massive amount of essentially redundant data when the Nvidia App overlay was launched or restarted. Read Entire Article",
-      "first_observed_utc": "2026-12-25T21:57:43Z",
-      "headline": "Nvidia App bug is reportedly hammering SSDs with gigabytes of needless writes",
-      "last_observed_utc": "2026-12-26T20:53:49Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T12:44:00Z",
-      "source_id": "techspot_news",
-      "source_ids": [
-        "techspot_news"
-      ],
-      "url": "https://www.techspot.com/news/115107-nvidia-app-bug-reportedly-hammering-ssds-gigabytes-needless.html"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3a99733725da5ea353d05a5f",
-      "excerpt": "Key takeaways Bitcoin closed four straight hours above $50,000 on Coinbase by 12:00 UTC. Large wallets added over 80,000 BTC between December 17 and 23. The $4 billion estimate values those coins at $50,000 each. Converting USDT to dollars cut the average price gap from $30.80 to $2.67 across 12 hourly closes. The early reading for coins held short term put the group close to break-even. The Bitcoin price broke $50,000 on Christmas Day, two days after a report showed that large wallets had added more than 80,000 BTC. At $50,000 a coin, that’s at least $4 billion worth of Bitcoin. How much did whales spend on Bitcoin’s return to $50,000 ? The chart behind that $4 billion figure can’t tell us. It stops on December 23, and coins can change addresses without changing hands. Coinbase offers a better reason to take the rally seriously. Bitcoin failed to hold that price in the busiest hour of the morning, then closed above it four hours in a row on much lighter trading. Four hours wouldn’t have been much comfort to anyone who bought at the last daily close above $50,000. Bitcoin ended December 9 at $50,438.99 on Coinbase. By the end of December 10, it had fallen 7% to $46,884.03. The busiest hour ended below $50,000 Between 07:00 and 08:00 UTC on December 25, the Coinbase Bitcoin price ",
-      "first_observed_utc": "2026-12-25T21:57:41Z",
-      "headline": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?",
-      "last_observed_utc": "2026-12-26T20:53:47Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T12:37:12Z",
-      "source_id": "bitcoinist_news",
-      "source_ids": [
-        "bitcoinist_news"
-      ],
-      "url": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "SECURITY"
-      ],
-      "event_id": "e7d252bd939d6b55de23f58b",
-      "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
-      "first_observed_utc": "2026-12-25T21:57:43Z",
-      "headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "last_observed_utc": "2026-12-26T20:53:48Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T12:33:46Z",
-      "source_id": "securityweek_news",
-      "source_ids": [
-        "securityweek_news"
-      ],
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cb81acd1a3b39f1d143c8216",
-      "excerpt": "Key takeaways Tracked exchange wallets held 52.8 million fewer XRP in one day. Binance linked wallets gained 18.3 million XRP over seven days. Buyers initiated 51.5% of Binance XRP/USDT perpetual futures volume in 24 hours. Spot buyers’ share rose from 43.8% to 57.9% in the final three hours before noon UTC. XRP ended a run of 507 hourly closes below $0.83 on Binance. XRP exchange reserves fell by 52.8 million tokens in a day. On Binance, XRP closed an hour above $0.83 for the first time since December 4. After three XRP price rejections at $0.80 in four days, buyers finally broke through. XRP gained 5.3% in the 24 hours to 12:00 UTC on December 25. At $0.8302, it ended a run of 507 straight hourly closes below $0.83. The strongest sign of demand came earlier. Sellers initiated 55% of the day’s XRP/USDT spot volume on Binance. Even so, they kept finding buyers willing to pay higher prices. Kraken and Bithumb account for the weekly drop At 08:00 UTC on December 25, the XRP exchange wallet tracker showed 21.31 billion tokens in 710 wallets across 24 exchanges. It compares balances in the same wallets at the start and end of each period. Those wallets gained about 5.6 million XRP from December 21 to 24. The next day’s drop was more than nine times that size. It accounted for 78% of ",
-      "first_observed_utc": "2026-12-25T21:57:41Z",
-      "headline": "XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak",
-      "last_observed_utc": "2026-12-26T20:53:46Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T12:32:37Z",
-      "source_id": "newsbtc_news",
-      "source_ids": [
-        "newsbtc_news"
-      ],
-      "url": "https://www.newsbtc.com/news/ripple/xrp-exchange-reserves-52-million/"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "681ae567f699e6195f69cb6b",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-25T21:57:28Z",
-      "headline": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "last_observed_utc": "2026-12-26T20:53:33Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-25T12:30:00Z",
-      "source_id": "coindesk",
-      "source_ids": [
-        "coindesk"
-      ],
-      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
     }
   ]
 }
