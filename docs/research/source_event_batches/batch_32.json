@@ -1,5 +1,5 @@
 {
-  "capture_utc": "2026-12-29T01:06:11Z",
+  "capture_utc": "2026-12-29T22:43:01Z",
   "events": [
     {
       "cmc_ids": [],
@@ -8,195 +8,87 @@
       "event_classes": [
         "MACRO"
       ],
-      "event_id": "303653c34f06b549a63f6e8b",
-      "excerpt": "During Devconnect Buenos Aires, the Ethereum Foundation and Secureum TrustX brought together Ethereum security practitioners for Trillion Dollar Security Day, a focused event exploring what it would take to securely support a trillion-dollar Ethereum economy. The event brought together around eighty participants from across the Ethereum Security Ecosystem—spanning Infrastructure,...",
+      "event_id": "da3bcbb85f4595d6b859363d",
+      "excerpt": "Federal Reserve issues FOMC statement",
       "first_observed_utc": "2026-11-06T14:06:13Z",
-      "headline": "Trillion Dollar Security Day at Devconnect",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
+      "headline": "Federal Reserve issues FOMC statement",
+      "last_observed_utc": "2026-12-29T22:43:02Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-02-03T00:00:00Z",
-      "source_id": "ethereum_blog",
+      "published_utc": "2026-09-16T18:00:00Z",
+      "source_id": "fed_monetary",
       "source_ids": [
-        "ethereum_blog"
+        "fed_monetary"
       ],
-      "url": "https://blog.ethereum.org/en/2026/02/03/1ts-day-devconnect-ba"
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
     },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
-        "GENERAL_NEWS"
+        "MACRO",
+        "UPGRADE"
       ],
-      "event_id": "3ef25df06d8b712395b9c8e9",
-      "excerpt": "v1.9.0 Slashing UX Improvements Release Manager @ypatil12 @eigenmikem @0xClandestine Overview The Slashing UX improvement release is a tech debt-focused release that improves key parts of the Eigenlayer Core UX. This release will upgrade every core contract. The below release notes cover Core Contracts. Highlights 🚀 New Features The AllocationManager has been split into two contracts to address size limitations of the contract. The main contract handles state-mutating operations, while AllocationManagerView handles all read-only view functions. This is not a breaking change for introspection as previous introspection calls fallback to delegateCall into the AllocationManagerView contract. . For more information, see the contract architecture . The ProtocolRegistry is a new contract that stores all proxy contract addresses, global semver, and has the ability to pause the entire protocol. This contract will be deployed on all chains. Two new createOperatorSets functions (for redistributing and non redistributing operatorSets) have been added that take in a slasher address. This address is the only address that can slash an operatorSet. Changing the address is behind a ALLOCATION_CONFIGURATION_DELAY (17.5 days on mainnet). ⛔ Breaking Changes The slasher permissions are set and stored",
-      "first_observed_utc": "2026-11-13T07:07:08Z",
-      "headline": "v1.9.0 Slashing UX Improvements",
-      "last_observed_utc": "2026-12-29T01:06:24Z",
+      "event_id": "7400cab4847e7a3384d183c8",
+      "excerpt": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "last_observed_utc": "2026-12-29T22:43:02Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-02-02T17:32:52Z",
-      "source_id": "eigenlayer_releases",
+      "published_utc": "2026-09-16T18:00:00Z",
+      "source_id": "fed_monetary",
       "source_ids": [
-        "eigenlayer_releases"
+        "fed_monetary"
       ],
-      "url": "https://github.com/Layr-Labs/eigenlayer-contracts/releases/tag/v1.9.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "84e746909a5c456bfaf02c8e",
-      "excerpt": "Audits 01-2026 Sigma Prime Lido BLS Library Security Audit 01-2026 Certora Lido V3 Security Audit 01-2026 MixBytes Lido V3 Security Audit 01-2026 Consensys Diligence Lido V3 Security Audit What's Changed feat: bls bytes verification by @Jeday in #1600 feat: bytes verification hardening by @TheDZhon in #1620 test: soft-launch validator on new PDG by @failingtwice in #1634 fix: apply Sigma Prime recommendations on BLS by @tamtamchik in #1630 fix: mock voting by @tamtamchik in #1619 ci: state-mate by @tamtamchik in #1648 , #1649 chore: deploy phase2 PDG by @dry914 in #1633 chore: better mainnet identification by @tamtamchik in #1640 Full Changelog : v3.0.0...v3.0.1",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v3.0.1",
-      "last_observed_utc": "2026-12-29T01:06:18Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-02-02T09:08:57Z",
-      "source_id": "lido_releases",
-      "source_ids": [
-        "lido_releases"
-      ],
-      "url": "https://github.com/lidofinance/core/releases/tag/v3.0.1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "f32d24c3348727246abc0b77",
-      "excerpt": "Key Points: Cryptocurrency markets weakened on Wednesday after the Federal Reserve left interest rates unchanged, triggering a wave of long liquidations across major tokens. Bitcoin and Ethereum both slipped, while leveraged traders absorbed heavy losses. At the same time, precious metals surged, with gold and silver pushing to fresh record levels as investors rotated toward […] The post Crypto Slides as Gold Breaks Above $5,500 After Fed Holds Rates appeared first on BanklessTimes .",
-      "first_observed_utc": "2026-11-13T07:10:49Z",
-      "headline": "Crypto Slides as Gold Breaks Above $5,500 After Fed Holds Rates",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-29T10:18:17Z",
-      "source_id": "banklesstimes_news",
-      "source_ids": [
-        "banklesstimes_news"
-      ],
-      "url": "https://www.banklesstimes.com/news/2026/01/29/crypto-slides-as-gold-breaks-above-5500-after-fed-holds-rates/"
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
     },
     {
       "cmc_ids": [
-        7278
+        1
       ],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "1fa49d7e1dfd1e9d1584ed3b",
-      "excerpt": "A look back at Aave's record-breaking 2025.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Aave 2025 Year in Review",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
+      "event_id": "30de0b3045321c215dd86a92",
+      "excerpt": "For most of Bitcoin’s life, the story has been simple: Buy it. Hold it. Wait. But what if Bitcoin could actually work? Not just in DeFi loops. Not just in yield farms. But in the real economy — funding real businesses, moving real invoices, solving real cashflow problems. That’s the experiment I’m running with FlowFi-BTC. What is FlowFi-BTC? FlowFi is a tightly scoped pilot exploring how sBTC can be used for short-term real-world business financing (invoices, receivables, and similar needs), with transparency and on-chain tracking. This is not a massive protocol launch. This is not vaporware. This is a small, intentional experiment to answer a simple question: Can sBTC move from being productive in DeFi… to being productive in real life? Who I’m Looking For I’m currently looking for two kinds of people: 1. sBTC Capital Providers If you hold sBTC and you’re curious about putting a small amount of it to work in a real-world pilot (with clear terms and transparency), I want to hear from you. 2. Real Businesses If you run a registered business and have genuine short-term financing needs (invoices, school fees cycles, inventory, receivables, etc.), and you’re open to being part of an early pilot, let’s talk. This is intentionally small. The goal is learning, transparency, and proof — ",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Bitcoin Should Do More Than Just Sit. I’m Testing That Idea — And I Need You",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
       "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+        "1": "FULL_NAME"
       },
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-29T00:00:00Z",
-      "source_id": "aave_blog",
+      "published_utc": "2026-09-16T11:25:19Z",
+      "source_id": "stacks_governance",
       "source_ids": [
-        "aave_blog"
+        "stacks_governance"
       ],
-      "url": "https://aave.com/blog/aave-2025-recap"
+      "url": "https://forum.stacks.org/t/bitcoin-should-do-more-than-just-sit-i-m-testing-that-idea-and-i-need-you/19011"
     },
     {
       "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5efe64096adf61b9d470ef8f",
-      "excerpt": "Q4 2025 closed out the year with exciting growth across the ecosystem! Dive into the projects and community initiatives we supported this quarter and see what our grantees have been building:...",
-      "first_observed_utc": "2026-11-06T14:06:13Z",
-      "headline": "Allocation Update - Q4 2025",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-27T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2026/01/27/allocation-q4-25"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "27fad63cc6275d743980a7df",
-      "excerpt": "Security patch: Patch comet bft to include security advisory GHSA-c32p-wcqj-j677",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "v6.0.4",
-      "last_observed_utc": "2026-12-29T01:06:23Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-26T05:50:07Z",
-      "source_id": "cronos_releases",
-      "source_ids": [
-        "cronos_releases"
-      ],
-      "url": "https://github.com/crypto-org-chain/chain-main/releases/tag/v6.0.4"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "DEFI_ACTIVITY"
       ],
-      "event_id": "096fa96385525e24b385c062",
-      "excerpt": "Kraken, one of the oldest and largest cryptocurrency exchanges, now offers its users access to DeFi yields through a new product called DeFi Earn, powered by Aave.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Kraken Launches DeFi Earn, Powered by Aave",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-26T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/kraken-defi-earn"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6965916cdac43bfa1fa91f8e",
-      "excerpt": "Ethereum’s All Core Developer calls are a lot to keep up with, so this \"Checkpoint\" series aims for high-level updates roughly every 4-8 weeks, depending on what’s happening in core development. See the previous update here. If you enjoy reading core development updates, you may also be...",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Checkpoint #8: Jan 2026",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
+      "event_id": "ab114348860aff258f899c71",
+      "excerpt": "I’ve been building Surge Protocol solo for the past few months — a no-loss prize-staking vault on Sui Mainnet. Think Premium Bonds, on-chain: you stake SUI, your principal never leaves the vault, and only the staking yield funds periodic prize draws. If you never win, you still withdraw exactly what you put in. It’s live, the TVL is tiny (I’ll get to that), and I wanted to write up the architecture decisions while they’re still fresh — partly to share what worked, partly because I’d genuinely value having more experienced Move eyes on some of it. Why the object model actually mattered here The core problem with prize-linked savings is accounting: you need to track every depositor’s principal separately from a shared yield pool, distribute prizes without touching principal, and make all of it verifiable. On an account-based chain, this usually becomes a mess of shared mappings and careful reentrancy guards. On Sui, each piece is a distinct object: the vault holds pooled principal each staker holds a receipt object proving their position and deposit timestamp draw state is its own object with its own lifecycle prize pools are separate objects per tier Reward distribution logic stops being “carefully mutate shared state” and becomes “read these objects, write those objects.” That di",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "Building no-loss prize staking on Sui: what the object model made easy (and what it didn't)",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-20T00:00:00Z",
-      "source_id": "ethereum_blog",
+      "published_utc": "2026-09-15T12:24:38Z",
+      "source_id": "sui_forum",
       "source_ids": [
-        "ethereum_blog"
+        "sui_forum"
       ],
-      "url": "https://blog.ethereum.org/en/2026/01/20/checkpoint-8"
+      "url": "https://forums.sui.io/t/building-no-loss-prize-staking-on-sui-what-the-object-model-made-easy-and-what-it-didnt/49447"
     },
     {
       "cmc_ids": [
@@ -207,21 +99,96 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "37b8ae92479856af89d10195",
-      "excerpt": "Aave V4's Hub and Spoke architecture enables granular risk segregation while maintaining unified liquidity across markets.",
+      "event_id": "4f3f4bc58ee68d0aa1152b6a",
+      "excerpt": "Aave App accounts keep users fully self-custodial while signing up as easily as any top-tier fintech. Here is how the Signer and the Smart Account work under the hood.",
       "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "How Aave V4 Handles Risk Isolation Without Fragmenting Liquidity",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
+      "headline": "How Accounts Work on Aave App",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-15T00:00:00Z",
+      "published_utc": "2026-09-15T00:00:00Z",
       "source_id": "aave_blog",
       "source_ids": [
         "aave_blog"
       ],
-      "url": "https://aave.com/blog/aave-v4-risk-isolation"
+      "url": "https://aave.com/blog/how-aave-accounts-work"
+    },
+    {
+      "cmc_ids": [
+        4847
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "97dee374d2ea85b8bc6ca4f6",
+      "excerpt": "Privara is a privacy-aware payment protocol for SIP-010 assets on Stacks. The present goal is intentionally narrow: allow someone to receive a payment without exposing their normal Stacks wallet as the onchain settlement destination. A sender can still pay using the recipient’s normal Stacks address. Privara resolves that recipient’s registered privacy keys and derives a fresh one-time address for the actual payment. The deployed system is live on Stacks mainnet and currently supports sBTC. Why Privara? Suppose Alice regularly pays Bob in sBTC. Without Privara: Alice → Bob's known wallet Alice → Bob's known wallet Alice → Bob's known wallet Anyone inspecting the chain can trivially associate those payments with the same recipient. With Privara: Alice → fresh address S1 Alice → fresh address S2 Alice → fresh address S3 Bob controls all three addresses, but his normal wallet is never used as the settlement destination. The sender still knows they are paying Bob. The blockchain still exposes amounts and transaction timing. Privara M2 is specifically about reducing recipient-address linkage at settlement , not providing full transaction anonymity. How it works 1. The recipient creates a Privara privacy identity The recipient generates an independent random privacy seed locally. From ",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Privara: Private SIP-010 Payments with Stealth Addresses on Stacks",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "4847": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-14T15:32:23Z",
+      "source_id": "stacks_governance",
+      "source_ids": [
+        "stacks_governance"
+      ],
+      "url": "https://forum.stacks.org/t/privara-private-sip-010-payments-with-stealth-addresses-on-stacks/19001"
+    },
+    {
+      "cmc_ids": [
+        2
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "caf9125e0e9b915e82b6428d",
+      "excerpt": "Litecoin Core version 0.21.5.8 is now available from: https://download.litecoin.org/litecoin-0.21.5.8/ . This is a maintenance release that improves MWEB validation, transaction relay, mining, and resource management. Upgrading is strongly recommended for all users, especially miners, pools, exchanges, and MWEB service operators. This release also includes changes from v0.21.5.7, which was prepared as an important security fix and distributed only to mining pools rather than being publicly released. Please report bugs using the issue tracker at GitHub: https://github.com/litecoin-project/litecoin/issues Notable changes Consensus change At mainnet height 3,172,640 , nodes running 0.21.5.7 will reject an MWEB block containing a kernel that signals extra data while carrying an empty extra-data payload. This is a soft-forking consensus rule. Valid wallets and miners do not create this encoding. All miners and pools must upgrade before activation to avoid producing blocks that upgraded nodes will reject. MWEB validation and relay Revalidate the complete MWEB extension block immediately before connecting it to chainstate, including blocks reloaded from disk during reorganization and crash recovery. This ensures the signatures, proofs, roots, and peg commitments are checked on the same ",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "Litecoin Core v0.21.5.8",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {
+        "2": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-12T12:06:49Z",
+      "source_id": "litecoin_releases",
+      "source_ids": [
+        "litecoin_releases"
+      ],
+      "url": "https://github.com/litecoin-project/litecoin/releases/tag/v0.21.5.8"
+    },
+    {
+      "cmc_ids": [
+        7083
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GOVERNANCE"
+      ],
+      "event_id": "756d2645375c27145b332243",
+      "excerpt": "Executed onchain. This proposal passed and was executed as Proposal #101 on Oct 5, 2026. Snapshot vote: link . TL;DR DUNI owns the three Gauntlet-curated Morpho Vaults V2 behind Uniswap Earn: uniUSDC, uniUSDT and uniETH, all on Ethereum mainnet. Gauntlet has upgraded its signing infrastructure and needs to swap out some wallets configured in the Sentinel role on vault deployment. setIsSentinel , the function used to adjust addresses granted the Sentinel role, is owner-gated and the Owner is Uniswap governance’s mainnet Timelock. Background Uniswap Labs launched Uniswap Earn in July 2026. Consistent with past Uniswap Labs-originated protocol launches, the ownership roles on the smart contracts that power Uniswap Earn were assigned to Uniswap Governance. In Earn, a user deposits USDC, USDT or ETH in the Uniswap app, the deposit flows into a Morpho Vaults V2 instance, and Gauntlet curates the allocation. In the run up to launch, Gauntlet deployed the three vaults and transferred ownership to DUNI’s Timelock address. Morpho Vaults V2 splits control across four roles. Role Capabilities Appointed by Held on the Earn vaults by Owner Appoint the Curator, add and remove Sentinels, transfer ownership, set vault name and symbol. One address only. Prior Owner, via setOwner DUNI, via the main",
+      "first_observed_utc": "2026-12-17T21:12:58Z",
+      "headline": "[Executed] Proposal 101: [Temp Check] Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+      "last_observed_utc": "2026-12-29T22:43:09Z",
+      "match_methods": {
+        "7083": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-10T17:01:43Z",
+      "source_id": "uniswap_governance",
+      "source_ids": [
+        "uniswap_governance"
+      ],
+      "url": "https://gov.uniswap.org/t/executed-proposal-101-temp-check-rotate-sentinel-addresses-on-the-duni-owned-uniswap-earn-vaults/26281"
     },
     {
       "cmc_ids": [],
@@ -230,19 +197,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "44905527bfbe6c9bc87431b6",
-      "excerpt": "Notice Mandatory upgrade New Features Change Upgrade core dependencies. Optimize TRC10 transaction logic and streamline the codebase for improved efficiency. Integrity Check All available JAR files in this release are signed via this GPG key. For more information about the GPG public key, please refer to: Integrity Check . From the download listings below you should see links to the downloadable jar files as well as sig signature files. To verify the authenticity of any jar file, grab the jar and sig files with the same prefix name and then execute the verification process: GPG signature verification There is no easy way from the earth to the stars. ---Seneca",
-      "first_observed_utc": "2026-11-13T07:07:06Z",
-      "headline": "GreatVoyage-v4.8.0.1(Seneca)",
-      "last_observed_utc": "2026-12-29T01:06:22Z",
+      "event_id": "4ce00ec7d5136895a8f9bb0d",
+      "excerpt": "License The Babylon node code is released under the Radix License . Executable components are licensed under the Radix Node EULA .",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "Eagle Ray v1.4.0.0",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-12T18:19:00Z",
-      "source_id": "tron_releases",
+      "published_utc": "2026-09-10T04:31:41Z",
+      "source_id": "radix_releases",
       "source_ids": [
-        "tron_releases"
+        "radix_releases"
       ],
-      "url": "https://github.com/tronprotocol/java-tron/releases/tag/GreatVoyage-v4.8.0.1"
+      "url": "https://github.com/radixdlt/babylon-node/releases/tag/v1.4.0.0"
     },
     {
       "cmc_ids": [],
@@ -251,19 +218,19 @@
       "event_classes": [
         "UPGRADE"
       ],
-      "event_id": "9db3f038cbfbf0ca1e093f27",
-      "excerpt": "Add ERC-165 detection for the IERC6909ContentURI , IERC6909TokenSupply and IERC6909Metadata interfaces in the ERC6909ContentURI , ERC6909TokenSupply and ERC6909Metadata contracts respectively. ( #6246 ) and ( #6247 )",
-      "first_observed_utc": "2026-11-13T07:07:08Z",
-      "headline": "v5.6.0-rc.1: Release v5.6.0 (rc) (#6268)",
-      "last_observed_utc": "2026-12-29T01:06:24Z",
+      "event_id": "20eea7a0c247f2d8bbc5b88f",
+      "excerpt": "Proposal Type: Protocol Upgrade Hi, I’m Andrea Federici, Senior Solutions Engineer at OP Labs. I prepared this proposal in collaboration with Adrian Sutton, Matt Solomon and Matthew Cruz from the OP Labs team. Neither OP Labs nor I, nor any other entity mentioned, represent or speak on behalf of the Optimism Foundation. Executive Summary Upgrade 20 is an L1 smart contract upgrade for OP Stack chains. It includes no L2 hardfork and no consensus-level activation timestamp, every change is delivered through a signed superchain-ops execution on L1. It is a pre-requisite for interop as it moves fault proofs from Output Root to Super Root Dispute Games, and it bundles OPCM v8 hardening plus SystemConfig cleanup from U19 learnings. The upgrade consists of one headline change and a set of maintenance items: Super Root Dispute Games — fault proofs move from Output Root Dispute Games to Super Root Dispute Games, introducing two new game types: SUPER_PERMISSIONED (game type 5) for permissioned chains and SUPER_CANNON_KONA (game type 9) for permissionless chains. Permissionless chains flip their respected game type from CANNON_KONA (8) to SUPER_CANNON_KONA (9). Permissioned games switch the respected game type to SUPER_PERMISSIONED (5). The PERMISSIONED_CANNON (1) and CANNON_KONA (8) game ty",
+      "first_observed_utc": "2026-11-12T20:05:48Z",
+      "headline": "Upgrade 20 - Super Root Dispute Games & OPCM v8.0.0",
+      "last_observed_utc": "2026-12-29T22:43:09Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-12T15:51:32Z",
-      "source_id": "openzeppelin_releases",
+      "published_utc": "2026-09-09T21:11:59Z",
+      "source_id": "optimism_governance",
       "source_ids": [
-        "openzeppelin_releases"
+        "optimism_governance"
       ],
-      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.6.0-rc.1"
+      "url": "https://gov.optimism.io/t/upgrade-20-super-root-dispute-games-opcm-v8-0-0/10856"
     },
     {
       "cmc_ids": [],
@@ -272,426 +239,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "900ef62ce77b8b003bce0f43",
-      "excerpt": "Notable changes This release makes no changes to zcashd behavior; it has no effect other than to set a new end-of-service halt height.",
-      "first_observed_utc": "2026-11-12T20:05:45Z",
-      "headline": "v6.11.0",
-      "last_observed_utc": "2026-12-29T01:06:16Z",
+      "event_id": "9d3ada0e5b894d5d968b2f8f",
+      "excerpt": "Every year since January 2019, teams from the Ethereum Foundation have spent an afternoon or two on r/ethereum answering questions from the community. The format hasn’t really changed: one thread, technical debates, detailed explanations, and community members asking whatever is on their mind. By now it is a tradition, and...",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Join Us: EF Protocol Reddit AMA - September 16th, 2026",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-10T19:00:49Z",
-      "source_id": "zcash_releases",
-      "source_ids": [
-        "zcash_releases"
-      ],
-      "url": "https://github.com/zcash/zcash/releases/tag/v6.11.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "43048e491f8641b64f6ae584",
-      "excerpt": "Banned from the dollar system, the country uses digital dollars instead",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Venezuela’s sanctions are stablecoins’ proof of concept",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-07T14:00:00Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-maduro.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "312341ee9f7644a887574f52",
-      "excerpt": "The treasury company now holds 673,783 BTC, but flow is more likely to be episodic in this year’s financial climate",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The Strategy playbook looks different in 2026",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-06T17:36:33Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-saylor-2026.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "32f215abea2a6769ccda4fdc",
-      "excerpt": "Ranger’s Jan 6–10 sale could re-accelerate MetaDAO volumes and revenue",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Ranger’s ICO starts today, and MetaDAO eyes a reset",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-06T15:07:05Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-ranger.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "72bc2d89d48596b0117ced7f",
-      "excerpt": "ETH derivatives show a disciplined rebuild of risk, with rising open interest pointing to healthier leverage",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "ETH derivatives reset and the next retail trade",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-05T15:14:17Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-eth-funds.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "04a3cbaf5b0e618241278846",
-      "excerpt": "2025 was far from perfect, but much better than we think it was.",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Friday charts: Finding good news, in spite of bad headlines",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-02T23:41:06Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-2025-reflection.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "86eb9689407799c898c7dde3",
-      "excerpt": "BTC finished the week up 1.6%, while L2s, RWAs and the treasury trade continued to grind lower",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "DePIN and crypto gaming led a surprising end-of-year rebound",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-02T16:53:02Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-depin-gaming.png"
-    },
-    {
-      "cmc_ids": [
-        32196,
-        37263,
-        39125
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6688997a51fb3833dde7986a",
-      "excerpt": "DTCC moves DTC-custodied Treasuries onchain via Canton, while Lighter’s LIT launches trading at a fees multiple in Hyperliquid territory",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Canton’s $6T RWA rails and Lighter’s Hyperliquid multiple",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "32196": "FULL_NAME",
-        "37263": "FULL_NAME",
-        "39125": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-01T18:00:00Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-canton.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0c799df3b55a08564f4be440",
-      "excerpt": "In the 90s, rapt audiences worldwide watched a coffee pot — will that fascination ever turn to crypto?",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The long wait for crypto’s “coffee pot” moment",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-01T14:00:00Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-coffee-moment.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "26c63ffdbcd9a6f5dc14db74",
-      "excerpt": "Some systems improve by failing — and crypto has no choice",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Failure is an option in crypto finance",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-01-01T00:18:58Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-failure.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d349105223a8e2923004ba11",
-      "excerpt": "Yield Basis introduces an IL-free AMM design that already dominates BTC DEX liquidity",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Yield Basis is making native BTC yield a reality",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-31T19:20:49Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-yieldbasis.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "60478e673bcf4e937bd9eedc",
-      "excerpt": "Maybe tokenholders don’t need the rights that corporate shareholders have come to expect",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Users are the best investors to have",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-31T17:13:32Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-users.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1f0d5eb19d152fb471f19e81",
-      "excerpt": "As Hyperliquid and Lighter battle for perps DEX dominance, Boros could capture the structural upside",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "A sleeper in the perps category",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-30T17:50:45Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-boros.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c78917704f34b2e7d070a7c3",
-      "excerpt": "Investors are often right about the future, but wrong about the returns",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The old story of investing in new technology",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-30T15:24:59Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-velocipede.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f19b72518c604abb06bfa524",
-      "excerpt": "A look back at 2025, reflections on our industry, and what it means for Blockworks in 2026",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "2025 Reflections",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-30T14:31:28Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/BW_8_years_20251229a.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c2324467fe5cc5b7918310eb",
-      "excerpt": "Hyperliquid’s weekly volume trails newer rivals as a Lighter airdrop looms",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The perps wars are heating up",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-29T16:13:32Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-perps-wars.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "4b2c0de92a89d038c5a248df",
-      "excerpt": "Gold is having its best year since 1979, while many DeFi names are trading near multi-year lows",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Gold and silver won 2025",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-26T15:42:48Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-gold-silver.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3ca07c1866c8a676496dc58e",
-      "excerpt": "Maple is outperforming peers on growth, yield, and revenue — while benefiting from limited supply overhang and clear value accrual",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Maple’s fundamentals are driving outperformance",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-23T19:54:37Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-maple.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "eebb3fef3b76a665857f6a90",
-      "excerpt": "Devcon, the Ethereum community’s annual global gathering for builders, will take place from 3-6 November 2026 at the JIO World Center in Mumbai, India. This Devcon 8 update is not a full vision, but will help organizers and the wider ecosystem plan. More details on programming, tracks, and participation...",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Devcon 8 is coming to Mumbai, India in November 2026",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-23T00:00:00Z",
+      "published_utc": "2026-09-09T00:00:00Z",
       "source_id": "ethereum_blog",
       "source_ids": [
         "ethereum_blog"
       ],
-      "url": "https://blog.ethereum.org/en/2025/12/23/devcon-mumbai"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "73c8f6581caa1ae2124db8f5",
-      "excerpt": "Will mega-unicorns collectively earn the trillions of dollars of revenue required to justify their valuations?",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The incredible, incomprehensible, possibly impossible world of trillion-dollar tech valuations",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-22T18:49:43Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-unicorns.png"
+      "url": "https://blog.ethereum.org/en/2026/09/09/reddit-ama"
     },
     {
       "cmc_ids": [],
@@ -700,19 +260,443 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "255946b2ef7686ef44ade156",
-      "excerpt": "2025 saw a huge compression in the valuation of new tokens, with the steepest losses in infrastructure and gaming",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The year new tokens died",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
+      "event_id": "f2726ac260f961592f17824d",
+      "excerpt": "License The Babylon node code is released under the Radix License . Executable components are licensed under the Radix Node EULA .",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "Eagle Ray v1.4.0.0-RC1",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-22T16:27:50Z",
-      "source_id": "blockworks_news",
+      "published_utc": "2026-09-08T16:05:58Z",
+      "source_id": "radix_releases",
       "source_ids": [
-        "blockworks_news"
+        "radix_releases"
       ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-new-tokens.png"
+      "url": "https://github.com/radixdlt/babylon-node/releases/tag/v1.4.0.0-RC1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0b8457685d075b995b73d12c",
+      "excerpt": "Caution We don't support running op-geth from this release. This is a library release only. op-geth is deprecated. This maintenance release includes Pion STUN/DTLS security updates and the changes below. What's Changed Refactor engine API errors by @joshklop in #790 chore(docker): switch runtime base image for smaller runtime by @falcorocks in #794 all: update superchain registry by @joshklop in #798 ci: remove docker image signing step from pipeline by @falcorocks in #799 fix(sdm): include PostExecTxType in Receipts.EncodeIndex by @nonsense in #797 ci: Remove the diff publishing in CI to op-geth.optimism.io by @ajsutton in #801 all: rename Interop hardfork to Lagoon by @digorithm in #803 fix(sdm): core/types: hash PostExecTx over its canonical encoding by @nonsense in #805 core/types, beacon/engine: add Glamsterdam compatibility types by @joshklop in #804 p2p/nat: migrate STUN networking to Pion v3 by @falcorocks in #807 New Contributors @digorithm made their first contribution in #803 Full Changelog : v1.101702.2...v1.101702.3",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "v1.101702.3",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-08T13:44:18Z",
+      "source_id": "op_stack_releases",
+      "source_ids": [
+        "op_stack_releases"
+      ],
+      "url": "https://github.com/ethereum-optimism/op-geth/releases/tag/v1.101702.3"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "fad8724f468ce6a3ce0c5481",
+      "excerpt": "Notice Mandatory upgrade. Changes Refine contract deployment transaction validation to improve consistency and reliability. ( #6945 ) Optimize Stake 2.0 and SELFDESTRUCT instruction handling in edge cases to improve processing efficiency. ( #6920 ) Optimize jump table initialization and reuse to improve contract execution efficiency. ( #6943 ) Integrity Check All available JAR files in this release are signed via this GPG key. For more information about the GPG public key, please refer to: Integrity Check . From the download listings below you should see links to the downloadable jar files as well as sig signature files. To verify the authenticity of any jar file, grab the jar and sig files with the same prefix name and then execute the verification process: GPG signature verification . Asset Notes Platform Compatibility: Jar files listed without a specific platform suffix are the standard builds intended for x86_64 architecture, consistent with previous releases. To be and to have meaning are the same. ---Parmenides",
+      "first_observed_utc": "2026-11-13T07:07:06Z",
+      "headline": "GreatVoyage-v4.8.2.2(Parmenides)",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-08T13:21:59Z",
+      "source_id": "tron_releases",
+      "source_ids": [
+        "tron_releases"
+      ],
+      "url": "https://github.com/tronprotocol/java-tron/releases/tag/GreatVoyage-v4.8.2.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d99464b48fce031424e75d9d",
+      "excerpt": "Remove unused Phylum/Postman CI jobs; document workflows in .github/R… …EADME.md ( #1075 ) ## Summary Phylum, Postman sync, and Snyk are no longer used/working in this repo, so this PR removes them, documents the remaining workflows, and fixes a real CI build breakage found while verifying this branch. ### CI cleanup - Removed the `phylum-analyze` job from `ci.yml` and deleted `phylum-daily-analysis.yaml` entirely (no Phylum access anymore). - Deleted `postman.yml` entirely (Postman collection sync is not used). - Removed the `snyk-scan-deps-licences` and `snyk-scan-code` jobs from `ci.yml` — both failed on every PR with `ResourceNotFoundException` fetching `AWS_SECRET_NAME_SNYK` (the secret no longer exists), and there's no Snyk integration to fix it for. - Verified via `grep` that no job in `ci.yml` or `docker.yml` depends on any of the removed jobs via `needs:`. - Added `.github/README.md`: which workflows run automatically vs. need manual `workflow_dispatch`, the release sequence, and a table of each job's external dependencies (secrets, AWS IAM roles/Secrets Manager paths, self-hosted runner requirements, GitHub environment gates, third-party services). ### Dockerfile fix While validating this branch's CI, found `main` is currently broken: `apt-get install` fails with exit 1",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v1.3.0.5-test.1",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-08T12:42:07Z",
+      "source_id": "radix_releases",
+      "source_ids": [
+        "radix_releases"
+      ],
+      "url": "https://github.com/radixdlt/babylon-node/releases/tag/v1.3.0.5-test.1"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2d8862dd602899f989ec6788",
+      "excerpt": "One connection that lets any AI assistant read live Aave data and build V3 and V4 transactions your own wallet signs.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Introducing the Aave MCP Server",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-08T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/introducing-aave-mcp-server"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "cdb5f4bacf0449dc1c6d74de",
+      "excerpt": "Arweave 2.9.6 Release Notes This Arweave node implementation proposes a soft fork that activates at height 2,000,000, approximately 2026-09-13 12:00 UTC. This software was prepared by the Digital History Association, in cooperation with the wider Arweave ecosystem. This release terminates the grace period for accepting format: 1 transactions which were deprecated in April 2020. format: 1 present issues for clients that use them and have long been deprioritized for distribution by nodes in the network. format: 1 transactions now represent ~0.007% of all Arweave base layer interactions, and all known libraries have long-since upgraded. Continuing to preserve format: 1 TX support presents complications in ensuring robustness and reliability of the many transaction management/caching subsystems of the node -- one such latent issue is also fixed in this release. Subsequently, as of height 2,000,000 the grace period for acceptance of format: 1 transactions is scheduled to cease. While this release itself does not create an immediate forking incompatibility at the activation height, all operators are encouraged to upgrade ahead of time in case their node does attempt to place a Format: 1 transaction after the activation height. Such blocks will not be accepted by other peers.",
+      "first_observed_utc": "2026-11-13T07:07:06Z",
+      "headline": "Release N.2.9.6",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-07T18:03:00Z",
+      "source_id": "arweave_releases",
+      "source_ids": [
+        "arweave_releases"
+      ],
+      "url": "https://github.com/ArweaveTeam/arweave/releases/tag/N.2.9.6"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "4c4f3be86f2198e83e8a23ec",
+      "excerpt": "Arweave 2.9.7-alpha1 Release Notes This is an alpha update and may not be ready for production use. This Arweave node implementation proposes soft fork 2.9.6 that activates at height 2,000,000, approximately 2026-09-13 12:00 UTC. This software was prepared by the Digital History Association, in cooperation with the wider Arweave ecosystem. This release terminates the grace period for accepting format: 1 transactions which were deprecated in April 2020. format: 1 present issues for clients that use them and have long been deprioritized for distribution by nodes in the network. format: 1 transactions now represent ~0.007% of all Arweave base layer interactions, and all known libraries have long-since upgraded. Continuing to preserve format: 1 TX support presents complications in ensuring robustness and reliability of the many transaction management/caching subsystems of the node -- one such latent issue is also fixed in this release. Subsequently, as of height 2,000,000 the grace period for acceptance of format: 1 transactions is scheduled to cease. While this release itself does not create an immediate forking incompatibility at the activation height, all operators are encouraged to upgrade ahead of time in case their node does attempt to place a Format: 1 transaction after the ac",
+      "first_observed_utc": "2026-11-13T07:07:06Z",
+      "headline": "Release N.2.9.7-alpha1",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-07T17:25:25Z",
+      "source_id": "arweave_releases",
+      "source_ids": [
+        "arweave_releases"
+      ],
+      "url": "https://github.com/ArweaveTeam/arweave/releases/tag/N.2.9.7-alpha1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "967ee8436d41f8a1c8c87369",
+      "excerpt": "In May, the Protocol cluster welcomed a trio of new cluster coordinators and promised updates to follow. After months of settling in and aligning with contributors cluster-wide, across the EF and across the Ethereum ecosystem, we are now happy to share Protocol's priorities: what Protocol is for, the commitments...",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "EF Protocol: Current and Emerging Priorities",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-07T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2026/09/07/protocol-priorities"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "47a6f39a69c0490ff975f937",
+      "excerpt": "This is the EF Protocol cluster’s tier list for Hegotá. We evaluated the 62 EIPs proposed for inclusion, each with a tier and a short note on the grade. It is the first time the cluster has published one unified view rather than per-team opinions. Geth, of course, being...",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "EF Protocol: The Hegotá EIP Opinion Post and Tier List",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-07T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2026/09/07/protocol-hegota-eips"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2dea2598c0fc03eed57ce7fb",
+      "excerpt": "zkLogin via Slush - address stability and signature reproducibility across sessions? Building a paid single-session web app on Sui. A person pays, and may stop mid-way and come back days later to finish. Payment is USDC, the wallet is Slush, and many buyers will be using zkLogin rather than a self-custodied key. Two things I need to be sure of before I design the resume path, and I would rather have this confirmed than assume it. Address stability. For a zkLogin wallet in Slush, is the derived Sui address stable across sessions and devices for the same Google account, over weeks? My understanding is the address is a function of the provider, the subject identifier and a salt, so it should be stable as long as the salt is - but the salt is managed by the wallet, not by me. Is there any normal situation where a returning user gets a different address? Clearing browser storage, a new device, re-authenticating, a wallet update, a change on the provider side? Signature reproducibility. If the same user signs the same fixed message on two different occasions, do they get the same signature bytes? My understanding is no for zkLogin, because the signature is over an ephemeral key with a ZK proof attached, so it varies per session even for identical input. If that is right, deriving a sta",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "Slush - address stability and signature reproducibility across sessions?",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-06T03:20:42Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/slush-address-stability-and-signature-reproducibility-across-sessions/49439"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "891716342aaf433fe7473e69",
+      "excerpt": "Something I keep seeing in Sui Move audits that deserves more attention: << and >> don’t abort on overflow. Everything else in Move does — addition, subtraction, multiplication all halt the transaction if they overflow. Shifts just quietly drop the bits and move on. It’s the kind of thing that compiles clean, passes tests, and sits there until someone finds it with real money on the line. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "Something I keep seeing in Sui Move audits that deserves more attention",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-05T17:37:01Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/something-i-keep-seeing-in-sui-move-audits-that-deserves-more-attention/49437"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f9546b39c6a56b282ef8903f",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "v0.21.5.7",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-05T15:15:11Z",
+      "source_id": "litecoin_releases",
+      "source_ids": [
+        "litecoin_releases"
+      ],
+      "url": "https://github.com/litecoin-project/litecoin/releases/tag/v0.21.5.7"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "aa09bd4b39713244bba51ac5",
+      "excerpt": "This release contains bugfixes and improvements to the stacks-node and stacks-signer binaries, ensuring more consistent block production. This release is compatible with chainstate directories from 4.0.x. This release is recommended for all Stacks node and signer operators. This release includes the following changes: https://github.com/stacks-network/stacks-core/blob/4.0.3/CHANGELOG.md Added Adds opt-in logging to help observe where StackerDB chunks come from. Set node.log_stackerdb_chunk_sources = true to enable it. Added a new authenticated RPC endpoint POST /v3/transactions/simulate which simulates a single transaction on top of a chain tip (the canonical tip by default, or the one selected with the tip query parameter), discarding all state changes, and reports its result, events, and execution cost. Changed Moved Clarity transaction-error classification from stackslib to clarity , with authoritative included/rejected dispositions that can be shared with WASM consumers The miner now ties mempool nonce-cache validity to the specific parent block it builds on, automatically resetting the caches whenever the parent changes (e.g. across mining retries), instead of relying on a manually-maintained flag. read_only_call_max_mem_bytes now caps each read-only RPC request end to end: ",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "Release 4.0.3",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-03T23:54:05Z",
+      "source_id": "stacks_core_releases",
+      "source_ids": [
+        "stacks_core_releases"
+      ],
+      "url": "https://github.com/stacks-network/stacks-core/releases/tag/4.0.3"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e0d4ec5e021a8951f1b24135",
+      "excerpt": "Change Log New AMM Integration & Updates Stableswap (Moon.pay Ghosty) Deriverse Updates BinaryFi Updates Perena Star V2 Junior/Senior Tranche Tessera V Updates Jupiter Lend Dex Updates Performances Default dynamic intermediate to true when there is a price source Reduce transaction size Bug Fixes Raydium Launchlab token-2022 mints quoting",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v7.1.1",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-03T14:35:12Z",
+      "source_id": "jupiter_releases",
+      "source_ids": [
+        "jupiter_releases"
+      ],
+      "url": "https://github.com/jup-ag/metis-binary/releases/tag/v7.1.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "57e24060f1aa60132cbe97ad",
+      "excerpt": "Important Mandatory upgrade. This release activates a hardfork . All node operators must upgrade to v2.5.0 before the following block heights: Interstellar Hardfork Testnet Hardfork : Block 25,891,380 ~ Wed, 9 Sep 2026 11:14:40 UTC Mainnet Hardfork : Block 25,902,540 ~ Wed, 16 Sep 2026 11:15:10 UTC What's Changed Interstellar brings the VeChainThor EVM up to date with Ethereum's Cancun, Prague and Osaka releases in a single upgrade, as specified in VIP-255 . It closes the gap that has grown since Galactica (Shanghai), so that current Solidity and Vyper output, and libraries that rely on transient storage, MCOPY , BLS12-381 or secp256r1, run on VeChainThor unchanged. No configuration changes are required; operators can upgrade in-place. Ethereum transaction equivalence is not part of this upgrade and will be specified in its own VIP. EVM Upgrades (activated at the Interstellar block) Opcodes EIP-1153 Transient storage opcodes TLOAD / TSTORE ( #1601 ) EIP-5656 MCOPY memory copying instruction ( #1580 ) EIP-6780 SELFDESTRUCT only in same transaction ( #1590 ) EIP-7939 CLZ count leading zeros opcode ( #1593 ) Precompiled Contracts EIP-2537 BLS12-381 curve operations at addresses 0x0b – 0x11 ( #1583 ) EIP-7951 secp256r1 P256VERIFY at address 0x0100 ( #1602 ) EIP-7823 Upper bounds for ",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v2.5.0 Interstellar",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-03T13:50:40Z",
+      "source_id": "vechain_releases",
+      "source_ids": [
+        "vechain_releases"
+      ],
+      "url": "https://github.com/vechain/thor/releases/tag/v2.5.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DEFI_ACTIVITY"
+      ],
+      "event_id": "6297976ba93a9abdcce4c0c1",
+      "excerpt": "The Bond Staker and Esbee DAO 1. The Landscape: PoX-5 and Protocol Bonds PoX-5 is the Stacks protocol upgrade that introduces Bitcoin Staking — a mechanism whereby BTC-holders can earn yield from the Stacks Proof-of-Transfer (PoX) rewards without surrendering custody of their bitcoin. It was activated at Bitcoin block 960,230 (Epoch 4.0), and the genesis bond will start earning at block 966,350. The core instrument is the protocol bond : a six-month, dual-asset commitment consisting of: BTC leg : a timelock on Bitcoin L1, held under the user’s own keys, or an sBTC lock on Stacks STX leg : an STX lock inside the pox-5 Clarity contract on Stacks, gating participation and determining signing weight. The two legs are cryptographically linked: the Bitcoin script on L1 commits to a hash of the participant’s Stacks principal, and pox-5 refuses to register a bond it cannot match to a confirmed L1 UTXO. For sBTC locks, the link is encoded in Clarity. Rewards flow weekly into sBTC (via the sBTC auto-bridge) and can be claimed as sBTC or Bitcoin L1. Based on the protocol, we build a smart contract that can take part in Bond Staking and a UI for a group of users to manage such a contract. All work is published on GitHub - fastpool/sbtc-pool-bond-staker: Staker contract that participates in p",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Bond Staking and Esbee DAO",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-02T13:02:42Z",
+      "source_id": "stacks_governance",
+      "source_ids": [
+        "stacks_governance"
+      ],
+      "url": "https://forum.stacks.org/t/bond-staking-and-esbee-dao/18972"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "556f4c58ebb2ef11b3e879bd",
+      "excerpt": "2.1.0 September 01, 2026 SECURITY: core: Update go.etcd.io/etcd/client/pkg/v3 to v3.7.1 to fix security vulnerability GO-2026-6107. core: Update software.sslmate.com/src/go-pkcs12 to v0.7.2 to fix security vulnerability GO-2026-5052. CHANGES: License: Add Agentic IAM terms to client licensing model and update terms for Vault Platform licensing model. core: Bump Go version to 1.26.7. oauth-resource-server (enterprise): Prevent issuer_id from being mutated after OAuth Resource Server profile creation. Operators must delete and recreate profiles to change the issuer_id. oauth-resource-server (enterprise): Prevent unique_id_claim from being mutated after OAuth Resource Server profile creation. Operators must delete and recreate profiles to change the unique_id_claim. oauth-resource-server (enterprise): The OAuth Resource Server feature no longer requires activation via the sys/activation-flags/oauth-resource-server/activate endpoint. oauth-resource-server (enterprise): Update OAuth Resource Server config to include custom claim options for the token's unique identifier and actor. secrets/openldap (enterprise): Update plugin to v0.18.4+ent FEATURES: Agent Registry UI (enterprise) : Adds a new Agentic Security section to the primary navigation with an Agent Registry page where operator",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v2.1.0",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-01T19:01:53Z",
+      "source_id": "hashicorp_vault_releases",
+      "source_ids": [
+        "hashicorp_vault_releases"
+      ],
+      "url": "https://github.com/hashicorp/vault/releases/tag/v2.1.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ce38f2ce680c5dcea8fe41cf",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "v24.0.1-testnet2",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-01T14:17:31Z",
+      "source_id": "litecoin_releases",
+      "source_ids": [
+        "litecoin_releases"
+      ],
+      "url": "https://github.com/litecoin-project/litecoin/releases/tag/v24.0.1-testnet2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d02297d650b5609fd46caabe",
+      "excerpt": "Stability Improvements Deduplicate query messages 13758a2 Skip background tx sig verification for unauthenticated peers af933c1 Clamp additions in tx set fee summing functions bcb1371 Full Changelog : v28.0.0...v28.0.1",
+      "first_observed_utc": "2026-11-12T20:01:58Z",
+      "headline": "v28.0.1",
+      "last_observed_utc": "2026-12-29T22:43:06Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-09-01T07:01:54Z",
+      "source_id": "stellar_releases",
+      "source_ids": [
+        "stellar_releases"
+      ],
+      "url": "https://github.com/stellar/stellar-core/releases/tag/v28.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2415e4f386a956029b067ef1",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "4.0.3-rc1",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-31T20:51:15Z",
+      "source_id": "stacks_core_releases",
+      "source_ids": [
+        "stacks_core_releases"
+      ],
+      "url": "https://github.com/stacks-network/stacks-core/releases/tag/4.0.3-rc1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7a7c72db040c427490b0baea",
+      "excerpt": "We’ll be doing scheduled forum maintenance and updates on Monday, August 31, between 6:00 and 9:00 PM PST. Expect brief downtime during that window. 2 posts - 2 participants Read full topic",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Forum maintenance: Monday, Aug 31, 6–9pm PST [Completed Early]",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-28T15:57:25Z",
+      "source_id": "stacks_governance",
+      "source_ids": [
+        "stacks_governance"
+      ],
+      "url": "https://forum.stacks.org/t/forum-maintenance-monday-aug-31-6-9pm-pst-completed-early/18962"
     },
     {
       "cmc_ids": [],
@@ -720,214 +704,21 @@
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GOVERNANCE",
-        "UPGRADE"
+        "SECURITY"
       ],
-      "event_id": "e2a7f64cd9c692e0013d9ea5",
-      "excerpt": "Fusaka shipped PeerDAS in addition to a myriad of minor features and Glamsterdam’s major features will include Block-level Access Lists and enshrined Proposer-Builder Separation. Now we begin outlining the subsequent upgrade: Hegotá....",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Hegota Upgrade EIP Proposal Timelines",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
+      "event_id": "bbb7564acd10f3d276ca21c3",
+      "excerpt": "*Zero bugs. Zero hacks. Just a vote.* On August 23, 2026, at 06:25 UTC, an attacker executed a single parameterless function call on Ethereum and walked away with $8.5 million from Term Finance’s vaults. No exploit in the traditional sense — no reentrancy, no overflow, no oracle manipulation. The smart contracts worked exactly as designed. The attacker simply voted. This is the anatomy of a governance takeover — the kind of attack that no code audit would have caught, because the code was never the problem. all read → mehvetero[.]com 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "How $951 Bought a $8.5M Vote: The Term Finance Governance Exploit",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-22T00:00:00Z",
-      "source_id": "ethereum_blog",
+      "published_utc": "2026-08-27T01:57:10Z",
+      "source_id": "sui_forum",
       "source_ids": [
-        "ethereum_blog"
+        "sui_forum"
       ],
-      "url": "https://blog.ethereum.org/en/2025/12/22/hegota-timeline"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e6a274edb4f9653c22455e8d",
-      "excerpt": "The AI sector was the top loser on the week, trading down -26%",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Grinch rally: Crypto indices track lower through the week",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-19T18:50:02Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-grinch-rally.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0abaf1826aead6ef38aed900",
-      "excerpt": "Spoiler alert: talking about crypto to normies is still really hard",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "A holiday guide to explaining crypto to your relatives",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-19T15:46:06Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-family-holidays.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0ab0552d24c824781e5a897c",
-      "excerpt": "Breaking changes ERC1155 : Performing batch transfers with exactly one id/value in the batch no-longer calls IERC1155Receiver.onERC1155Received . IERC1155Receiver.onERC1155BatchReceived is called instead (with arrays of length one). ( #6170 ) ERC1967Proxy and TransparentUpgradeableProxy : Mandate initialization during construction. Deployment now reverts with ERC1967ProxyUninitialized if an initialize call is not provided. Developers that rely on the previous behavior and want to disable this check can do so by overriding the internal _unsafeAllowUninitialized function to return true. ( #5906 ) ERC721 and ERC1155 : Prevent setting an operator for address(0) . In the case of ERC721 this type of operator allowance could lead to obfuscated mint permission. ( #6171 ) RLP : The encode(bytes32) function now encodes bytes32 as a fixed size item and not as a scalar in encode(uint256) . Users must replace calls to encode(bytes32) with encode(uint256(bytes32)) to preserve the same behavior. ( #6167 ) ERC4337Utils : The parseValidationData now returns a ValidationRange as the last return tuple value indicating whether the validationData is compared against a timestamp or block number. Developers must update their code to handle this new return value (e.g. (aggregator, validAfter, validUntil",
-      "first_observed_utc": "2026-11-13T07:07:08Z",
-      "headline": "v5.6.0-rc.0",
-      "last_observed_utc": "2026-12-29T01:06:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-19T14:45:49Z",
-      "source_id": "openzeppelin_releases",
-      "source_ids": [
-        "openzeppelin_releases"
-      ],
-      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.6.0-rc.0"
-    },
-    {
-      "cmc_ids": [
-        5426
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "29876237afb3f7fc9069813a",
-      "excerpt": "The platform turns to onchain rails for Solana assets while crypto M&A and fundraising surge to cycle highs",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Coinbase embeds Solana trading",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "5426": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-19T03:27:13Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-coinbase-sol-1.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6006ba03df34f1f9685a133e",
-      "excerpt": "Robinhood is pushing deeper into high-margin market design, joining competitors like Kalshi and DraftKings",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Robinhood’s leap shows the prediction-market arms race is underway",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-18T20:02:16Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-robinhood.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ac4185afcc09d82953d78719",
-      "excerpt": "When not knowing the odds improves your chances",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The competitive advantage of not knowing you’re wrong",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-18T16:12:30Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-dyson.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6ae57300f785de07175235c2",
-      "excerpt": "Thanks to Arantxa Zapico, Benedikt Wagner, and Dmitry Khovratovich from the EF cryptography team for their contributions, and to Ladislaus, Kev, Alex, and Marius for the careful review and feedback. The zkEVM ecosystem has been sprinting for a year. And it worked! We crossed the finish line for real-time...",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Shipping an L1 zkEVM #2: The Security Foundations",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-18T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2025/12/18/zkevm-security-foundations"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "19b27defdd4f8d146899e642",
-      "excerpt": "What Thomas Edison actually invented — and what it tells us about the future of crypto",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The network is the innovation",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-17T16:06:37Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-edison.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5b64330be9bf1f2c85d8232c",
-      "excerpt": "Meanwhile, recent acquisitions continue to neglect tokenholders",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Another week, another MetaDAO advertisement",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-16T17:00:00Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-metadao.png"
+      "url": "https://forums.sui.io/t/how-951-bought-a-8-5m-vote-the-term-finance-governance-exploit/49424"
     },
     {
       "cmc_ids": [],
@@ -936,687 +727,690 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "f6f0b2e666f3cda8903b092a",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "A man’s blockchain is his castle",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-16T15:22:36Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-mans-home-blockchain.png"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "70e42c3a7a9ca2cf8187a1a3",
-      "excerpt": "Disclaimer: The following blog is a proposal from the Stateless Consensus team. Content may not imply consensus views, and the EF is a broad organization that includes a healthy diversity of opinion across Protocol and beyond that together strengthen Ethereum. Special thanks to Ladislaus von Daniels and Marius van der...",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "The Future of Ethereum’s State",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-16T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2025/12/16/future-of-state"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6b47684689f1bcd83e5a3644",
-      "excerpt": "Unit economics inflect, institutional capital shows up onchain, and market structure continues to evolve",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Capital gets selective",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-15T15:44:01Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-nyse.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "560ef0bb5b191da444c724b7",
-      "excerpt": "What's Changed fix(webrtc): use debug level for pion errors by @lidel in #3426 chore: update quic-go to v0.56.0 by @sukunrt in #3425 fix(mdns): filter addresses to reduce packet size by @lidel in #3434 chore: update quic-go to v0.57.1 by @sukunrt in #3439 Full Changelog : v0.45.0...v0.46.0",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v0.46.0",
-      "last_observed_utc": "2026-12-29T01:06:18Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-13T09:43:31Z",
-      "source_id": "libp2p_releases",
-      "source_ids": [
-        "libp2p_releases"
-      ],
-      "url": "https://github.com/libp2p/go-libp2p/releases/tag/v0.46.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2c9abb635ad5e869f07372cb",
-      "excerpt": "Throughout its billions of searches, Google’s goal has always been to train and hone its algorithms",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Friday charts: The many, many architects of AI",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-12T22:36:59Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-google-ai.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3059538831a1e4309dc8fa17",
-      "excerpt": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "BTC is up and L1s are down as flows turn messy again",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-12T18:00:00Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-oracle.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ce8f6a4b339781d4fc4de614",
-      "excerpt": "It’s getting harder and harder to trade crypto like the good ol’ days",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Links: Trading, valuations, and the end of crypto’s ‘golden age’",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-12T15:24:30Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-santiago.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a7e7e3f870adc6e13826172c",
-      "excerpt": "Lightspeed IR, launched with the Solana Foundation, aims to give allocators a single surface for diligence and communication",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Fixing crypto’s broken investor relations",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-11T20:37:17Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-lightspeed.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "ecd6e4499d0e91db22e505bf",
-      "excerpt": "Stablecoins are no substitute for what makes the dollar dominant",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Dollar dominance can’t be manufactured",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-11T17:11:37Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-dollar-saudi.png"
-    },
-    {
-      "cmc_ids": [
-        5426
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2f9477f51c2f626cbc82ee95",
-      "excerpt": "Crypto tokens need better investor relations infrastructure; today, Blockworks solves that.",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Blockworks launches investor relations platform with Solana",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "5426": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-11T13:28:59Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/LIGHTSPEED_announcment_122505h.png"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "03fb608ccb99afe8f9ad2ada",
-      "excerpt": "How Aave V4’s liquidation engine improves efficiency and incentives over V3.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Aave V4's New Liquidation Engine",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-11T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/aave-v4-liquidations"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7cd9e96dacc13379447e6537",
-      "excerpt": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "ETFs flash a bid, HumidiFi tokenizes",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-10T20:05:42Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-etfs.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a68ca15816aa815a84285fb7",
-      "excerpt": "v1.9.0 Slashing UX Improvements Release Manager @ypatil12 @eigenmikem @0xClandestine Overview The Slashing UX improvement release is a tech debt-focused release that improves key parts of the Eigenlayer Core UX. This release will upgrade every core contract. The below release notes cover Core Contracts. Highlights 🚀 New Features The AllocationManager has been split into two contracts to address size limitations of the contract. The main contract handles state-mutating operations, while AllocationManagerView handles all read-only view functions. This is not a breaking change for introspection as previous introspection calls fallback to delegateCall into the AllocationManagerView contract. . For more information, see the contract architecture . The ProtocolRegistry is a new contract that stores all proxy contract addresses, global semver, and has the ability to pause the entire protocol. This contract will be deployed on all chains. Two new createOperatorSets functions (for redistributing and non redistributing operatorSets) have been added that take in a slasher address. This address is the only address that can slash an operatorSet. Changing the address is behind a ALLOCATION_CONFIGURATION_DELAY (17.5 days on mainnet). ⛔ Breaking Changes The slasher permissions are set and stored",
-      "first_observed_utc": "2026-11-13T07:07:08Z",
-      "headline": "v1.9.0-rc.0: Slashing UX Improvements",
-      "last_observed_utc": "2026-12-29T01:06:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-10T18:38:17Z",
-      "source_id": "eigenlayer_releases",
-      "source_ids": [
-        "eigenlayer_releases"
-      ],
-      "url": "https://github.com/Layr-Labs/eigenlayer-contracts/releases/tag/v1.9.0-rc.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d89b414802458bb4a38f39a9",
-      "excerpt": "Quantum teleportation could make money a physical resource again",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Beam-me-up money",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-10T15:55:35Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-beam.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7ea0c3ed5747fa84acf04192",
-      "excerpt": "The exchange between Kamino and Jupiter has escalated from healthy competition to a clear public dispute",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Analyzing Jup Lend vs. Kamino",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-09T21:03:44Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-kamino-jup.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8637c8a261981efdfedc7af6",
-      "excerpt": "Crypto lags behind TradFi benchmarks, but trends in stablecoins, deposits and loans point to durable multi-year growth",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Rangebound markets, resilient onchain lending",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-09T18:38:30Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-chart.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3abc393136211235d5220ed1",
-      "excerpt": "",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The productivity bull case for almost everything",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-09T15:54:37Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-ai-productivity.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5dc75e047cf2a6094cca703c",
-      "excerpt": "Kalshi raises a billion dollars, and Trump’s new Fed Chair pick is imminent",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Risk back on the table as crypto ETFs bounce back",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-08T15:44:01Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-hassett.png"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "42be0d2a498bd632580e35ef",
-      "excerpt": "Aave is bringing real yield, credit, and capital efficiency to the hundreds of millions of Latin Americans embracing stablecoins.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "How Aave is Powering Latin America's Stablecoin Revolution",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-08T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/aave-latam-stablecoin-revolution"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "450e2b6ebb37d7ce817ee467",
-      "excerpt": "Bad math makes headlines: real progress, a history of candlelight, and “the worst poverty analysis…ever seen”",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Illuminating progress: Is a $140K income ‘poor’?",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-05T22:29:37Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-candles2.png"
-    },
-    {
-      "cmc_ids": [
-        5426
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7e804c7f5aca80907dc8beed",
-      "excerpt": "Despite a soft market backdrop, Solana DeFi tokens showed relative strength, with Sanctum leading the pack",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Solana tokens see gains amidst weeklong crypto slump",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "5426": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-05T16:06:36Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-sol.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cf01063ef695cf05615bc4e9",
-      "excerpt": "Anthropic researchers report that their AI agents successfully exploited 56% of vulnerable smart contracts",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Thursday links: Prediction markets, agent hackers, quantum risks",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-04T22:41:47Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-ai-agent-1.png"
-    },
-    {
-      "cmc_ids": [
-        32196
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f8565b1a98f8708ab8bf0ceb",
-      "excerpt": "Nearly 40% of Hyperliquid’s daily active users trade through third-party frontends rather than the native UI",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Hyperliquid: The frontend wars",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "32196": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-04T20:51:50Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-hyperliquid-flywheel.png"
-    },
-    {
-      "cmc_ids": [
-        30495,
-        32196
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c2134606584dc375144dd7e2",
-      "excerpt": "The data paint a complicated picture about user activity and the Monad ecosystem",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "After Monad’s TGE, can the chain turn hype into long-term conversion?",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "30495": "FULL_NAME",
-        "32196": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-04T18:23:56Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-monad2.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "48a0d482b2813e51c8ab032a",
-      "excerpt": "For new growth, crypto may need to shed tired norms like over-raising and the hoarding of investment resources",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Too funded to fail: Crypto needs a forest fire",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-04T16:07:23Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/Editorial_Image_Template.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e63fd0261bfa776aced4e7dd",
-      "excerpt": "Devconnect Buenos Aires wrapped up as the largest Ethereum Foundation event yet, bringing together a global mix of developers, founders, creators, and curious newcomers....",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Devconnect Argentina Recap",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-04T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2025/12/04/devconnect-arg-wrap"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "914b58e8a064e261cc2f1dd6",
-      "excerpt": "Aave Labs has entered into a strategic partnership with CoW Swap, the leading DEX aggregator and pioneer of intent-based trading.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Aave Labs Partners with CoW Swap",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-04T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/aave-cow-swap"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "b2783f97612b447403fc9393",
-      "excerpt": "Ethereum rolls out Fusaka, setting the stage for a stronger blob fee market and renewed deflationary potential",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Ethereum’s Fusaka upgrade lands today",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-03T17:05:47Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-eth-blobs.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "64c8beb356ee760f833f8eed",
-      "excerpt": "Futuristic DeFi is stuck inside the computer. An old idea might be its escape hatch",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "The sci-fi future of onchain assets and smart locks",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-03T16:03:42Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-smartlock.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "ce451cec6df28efc99786263",
+      "event_id": "29f66388a06aebcaf0d0a1f6",
       "excerpt": "",
       "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v3.0.0-mainnet-deploy",
-      "last_observed_utc": "2026-12-29T01:06:18Z",
+      "headline": "v1.101702.3-rc.7",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-03T07:39:17Z",
+      "published_utc": "2026-08-26T14:51:24Z",
+      "source_id": "op_stack_releases",
+      "source_ids": [
+        "op_stack_releases"
+      ],
+      "url": "https://github.com/ethereum-optimism/op-geth/releases/tag/v1.101702.3-rc.7"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2cc732526dfa7c7e4b087e8e",
+      "excerpt": "A limited group of Aave App users are receiving Ghost Passes, invites that grant a friend immediate access by skipping the waitlist entirely.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Introducing Aave App Ghost Passes",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-26T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/introducing-aave-app-ghost-passes"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f48681be97f292e1b3f70c67",
+      "excerpt": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-25T18:00:00Z",
+      "source_id": "fed_monetary",
+      "source_ids": [
+        "fed_monetary"
+      ],
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3c3326d6f2502c9f3279f4c7",
+      "excerpt": "hi, not sure if this post is best here, or on the Sui discord, Slush web wallet: signPersonalMessage builds an expired zkLogin envelope Evidence package - 25 Aug 2026. Ready to file to Slush / Mysten Labs. One sentence: Slush web’s signPersonalMessage wraps a cryptographically VALID Secp256r1 ephemeral signature in a zkLogin envelope whose proof carries maxEpoch = 8 (current Sui mainnet epoch: 1229), so every correct verifier refuses it - while the SAME wallet’s transactions carry maxEpoch = 1230 and execute fine on mainnet. The contrast, from the same wallet on the same day Surface zkLogin maxEpoch Ephemeral scheme Verdict Transaction GN4fTRkFzYF8SguVJf7w6LUuuoC6MFRq8e9hCGWPRwtX (register, executed on mainnet 24 Aug 13:08 UTC) 1230 2 (Secp256r1) valid, executed Transaction B25LUBtAPRuHFjM4yCTQTLU8Pk56W2gWSeBddp4HxHGv (certify+complete, executed 13:15 UTC) 1230 2 (Secp256r1) valid, executed Personal message (Seal SessionKey certificate, taps on 24-25 Aug) 8 2 (Secp256r1) refused by every verifier Both transaction envelopes read directly from chain (GraphQL transaction.signatures.signatureBytes , parsed with @mysten/sui/zklogin parseZkLoginSignature ). The personal-message evidence (QA build p20260825c, 25 Aug 05:23 UTC) Wallet: Slush web, com.mystenlabs.suiwallet.web , registered",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "Slush web wallet: signPersonalMessage builds an expired zkLogin envelope",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-25T11:34:12Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/slush-web-wallet-signpersonalmessage-builds-an-expired-zklogin-envelope/49422"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1f5f257397da41b220b382e6",
+      "excerpt": "Release build for the v1.5 upgrade. This builds on top of the v1.5.0 pre-release: everything in v1.5.0 is included, and the bulk of the upgrade is still the cosmos-sdk v0.53 / ibc-go v10 / wasmd v0.60 migration ( #2349 ), so read the v1.5.0 notes for that. v1.5.0 itself is not intended for network deployment. Networks that have not yet run the v1.5 upgrade should use this build. v1.5.1 and v1.5.2 were tagged but not released separately, so everything in them is folded in below. Security and hardening fixes since v1.5.0 #2388 The EVM vote handler's HandleResult resolves the source chain from the poll metadata instead of the voter-supplied result, and rejects a result whose chain does not match the poll's. vote.VoteHandler.HandleResult now takes the poll rather than the result #2389 SubmitPubKey verifies the proof of public key ownership only after the cheaper keygen-session checks and charges a fixed 200,000 gas for it, so the expensive verification is no longer reachable unmetered. GetPermissionRole is memoized per message type #2376 The completed-poll chain is resolved from the poll metadata instead of the vote result, so a result naming an unregistered chain can no longer permanently stall the x/vote EndBlocker #2375 The missing-vote penalty is skipped when an EVM poll expires ",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v1.5.3",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-25T11:08:08Z",
+      "source_id": "axelar_releases",
+      "source_ids": [
+        "axelar_releases"
+      ],
+      "url": "https://github.com/axelarnetwork/axelar-core/releases/tag/v1.5.3"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b4b533f5dc0227dc3184d7c8",
+      "excerpt": "⚠️ NOT INTENDED FOR NETWORK DEPLOYMENT; USE v1.5.3 OR LATER. Pre-release for the v1.5 upgrade, not intended for network deployment. The bulk of the release is the cosmos-sdk v0.53 / ibc-go v10 / wasmd v0.60 migration ( #2349 ): x/crisis and x/capability are removed along with their store, and the ibc core (6 -> 8) and ibc transfer (5 -> 6, DenomTrace -> Denom ) migrations run at the upgrade height. Also in this release: x/authz , enabling scoped, revocable, expiring grants such as delegating governance voting to an operational key. MsgExec is restricted to flat messages ( #2358 ) wasmd v0.60.8 and wasmvm v2.3.4, patching CWA-2026-005, plus grpc, x/net, go-ethereum, xz and go-getter advisory bumps ( #2349 , #2355 ) raised wasm static validation limits so optimizer-built amplifier contracts pass store-code ( #2359 ) tighter ABI inflation guard for CosmWasmV1 payloads, and execution gas now charged before payload translation ( #2362 , #2356 ) nexus migration 8 -> 9 reallocating existing MaintainerState bitmaps down to the reduced max size ( #2353 ) vald confirms transaction inclusion through CometBFT event subscriptions, so it works against nodes with the transaction indexer disabled ( #2344 ) faster block catch-up: batched reward pool writes and maintainer addresses recovered from ",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v1.5.0",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-25T10:56:46Z",
+      "source_id": "axelar_releases",
+      "source_ids": [
+        "axelar_releases"
+      ],
+      "url": "https://github.com/axelarnetwork/axelar-core/releases/tag/v1.5.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9b8dc47071e9813782dfc829",
+      "excerpt": "feat: bump zksync-protocol to v0.153.15 and rustc to nightly-2026-08-…",
+      "first_observed_utc": "2026-11-12T20:01:57Z",
+      "headline": "contract_verifier-v26.8.9",
+      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-25T08:10:39Z",
+      "source_id": "zksync_releases",
+      "source_ids": [
+        "zksync_releases"
+      ],
+      "url": "https://github.com/matter-labs/zksync-era/releases/tag/contract_verifier-v26.8.9"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f68170d21bd8be229672ecf1",
+      "excerpt": "Experimental TCP hole punch mainnet test v0.1.1",
+      "first_observed_utc": "2026-12-16T23:26:27Z",
+      "headline": "tcp-hole-punch-test-v0.1.1",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-25T03:15:12Z",
+      "source_id": "kaspa_releases",
+      "source_ids": [
+        "kaspa_releases"
+      ],
+      "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/tcp-hole-punch-test-v0.1.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "b204860d0af2b71d0aae3f08",
+      "excerpt": "Stripe shipped Machine Payments in Feb 2026. AWS made CloudFront/WAF x402-aware in June. Both use the same open Linux Foundation spec, x402. Sui already has an exact scheme in that spec and one solid open-source facilitator ( DrVelvetFog/sui-x402-facilitator , non-custodial, live on mainnet and testnet). There’s already a marketplace-specific SDK on Sui: @t2000/sui-x402 and @t2000/serve ( github.com/mission69b/t2000 ), live on Sui mainnet, 23 stars, about 10k npm downloads a month. It’s a different design: v1-style X-PAYMENT / X-PAYMENT-RESPONSE headers with a custom extra.suimpp extension, the seller verifies and settles payments itself with no facilitator, the handler runs before settlement, it’s Next.js first, and it’s tied to their marketplace with a 5% fee on jobs. (There’s also @altaga/x402-sui , sponsored transactions, about 145 downloads a month.) What’s been missing is the standards-track option: the actual x402 v2 wire format and facilitator model the spec, and the foundation’s own EVM implementations, use. That’s what I built. One thing they have that I don’t yet: gasless payments. Planned. What’s here today @sui-x402/core : Zod schemas derived from captured facilitator traffic, the header codec, reason codes with retry hints, and the seller core every adapter wraps. @",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "An x402 client SDK + middleware for Sui (testnet, feedback wanted)",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-24T10:22:20Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/an-x402-client-sdk-middleware-for-sui-testnet-feedback-wanted/49421"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7f26fd2cc803b179d314c5dc",
+      "excerpt": "Experimental TCP hole punch mainnet test v0.1.0",
+      "first_observed_utc": "2026-12-16T23:26:27Z",
+      "headline": "tcp-hole-punch-test-v0.1.0",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-24T02:13:45Z",
+      "source_id": "kaspa_releases",
+      "source_ids": [
+        "kaspa_releases"
+      ],
+      "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/tcp-hole-punch-test-v0.1.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "89e8b96aea43c18e614d97be",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Glamsterdam Repricing Impact for Smart Contract Developers",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-24T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2026/08/24/glamsterdam-repricing-testing"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a48a3d64bf67bab1bcb6dd42",
+      "excerpt": "Change Log New AMM Integration Metric Amm Trench Amm Sanctum PAmm Sanctum Sols Jup Lend Dex Gatorswap Denali Perena Star V2 Archer Performances Speed up routing using pruning and interpolation Bug Fixes Pump mayhem sell failures Made routing to fit Raydium CLMM SOL/USDC hop & Pumpswap hop Dynamic slippage errors",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v7.1.0",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-22T02:02:23Z",
+      "source_id": "jupiter_releases",
+      "source_ids": [
+        "jupiter_releases"
+      ],
+      "url": "https://github.com/jup-ag/metis-binary/releases/tag/v7.1.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f87a3186daf9423efd4d462c",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/core/network/fabric-interop-cc/contracts/interop Release: v3.0.1 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1 - GO Fabric Interop Chaincode - Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:50:21Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcore%2Fnetwork%2Ffabric-interop-cc%2Fcontracts%2Finterop%2Fv3.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d8e5c092626ec74533c7e39f",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/core/network/fabric-interop-cc/libs/assetexchange Release: v3.0.1 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1 - GO Fabric Library for Asset Exchange - Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:44:26Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcore%2Fnetwork%2Ffabric-interop-cc%2Flibs%2Fassetexchange%2Fv3.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ba309c6e69b56e70aea09ce5",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/core/network/fabric-interop-cc/interfaces/asset-mgmt Release: v3.0.1 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1 - GO Fabric Asset Management Interface - Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:44:25Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcore%2Fnetwork%2Ffabric-interop-cc%2Finterfaces%2Fasset-mgmt%2Fv3.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1018c93e875cf7d247e1c296",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/sdks/fabric/go-sdk Release: v3.0.1 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1 - GO Fabric Weaver SDK - Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:44:24Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fsdks%2Ffabric%2Fgo-sdk%2Fv3.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0d9f69d1b84221f6f9894bd3",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/core/network/fabric-interop-cc/libs/utils Release: v3.0.1 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1 - GO Fabric Utils Library for Interoperation - Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:44:24Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcore%2Fnetwork%2Ffabric-interop-cc%2Flibs%2Futils%2Fv3.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a761a8fec4f8cc74fe1a6195",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/common/protos-go Release: v3.0.1 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1 - GO Weaver Protos - Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:38:40Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcommon%2Fprotos-go%2Fv3.0.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3efb29957c1cbf777767ac8e",
+      "excerpt": "3.0.1 (2026-08-20) Bug Fixes connector-fabric: send full/private blocks as JSON not binary ( ff89c40 ), closes #4472 weaver: assetexchange checksum in go.sum of 2 modules ( 5266baa )",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.1: Aug 21, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-21T11:38:28Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/v3.0.1"
+    },
+    {
+      "cmc_ids": [
+        4847
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7ceec43c9a24b22a98cee628",
+      "excerpt": "Privacy has always been an interesting problem on public blockchains because transparency is one of the things that makes them useful in the first place. On Stacks, transaction history, balances, and addresses are publicly observable. That is valuable for verification, but there are applications where exposing the complete financial relationship between addresses is not desirable. That question is what led to Stacks Shield . Stacks Shield is an open-source privacy protocol for Stacks that uses zkSNARKs to allow users to move STX and SIP-10 assets through shielded notes while keeping the underlying note ownership and amounts private. What started as an exploration of private STX transactions has now grown into a multi-asset privacy system supporting STX, sBTC, and USDCx on Stacks Testnet , with a published developer SDK. This post introduces what we built, why we built it, how the system works, and where we want to take it next. From private STX to a multi-asset privacy layer The first version of Stacks Shield was designed around native STX. The basic model is straightforward: A user deposits STX into a privacy pool. The deposit becomes a shielded note represented publicly by a cryptographic commitment. The user’s wallet keeps the information required to spend that note. When the ",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Stacks Shield — Encrypted zero-knowledge for private peer-to-peer payments on Stacks",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "4847": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-20T19:59:26Z",
+      "source_id": "stacks_governance",
+      "source_ids": [
+        "stacks_governance"
+      ],
+      "url": "https://forum.stacks.org/t/stacks-shield-encrypted-zero-knowledge-for-private-peer-to-peer-payments-on-stacks/18956"
+    },
+    {
+      "cmc_ids": [
+        4847
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DEFI_ACTIVITY"
+      ],
+      "event_id": "ebb85de3e892e747aee14722",
+      "excerpt": "Moving Assets On Stacks Blockchain Stacks is building Bitcoin-native finance. DeFi, stablecoins, payments, lending, trading, and financial applications are all creating new reasons for users to hold and use assets on Stacks. But there is a problem that sits underneath all of this growth: The liquidity users need is already distributed across the rest of the crypto ecosystem. A user may have ETH on Ethereum. Another has USDC on Base. Another has SOL on Solana. Another has BTC. Another has USDT on Arbitrum. They may want to use that capital on Stacks. The question is: How easily can they get there? That is the problem we started Hermes Bridge to solve. The idea is straightforward: Take assets from where users already have them and make them usable in the Stacks ecosystem. The liquidity is already there We don’t believe the answer is asking users to abandon the ecosystems where they already hold their assets. Ethereum has enormous liquidity. Base is growing rapidly. Solana has massive activity. Bitcoin is the world’s most established crypto asset. Stablecoins are spread across virtually every major chain. The opportunity for Stacks is to make that liquidity accessible to the applications and users building on Stacks. Imagine: You have 500 USDC on Base and want STX. You shouldn’t nee",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Hermes Bridge: Building the Liquidity Gateway to Stacks",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "4847": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-20T19:59:20Z",
+      "source_id": "stacks_governance",
+      "source_ids": [
+        "stacks_governance"
+      ],
+      "url": "https://forum.stacks.org/t/hermes-bridge-building-the-liquidity-gateway-to-stacks/18955"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "cbfbede8c768936182159ccb",
+      "excerpt": "Following approval through Arbitrum governance , the ArbOS Elara upgrade is now live on the Arbitrum Platform, bringing new capabilities to dedicated blockchains and important improvements to Arbitrum One . New for dedicated blockchains: Protocol-level compliance filtering Customizable priority fees Alternative data API New on Arbitrum One: More efficient base fee tuning process 4x increase to Stylus smart contract capacity Watch the overview video Protocol-level compliance filtering for dedicated blockchains If the next generation of financial markets are going to interact with the programmable economy, they will need infrastructure that can adapt to their rules, users, and operating environments. We provide new protocol-level compliance filtering as policies that can be defined by the chain owner. Policies can be applied at the sequencer and state transition function layer to filter transactions before execution. The chain owner also receives records of filtered transactions via API report for internal reviews and audits. Ultimately, this gives businesses a clearer path to launching regulated onchain products without sacrificing the flexibility and control that dedicated chains provide. Priority fee support for dedicated blockchains ArbOS Elara adds support for priority fee col",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "ArbOS Elara: Compliance Filtering, Priority Fee Support",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-20T17:31:09Z",
+      "source_id": "arbitrum_blog",
+      "source_ids": [
+        "arbitrum_blog"
+      ],
+      "url": "https://blog.arbitrum.io/arbos-elara/"
+    },
+    {
+      "cmc_ids": [
+        11841
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "LEGAL_CORPORATE"
+      ],
+      "event_id": "bfa795071e7790237ffcce20",
+      "excerpt": "Earlier this year, a roadmap of the engineering work underway across the Arbitrum Platform outlined the path to help make it the best infrastructure for building financial products in the programmable economy. A key part of that roadmap is a multi-proving model powered by zero-knowledge (ZK) technology . Bringing ZK proving to Arbitrum One* and dedicated blockchains built with Arbitrum Platform can give the ecosystem a faster path to L1 withdrawals. Instead of relying solely on the traditional seven-day challenge window, ZK proving can reduce asset settlement times from days to hours . This helps increase capital efficiency for users, bridges, and protocols, without compromising the security of the Arbitrum Platform. The following milestones highlight the latest progress toward enabling live ZK proving. 1. Arbitrum blocks can now be ZK proven ZK proving now works in Arbitrum block validation. Point it at a real mainnet block and it generates a zero-knowledge proof that the block executed correctly by running the actual Arbitrum state transition function inside SP1, Succinct's zkVM . This is not a reimplementation or an approximation of Arbitrum, it is the ZK prover running the exact same code as Arbitrum’s optimistic prover. 2. Stylus works inside the prover Arbitrum isn't EVM-on",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "ZK Settlement is Coming to Arbitrum",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "11841": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-20T13:37:49Z",
+      "source_id": "arbitrum_blog",
+      "source_ids": [
+        "arbitrum_blog"
+      ],
+      "url": "https://blog.arbitrum.io/zk-settlement-is-coming/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "LEGAL_CORPORATE"
+      ],
+      "event_id": "33b03ce44ee89814108cbe44",
+      "excerpt": "I was diving deeper into sBTC sponsored transactions and became interested in the possibility of enabling a broader sponsorship market. I found some good discussions around this idea already, particularly the direction of leaving dynamic sponsorship markets to third-party infrastructure. What I realized, however, is that a meaningful sponsorship market may require a small but important improvement to the transaction flow: the ability for a user to atomically send funds to multiple recipients in a single sponsored transaction . This would allow a sponsored transaction to seamlessly settle the actual payment while also reimbursing the sponsor/operator without requiring additional transactions or infrastructure from the user. This led me to the idea of Atomic Sponsored Multi-Recipient Settlement . 1.1 Context & Purpose The current sponsored transaction model already provides an important primitive: a user can authorize a transaction while a separate sponsor pays the Stacks transaction fee. The missing piece for a potential sponsorship market is the settlement mechanism between the user and the sponsor . For example, imagine a user wants to send 100 sBTC: 100 sBTC ├── 99.00 sBTC → Recipient ├── 1.00 sBTC → Sponsor / Operator Ideally, the user should only need to sign one transaction ",
+      "first_observed_utc": "2026-11-13T07:07:02Z",
+      "headline": "Atomic Multi-Recipient Settlement for Sponsored Transactions",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-20T06:33:29Z",
+      "source_id": "stacks_governance",
+      "source_ids": [
+        "stacks_governance"
+      ],
+      "url": "https://forum.stacks.org/t/atomic-multi-recipient-settlement-for-sponsored-transactions/18952"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "16f31916a05ea3b69565d491",
+      "excerpt": "better.codes, an open autoresearch challenge built by the Ethereum Foundation Formal Verification team in collaboration with Yukon and zkSecurity, is now live. better.codes takes a self-contained problem from the Proximity Prize research, formalized in Lean, and puts its soundness bound on a public leaderboard that anyone can push forward....",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Raising machine-checked security benchmarks to advance hash-based SNARKs through agentic collaboration",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-20T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2026/08/20/better-codes-challenge"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "71acd6c8af4a2ae9f334122a",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/sdks/fabric/go-sdk Release: v3.0.0 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.0 - GO Fabric Weaver SDK - Aug 20, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-19T19:25:51Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fsdks%2Ffabric%2Fgo-sdk%2Fv3.0.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "559e647578a0357445ed3f5b",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/core/network/fabric-interop-cc/libs/assetexchange Release: v3.0.0 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.0 - GO Fabric Library for Asset Exchange - Aug 20, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-19T19:25:44Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcore%2Fnetwork%2Ffabric-interop-cc%2Flibs%2Fassetexchange%2Fv3.0.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "64f489404e2b98f6b65b7f7f",
+      "excerpt": "Go Module: github.com/hyperledger-cacti/cacti/weaver/core/network/fabric-interop-cc/libs/utils Release: v3.0.0 Readme: Here . Source: Here",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "v3.0.0 - GO Fabric Utils Library for Interoperation - Aug 20, 2026",
+      "last_observed_utc": "2026-12-29T22:43:16Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-19T19:25:42Z",
+      "source_id": "hyperledger_cacti_releases",
+      "source_ids": [
+        "hyperledger_cacti_releases"
+      ],
+      "url": "https://github.com/hyperledger-cacti/cacti/releases/tag/weaver%2Fcore%2Fnetwork%2Ffabric-interop-cc%2Flibs%2Futils%2Fv3.0.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "dfdf8d18c6f010c7a318f46d",
+      "excerpt": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-19T18:00:00Z",
+      "source_id": "fed_monetary",
+      "source_ids": [
+        "fed_monetary"
+      ],
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "dccf7897fd6fe8456e640eb1",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "v24.0.1-testnet1",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-18T21:29:15Z",
+      "source_id": "litecoin_releases",
+      "source_ids": [
+        "litecoin_releases"
+      ],
+      "url": "https://github.com/litecoin-project/litecoin/releases/tag/v24.0.1-testnet1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "86b936451ee6fd02e56363b3",
+      "excerpt": "LIPs implemented LIP-36: NEST — Automated LDO Buyback and Liquidity Provisioning System Audits 07-2026 Ack3 Lido NEST Audit Report 08-2026 MixBytes Lido TokenRateNotifier Security Audit Report Features feat: add token rate pusher with arguments by @dry914 in #1843 , #1936 Deployment and maintenance chore: add NEST TokenRateNotifier and LidoLocator deployment artifacts by @swissarmytowel in #1920 chore: add Hoodi TokenRateNotifier deployment artifacts by @tamtamchik in #1926 New Contributors @swissarmytowel made their first contribution in #1920 Full Changelog : v4.0.0...v4.0.1",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "v4.0.1",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-18T14:48:32Z",
       "source_id": "lido_releases",
       "source_ids": [
         "lido_releases"
       ],
-      "url": "https://github.com/lidofinance/core/releases/tag/v3.0.0-mainnet-deploy"
+      "url": "https://github.com/lidofinance/core/releases/tag/v4.0.1"
     },
     {
-      "cmc_ids": [],
+      "cmc_ids": [
+        11841
+      ],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "063f1d5bd393c1020d25b0dc",
-      "excerpt": "Money market indicators are flashing liquidity stress again as crypto underperforms equities",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Strategy stress, liquidity strain",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
-      "match_methods": {},
+      "event_id": "270a062b2523c026a463a444",
+      "excerpt": "This release is available as a Docker Image on Docker Hub at offchainlabs/nitro-node:v3.11.3-beb2108 This Docker image specifies default flags in its entrypoint which should be replicated if you're overriding the entrypoint: /usr/local/bin/nitro --validation.wasm.allowed-wasm-module-roots /home/user/nitro-legacy/machines,/home/user/target/machines If you're running a validator without a split validation server (this will be true of most validators), you should instead use the image offchainlabs/nitro-node:v3.11.3-beb2108-validator which has the extra script /usr/local/bin/split-val-entry.sh as the entrypoint. v3.11.3 - 2026-08-03 Fixed Capture panics on prefetch-tx execution and log them instead of returning. [commit] Filter retryable submissions by who actually gets funds, and catch filtered L1 senders/depositors that previously slipped through. [commit] Changed Filtered transactions rejected by the sequencer now return the RPC error message \"Transaction rejected by chain policy\" instead of the generic \"internal error\". [commit] Filtered-tx reports are now logged node-side when reported. Unbounded fields truncated to keep entries compact. [commit] cmd/filtering-report forwarder no longer logs the full report body; its forward success/failure logs now include only the report id a",
+      "first_observed_utc": "2026-11-12T20:01:57Z",
+      "headline": "Arbitrum Nitro v3.11.3",
+      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "match_methods": {
+        "11841": "FULL_NAME"
+      },
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-02T17:12:19Z",
-      "source_id": "blockworks_news",
+      "published_utc": "2026-08-18T14:35:40Z",
+      "source_id": "arbitrum_releases",
       "source_ids": [
-        "blockworks_news"
+        "arbitrum_releases"
       ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-saylor-strategy.png"
+      "url": "https://github.com/OffchainLabs/nitro/releases/tag/v3.11.3"
     },
     {
       "cmc_ids": [],
@@ -1625,111 +1419,124 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "e8e73b27d5b92c1dc637ea78",
-      "excerpt": "From passageways to penumbras: a history of private life",
-      "first_observed_utc": "2026-11-13T07:10:48Z",
-      "headline": "Privacy is not a ‘natural’ right — it’s an invention",
-      "last_observed_utc": "2026-12-29T01:06:26Z",
+      "event_id": "1b2a5eb57d534653afd56fc5",
+      "excerpt": "Q2 2026 carried forward our focus on advancing Ethereum’s resilience and capabilities, supporting key work in zero-knowledge proofs, client diversity, formal verification, and open-source tooling. See the list below of the projects and ecosystem efforts supported this quarter as builders build and strengthen the network. Explore the full list...",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Allocation Update - Q2 2026",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-02T15:01:15Z",
-      "source_id": "blockworks_news",
-      "source_ids": [
-        "blockworks_news"
-      ],
-      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-privacy.png"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2b72c4166851ebae67b6befb",
-      "excerpt": "Q3 2025 brought an exciting wave of innovation and community energy! Explore the projects we funded this quarter and the work they’re advancing:...",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Allocation Update - Q3 2025",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-12-02T00:00:00Z",
+      "published_utc": "2026-08-18T00:00:00Z",
       "source_id": "ethereum_blog",
       "source_ids": [
         "ethereum_blog"
       ],
-      "url": "https://blog.ethereum.org/en/2025/12/02/allocation-q3-25"
+      "url": "https://blog.ethereum.org/en/2026/08/18/allocation-q2-26"
     },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
-        "GENERAL_NEWS"
+        "SECURITY"
       ],
-      "event_id": "c83b322a29d50b976cd3dce4",
-      "excerpt": "⚠️ Not ready for production usage ⚠️ WIP protocol implementation for the future Lido V3 upgrade Design doc: https://hackmd.io/@lido/stVaults-design What's Changed fix(v3): Audit fixes 11 by @failingtwice in #1557 fix(v3): Audit fixes 12 by @folkyatina in #1568 What's Changed feat: remove role grants from agent by @failingtwice in #1558 feat: update mainnet upgrade params by @failingtwice in #1559 feat: Hood testnet patch 3 by @tamtamchik in #1556 feat: add time constraints for vote execution by @failingtwice in #1573 fix: change tier restriction by @folkyatina in #1561 fix: minting fees in one call during oracle report by @folkyatina in #1567 fix: safe downcasting for share limit by @folkyatina in #1566 chore: fix voting items numeration by @dry914 in #1569 chore: update V3 deploy script by @failingtwice in #1564 chore: Hoodi tests by @folkyatina in #1520 Full Changelog : v3.0.0-rc.4...v3.0.0-rc.5",
-      "first_observed_utc": "2026-11-12T20:05:47Z",
-      "headline": "v3.0.0-rc.5",
-      "last_observed_utc": "2026-12-29T01:06:18Z",
+      "event_id": "107ee2521a5c575d94a7a053",
+      "excerpt": "On October 15, 2025, at 13:05 UTC, an attacker began draining Typus Finance’s TLP liquidity pool on the Sui network. Thirty-four minutes later, the contracts were paused — but the pool was already empty. Over the hours that followed, the stolen SUI, xBTC, and suiETH were swapped to USDC on-chain, then bridged to Ethereum via Circle’s CCTP in 14 transactions. Total loss: $3.44 million. The root cause was a single line of Move code that looked like an authorization check — called the right function, passed the right arguments, sat in the right place — but silently discarded its result. The oracle module had been live for eleven months. I pulled the vulnerable source from GitHub, compared it against the post-incident rewrite, and traced the attack on-chain. This is what I found. The vulnerable function The oracle module ( typus_oracle::oracle ) managed price feeds for Typus Finance’s TLP pool. Prices were updated through a function called update_v2 : public fun update_v2( oracle: &mut Oracle, update_authority: &UpdateAuthority, price: u64, twap_price: u64, clock: &Clock, ctx: &mut TxContext ) { // check authority vector::contains(&update_authority.authority, &tx_context::sender(ctx)); version_check(oracle); update_(oracle, price, twap_price, clock, ctx); } Source: , commit a918e98 (",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "How a Missing `assert!` Drained $3.44M From Typus Finance — and Why the Code Looked Correct",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-11-27T15:24:24Z",
-      "source_id": "lido_releases",
+      "published_utc": "2026-08-17T08:39:54Z",
+      "source_id": "sui_forum",
       "source_ids": [
-        "lido_releases"
+        "sui_forum"
       ],
-      "url": "https://github.com/lidofinance/core/releases/tag/v3.0.0-rc.5"
+      "url": "https://forums.sui.io/t/how-a-missing-assert-drained-3-44m-from-typus-finance-and-why-the-code-looked-correct/49420"
     },
     {
-      "cmc_ids": [
-        7278
-      ],
+      "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "UPGRADE"
       ],
-      "event_id": "8b1e31f0572e58ff1f1aca9a",
-      "excerpt": "Aave V4 testnet is now live with public code review and Aave Pro developer preview available for testing.",
-      "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Aave V4 Public Testnet and Code Release",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
+      "event_id": "f75fbb25a9ffd601c259a938",
+      "excerpt": "tl;dr: Meet Platåberget: Glamsterdam's (Gloas + Amsterdam) early testing ground open to public participation. This upgrade comes with breaking changes for application developers. Notably, any tool that relies on a hardcapped maximum gas limit (think wallets, indexers and gas estimators) will break and needs to be updated. Please use this...",
+      "first_observed_utc": "2026-11-06T14:06:13Z",
+      "headline": "Announcing the Platåberget Testnet",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-11-19T00:00:00Z",
-      "source_id": "aave_blog",
+      "published_utc": "2026-08-17T00:00:00Z",
+      "source_id": "ethereum_blog",
       "source_ids": [
-        "aave_blog"
+        "ethereum_blog"
       ],
-      "url": "https://aave.com/blog/aave-v4-public-testnet-and-code-release"
+      "url": "https://blog.ethereum.org/en/2026/08/17/plataberget-testnet"
     },
     {
-      "cmc_ids": [
-        1027
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
       ],
+      "event_id": "64b638f908f7f886274917a1",
+      "excerpt": "v5.4 (August 13, 2026) Security add counted_by () attribute to buffers [Andrew] IKEv2: update IKE_INTERMEDIATE exchange to RFC 9370 [Daiki Ueno, Ruiliio, Andrew] implement IKE_ADDITIONAL_KE for RFC 9370 [Daiki] support ML_KEM_768 in IKE_SA_INIT and IKE_INTERMEDIATE exchanges [Andrew, Daiki] requires NSS >= 3.118.1 support for IKE_FOLLOWUP_KE for RFC 9370 [Daiki #2958 #2918 ] support for RFC 9593 SUPPORTED_AUTH_METHODS [Osema Fadhel] treat broken IKE_AUTH Child SA response as INVALID_SYNTAX [mamtagambhir #2348 ] include DIGSIG algorithm in IKE_AUTH request log [Amrinder Singh #2490 #2627 ] clarify missing Child SA log during delete [Osema Fadhel #1585 #2695 ] include proposed traffic selectors in initiator logs [Osema Fadhel #2660 #2534 ] fix triple log of \"no proposal chosen\" [Shubham Kumar #2740 #1604 ] clearly log whenmessage is re-assembled [Sabari07 #2716 #2450 ] fix crash when deleting larval connection [Ondrej, Ilya Maximets, Andrew, #2647 ] X.509 and crypto: fix loop when crlcheckinterval=0+ ipsec fetchcrls [Wofferl #2383 ] log default crypto policy during startup [Vinayak Sandur #2759 #2753 ] Kernel: fix host-to-host on FreeBSD, NetBSD, OpenBSD [Amrinder Singh] optimize acquire by adding msgid [Vinayak Sandur] fix on-demand on FreeBSD, NetBSD, OpenBSD [Amrinder Singh] fix",
+      "first_observed_utc": "2026-11-13T07:07:09Z",
+      "headline": "Feature release with MLKEM support",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-14T01:07:53Z",
+      "source_id": "libreswan_releases",
+      "source_ids": [
+        "libreswan_releases"
+      ],
+      "url": "https://github.com/libreswan/libreswan/releases/tag/v5.4"
+    },
+    {
+      "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "f45073c8ebe883fe483cbbcb",
-      "excerpt": "Disclaimer: The following blog is a proposal from the Account Abstraction team. Content may not imply consensus views, and the EF is a broad organization that includes a healthy diversity of opinion across Protocol and beyond that together strengthen Ethereum. Since the early days of Ethereum, the promise has...",
-      "first_observed_utc": "2026-11-13T07:06:56Z",
-      "headline": "Making Ethereum Feel Like One Chain Again",
-      "last_observed_utc": "2026-12-29T01:06:12Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
+      "event_id": "eb842d6c29b77dd606082730",
+      "excerpt": "feat(okx-recorder): client-initiated ping keepalive with pong-timeout…",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "okx-recorder-v0.1.0",
+      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-11-18T00:00:00Z",
-      "source_id": "ethereum_blog",
+      "published_utc": "2026-08-13T20:08:01Z",
+      "source_id": "pyth_releases",
       "source_ids": [
-        "ethereum_blog"
+        "pyth_releases"
       ],
-      "url": "https://blog.ethereum.org/en/2025/11/18/eil"
+      "url": "https://github.com/pyth-network/pyth-crosschain/releases/tag/okx-recorder-v0.1.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9a949d9017ee409c684fe6c3",
+      "excerpt": "Protocol 28 This release bumps the protocol to version 28, which includes CAP-0083, CAP-0085, and CAP-0086. Stability improvements Add GHA to invoke RPC integration tests on commits to master by @Shaptic in #5161 Parallelize in-memory state update with bucket list operations. by @dmkozh in #5284 Change flood de-duplication to be by NodeID (not address) by @drebelsky in #5341 Update stellar-quorum-analyzer to master and handle NoQuorum status by @jayz22 in #5342 Fix unified build by @graydon in #5345 Fix race condition in rebuildInMemorySorobanStateForTesting by @SirTyson in #5351 Bump medida and batch by @graydon in #5338 Fix replay over empty-tx-set ledgers by @bboston7 in #5355 Don't take a global lock per hash in ShortHash. by @dmkozh in #5360 Make log level checks lock-free via permanent loggers. by @dmkozh in #5349 Switch SHA-256 implementation from libsodium to Rust. by @dmkozh in #5364 Add a new CI builder that builds fuzz targets by @graydon in #5352 Switch Rust global allocator to tcmalloc. by @dmkozh in #5344 Don't disable ASLR when re-running tests under LLDB, to work in CI by @graydon in #5366 Properly skip publishing if checkpoints are present, but publishing is disabled by @marta-lokhova in #5378 Improve the CPU pinning logic for BatchExecutor. by @dmkozh in #5390 t",
+      "first_observed_utc": "2026-11-12T20:01:58Z",
+      "headline": "v28.0.0",
+      "last_observed_utc": "2026-12-29T22:43:06Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-13T20:05:30Z",
+      "source_id": "stellar_releases",
+      "source_ids": [
+        "stellar_releases"
+      ],
+      "url": "https://github.com/stellar/stellar-core/releases/tag/v28.0.0"
     },
     {
       "cmc_ids": [
@@ -1740,21 +1547,189 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "92e10694d629eb386359aee1",
-      "excerpt": "Aave App offers higher rates with real-time compounding and flexible withdrawals.",
+      "event_id": "84891cd0f47a96f2983c6545",
+      "excerpt": "Three AI security tools were run against Aave V3 and V4. Across 71 findings, no Critical or High severity issue was confirmed in either protocol.",
       "first_observed_utc": "2026-11-13T07:07:03Z",
-      "headline": "Introducing Aave App: A Smarter Way to Save",
-      "last_observed_utc": "2026-12-29T01:06:20Z",
+      "headline": "AI-Assisted Security Review of Aave V3 & V4",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2025-11-17T00:00:00Z",
+      "published_utc": "2026-08-13T00:00:00Z",
       "source_id": "aave_blog",
       "source_ids": [
         "aave_blog"
       ],
-      "url": "https://aave.com/blog/introducing-aave-app-smarter-way-to-save"
+      "url": "https://aave.com/blog/aave-v3-v4-ai-assisted-security-review"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "9ad68247fbba6a0b134cb3e8",
+      "excerpt": "This release contains bugfixes and improvements to the stacks-node and stacks-signer binaries, ensuring more consistent block production. This release is compatible with chainstate directories from 4.0.x. This release is optional but recommended for all Stacks node and signer operators. Stacks Node This release includes the following changes: https://github.com/stacks-network/stacks-core/blob/4.0.2/CHANGELOG.md ⚠️ Breaking Changes Miner configurations must now set burnchain.wallet_name to an existing wallet (ASCII letters, digits and . _ - / ), regardless of the Bitcoin Core version; this also fixes compatibility with Bitcoin Core >= 31, which removed unnamed wallets. Loading is session-only: set wallet=<name> in bitcoin.conf to reload it after a bitcoind restart. After migratewallet , point wallet_name at the wallet holding the miner's addresses. Added Added an [[events_observer]] config option disable_contract_interface (default false ). When set to true for an observer, the contract_interface (ABI) field of every transaction in new_block and new_microblocks event payloads sent to that observer is emitted as null , omitting the generated contract interface from that observer's event stream. This does not affect consensus, block validation, other observers, or any other event fi",
+      "first_observed_utc": "2026-11-13T07:07:05Z",
+      "headline": "Release 4.0.2",
+      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-11T20:48:20Z",
+      "source_id": "stacks_core_releases",
+      "source_ids": [
+        "stacks_core_releases"
+      ],
+      "url": "https://github.com/stacks-network/stacks-core/releases/tag/4.0.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "e9cfd44f55947ad79dcb470b",
+      "excerpt": "On July 11, 2026, at 22:13 UTC, an attacker began draining liquidity pools on BlueMove DEX, a Sui-based AMM. Within 23 minutes, approximately 714,000 SUI — roughly $528,000 at the time — had crossed a Wormhole bridge as USDC. The contracts were immutable. The pools were empty. There was no way to patch or freeze. BlueMove called it “a long-standing arithmetic overflow bug in the legacy AMM contract.” Tyler Simpson of Quantum Void Labs called it a backdoor — a function shipped in a May 31 upgrade that set the stage for the drain. Both accounts identify real pieces of the story. Neither captures the mechanism that made the drain possible. I decompiled every module of both package versions, tested Move’s integer behavior directly, and traced the attack transactions command by command. To the best of my knowledge, this is the first public analysis that identifies the actual exploit path: a **reserve desynchronization** between two callable versions of the same package. Both versions write `reserve_x` after every operation, but they write *different values* — V1 writes `pool.token_x.value()`, V-latest writes `escrow.token_x.value()`. When a V1 swap runs on a pool whose main liquidity lives in the escrow, `reserve_x` drops to the small `pool.token_x` balance, while the escrow retains t",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "BlueMove Was Not an Overflow Bug — How a Cross-Version Reserve Desync Drained 714,000 SUI",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-11T19:21:21Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/bluemove-was-not-an-overflow-bug-how-a-cross-version-reserve-desync-drained-714-000-sui/49409"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d5046da65038d36101120cff",
+      "excerpt": "31.5.0 (2026-08-07) Features v32: Update vm2 ( #4912 ) ( 5a48038 )",
+      "first_observed_utc": "2026-11-12T20:01:57Z",
+      "headline": "core: v31.5.0",
+      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-08T09:01:36Z",
+      "source_id": "zksync_releases",
+      "source_ids": [
+        "zksync_releases"
+      ],
+      "url": "https://github.com/matter-labs/zksync-era/releases/tag/core-v31.5.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "66c5edb15e3595b255673333",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v1.5.2",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-06T10:58:12Z",
+      "source_id": "axelar_releases",
+      "source_ids": [
+        "axelar_releases"
+      ],
+      "url": "https://github.com/axelarnetwork/axelar-core/releases/tag/v1.5.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f9a174295dc2740232e0636c",
+      "excerpt": "31.4.0 (2026-08-06) Features eth_watch: set vk hashes from CTM NewProtocolVersionVerifier event ( #4917 ) ( 2695446 ) protocol: Protocol Upgrade 29.5 ( #4923 ) ( f3c2f8e ) Bug Fixes eth_watch: support both CTM upgrade-event generations ( #4925 ) ( 03abcbe ) verifier: mask factory dependency hashes positionally, not by scanning ( #4888 ) ( 7745c9d ) Performance Improvements dal: disable sort for get_l2_blocks_to_reexecute query ( #4921 ) ( 948aeaf )",
+      "first_observed_utc": "2026-11-12T20:01:57Z",
+      "headline": "core: v31.4.0",
+      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-06T09:57:19Z",
+      "source_id": "zksync_releases",
+      "source_ids": [
+        "zksync_releases"
+      ],
+      "url": "https://github.com/matter-labs/zksync-era/releases/tag/core-v31.4.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "6c0d65b669a20738d429640b",
+      "excerpt": "Improvement Idea: Interactive Transaction Request Protocol Problem: Sui’s existing payment URI scheme works well when payment details can be determined in advance. However, it does not provide a neutral way for a merchant or application to dynamically construct a Programmable Transaction Block after receiving the user’s address. Dynamic construction is necessary for many payment and application flows, including: swapping the user’s asset into the merchant’s preferred asset selecting routes based on current liquidity sponsoring gas applying fees, discounts, or rewards selecting objects owned by the user interacting with Move packages combining multiple actions into one atomic transaction For example, a customer may hold EURC while a merchant accepts USDC. A payment server could construct one PTB that swaps EURC to USDC, pays the merchant, sponsors gas, and performs additional settlement actions atomically. Sui supports these transactions, but wallets and applications currently require wallet specific links, proprietary integrations, or custom signing flows. This creates fragmentation and makes it harder for wallets, merchants, payment processors, point of sale systems, and applications to interoperate. Description: Add an optional r parameter to the sui:pay URI scheme. The paramet",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "Interactive Transaction Request Protocol",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-06T06:27:08Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/interactive-transaction-request-protocol/49405"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "566c42297ec7ad714a715033",
+      "excerpt": "Built an open-source security linter for Sui Move — 6 rules (access control, unchecked arithmetic, unsafe downcast, discarded auth checks, shared abort codes). Validated on SuiTears, Bucket, Typus. Looking for feedback from Move developers — false positives, missing patterns, anything it should catch that it doesn’t. Thank you. 8 posts - 2 participants Read full topic",
+      "first_observed_utc": "2026-11-13T07:10:50Z",
+      "headline": "Let's complete this security tool with the help of the community",
+      "last_observed_utc": "2026-12-29T22:43:20Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-05T12:30:39Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/lets-complete-this-security-tool-with-the-help-of-the-community/49403"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5ebeb65288edc43a2cd46a38",
+      "excerpt": "Prover release declaring protocol version 0.29.5 (ProtocolVersionId::Version29 + VersionPatch(5)). Based on main ( f3c2f8e ) plus the prover-only protocol version change.",
+      "first_observed_utc": "2026-11-12T20:01:57Z",
+      "headline": "prover-v25.5.0: prover 25.5.0",
+      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-08-05T08:30:58Z",
+      "source_id": "zksync_releases",
+      "source_ids": [
+        "zksync_releases"
+      ],
+      "url": "https://github.com/matter-labs/zksync-era/releases/tag/prover-v25.5.0"
     }
   ]
 }

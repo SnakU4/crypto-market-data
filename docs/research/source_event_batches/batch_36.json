@@ -1,5 +1,5 @@
 {
-  "capture_utc": "2026-12-29T01:06:11Z",
+  "capture_utc": "2026-12-29T22:43:01Z",
   "events": [
     {
       "cmc_ids": [],
@@ -8,19 +8,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "e36064c850524e3b9fc84762",
-      "excerpt": "This patch adds Tether support and creates a number of small gas optimizations. The goal is to reduce about 10-20K of gas on operations by simplying certain operations in the protocol, without significantly changing behavior. Specfically we: Remove checkTransferIn as the now look at the effect of transfer to handle fees, which obviates the need for check transfer in. Change our delegator contract to use msg.data directly, instead of re-encoding. This removes some unnecessary repacking. Reduce potentially redunant SLOADs by memoizing values. Do not re-accrue interest multiple-times per block (as the interest accrued is, by definition, zero, beyond the first transaction in a block for a given cToken). Remove localVars structs as Solidity handles more variables correctly and it cleans up code. In some cases, switch from CarefulMath to SafeMath (that is, revert instead of returning error codes). This is done in select places as it's technically a change of behavior and needs to be handled carefully. Add Tether to Price Oracle Proxy. Bump up to 0.5.16, but: Update Solidity 0.6.x-style contract inheritence (that is, interfaces cannot declare constants, etc)",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "audit-2.6-alpha2.0-rev: Tether Support and Gas Optimizations",
-      "last_observed_utc": "2026-12-29T01:06:23Z",
+      "event_id": "ac4185afcc09d82953d78719",
+      "excerpt": "When not knowing the odds improves your chances",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "The competitive advantage of not knowing you’re wrong",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2020-04-13T17:12:33Z",
-      "source_id": "compound_releases",
+      "published_utc": "2025-12-18T16:12:30Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "compound_releases"
+        "blockworks_news"
       ],
-      "url": "https://github.com/compound-finance/compound-protocol/releases/tag/audit-2.6-alpha2.0-rev"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-dyson.png"
     },
     {
       "cmc_ids": [],
@@ -29,44 +29,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "0c60a20a9d1507cb5e67d3d2",
-      "excerpt": "This patch adds Tether support and creates a number of small gas optimizations. The goal is to reduce about 10-20K of gas on operations by simplying certain operations in the protocol, without significantly changing behavior. Specfically we: Remove checkTransferIn as the now look at the effect of transfer to handle fees, which obviates the need for check transfer in. Change our delegator contract to use msg.data directly, instead of re-encoding. This removes some unnecessary repacking. Reduce potentially redunant SLOADs by memoizing values. Do not re-accrue interest multiple-times per block (as the interest accrued is, by definition, zero, beyond the first transaction in a block for a given cToken). Remove localVars structs as Solidity handles more variables correctly and it cleans up code. In some cases, switch from CarefulMath to SafeMath (that is, revert instead of returning error codes). This is done in select places as it's technically a change of behavior and needs to be handled carefully. Add Tether to Price Oracle Proxy. Bump up to 0.5.16, but: Update Solidity 0.6.x-style contract inheritence (that is, interfaces cannot declare constants, etc)",
-      "first_observed_utc": "2026-11-13T07:07:07Z",
-      "headline": "audit-oz-tether: Tether Support and Gas Optimizations",
-      "last_observed_utc": "2026-12-29T01:06:23Z",
+      "event_id": "6ae57300f785de07175235c2",
+      "excerpt": "Thanks to Arantxa Zapico, Benedikt Wagner, and Dmitry Khovratovich from the EF cryptography team for their contributions, and to Ladislaus, Kev, Alex, and Marius for the careful review and feedback. The zkEVM ecosystem has been sprinting for a year. And it worked! We crossed the finish line for real-time...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Shipping an L1 zkEVM #2: The Security Foundations",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2020-04-13T17:12:33Z",
-      "source_id": "compound_releases",
+      "published_utc": "2025-12-18T00:00:00Z",
+      "source_id": "ethereum_blog",
       "source_ids": [
-        "compound_releases"
+        "ethereum_blog"
       ],
-      "url": "https://github.com/compound-finance/compound-protocol/releases/tag/audit-oz-tether"
-    },
-    {
-      "cmc_ids": [
-        74
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "67d100071dbc6bbe1cb34ea8",
-      "excerpt": "All users are encouraged to upgrade to this version, it includes an important bugfix to 1.14.0, and enables support for OP_CHECKLOCKTIMEVERIFY compared to pre-1.14.0. This is a bugfix release which: Reverts a change of behaviour in the getauxblock command. The target field was renamed to _target in Namecoin and this change should not have appeared in Dogecoin, for compatibility with previous mining pool configurations. This has now been corrected. Fix description of supermajority based forks in getblockchaininfo - the full block version number was used instead of just the last byte, which made it appear forks were triggered early. Change references to \"Bitcoin\" to \"Dogecoin\" - these weren't user visible, but are done for consistency. Corrects the handling of so-called dust outputs in regards to calculating fees. This fixes an issue where a change output smaller than 1 DOGE would create a transaction that was not going to be relayed. Note: We have skipped 1.14.1 as the last bug and its fix were found after 1.14.1 was tagged already.",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "Dogecoin Core 1.14.2",
-      "last_observed_utc": "2026-12-29T01:06:15Z",
-      "match_methods": {
-        "74": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2019-11-08T20:10:34Z",
-      "source_id": "doge_releases",
-      "source_ids": [
-        "doge_releases"
-      ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.2"
+      "url": "https://blog.ethereum.org/en/2025/12/18/zkevm-security-foundations"
     },
     {
       "cmc_ids": [],
@@ -75,44 +50,40 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "2bf180ee50a7785659f68faa",
-      "excerpt": "Fix RPC description of supermajority based forks",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "v1.14.1: Merge pull request #1601 from langerhans/1.14-supermajority-rpc",
-      "last_observed_utc": "2026-12-29T01:06:15Z",
+      "event_id": "19b27defdd4f8d146899e642",
+      "excerpt": "What Thomas Edison actually invented — and what it tells us about the future of crypto",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "The network is the innovation",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2019-07-14T18:53:40Z",
-      "source_id": "doge_releases",
+      "published_utc": "2025-12-17T16:06:37Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "doge_releases"
+        "blockworks_news"
       ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.1"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-edison.png"
     },
     {
-      "cmc_ids": [
-        74
-      ],
+      "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "d5f3925572d726a69844baf5",
-      "excerpt": "This is the long awaited Dogecoin Core 1.14! Please make sure, if you upgrade an existing version, to make a (current!) backup of your wallet.dat file! We have successfully upgraded existing wallets in our testing, but you should always keep a backup of that file regardless. This version contains a soft fork to enable BIP-65 (OP_CHECKLOCKTIMEVERIFY). The fork is locked in at 750 of the previous 1000 blocks. At 950 of the previous 1000 blocks with base version 4, the client will start to reject blocks with a base version of <= 3. For pool operates this means that they should update to the final 1.14 version once it is released asap, but at least before the fork is activated to not risk mining invalid blocks after 95% of the mined blocks are on base version 4. While this is not very relevant to end users you should still make sure to update to 1.14 final sooner than later. Updating will also enable us to continue testing with the 1.17 client, so please do so. Please note that getinfo is deprecated and will be removed in the next Dogecoin release. There are now several different commands that contain parts of that data instead. Please see the release notes for detail. Full release notes are available at https://github.com/dogecoin/dogecoin/blob/master/doc/release-notes.md",
-      "first_observed_utc": "2026-11-12T20:01:57Z",
-      "headline": "Dogecoin Core 1.14",
-      "last_observed_utc": "2026-12-29T01:06:15Z",
-      "match_methods": {
-        "74": "FULL_NAME"
-      },
+      "event_id": "5b64330be9bf1f2c85d8232c",
+      "excerpt": "Meanwhile, recent acquisitions continue to neglect tokenholders",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Another week, another MetaDAO advertisement",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2019-06-22T16:26:03Z",
-      "source_id": "doge_releases",
+      "published_utc": "2025-12-16T17:00:00Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "doge_releases"
+        "blockworks_news"
       ],
-      "url": "https://github.com/dogecoin/dogecoin/releases/tag/v1.14.0"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-metadao.png"
     },
     {
       "cmc_ids": [],
@@ -121,19 +92,44 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "927b950563483d6e08add829",
+      "event_id": "f6f0b2e666f3cda8903b092a",
       "excerpt": "",
-      "first_observed_utc": "2026-11-13T07:07:06Z",
-      "headline": "review-LA1: Fix rebase conflict.",
-      "last_observed_utc": "2026-12-29T01:06:22Z",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "A man’s blockchain is his castle",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2018-04-17T13:24:23Z",
-      "source_id": "tezos_releases",
+      "published_utc": "2025-12-16T15:22:36Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "tezos_releases"
+        "blockworks_news"
       ],
-      "url": "https://github.com/tezos/tezos/releases/tag/review-LA1"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-mans-home-blockchain.png"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "70e42c3a7a9ca2cf8187a1a3",
+      "excerpt": "Disclaimer: The following blog is a proposal from the Stateless Consensus team. Content may not imply consensus views, and the EF is a broad organization that includes a healthy diversity of opinion across Protocol and beyond that together strengthen Ethereum. Special thanks to Ladislaus von Daniels and Marius van der...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "The Future of Ethereum’s State",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-16T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/12/16/future-of-state"
     },
     {
       "cmc_ids": [],
@@ -142,19 +138,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "81eca4bff8cbd68f957869aa",
-      "excerpt": "Opam: fix installation of the functorize protocol",
-      "first_observed_utc": "2026-11-13T07:07:06Z",
-      "headline": "expertise-FI1",
-      "last_observed_utc": "2026-12-29T01:06:22Z",
+      "event_id": "6b47684689f1bcd83e5a3644",
+      "excerpt": "Unit economics inflect, institutional capital shows up onchain, and market structure continues to evolve",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Capital gets selective",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2018-03-08T14:42:53Z",
-      "source_id": "tezos_releases",
+      "published_utc": "2025-12-15T15:44:01Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "tezos_releases"
+        "blockworks_news"
       ],
-      "url": "https://github.com/tezos/tezos/releases/tag/expertise-FI1"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-nyse.png"
     },
     {
       "cmc_ids": [],
@@ -163,19 +159,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "f9bb23b9b6b4bcb10bdcbd1a",
-      "excerpt": "Kids at risk of severe speech and cognitive impairments can show brain differences as early as age 1",
-      "first_observed_utc": "2026-12-21T23:35:04Z",
-      "headline": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "560ef0bb5b191da444c724b7",
+      "excerpt": "What's Changed fix(webrtc): use debug level for pion errors by @lidel in #3426 chore: update quic-go to v0.56.0 by @sukunrt in #3425 fix(mdns): filter addresses to reduce packet size by @lidel in #3434 chore: update quic-go to v0.57.1 by @sukunrt in #3439 Full Changelog : v0.45.0...v0.46.0",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "v0.46.0",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-13T09:43:31Z",
+      "source_id": "libp2p_releases",
       "source_ids": [
-        "science_magazine_news"
+        "libp2p_releases"
       ],
-      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism"
+      "url": "https://github.com/libp2p/go-libp2p/releases/tag/v0.46.0"
     },
     {
       "cmc_ids": [],
@@ -184,19 +180,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "d7e98dc47c824a3eee70f130",
-      "excerpt": "ESMA strengthens risk-based supervision to support simplification across the EU 16 December 2026 Simplification and Burden Reduction Supervision The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, continues to implement risk-based supervision to make supervision across the EU more focused, efficient and proportionate. Under ESMA’s Simplification and Burden Reduction agenda , this work helps supervisory authorities focus their attention and resources on the risks that pose the greatest threat to investors, orderly markets and financial stability. This approach enables supervisors to become more agile and adaptable, shifting their focus to changing risks amid current uncertainties and rapid technological developments, while preserving the effectiveness and quality of supervision. Turning principles into practice Building on the common principles developed for risk-based supervision , ESMA is now working to embed these principles in the day-to-day supervisory practices of ESMA and National Competent Authorities (NCAs). To achieve this, ESMA and NCAs are strengthening their risk-based approaches through practical exchanges, peer learning and targeted trainings. ESMA is also increasingly integrating risk-based approaches into its ",
-      "first_observed_utc": "2026-12-16T23:26:33Z",
-      "headline": "ESMA strengthens risk-based supervision to support simplification across the EU",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "2c9abb635ad5e869f07372cb",
+      "excerpt": "Throughout its billions of searches, Google’s goal has always been to train and hone its algorithms",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Friday charts: The many, many architects of AI",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-12T22:36:59Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-google-ai.png"
     },
     {
       "cmc_ids": [],
@@ -205,19 +201,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "ce2d31417d0d1088ad0e32c1",
-      "excerpt": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans 21 December 2026 CCP Simplification and Burden Reduction The European Securities and Markets Authority (ESMA) today launched a public consultation on proposed changes to the regulatory technical standards (RTS) for central counterparty (CCP) resolution colleges and the content of CCP resolution plans. The proposed amendments aim to reduce unnecessary administrative burdens, streamline procedures and make resolution planning more efficient and practical, while maintaining safeguards and crisis preparedness. Building on the practical experience gained by resolution authorities in recent years, ESMA proposes to simplify how resolution colleges make decisions and share information. The amendments would also streamline the information required in resolution plans and give authorities more flexibility to tailor resolution scenarios to the characteristics and risks of each CCP. ESMA invites all interested stakeholders to respond to this consultation paper. In particular, responses are sought from CCPs, clearing members, clients, indirect clients and authorities involved in CCP recovery and resolution. Contributions should be submitted through the consultation page by 19 February 2027 . The proposals form par",
-      "first_observed_utc": "2026-12-21T23:35:03Z",
-      "headline": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "3059538831a1e4309dc8fa17",
+      "excerpt": "The Nasdaq slipped yesterday after disappointing Q3 revenue from Oracle",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "BTC is up and L1s are down as flows turn messy again",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-12T18:00:00Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-oracle.png"
     },
     {
       "cmc_ids": [],
@@ -226,19 +222,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "b38495f524060db86d157ac0",
-      "excerpt": "New Q&As available 18 December 2026 MiFID - Secondary Markets Trade Repositories The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or updated the following questions and answer: European Market Infrastructure Regulation (EMIR) FIRDS fields 8 to 11 (1700) EMIR Trade Repositories access to authorities under points (r) and (t) of Article 81(3) (3004) EMIR reporting to TRs: how to report fields 2.14 and 2.18 of Table 2 of COMMISSION DELEGATED REGULATION (EU) 2022/1855 when ISIN is not available (3120) Deleted Q&As Markets in Financial Instruments Regulation (MiFIR) - Secondary Markets Transparency - fees (1553) Transparency - data (pre- and/or post-trade data) available free of charge 15 minutes after publication (1554) Questions and Answers section",
-      "first_observed_utc": "2026-12-18T21:09:19Z",
-      "headline": "New Q&As available",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "ce8f6a4b339781d4fc4de614",
+      "excerpt": "It’s getting harder and harder to trade crypto like the good ol’ days",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Links: Trading, valuations, and the end of crypto’s ‘golden age’",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-12T15:24:30Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-santiago.png"
     },
     {
       "cmc_ids": [],
@@ -247,19 +243,90 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "b2cbdee17fe67fe1724e8d38",
-      "excerpt": "As major lakes dry up, scientists worry about the region’s ecosystems",
-      "first_observed_utc": "2026-12-29T01:06:29Z",
-      "headline": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "a7e7e3f870adc6e13826172c",
+      "excerpt": "Lightspeed IR, launched with the Solana Foundation, aims to give allocators a single surface for diligence and communication",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Fixing crypto’s broken investor relations",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-11T20:37:17Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-lightspeed.png"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "MACRO"
+      ],
+      "event_id": "ecd6e4499d0e91db22e505bf",
+      "excerpt": "Stablecoins are no substitute for what makes the dollar dominant",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Dollar dominance can’t be manufactured",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-11T17:11:37Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-dollar-saudi.png"
+    },
+    {
+      "cmc_ids": [
+        5426
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2f9477f51c2f626cbc82ee95",
+      "excerpt": "Crypto tokens need better investor relations infrastructure; today, Blockworks solves that.",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Blockworks launches investor relations platform with Solana",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {
+        "5426": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-11T13:28:59Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/LIGHTSPEED_announcment_122505h.png"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "03fb608ccb99afe8f9ad2ada",
+      "excerpt": "How Aave V4’s liquidation engine improves efficiency and incentives over V3.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Aave V4's New Liquidation Engine",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-11T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-v4-liquidations"
     },
     {
       "cmc_ids": [],
@@ -268,19 +335,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "b1e7f850d2ec2a7ec7588753",
-      "excerpt": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority 16 December 2026 CCP International cooperation The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has signed a Memorandum of Understanding (MoU) with the International Financial Services Centres Authority (IFSCA). The MoU aims to facilitate cooperation and exchange of information on the recognition of central counterparties (CCPs) established in India and supervised by IFSCA. ESMA has previously signed MoUs with the Reserve Bank of India (RBI) in January 2026 and with the Securities and Exchange Board of India (SEBI) in September 2026. The IFSCA agreement marks the final step towards restoring access for EU clearing members to Indian CCPs. It follows more than two years of sustained engagement between ESMA and Indian authorities. This MoU is the result of close and constructive cooperation between ESMA and IFSCA and reflects ESMA’s strong commitment to international supervisory cooperation and mutual support to advance safe, resilient and open financial markets. Next steps Indian CCPs supervised by IFSCA are now able to re-apply for recognition under the European Market Infrastructure Regulation (EMIR). The establishment of coo",
-      "first_observed_utc": "2026-12-16T23:26:33Z",
-      "headline": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "7cd9e96dacc13379447e6537",
+      "excerpt": "BTC leads a broad crypto bid as ETFs post their strongest inflow in weeks",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "ETFs flash a bid, HumidiFi tokenizes",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-10T20:05:42Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-etfs.png"
     },
     {
       "cmc_ids": [],
@@ -289,19 +356,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "b17f43faaee885bf930c77e1",
-      "excerpt": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
-      "first_observed_utc": "2026-12-23T02:19:52Z",
-      "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "a68ca15816aa815a84285fb7",
+      "excerpt": "v1.9.0 Slashing UX Improvements Release Manager @ypatil12 @eigenmikem @0xClandestine Overview The Slashing UX improvement release is a tech debt-focused release that improves key parts of the Eigenlayer Core UX. This release will upgrade every core contract. The below release notes cover Core Contracts. Highlights 🚀 New Features The AllocationManager has been split into two contracts to address size limitations of the contract. The main contract handles state-mutating operations, while AllocationManagerView handles all read-only view functions. This is not a breaking change for introspection as previous introspection calls fallback to delegateCall into the AllocationManagerView contract. . For more information, see the contract architecture . The ProtocolRegistry is a new contract that stores all proxy contract addresses, global semver, and has the ability to pause the entire protocol. This contract will be deployed on all chains. Two new createOperatorSets functions (for redistributing and non redistributing operatorSets) have been added that take in a slasher address. This address is the only address that can slash an operatorSet. Changing the address is behind a ALLOCATION_CONFIGURATION_DELAY (17.5 days on mainnet). ⛔ Breaking Changes The slasher permissions are set and stored",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v1.9.0-rc.0: Slashing UX Improvements",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-10T18:38:17Z",
+      "source_id": "eigenlayer_releases",
       "source_ids": [
-        "science_magazine_news"
+        "eigenlayer_releases"
       ],
-      "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say"
+      "url": "https://github.com/Layr-Labs/eigenlayer-contracts/releases/tag/v1.9.0-rc.0"
     },
     {
       "cmc_ids": [],
@@ -310,19 +377,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "af8691825447d762b9c4f123",
-      "excerpt": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal. The appeal concerned the ESAs’ decision of 11 November 2025 to designate InterXion as a critical ICT third-party service provider for financial entities in the EU, under the Digital Operational Resilience Act (DORA). InterXion challenged its designation on several grounds, including the classification of its data centre and colocation services as ICT services under DORA, the information used to assess its criticality, and the ESAs’ calculation methodology. The Board of Appeal rejected all the grounds unanimously and upheld the ESAs’ decision in its entirety. It confirmed that Appellant’s services qualify as ICT services within the meaning of DORA, as it provides and continuously operates an essential component of the integrated systems through which ICT services are supplied. In additio",
-      "first_observed_utc": "2026-12-22T21:57:44Z",
-      "headline": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "d89b414802458bb4a38f39a9",
+      "excerpt": "Quantum teleportation could make money a physical resource again",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Beam-me-up money",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-10T15:55:35Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-beam.png"
     },
     {
       "cmc_ids": [],
@@ -331,19 +398,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "8ac41d3bb4a84a6e4ec7235e",
-      "excerpt": "New fossils out of Argentina shed light on the origin of dinos",
-      "first_observed_utc": "2026-12-24T21:59:41Z",
-      "headline": "The closest known relative of dinosaurs was a fierce nighttime hunter",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "7ea0c3ed5747fa84acf04192",
+      "excerpt": "The exchange between Kamino and Jupiter has escalated from healthy competition to a clear public dispute",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Analyzing Jup Lend vs. Kamino",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-09T21:03:44Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-kamino-jup.png"
     },
     {
       "cmc_ids": [],
@@ -352,19 +419,40 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "86f1e84c2f6cd66811d616d7",
-      "excerpt": "ESMA publishes updated guidance on MiFIR transparency requirements 21 December 2026 Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published an updated version of its Manual on pre-trade and post-trade transparency , providing additional guidance on the revised Markets in Financial Instruments Regulation (MiFIR) transparency framework for derivatives and the requirements applicable to consolidated tape providers (CTPs). The update covers several areas, including derivatives transparency, the equity consolidated tape, the aggregation of post-trade reports, and CTP input and output data. This guidance will facilitate the implementation of the revised MiFIR framework and promote consistent reporting and transparency on data across the EU. This document makes available most of the existing requirements and clarifications in one single place, contributing to ESMA's Simplification and Burden Reduction (SBR) priority. The Manual will continue to be updated on a regular basis to reflect regulatory developments and provide further clarifications where needed. Further information: Cristina Bonillo Olivares Senior Communications Officer Contact for press 21/12/2026 ESMA74-2134169708-6870 Manual on post-trade transparenc",
-      "first_observed_utc": "2026-12-21T23:35:03Z",
-      "headline": "ESMA publishes updated guidance on MiFIR transparency requirements",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "8637c8a261981efdfedc7af6",
+      "excerpt": "Crypto lags behind TradFi benchmarks, but trends in stablecoins, deposits and loans point to durable multi-year growth",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Rangebound markets, resilient onchain lending",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-09T18:38:30Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-chart.png"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3abc393136211235d5220ed1",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "The productivity bull case for almost everything",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-09T15:54:37Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-ai-productivity.png"
     },
     {
       "cmc_ids": [],
@@ -373,19 +461,44 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "7167e0572ffda05ba1f18b89",
-      "excerpt": "Minimal information offered about protracted outage raises questions and frustration",
-      "first_observed_utc": "2026-12-29T01:06:29Z",
-      "headline": "Springer Nature websites offline for days after cyberattack",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "5dc75e047cf2a6094cca703c",
+      "excerpt": "Kalshi raises a billion dollars, and Trump’s new Fed Chair pick is imminent",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Risk back on the table as crypto ETFs bounce back",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-08T15:44:01Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-hassett.png"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "42be0d2a498bd632580e35ef",
+      "excerpt": "Aave is bringing real yield, credit, and capital efficiency to the hundreds of millions of Latin Americans embracing stablecoins.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "How Aave is Powering Latin America's Stablecoin Revolution",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-08T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-latam-stablecoin-revolution"
     },
     {
       "cmc_ids": [],
@@ -394,19 +507,44 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "6c5a9be28c606b96fda0061d",
-      "excerpt": "From deepfakes to ancient dogs, these are the articles that stuck with our News editors this year",
-      "first_observed_utc": "2026-12-29T01:06:29Z",
-      "headline": "The most compelling <cite>Science</cite> News stories of 2026—as picked by our editors",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "450e2b6ebb37d7ce817ee467",
+      "excerpt": "Bad math makes headlines: real progress, a history of candlelight, and “the worst poverty analysis…ever seen”",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Illuminating progress: Is a $140K income ‘poor’?",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-05T22:29:37Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-candles2.png"
+    },
+    {
+      "cmc_ids": [
+        5426
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7e804c7f5aca80907dc8beed",
+      "excerpt": "Despite a soft market backdrop, Solana DeFi tokens showed relative strength, with Sanctum leading the pack",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Solana tokens see gains amidst weeklong crypto slump",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {
+        "5426": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-05T16:06:36Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-sol.png"
     },
     {
       "cmc_ids": [],
@@ -415,19 +553,71 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "49201e6867cde55a853fc404",
-      "excerpt": "MMF stress test parameters now available 21 December 2026 Fund Management Guidelines and Technical standards The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its 2026 update of the Guidelines on stress test scenarios for money market funds (MMFs) and launched a dedicated webpage where the annual stress test parameters are made available. From 2026, the latest parameters will be available on ESMA's website, giving MMF managers one point of access. The page includes common reference parameters for liquidity, credit risk, interest rates and exchange rates, and ESMA will continue to work with the ESRB and ECB on subsequent annual calibrations. The new approach allows the parameters to be updated annually without requiring annual revisions to the Guidelines. This follows a public consultation in which respondents supported publishing the annual calibration online instead. The 2026 adverse scenario has been calibrated to reflect increased tail risks amid prolonged geopolitical tensions and persistent energy supply disruptions. Next steps For 2026, the updated Guidelines and parameters will apply two months after the Guidelines are published in all EU official languages. For the subsequent annual calibration s , man",
-      "first_observed_utc": "2026-12-21T23:35:03Z",
-      "headline": "MMF stress test parameters now available",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "cf01063ef695cf05615bc4e9",
+      "excerpt": "Anthropic researchers report that their AI agents successfully exploited 56% of vulnerable smart contracts",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Thursday links: Prediction markets, agent hackers, quantum risks",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-04T22:41:47Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-ai-agent-1.png"
+    },
+    {
+      "cmc_ids": [
+        32196
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f8565b1a98f8708ab8bf0ceb",
+      "excerpt": "Nearly 40% of Hyperliquid’s daily active users trade through third-party frontends rather than the native UI",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Hyperliquid: The frontend wars",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {
+        "32196": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-04T20:51:50Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-hyperliquid-flywheel.png"
+    },
+    {
+      "cmc_ids": [
+        30495,
+        32196
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c2134606584dc375144dd7e2",
+      "excerpt": "The data paint a complicated picture about user activity and the Monad ecosystem",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "After Monad’s TGE, can the chain turn hype into long-term conversion?",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {
+        "30495": "FULL_NAME",
+        "32196": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-04T18:23:56Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-monad2.png"
     },
     {
       "cmc_ids": [],
@@ -436,19 +626,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "3ff3fe2de2d3f5c00ccfe16a",
-      "excerpt": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message",
-      "first_observed_utc": "2026-12-24T21:59:41Z",
-      "headline": "AI medical advice can turn dangerous when patients push back",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "48a0d482b2813e51c8ab032a",
+      "excerpt": "For new growth, crypto may need to shed tired norms like over-raising and the hoarding of investment resources",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Too funded to fail: Crypto needs a forest fire",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-04T16:07:23Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/Editorial_Image_Template.png"
     },
     {
       "cmc_ids": [],
@@ -457,19 +647,69 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "359e17eff13db735762d8c86",
-      "excerpt": "As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can follow",
-      "first_observed_utc": "2026-12-22T21:57:45Z",
-      "headline": "At world’s biggest AI conference, all eyes were on automated research",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "e63fd0261bfa776aced4e7dd",
+      "excerpt": "Devconnect Buenos Aires wrapped up as the largest Ethereum Foundation event yet, bringing together a global mix of developers, founders, creators, and curious newcomers....",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Devconnect Argentina Recap",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-04T00:00:00Z",
+      "source_id": "ethereum_blog",
       "source_ids": [
-        "science_magazine_news"
+        "ethereum_blog"
       ],
-      "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research"
+      "url": "https://blog.ethereum.org/en/2025/12/04/devconnect-arg-wrap"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "914b58e8a064e261cc2f1dd6",
+      "excerpt": "Aave Labs has entered into a strategic partnership with CoW Swap, the leading DEX aggregator and pioneer of intent-based trading.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Aave Labs Partners with CoW Swap",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-04T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-cow-swap"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "b2783f97612b447403fc9393",
+      "excerpt": "Ethereum rolls out Fusaka, setting the stage for a stronger blob fee market and renewed deflationary potential",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Ethereum’s Fusaka upgrade lands today",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-03T17:05:47Z",
+      "source_id": "blockworks_news",
+      "source_ids": [
+        "blockworks_news"
+      ],
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-eth-blobs.png"
     },
     {
       "cmc_ids": [],
@@ -478,19 +718,40 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "27dc380829c3048e97db5a8f",
-      "excerpt": "Successive governments dropped the ball on vaccination, leaving millions unprotected",
-      "first_observed_utc": "2026-12-22T21:57:45Z",
-      "headline": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "64c8beb356ee760f833f8eed",
+      "excerpt": "Futuristic DeFi is stuck inside the computer. An old idea might be its escape hatch",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "The sci-fi future of onchain assets and smart locks",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-03T16:03:42Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-smartlock.png"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "ce451cec6df28efc99786263",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "v3.0.0-mainnet-deploy",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-03T07:39:17Z",
+      "source_id": "lido_releases",
+      "source_ids": [
+        "lido_releases"
+      ],
+      "url": "https://github.com/lidofinance/core/releases/tag/v3.0.0-mainnet-deploy"
     },
     {
       "cmc_ids": [],
@@ -499,19 +760,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "26b4a8e6f2c3d00927bc0d12",
-      "excerpt": "ESMA consults on strengthening CSD default management 18 December 2026 Post Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has launched a consultation on proposed revisions to its guidelines on central securities depository (CSD) participant default rules and procedures under the Central Securities Depositories Regulation (CSDR). Default management procedures are an important safeguard for the resilience of EU securities markets. They help CSDs respond to a participant default in a predictable way, limiting potential disruptions to securities settlement. In the review, ESMA proposes to clarify the circumstances that may constitute a participant default, improve notification and communication arrangements, and strengthen the testing of default procedures, with an aim to ensure that CSDs have clear, effective and proportionate arrangements to manage participant defaults. The document also considers the application of the guidelines to Distributed Ledger Technology (DLT) settlement infrastructures. As part of ESMA’s efforts to simplify requirements and reduce unnecessary administrative burden, the consultation also seeks stakeholders’ views on potential aspects of the guidelines that could be streamlined without wea",
-      "first_observed_utc": "2026-12-18T21:09:19Z",
-      "headline": "ESMA consults on strengthening CSD default management",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "063f1d5bd393c1020d25b0dc",
+      "excerpt": "Money market indicators are flashing liquidity stress again as crypto underperforms equities",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Strategy stress, liquidity strain",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-02T17:12:19Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "esma_press"
+        "blockworks_news"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-saylor-strategy.png"
     },
     {
       "cmc_ids": [],
@@ -520,19 +781,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "1918eed5269a0660403f2dc5",
-      "excerpt": "Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Outspoken virologist who defended pandemic measures says university fired her",
-      "last_observed_utc": "2026-12-29T01:06:29Z",
+      "event_id": "e8e73b27d5b92c1dc637ea78",
+      "excerpt": "From passageways to penumbras: a history of private life",
+      "first_observed_utc": "2026-11-13T07:10:48Z",
+      "headline": "Privacy is not a ‘natural’ right — it’s an invention",
+      "last_observed_utc": "2026-12-29T22:43:17Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "science_magazine_news",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-02T15:01:15Z",
+      "source_id": "blockworks_news",
       "source_ids": [
-        "science_magazine_news"
+        "blockworks_news"
       ],
-      "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her"
+      "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-privacy.png"
     },
     {
       "cmc_ids": [],
@@ -541,19 +802,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "0d7a4e9e7fd3495fe37760c5",
-      "excerpt": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close 23 December 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter , covering key activities and publications from November and December 2026. This edition opens with a seasonal message from ESMA and highlights the appointment of Jimmy Kvarnström as ESMA’s Vice-Chair . Mr Kvarnström, Executive Director of Markets at the Swedish Financial Supervisory Authority, began his two-and-a-half-year term on 16 December 2026. Top news highlights include the authorisation of fairCT as the Consolidated Tape Provider for bonds , marking an important step towards more efficient and integrated EU capital markets; ESMA’s work to strengthen risk-based supervision , supporting simplification and more proportionate supervision across the EU; and the designation of 19 critical ICT third-party service providers under the 2026 Digital Operational Resilience Act (DORA) designation process. Other key publications featured in this edition include: ESMA’s assessment of the structure of EU equity markets , the launch of a Common Supervisory Action on the use of artificial intelligence in inv",
-      "first_observed_utc": "2026-12-23T21:56:36Z",
-      "headline": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "2b72c4166851ebae67b6befb",
+      "excerpt": "Q3 2025 brought an exciting wave of innovation and community energy! Explore the projects we funded this quarter and the work they’re advancing:...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Allocation Update - Q3 2025",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-12-02T00:00:00Z",
+      "source_id": "ethereum_blog",
       "source_ids": [
-        "esma_press"
+        "ethereum_blog"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close"
+      "url": "https://blog.ethereum.org/en/2025/12/02/allocation-q3-25"
     },
     {
       "cmc_ids": [],
@@ -562,19 +823,941 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "0c5119661cad185c24623337",
-      "excerpt": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process 16 December 2026 Digital Finance and Innovation Joint Committee The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA). A total of 19 CTPPs are identified as critical to the activities of financial entities in the European Union. These critical providers are: Accenture plc Amazon Web Services EMEA Sarl Bloomberg L.P. Capgemini SE Colt Technology Services Deutsche Telekom AG Digital Realty Trust L.P. Equinix (EMEA) B.V. Fidelity National Information Services, Inc. Google Cloud EMEA Limited International Business Machines Corporation (IBM) Kyndryl Inc. LSEG Data and Risk Limited Microsoft Ireland Operations Limited NTT DATA Inc. Oracle EMEA Holdings Limited Orange SA SAP SE Tata Consultancy Services Limited The 19 CTPPs will be subject to the oversight of the ESA’s Joint DORA Oversight, with the EBA being the Lead Overseer. This is the second annual designation in application of DORA. Compared to the 2025 designation, two adjustments have been made to better reflect the scope of the CTPP activities in the EU financial sector: ",
-      "first_observed_utc": "2026-12-16T23:26:33Z",
-      "headline": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-      "last_observed_utc": "2026-12-29T01:06:28Z",
+      "event_id": "c83b322a29d50b976cd3dce4",
+      "excerpt": "⚠️ Not ready for production usage ⚠️ WIP protocol implementation for the future Lido V3 upgrade Design doc: https://hackmd.io/@lido/stVaults-design What's Changed fix(v3): Audit fixes 11 by @failingtwice in #1557 fix(v3): Audit fixes 12 by @folkyatina in #1568 What's Changed feat: remove role grants from agent by @failingtwice in #1558 feat: update mainnet upgrade params by @failingtwice in #1559 feat: Hood testnet patch 3 by @tamtamchik in #1556 feat: add time constraints for vote execution by @failingtwice in #1573 fix: change tier restriction by @folkyatina in #1561 fix: minting fees in one call during oracle report by @folkyatina in #1567 fix: safe downcasting for share limit by @folkyatina in #1566 chore: fix voting items numeration by @dry914 in #1569 chore: update V3 deploy script by @failingtwice in #1564 chore: Hoodi tests by @folkyatina in #1520 Full Changelog : v3.0.0-rc.4...v3.0.0-rc.5",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "v3.0.0-rc.5",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
       "match_methods": {},
-      "published_time_status": "UNKNOWN",
-      "published_utc": null,
-      "source_id": "esma_press",
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-27T15:24:24Z",
+      "source_id": "lido_releases",
       "source_ids": [
-        "esma_press"
+        "lido_releases"
       ],
-      "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their"
+      "url": "https://github.com/lidofinance/core/releases/tag/v3.0.0-rc.5"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "8b1e31f0572e58ff1f1aca9a",
+      "excerpt": "Aave V4 testnet is now live with public code review and Aave Pro developer preview available for testing.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Aave V4 Public Testnet and Code Release",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-19T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-v4-public-testnet-and-code-release"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f45073c8ebe883fe483cbbcb",
+      "excerpt": "Disclaimer: The following blog is a proposal from the Account Abstraction team. Content may not imply consensus views, and the EF is a broad organization that includes a healthy diversity of opinion across Protocol and beyond that together strengthen Ethereum. Since the early days of Ethereum, the promise has...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Making Ethereum Feel Like One Chain Again",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-18T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/11/18/eil"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "92e10694d629eb386359aee1",
+      "excerpt": "Aave App offers higher rates with real-time compounding and flexible withdrawals.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Introducing Aave App: A Smarter Way to Save",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-17T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/introducing-aave-app-smarter-way-to-save"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c63ab2dab4f70349915debc1",
+      "excerpt": "Ethereum’s weekly All Core Developer calls are a lot to keep up with, so this \"Checkpoint\" series aims for high-level updates roughly every 4-6 weeks, depending on what’s happening in core development. See the previous update here. If you enjoy reading core development updates, y...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Checkpoint #7: Nov 2025",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-15T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/11/15/checkpoint-7"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "ced952f830d8abd23ce12c42",
+      "excerpt": "Aave Labs subsidiary Push Virtual Assets Ireland Limited has secured MiCAR authorisation from the Central Bank of Ireland, enabling regulated, zero-fee stablecoin on and off-ramping for GHO and other stablecoins across the EEA.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Push by Aave Labs Gains MiCAR Approval to Enable Zero Fee Stablecoin Onramping",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-13T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-micar-approval"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0b42574d8ced2f1cb5de20bd",
+      "excerpt": "",
+      "first_observed_utc": "2026-11-12T20:05:47Z",
+      "headline": "v3.0.0-audit-11.5",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-12T10:01:33Z",
+      "source_id": "lido_releases",
+      "source_ids": [
+        "lido_releases"
+      ],
+      "url": "https://github.com/lidofinance/core/releases/tag/v3.0.0-audit-11.5"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DEFI_ACTIVITY"
+      ],
+      "event_id": "f318a6de6b4c42a0e75ab287",
+      "excerpt": "How Fed policy shifts affect DeFi markets and why Aave is uniquely positioned in the current monetary easing cycle.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Why DeFi Rates will Overtake TradFi",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-11T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/building-resilient-yields-beyond-fed-policy"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "INSTITUTIONAL_FLOW"
+      ],
+      "event_id": "e229309d3b831e83867a6aaf",
+      "excerpt": "The Aave Horizon RWA market integrates VanEck's VBILL as productive collateral for institutional lending.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Aave Horizon Supports VanEck's Tokenized Treasury Fund VBILL",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-06T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/horizon-vaneck-vbill"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "a09e91fa43a160954b452cd5",
+      "excerpt": "Fusaka follows this year's Pectra upgrade, representing a major step forward in Ethereum's scaling roadmap that improves L1 performance, increases blob throughput, and enhances user experience. The Fusaka network upgrade is scheduled to activate on the Ethereum mainnet at slot 13,164,544 (December 3, 2025, 21:49:11 UTC). Fusaka also introduces...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Fusaka Mainnet Announcement",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-06T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/11/06/fusaka-mainnet-announcement"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "255e3aa11cbdb1173e60515e",
+      "excerpt": "In two weeks, we open the doors to the first-ever Ethereum World’s Fair at La Rural in Buenos Aires. This year isn’t about someday. It’s about now. On Ethereum today you can pay, play, vote, save, borrow, lend, and chat, all onchain — and at Devconnect you’ll experience that...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "2 weeks to Devconnect: Everything you need to know",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-04T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/11/04/devconnect-arg"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "73aa4c6bdfdc57ccd0e8c3cd",
+      "excerpt": "Over the past few years, the Ethereum ecosystem has grown in depth, diversity, and maturity. Builders and communities worldwide have pushed the boundaries of what’s possible, creating new tools, protocols, and public goods that strengthen the network as a whole. As the ecosystem grows, our approach to supporting it must...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Unveiling ESP's New Grants Program",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-11-03T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/11/03/new-esp-grants"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "49058fde4039a517cebf783c",
+      "excerpt": "Bug fixes AccountERC7579 : Prevent revert in isModuleInstalled for fallback modules when additionalContext has fewer than 4 bytes. The function now returns false instead of reverting, ensuring ERC-7579 compliance. ( #5961 ) ERC165Checker : Ensure the supportsERC165 function returns false if the target reverts during the supportsInterface(0xffffffff) call. ( #5810 ) Breaking changes Account : Add signature argument to the internal _validateUserOp function for custom signature handling logic. Developers overriding it must now provide the signature from the user operation (i.e. userOp.signature ) to keep compatibility. ( #5976 ) AccountERC7579 : Installing and uninstalling fallback modules now require the corresponding initData and deInitData arguments to be at least 4 bytes long (matching the selector to which the fallback module is registered). It now reverts with ERC7579CannotDecodeFallbackData instead of treating the missing bytes as 0x00 . ( #5974 ) ERC6909 and its extensions ( ERC6909ContentURI , ERC6909Metadata and ERC6909TokenSupply ) are no longer marked as draft since EIP-6909 is now final. Developers must update the import paths. Contracts behavior is not modified. ( #5929 ) SignerERC7702 is renamed as SignerEIP7702 . Imports and inheritance must be updated to that new na",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v5.5.0",
+      "last_observed_utc": "2026-12-29T22:43:15Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-31T14:46:02Z",
+      "source_id": "openzeppelin_releases",
+      "source_ids": [
+        "openzeppelin_releases"
+      ],
+      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.5.0"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "50e6feb9136d8bbc7bee7e51",
+      "excerpt": "Aave Labs expands its consumer-focused DeFi strategy.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Aave Labs Acquires Stable Finance",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-23T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/stable-acquire"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ddcf9caf7e3bb2d491ec5a70",
+      "excerpt": "How Aave V4's Hub and Spoke architecture addresses DeFi liquidity fragmentation through unified liquidity hubs.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Aave V4 and the Unified Liquidity Thesis",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-21T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/aave-v4-unified-liquidity-thesis"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5ba8a26166d96e42ba3d755e",
+      "excerpt": "Starting with the upcoming Fusaka hard fork, EIP-7825 introduces a per-transaction gas limit cap of 2²⁴ (≈ 16.78 million gas). This change is already live on Holesky and Sepolia, and will activate on mainnet with Fusaka. Developers and users who rely on very large transactions should verify that...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Fusaka Update – Transaction Gas Limit Cap arrives with EIP-7825",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-21T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/21/fusaka-gascap-update"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c23b1b530d1f3d300da84a97",
+      "excerpt": "v3.1.3 Release Notes - October 18, 2025 Improvements and Fixes The commit 77db242 removed sampleconfig/msp from the orderer docker image, and as a result orderers deployed with docker built from the image failed to run due to a mounting error. Fixed by explicitly adding the config files in commit bbd9ca7 . Dependencies Fabric v3.1.3 has been tested with the following dependencies: Go 1.25.2 CouchDB v3.4.2 Fabric docker images on docker.io and ghcr.io utilize Ubuntu 24.04. Changes and Removals See the v3.0.0 release notes for changes and removals between Fabric v2.x and Fabric v3.x. Deprecated features Block dissemination via gossip is deprecated and may be removed Block dissemination via gossip is deprecated and may be removed in a future release. Fabric peers can be configured to receive blocks directly from an ordering service node, and not gossip blocks, by using the following configuration: peer.gossip.orgLeader: true peer.gossip.useLeaderElection: false peer.gossip.state.enabled: false peer.deliveryclient.blockGossipEnabled: false",
+      "first_observed_utc": "2026-11-12T20:05:46Z",
+      "headline": "v3.1.3",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-18T15:13:47Z",
+      "source_id": "hyperledger_fabric_releases",
+      "source_ids": [
+        "hyperledger_fabric_releases"
+      ],
+      "url": "https://github.com/hyperledger/fabric/releases/tag/v3.1.3"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f5a1b5122533d962c227eca7",
+      "excerpt": "tl;dr: Over the last couple of days, some L2s noticed that their deployments on Sepolia didn't work properly anymore. This is due to EIP-7594 which changes the format for proofs. In anticipation of Fusaka, we urge all blob originators to update their software to create Cell Proofs instead of blob...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Fusaka Update - Information for Blob users",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-15T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/15/fusaka-blob-update"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "49de9454f2b41126ed7e3eb1",
+      "excerpt": "Security patch: Patch comet bft to include security advisory GHSA-hrhf-2vcr-ghch",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v6.0.3",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-14T17:06:59Z",
+      "source_id": "cronos_releases",
+      "source_ids": [
+        "cronos_releases"
+      ],
+      "url": "https://github.com/crypto-org-chain/chain-main/releases/tag/v6.0.3"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3faf8b525a7f1cb1d24699a7",
+      "excerpt": "The Ethereum Foundation has opened applications for the 2026 Internship Program: a paid, full-time opportunity to work directly with teams advancing the Ethereum protocol and ecosystem. Interns will join EF teams for 12 weeks over the summer, contributing to active R&D and ecosystem-oriented projects across a wide range of...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Announcing the 2026 EF Internship",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-14T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/14/internship-2026"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "df270600c1faa3d800d36648",
+      "excerpt": "v2.5.14 Release Notes - October 13, 2025 v2.5.14 updates code dependencies. Dependencies Fabric v2.5.14 has been tested with the following dependencies: Go 1.25.2 CouchDB v3.4.2 Go dependencies have also been updated. Fabric docker images on Docker Hub and GitHub Container Registry utilize Ubuntu 22.04. Deprecations (existing) Ordering service system channel is deprecated v2.3 introduced the ability to manage an ordering service without a system channel. Managing an ordering service without a system channel has privacy, scalability, and operational benefits. The use of a system channel is deprecated and may be removed in a future release. For information about removal of the system channel, see the Create a channel without system channel documentation . FAB-15754: The 'Solo' consensus type is deprecated. The 'Solo' consensus type has always been marked non-production and should be in use only in test environments; however, for compatibility it is still available, but may be removed entirely in a future release. FAB-16408: The 'Kafka' consensus type is deprecated. The 'Raft' consensus type was introduced in v1.4.1 and has become the preferred production consensus type. There is a documented and tested migration path from Kafka to Raft, and existing users should migrate to the newe",
+      "first_observed_utc": "2026-11-12T20:05:46Z",
+      "headline": "v2.5.14",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-13T09:40:33Z",
+      "source_id": "hyperledger_fabric_releases",
+      "source_ids": [
+        "hyperledger_fabric_releases"
+      ],
+      "url": "https://github.com/hyperledger/fabric/releases/tag/v2.5.14"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "55cf8cfd50648f01a3154d54",
+      "excerpt": "v3.1.2 Release Notes - October 13, 2025 Improvements and Fixes Config update can now be submitted through the channel participation API via a PUT that sends the config update as a multipart/form-data to /participation/v1/channels. The osnadmin tool has been updated accordingly, both contributions from @pfi79 . The channel participation API can now be used to fetch blocks, courtesy of @pfi79 . BFT orderers can now have their enrollment certificates rotated without requiring a config update as long as the public keys remain the same. Feature contributed by @dviejokfs . TLS Timeshift has been added to the channel participation API, implemented by @pfi79 . Dependencies Fabric v3.1.2 has been tested with the following dependencies: Go 1.25.2 CouchDB v3.4.2 Fabric docker images on docker.io and ghcr.io utilize Ubuntu 24.04. Changes and Removals See the v3.0.0 release notes for changes and removals between Fabric v2.x and Fabric v3.x. Deprecated features Block dissemination via gossip is deprecated and may be removed Block dissemination via gossip is deprecated and may be removed in a future release. Fabric peers can be configured to receive blocks directly from an ordering service node, and not gossip blocks, by using the following configuration: peer.gossip.orgLeader: true peer.gossip",
+      "first_observed_utc": "2026-11-12T20:05:46Z",
+      "headline": "v3.1.2",
+      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-13T09:35:24Z",
+      "source_id": "hyperledger_fabric_releases",
+      "source_ids": [
+        "hyperledger_fabric_releases"
+      ],
+      "url": "https://github.com/hyperledger/fabric/releases/tag/v3.1.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a61604e5b54f26b1a586f7ad",
+      "excerpt": "Bug fixes AccountERC7579 : Prevent revert in isModuleInstalled for fallback modules when additionalContext has fewer than 4 bytes. The function now returns false instead of reverting, ensuring ERC-7579 compliance. ( #5961 ) Breaking changes Account : Add signature argument to the internal _validateUserOp function for custom signature handling logic. Developers overriding it must now provide the signature from the user operation (i.e. userOp.signature ) to keep compatibility. ( #5976 ) AccountERC7579 : Installing and uninstalling fallback modules now require the corresponding initData and deInitData arguments to be at least 4 bytes long (matching the selector to which the fallback module is registered). It now reverts with ERC7579CannotDecodeFallbackData instead of treating the missing bytes as 0x00 . ( #5974 ) Changes by category Utils Arrays : Add slice and splice functions for value types ( uint256[] , bytes32[] , address[] ). ( #5983 )",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v5.5.0-rc.1",
+      "last_observed_utc": "2026-12-29T22:43:15Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-10T13:31:41Z",
+      "source_id": "openzeppelin_releases",
+      "source_ids": [
+        "openzeppelin_releases"
+      ],
+      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.5.0-rc.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DERIVATIVES"
+      ],
+      "event_id": "aa3502ce5ef15dab0badf8d8",
+      "excerpt": "The Funding Coordination team is excited to announce a joint initiative with Keyring Network that introduces a new approach to impact funding in the Ethereum ecosystem....",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Supporting privacy with new funding mechanisms",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-09T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/09/new-funding-mechanisms"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0e794d82dfa9cafd76451cfc",
+      "excerpt": "Privacy is the freedom to choose what you share, when you share it, and who you share it with. We all take this for granted in daily life: closing the door to a room, casting a secret ballot, or speaking privately with a friend. But online and onchain, these protections...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "The Ethereum Foundation’s Commitment to Privacy",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-08T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/08/privacy-commitment"
+    },
+    {
+      "cmc_ids": [
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DEFI_ACTIVITY"
+      ],
+      "event_id": "668fa03af605408d0fcc2925",
+      "excerpt": "Bootstrapping new markets with Aave V4's Hub and Spoke Architecture.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "How V4 Turns Aave Into DeFi's Operating System",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-07T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/defi-os"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "510540dc18a3670a26a69362",
+      "excerpt": "Notable changes Network Upgrade 6.1 The mainnet activation of the NU6.1 network upgrade is supported by the 6.10.0 release, with an activation height of 3146400, which should occur on approximately November 23, 2025. Please upgrade to this release, or any subsequent release, in order to follow the NU6.1 network upgrade. The following ZIPs are being deployed as part of this upgrade: ZIP 271: Deferred Dev Fund Lockbox Disbursement ZIP 1016: Community and Coinholder Funding Model (partially) In order to help the ecosystem prepare for the mainnet activation, NU6.1 has already been activated on the Zcash testnet. Any node version 6.3.0 or higher, including this release, supports the NU6 activation on testnet. Changelog Kris Nuttycombe (4): Postpone dependency updates for the v6.10.0 release. Set RELEASE_TO_DEPRECATION_WEEKS back to 16 weeks. make-release.py: Versioning changes for 6.10.0. make-release.py: Updated manpages for 6.10.0. y4ssi (2): Update Dockerfile - entrypoint.sh Update release-process.md",
+      "first_observed_utc": "2026-11-12T20:05:45Z",
+      "headline": "v6.10.0",
+      "last_observed_utc": "2026-12-29T22:43:07Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-04T03:44:38Z",
+      "source_id": "zcash_releases",
+      "source_ids": [
+        "zcash_releases"
+      ],
+      "url": "https://github.com/zcash/zcash/releases/tag/v6.10.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "DEFI_ACTIVITY"
+      ],
+      "event_id": "d8afbd99b13878c491f0dfbb",
+      "excerpt": "How Aave Is Powering Embedded DeFi for Fintechs.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "DeFi for Fintechs",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-01T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/embedded-defi"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b13e917b20d765d4fa958086",
+      "excerpt": "Today we are proud to announce a new leadership structure for privacy-related efforts at the Ethereum Foundation: Igor Barinov joins as coordinator of Privacy @ EF, guiding strategy and alignment across privacy-focused efforts including PSE and more. Igor has over a decade of experience in the Ethereum ecosystem as...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Privacy Cluster Leadership Announcement",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-01T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/01/privacy-cluster-leads"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "19a83ec72bd184b3d1d4790c",
+      "excerpt": "Ethereum’s weekly All Core Developer calls are a lot to keep up with, so this \"Checkpoint\" series aims for high-level updates roughly every 4-5 weeks, depending on what’s happening in core development. See the previous update here....",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Checkpoint #6: Oct 2025",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-10-01T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/10/01/checkpoint-6"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ab5dff0ea2bab471c9637cc1",
+      "excerpt": "Bug fixes ERC165Checker : Ensure the supportsERC165 function returns false if the target reverts during the supportsInterface(0xffffffff) call. ( #5810 ) Breaking changes ERC6909 and its extensions ( ERC6909ContentURI , ERC6909Metadata and ERC6909TokenSupply ) are no longer marked as draft since EIP-6909 is now final. Developers must update the import paths. Contracts behavior is not modified. ( #5929 ) SignerERC7702 is renamed as SignerEIP7702 . Imports and inheritance must be updated to that new name and path. Behavior is unmodified. ( #5932 ) ERC721Holder , ERC1155Holder , ReentrancyGuard and ReentrancyGuardTransient are flagged as stateless and are no longer transpiled. Developers using their upgradeable variants from @openzeppelin/contracts-upgradeable must update their imports to use the equivalent version available in @openzeppelin/contracts . ( #5944 , #5942 ) Update minimum pragma to 0.8.24 in Votes , VotesExtended , ERC20Votes , Strings , ERC1155URIStorage , MessageHashUtils , ERC721URIStorage , ERC721Votes , ERC721Wrapper , ERC721Burnable , ERC721Consecutive , ERC721Enumerable , ERC721Pausable , ERC721Royalty , ERC721Wrapper , EIP712 , ERC4626 and ERC7739 . ( #5726 ) Deprecation Initializable and UUPSUpgradeable are no longer transpiled. An alias is present in the @ope",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v5.5.0-rc.0",
+      "last_observed_utc": "2026-12-29T22:43:15Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-26T13:38:18Z",
+      "source_id": "openzeppelin_releases",
+      "source_ids": [
+        "openzeppelin_releases"
+      ],
+      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.5.0-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "e0171ae0ceaeddf2a6b7aa6a",
+      "excerpt": "Fusaka follows this year's Pectra upgrade, representing a major step forward in Ethereum's scaling roadmap by introducing PeerDAS and key improvements that enhance blob throughput, L1 performance, and user experience. This post announces the testnet activation schedule for the first three testnets, beginning with Holesky at slot 5,283,840 (October...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Fusaka Testnet Announcement",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-26T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/09/26/fusaka-testnet-announcement"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "eaa34c6cded637f2d44602e5",
+      "excerpt": "v1.8.1 MultiChain Hourglass Combined Release Manager @ypatil12 @eigenmikem @0xrajath Multichain The multichain release enables AVSs to launch their services and make verified Operator outputs available on any EVM chain, meeting their customers where they are. AVSs can specify custom operator weights to be transported to any destination chain. The release has 3 components: Core Contracts AVS Contracts Offchain Infrastructure The below release notes cover Core Contracts. For more information on the end to end protocol, see our docs and ELIP-008 . Highlights This multichain release only introduces new standards and contracts. As a result, there are no breaking changes or deprecations. 🚀 New Features – Highlight major new functionality Source-Chain Contracts KeyRegistrar : Manages cryptographic keys for operators across different operator sets. It supports both ECDSA and BN254 key types and ensures global uniqueness of keys across all operator sets CrossChainRegistry : Enables AVSs to register to have their operator stakes transported to supported destination chains ReleaseManager : Provides a standardized way for AVSs to publish software artifacts (binaries, docker images, etc.) that operators in their operator sets should upgrade to by specified deadlines Destination Chain Contract",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v1.8.1: Multichain and Hourglass",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-24T19:35:22Z",
+      "source_id": "eigenlayer_releases",
+      "source_ids": [
+        "eigenlayer_releases"
+      ],
+      "url": "https://github.com/Layr-Labs/eigenlayer-contracts/releases/tag/v1.8.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ab129474fefd039a7f2e4348",
+      "excerpt": "Bug fixes: Fix for apphash missmatch during v6 upgrade",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v6.0.2",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-18T09:00:28Z",
+      "source_id": "cronos_releases",
+      "source_ids": [
+        "cronos_releases"
+      ],
+      "url": "https://github.com/crypto-org-chain/chain-main/releases/tag/v6.0.2"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2714ce94789f419376b29610",
+      "excerpt": "World’s Fairs have historically showcased the biggest innovations of their time like telephones, televisions, photography, and light bulbs. In this spirit, Ethereum gets its own World’s Fair this November in Buenos Aires. A week where the ecosystem doesn’t just talk about innovation, but showcases what’s being built now, and what’s...",
+      "first_observed_utc": "2026-11-13T07:06:56Z",
+      "headline": "Announcing the districts of the Ethereum World’s Fair",
+      "last_observed_utc": "2026-12-29T22:43:03Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-18T00:00:00Z",
+      "source_id": "ethereum_blog",
+      "source_ids": [
+        "ethereum_blog"
+      ],
+      "url": "https://blog.ethereum.org/en/2025/09/18/ethereum-worlds-fair"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c39766317e842bdb7b88f944",
+      "excerpt": "A Smarter Way to Borrow and Access Wealth.",
+      "first_observed_utc": "2026-11-13T07:07:03Z",
+      "headline": "Crypto-backed Loans",
+      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-17T00:00:00Z",
+      "source_id": "aave_blog",
+      "source_ids": [
+        "aave_blog"
+      ],
+      "url": "https://aave.com/blog/crypto-backed-loans"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0a87976fac9173fdbf1f1c2d",
+      "excerpt": "Much has been written about xAI’s Colossus 1. The Memphis build belongs in the history books: the largest AI training cluster, erected from scratch in 122 days. With roughly 200,000 H100/H200s and ~30,000 GB200 NVL72, it remains, today, the largest fully operational, single-coherent cluster (setting apart Google, master of multi-datacenter-training ). However, Colossus 1’s ~300 MW looks modest next to the Gigawatt-scale clusters under construction by OpenAI , Meta and Anthropic . Their hyperscaler partners are happy to leverage their balance sheet and win the market by throwing dollars at it. Was xAI’s prowess a one-time wonder? Today we will publicize some data from our industry leading datacenter model over the last year that is accessible to clients. This is the our same proprietary data that called the Oracle deals many months ahead of the announcement. Source: SemiAnalysis Datacenter Industry Model – note: there is a lag between Datacenter operational and GPUs operational – Google and exact figures available in model Short answer: no . xAI is still squarely in the frontier-AI race and is positioned to leapfrog most rivals again on compute. By our estimates, its total datacenter capacity for a single training cluster will surpass Meta Superintelligence and Anthropic by Q3 202",
+      "first_observed_utc": "2026-11-13T07:10:49Z",
+      "headline": "xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-16T17:38:01Z",
+      "source_id": "semianalysis_news",
+      "source_ids": [
+        "semianalysis_news"
+      ],
+      "url": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "39dede70e4359ce8c875380a",
+      "excerpt": "Nvidia announced the Rubin CPX, a solution that is specifically designed to be optimized for the prefill phase, with the single-die Rubin CPX heavily emphasizing compute FLOPS over memory bandwidth. This is a game changer for inference, and its significance is surpassed only by the March 2024 announcement of the GB200 NVL72 Oberon rack-scale form factor. Only with hardware specialized to the very different phases of inference, prefill and decode, can disaggregated serving achieve its full potential. As a result, the rack system design gap between Nvidia and its competitors has become canyon-sized. AMD and custom silicon competitors may have made a small step forward in emulating Nvidia’s 72-GPU rack scale design, but Nvidia has just made another Giant Leap, again leaving competitors very distant objects in the rear-view mirror. AMD and ASIC providers have already been investing heavily to catch up in terms of their own rack-scale solutions. AMD in particular has been working tirelessly to improve their software stack to try to close the gap with Nvidia, but now everyone will needs to redouble their investments yet again as they will have to develop their own prefill chips, delaying further the timeframe with which they can close this gap. With this announcement, all of Nvidia’s c",
+      "first_observed_utc": "2026-11-13T07:10:49Z",
+      "headline": "Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack",
+      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-10T19:57:18Z",
+      "source_id": "semianalysis_news",
+      "source_ids": [
+        "semianalysis_news"
+      ],
+      "url": "https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "215c0fa19184f6916fa17295",
+      "excerpt": "What's Changed add DefaultReverseResolver , ETHReverseResolver , redesign ChainReverseResolver by @adraffy in #432 feat: new controller by @TateB in #438 feature(crosschain resolver): simplify reverse resolver by @TateB in #379 fix: controller updates by @TateB in #450 Add IFeatureSupporter and resolve(multicall) support by @adraffy in #451 Refactor BytesUtils and other tests by @adraffy in #457 Add RegistryUtils by @adraffy in #462 Make IDNSGateway Importable by @adraffy in #463 NameCoder Helpers by @adraffy in #459 Add GatewayProvider by @adraffy in #465 deploy(mainnet/l2): L2ReverseRegistrar by @TateB in #454 Change GatewayProvider to OZv5 by @adraffy in #468 Full Changelog : v1.5.2...v1.6.0",
+      "first_observed_utc": "2026-11-13T07:07:07Z",
+      "headline": "v1.6.0",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-10T06:02:14Z",
+      "source_id": "ens_releases",
+      "source_ids": [
+        "ens_releases"
+      ],
+      "url": "https://github.com/ensdomains/ens-contracts/releases/tag/v1.6.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c0da98a13ede87818a31e79c",
+      "excerpt": "Compute is the lifeblood of AI. He who controls the spice controls the universe the compute will control the production of tokens and reap the benefits of AI. Without compute you do not have a seat at the table. The United States technology community is all in on compute and AI as the next platform and is now adding compute at a staggering pace. There is competition, and it not only comes from companies but from countries , and the US government has placed a series of export controls to limit China’s rising compute. Today the US controls and is the undisputed leader in compute with more than 70% of the worlds deployed FLOPs . One way to stay ahead is to keep going full steam while hindering your competition. Limiting your competitor nation state from compute, which will limit them from intelligence, is the current policy to stay ahead in the AI race. These moves have led to backlash, including with China cutting rare earth minerals and magnets off from the US. Secretary of Commerce Howard Lutnick says the resumption of Nvidia GPU sales to China were required to restart China’s shipments of their linchpin supply chain materials. But constraints have also led to adaptation, and Chinese companies have adapted. High batch sizes and disaggregated serving are but two examples. Despite ",
+      "first_observed_utc": "2026-11-13T07:10:49Z",
+      "headline": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
+      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-08T09:54:57Z",
+      "source_id": "semianalysis_news",
+      "source_ids": [
+        "semianalysis_news"
+      ],
+      "url": "https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1781bd9cd79fac1c21a3c520",
+      "excerpt": "Updates bindings to remove merge conflicts on EigenPod.abi Full Changelog : v1.6.1...v1.6.2",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v1.6.2",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-05T15:55:24Z",
+      "source_id": "eigenlayer_releases",
+      "source_ids": [
+        "eigenlayer_releases"
+      ],
+      "url": "https://github.com/Layr-Labs/eigenlayer-contracts/releases/tag/v1.6.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9d3e1b416c90ac337ad7a99d",
+      "excerpt": "Two-and-a-half years ago, we flagged a looming “cloud crisis” at AWS . Today, the evidence has mounted. AWS is the crown jewel of the Amazon empire, generating ~60% of group profits, and dominating the lucrative Cloud Computing market. But it struggles to translate this strength into the new GPU/XPU Cloud era. Microsoft Azure now leads the market on quarterly new cloud revenue, and the gap between Google Cloud and AWS has materially narrowed especially with Google’s big moves on the TPU that we’ve been posting about for over a month . Markets have noticed. Year-to-date, Amazon is the clear laggard among the four tech-and-AI titans as investors mark down the company most for losing momentum in AI. Source: SemiAnalysis Core Research , company filings Today, SemiAnalysis is back with another out-of-consensus call. While the market overplays the Cloud Crisis theme, we call for an AWS AI Resurgence. We laid out our thesis a month ago to our Core Research subscribers , forecasting an upcoming acceleration beyond 20% year-over-year growth by the end of 2025. Source: SemiAnalysis Core Research Subscribe to get notified of all SemiAnalysis articles Log in or Subscribe By subscribing, you agree to the Privacy Policy and Terms and Conditions . Amazon’s savior has a name: Anthropic. The star",
+      "first_observed_utc": "2026-11-13T07:10:49Z",
+      "headline": "Amazon’s AI Resurgence: AWS & Anthropic’s Multi-Gigawatt Trainium Expansion",
+      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-09-03T20:55:46Z",
+      "source_id": "semianalysis_news",
+      "source_ids": [
+        "semianalysis_news"
+      ],
+      "url": "https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "db4452af0b38311990e9d191",
+      "excerpt": "v1.6.1 Electra Timing Fix Fixes a bug on EigenPods regarding partial withdrawals for Electra. Please read the explainer for a detailed description of the bug. No action is needed and no customer funds are at risk. Release Manager @ypatil12 @nadir-akhtar @gpsanant @antojoseph Highlights 🐛 Bug Fixes Update the EigenPod.requestWithdrawal function to ensure that validators are pointed to the pod, matching the behavior of requestConsolidation 🔧 Improvements Update the EigenPod.verifyWithdrawalCredentials function to only accept beaconTimestamps that are after the latestCheckpointTimestamp . This enables the eigenpod state machine to be easier to be reasoned about Full Changelog : v1.6.0...v1.6.1",
+      "first_observed_utc": "2026-11-13T07:07:08Z",
+      "headline": "v1.6.1",
+      "last_observed_utc": "2026-12-29T22:43:14Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2025-08-29T17:47:04Z",
+      "source_id": "eigenlayer_releases",
+      "source_ids": [
+        "eigenlayer_releases"
+      ],
+      "url": "https://github.com/Layr-Labs/eigenlayer-contracts/releases/tag/v1.6.1"
     }
   ]
 }
