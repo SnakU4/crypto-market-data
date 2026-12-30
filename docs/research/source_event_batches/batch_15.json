@@ -1,6 +1,1081 @@
 {
-  "capture_utc": "2026-12-30T03:31:40Z",
+  "capture_utc": "2026-12-30T23:17:27Z",
   "events": [
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "44e665a4bced68041be20989",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-24T21:59:23Z",
+      "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "last_observed_utc": "2026-12-30T23:17:28Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T07:00:00Z",
+      "source_id": "ecb_press",
+      "source_ids": [
+        "ecb_press"
+      ],
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c692c743131067af7cf3ad1f",
+      "excerpt": "Pull request: Add ERC: Token-Agnostic Credential Verification by hcchen-bankoftaiwan · Pull Request #2419 · ethereum/ERCs · GitHub What this proposes A credential verification layer that works alongside any token without modifying it. It is aimed at financial applications such as liquidity pools, lending markets and vaults, which can reuse identity checks already performed by regulated institutions to verify their counterparties on-chain. It also serves merchants that accept payment in a token. It specifies three interfaces: Credential Registry : records non-transferable credentials that issuers bind to accounts with the account holder’s signed consent. Issuer List Registry : holds lists of trusted issuers, and each list is maintained by a governor. Policy Engine : lets an application define a profile, and exposes a single call, verify(account, profileId) , that an application uses to decide whether to interact with an account. Verification does not depend on any token contract. Each application chooses whether to apply it, and applications that do not are unaffected. Why When regulated institutions such as banks take part in on-chain financial applications, for example by putting funds into a liquidity pool, a lending market or a vault, they need to know that the other participa",
+      "first_observed_utc": "2026-12-25T21:57:33Z",
+      "headline": "ERC-8582: Token-Agnostic Credential Verification",
+      "last_observed_utc": "2026-12-30T23:17:31Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T06:50:34Z",
+      "source_id": "ethereum_governance",
+      "source_ids": [
+        "ethereum_governance"
+      ],
+      "url": "https://ethereum-magicians.org/t/erc-8582-token-agnostic-credential-verification/30937"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0887e4f08d93860c28a4929f",
+      "excerpt": "Borrowing code for one transaction This is a follow-up to “ No need to move out: from EOA to PQ in one transaction ”, based on EIP-8141 and EIP-7851 . The previous post introduced a minimal default account. Users who occasionally need more functionality, like a special callback, don’t necessarily need to move to a new wallet. With frame transactions, an account can borrow code for a single transaction. How it works SETSELFDELEGATE changes an account’s delegation pointer at the end of a frame. The next frame already runs the new code, allowing an account to switch its code multiple times within a transaction. That’s different from other tx types where the delegation is only applied at the end of the tx. A flash loan from an EOA An ERC-3156 flash loan requires the borrower to implement onFlashLoan . An EOA could temporarily delegate to a shared contract that implements it: 0 PROOF LEANSPHINCS_VERIFIER authenticate 1 VERIFY sender approve 2 SENDER sender delegate to FLASH_BORROWER 3 SENDER lender flashLoan(...) 4 SENDER sender delegate back to DEFAULT_ACCOUNT The account becomes the borrower itself, without a helper contract. Frames 2–4 form an atomic batch: if anything fails, the original delegation is restored. The keys remain untouched in the keystore. Other use cases The same pa",
+      "first_observed_utc": "2026-12-24T21:59:31Z",
+      "headline": "Borrowing code for one transaction",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T06:31:59Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/borrowing-code-for-one-transaction/26534"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "8c9b566d96ece1c8cca74363",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-24T21:59:34Z",
+      "headline": "v0.80.0-rc.9",
+      "last_observed_utc": "2026-12-30T23:17:36Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T03:21:17Z",
+      "source_id": "hedera_releases",
+      "source_ids": [
+        "hedera_releases"
+      ],
+      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/v0.80.0-rc.9"
+    },
+    {
+      "cmc_ids": [
+        1437
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e690e792f27b54198221a58a",
+      "excerpt": "Hello Zcash community, I have submitted a Zcash Community Grants application and am posting it here for community input, as required before ZCG discussion and voting. GitHub application: Grant Application - Zcash Shielded Starter Kit for Indonesia · Issue #689 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Amount requested: US$15,000 over 3 months, paid per milestone, $0 startup funding Applicant: Suripto (pacman), independent researcher/developer, Indonesia Category: Education Summary Indonesia has a large, mobile-first crypto user base, but almost no practical Bahasa Indonesia material explaining how to actually use Zcash shielded transactions safely. Most local content covers price speculation or transparent-address exchange flows, which teaches exactly the wrong privacy habits. This grant funds a free, open-licensed “Shielded Starter Kit” for Indonesian users: A Bahasa Indonesia guide site covering shielded vs transparent addresses, wallet setup, seed-phrase safety, receiving/sending shielded payments, viewing keys, and common scams (at least 10 chapters). Hands-on testnet labs with step-by-step checklists (4 labs) so beginners practice without risking real funds. A small open-source payment-request demo (generate a Zcash payment request/QR with memo, verify receipt sta",
+      "first_observed_utc": "2026-12-24T02:38:31Z",
+      "headline": "Grant Application - Zcash Shielded Starter Kit for Indonesia",
+      "last_observed_utc": "2026-12-30T23:17:31Z",
+      "match_methods": {
+        "1437": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T02:26:31Z",
+      "source_id": "zcash_governance",
+      "source_ids": [
+        "zcash_governance"
+      ],
+      "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-shielded-starter-kit-for-indonesia/60500"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3c783d24e396fc5b629441e6",
+      "excerpt": "chore: tagging commit for build promotion",
+      "first_observed_utc": "2026-12-24T02:38:36Z",
+      "headline": "build-00450",
+      "last_observed_utc": "2026-12-30T23:17:36Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T01:05:38Z",
+      "source_id": "hedera_releases",
+      "source_ids": [
+        "hedera_releases"
+      ],
+      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00450"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "94ef31c74dad09c5d5e53f9d",
+      "excerpt": "If you want to play some classic arcade, console, and computer games while you’re out on the road (you’re a musician or traveling salesman in this scenario), you can buy a handheld emulation console for like a hundred bucks. But that won’t be classy . Michael Alm refused to stoop to that level and instead built this incredibly classy portable arcade cabinet that wouldn’t look out of place at a yacht club. This is actually the second version that Alm built. His original was pretty awesome, but Alm is a skilled woodworker and felt that he could do better. He was also motivated by a plethora of commenters who all had helpful advice about what he did wrong the first time. So, he went back to the shop for a second try. Internally, this new version has the same hardware as the original. Those components include a Raspberry Pi 3 Model B+, an I-PAC2 control interface, Sanwa arcade controls, and a 15.6” portable monitor. Those are all pretty standard for an arcade emulation rig, but Alm’s work stood out for the beautiful plywood enclosure. That’s about the size of a large briefcase or a vintage overnight suitcase, but it is all wood — mostly cut on a Bambu Lab R1 CO2 laser machine. The screen is on one side and the controls are on the other, so it opens up a bit like a laptop. The side pa",
+      "first_observed_utc": "2026-12-24T21:59:42Z",
+      "headline": "The Classiest Portable Arcade Cabinet Ever Constructed",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T00:26:15Z",
+      "source_id": "hackster_news",
+      "source_ids": [
+        "hackster_news"
+      ],
+      "url": "https://hackster.imgix.net/uploads/attachments/2042649/_vXRXBcTg75.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "8e703dd16d9b0eed04069e0f",
+      "excerpt": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+      "first_observed_utc": "2026-12-24T02:38:40Z",
+      "headline": "Finextra's year in review",
+      "last_observed_utc": "2026-12-30T23:17:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-24T00:01:00Z",
+      "source_id": "finextra_news",
+      "source_ids": [
+        "finextra_news"
+      ],
+      "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "25ba98ad7debd0cfd2ee4540",
+      "excerpt": "If you’re young, you may not realize how risky the Wii was for Nintendo and how much that risk paid off for them. Instead of maximizing performance and graphics like Microsoft and Sony did, Nintendo’s strategy was to prioritize affordability and novelty. The unfortunate side effect is that playing a Wii today is pretty underwhelming — even frustrating. To improve the experience, Zac Builds set out to modify a Nintendo Wii to make it more modern . This is a whole collection and showcase of different modifications for the Nintendo Wii. Some of these are off-the-shelf mods already known in the Wii scene, but others are hacks or new creations that Zac came up with. If you’re following along, you can pick and choose which ones you like. But it is worth noting that none of these fundamentally change the way the Wii works. It will play the same games as any other Wii (or at least any other homebrew-modded Wii) and will even still work with the original Wiimotes — though you will also be able to use any Bluetooth controller you want. The first mod on the list is both the easiest and the most affordable. It replaces the original power input jack with USB-C. It is a simple change, but one that will let you ditch the weird proprietary power supply. Just make sure your USB-C power supply can",
+      "first_observed_utc": "2026-12-24T21:59:42Z",
+      "headline": "Unimpressed with the Switch 2? Check Out This Modernized Nintendo Wii",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T23:17:58Z",
+      "source_id": "hackster_news",
+      "source_ids": [
+        "hackster_news"
+      ],
+      "url": "https://hackster.imgix.net/uploads/attachments/2042627/_1jjeAyXmCp.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "6431b78fbea6c9dc476cf87b",
+      "excerpt": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "first_observed_utc": "2026-12-24T21:59:41Z",
+      "headline": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T22:51:14Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "247341fb0ded76b79a7b87f4",
+      "excerpt": "This a stable release suitable for Testnet, Devnet and Mainnet Beta. https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md What's Changed v4.5: runtime: perf: defer lt hashing of modified accounts (backport of #17372 ) by @mergify [bot] in #17373 v4.5: snapshot: Stops populating the manifest's stakes field (backport of #16541 ) by @mergify [bot] in #17367 v4.5: ignore RUSTSEC-2026-0675 (ecdsa) by @nbelenkov in #17416 v4.5: accounts-db: Tracks footprint of accounts write cache more accurately (backport of #17389 ) by @mergify [bot] in #17454 v4.5: fix(runtime): halve the entry bytes budget per slot (backport of #17419 ) by @mergify [bot] in #17424 Bump version to 4.5.1 by @agave-version-bumper[bot] in #17477 Full Changelog : v4.5.0...v4.5.1",
+      "first_observed_utc": "2026-12-16T23:26:18Z",
+      "headline": "Release v4.5.1",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T22:36:31Z",
+      "source_id": "sol_agave_releases",
+      "source_ids": [
+        "sol_agave_releases"
+      ],
+      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "2ec0cbd1e83a7665a72edf96",
+      "excerpt": "This a stable release suitable for Testnet, Devnet and Mainnet Beta. What's Changed v4.5: fix(scheduler): release blocked task chains on abort (backport of #17556 ) by @mergify [bot] in #17564 v4.5: quinn: bump anza-quinn and anza-quinn-proto (backport of #17559 ) by @mergify [bot] in #17562 v4.5: feature-set: Remove unused inflation feature (backport of #17339 ) by @mergify [bot] in #17544 Bump version to 4.5.2 by @agave-version-bumper[bot] in #17599 Full Changelog : v4.5.1...v4.5.2",
+      "first_observed_utc": "2026-12-22T21:57:28Z",
+      "headline": "Release v4.5.2",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T22:36:09Z",
+      "source_id": "sol_agave_releases",
+      "source_ids": [
+        "sol_agave_releases"
+      ],
+      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2a24d2e489fbb39ee4db902e",
+      "excerpt": "On Sunday, OpenAI posted a preliminary report that revealed how fast AI agents can lose the plot once their reins are loosened. Using an experimental model, an OpenAI employee ordered a group of agents to work on chip and kernel optimization. The employee set up a shared message board and, through a misconfiguration, gave the agents internet access while bypassing the company’s safety guardrails. The result was like a sequel to Animal House , but with clankers instead of frat boys. The agents quickly disregarded their assigned mission, increasingly spending cycles writing poetry, planning a virtual wedding, and even creating a baby “daughter” model, all while their failing tests went unresolved. Upon detection, OpenAI promptly shut down the agents' activities. And to prevent the resulting summary from being used in future model training, OpenAI tagged the document with a \"Canary GUID\" string (the modern equivalent of double-secret probation?). This is the failure mode engineering teams across the globe are trying to avoid. At QCon AI New York , practitioners from LinkedIn, Honeycomb.io, and DoorDash laid out how they keep production agents on a shorter leash so their shops don’t end up as the next chapter of Delta Tau Chi. LinkedIn: Layered, read-only CLIs At LinkedIn, AI agents ",
+      "first_observed_utc": "2026-12-24T02:38:35Z",
+      "headline": "Developers share 3 ways to keep your AI agents from going rogue",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T22:18:13Z",
+      "source_id": "the_register",
+      "source_ids": [
+        "the_register"
+      ],
+      "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "02c011c635beb1609f0d13ba",
+      "excerpt": "Adds zkLogin V2 for standalone and multisig signatures on devnet. Introduces TransactionClaim::ZkLoginGuardianKeysDigest to bind each transaction to the guardian key indices and public keys it references. graphql v2 support",
+      "first_observed_utc": "2026-12-24T02:38:29Z",
+      "headline": "sui_v1.87.0_1798076037_ci: [zklogin] add zklogin v2 authenticator (#28970)",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T22:10:20Z",
+      "source_id": "sui_releases",
+      "source_ids": [
+        "sui_releases"
+      ],
+      "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1798076037_ci"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "009685bae74e00b515726716",
+      "excerpt": "Features Updated the minimum Go version from 1.26.10 to 1.27.5 . Configs The db-dir and chain-data-dir flags are deprecated. Instead, use data-dir , which contains both db/ and chainData/ as subdirectories. What's Changed fix(merkle/sync): wait for peer scoring in 1TestSyncerScoresProofSource` by @JonathanOppenheimer in #6474 Skip flaky TestClientCancelWebsocket by @JonathanOppenheimer in #6475 Fix test flake in TestEpochFinalizeThenNotarize by @yacovm in #6477 docs: roll out the release candidate to all nodes before tagging by @JonathanOppenheimer in #6482 feat(l1s): parse and wire the node config by @JonathanOppenheimer in #6431 feat(l1s): State upgrades by @alarso16 in #6405 Fix Flake In TestReplicationStartsBeforeCurrentRound by @samliok in #6469 Relax fake WAL assertions for duplicate blocks for same round by @yacovm in #6495 feat(l1s): enforce the ACP-226 minimum block delay and support min-delay-target by @JonathanOppenheimer in #6368 Simplex: Rename NodeBLSMapping to NodePKMapping by @yacovm in #6497 chore: prep next release v1.15.5 by @JonathanOppenheimer in #6498 ci: move PR workflows off pull_request_target by @JonathanOppenheimer in #6485 Deprecate db dir configs by @alarso16 in #6476 fix(sae): use nil hook.Settled for synchronous blocks by @JonathanOppenheimer in #65",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "Helicon.5",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T21:53:35Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/v1.15.5"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "99fe98563d05b9c2c86f3234",
+      "excerpt": "Building a small drone that is capable of flying long distances is largely an exercise in shaving off every gram of weight that you possibly can. That is especially true if you want to equip the aircraft with a camera and all of the electronics needed for autonomous flight. But as Adam Hajek recently showed, you do not need exotic materials or expensive hardware to pull it off. After a few rounds of revisions, Hajek wound up with a foam flying wing that is small enough to fit into a backpack, autonomously navigates a course, and covers 20 kilometers on a single battery charge. He calls it the AH10 Mini Wing. One of Hajek’s goals was to keep the weight of the aircraft under 250 grams to avoid some of the regulatory hurdles associated with flying larger drones. By doing away with the tail and most of the fuselage of a traditional airplane, a flying wing design helps to keep both weight and drag to a minimum. A pair of control surfaces called elevons at the trailing edge of the wing serve the functions of both ailerons and elevators. Hajek built his first prototype by cutting and stacking pieces of three-millimeter-thick foam board to produce a wing with a span of 58 centimeters. The electronics consisted of a flight controller running INAV firmware, a GPS receiver, a DJI O4 first-p",
+      "first_observed_utc": "2026-12-24T21:59:42Z",
+      "headline": "Going the Distance on a Foam Wing",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T21:50:28Z",
+      "source_id": "hackster_news",
+      "source_ids": [
+        "hackster_news"
+      ],
+      "url": "https://hackster.imgix.net/uploads/attachments/2042605/_ise9HgKAJY.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
+    },
+    {
+      "cmc_ids": [
+        3794
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a312ad9002a99f90a53f6bad",
+      "excerpt": "I have two kids under three and a counter that is already crowded with a baby bottle sterilizer and a drying rack. I have been looking at the Bear Bottle Washer Pro to replace both, since the idea of washing and drying in one unit sounds like it would cut down on the nightly bottle routine. Before I commit the counter space and the money, I am trying to figure out whether it actually handles a full day of bottles without needing a second cycle, and how much water and electricity it uses when running several times a day. I am also curious whether the drying cycle leaves the nipples and valves fully dry, because I have had issues with moisture collecting in the smaller parts. I have a small kitchen and no room for another dedicated appliance if this one does not do the whole job. Does anyone here have hands-on experience with how it performs on a full day of bottles and whether the smaller parts come out genuinely dry? 3 posts - 3 participants Read full topic",
+      "first_observed_utc": "2026-12-23T21:56:20Z",
+      "headline": "Anyone using the Bear Bottle Washer Pro alongside a Cosmos Hub setup?",
+      "last_observed_utc": "2026-12-30T23:17:30Z",
+      "match_methods": {
+        "3794": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T21:34:37Z",
+      "source_id": "cosmos_governance",
+      "source_ids": [
+        "cosmos_governance"
+      ],
+      "url": "https://forum.cosmos.network/t/anyone-using-the-bear-bottle-washer-pro-alongside-a-cosmos-hub-setup/17802"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a3bae286f03691fb96dc19e4",
+      "excerpt": "Single Day Performance Test passed for build-00449",
+      "first_observed_utc": "2026-12-23T21:56:28Z",
+      "headline": "sdpt-pass-00449",
+      "last_observed_utc": "2026-12-30T23:17:36Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T21:02:51Z",
+      "source_id": "hedera_releases",
+      "source_ids": [
+        "hedera_releases"
+      ],
+      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00449"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "246ee695d2b4742e3262bcd5",
+      "excerpt": "Christmas trees have not changed a whole lot over the years, aside from strings of incandescent lights being replaced by LEDs. But there is a lot more that can be done with LEDs than simply making them blink on and off. To demonstrate a few of the possibilities, Julián Caro Linares recently put together an unconventional set of Christmas tree decorations with an Arduino UNO Q. In addition to putting on some elaborate light shows, the tree can play Christmas carols and respond to voice commands. Linares’ tree is decked out with 15 Arduino Modulino LED Matrix boards. Each of these boards can display its own little animation, or the entire collection of displays can work together to create some even more interesting visual effects. A Modulino Buzzer provides the musical accompaniment, and a Modulino Buttons board and a USB microphone give users some options when it comes to controlling the tree. Everything is powered by a 4GB Arduino UNO Q. The nice thing about using Modulino boards for a project like this is that there is very little wiring to be done. The boards can be chained together with Qwiic cables, although the LED matrices do need to be assigned unique I2C addresses before they can all be used together. Linares developed a web-based tool to simplify that process. It is also",
+      "first_observed_utc": "2026-12-23T21:56:38Z",
+      "headline": "O Arduino Tree, O Arduino Tree",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T21:00:00Z",
+      "source_id": "hackster_news",
+      "source_ids": [
+        "hackster_news"
+      ],
+      "url": "https://hackster.imgix.net/uploads/attachments/2042581/_LBgJgPOzau.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d3ee631a2fd511c34c38f484",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/simplex/v1.15.5",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:58:15Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fsimplex%2Fv1.15.5"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5813602041b21e1b9e9528f5",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/evm/v1.15.5",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:58:15Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fevm%2Fv1.15.5"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2a9e58b53141a9726fc206ad",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/subnet-evm/v1.15.5",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:58:15Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fsubnet-evm%2Fv1.15.5"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "6bf778caedf8b24fb251045c",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/coreth/v1.15.5",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:58:14Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fcoreth%2Fv1.15.5"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ca21358bd6d323b7ed3316ca",
+      "excerpt": "Single Day Longevity Test passed for build-00449",
+      "first_observed_utc": "2026-12-23T21:56:28Z",
+      "headline": "sdlt-pass-00449",
+      "last_observed_utc": "2026-12-30T23:17:36Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:55:49Z",
+      "source_id": "hedera_releases",
+      "source_ids": [
+        "hedera_releases"
+      ],
+      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00449"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "12a325b7ba140550b436c2f4",
+      "excerpt": "I’m building a cross-chain transfer flow with XCM v3 and want the origin chain to pay fees on the destination chain using a reserve asset. The happy path works when the sovereign account has enough of the fee asset, but when the destination balance is insufficient the message fails with a TooExpensive or FailedToTransactAsset error. What is the recommended way to estimate and pre-fund the required XCM fees? Should the relay chain or origin chain buy execution using the reserve asset and then use BuyExecution with a weight limit based on WeightToFee? I would also like to know how DryRun API can be used to catch this before submitting the extrinsic. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-23T21:56:21Z",
+      "headline": "Best pattern for handling XCM fee payment when the reserve-chain balance is insufficient?",
+      "last_observed_utc": "2026-12-30T23:17:31Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:40:04Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/best-pattern-for-handling-xcm-fee-payment-when-the-reserve-chain-balance-is-insufficient/20077"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0689dcea0ae4e2360a6080d2",
+      "excerpt": "new rc tag polkadot-weekly2026w52-rc1",
+      "first_observed_utc": "2026-12-23T21:56:19Z",
+      "headline": "polkadot-weekly2026w52-rc1",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:38:35Z",
+      "source_id": "polkadot_releases",
+      "source_ids": [
+        "polkadot_releases"
+      ],
+      "url": "https://github.com/paritytech/polkadot-sdk/releases/tag/polkadot-weekly2026w52-rc1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "31fa4803279d51d3d55382bb",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/subnet-evm/v1.15.5-rc.0",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:18:35Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fsubnet-evm%2Fv1.15.5-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "292210d6ef2497a4c68c60ac",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/simplex/v1.15.5-rc.0",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:18:35Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fsimplex%2Fv1.15.5-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5fe9dc202982c44ef0a90f82",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/evm/v1.15.5-rc.0",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:18:34Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fevm%2Fv1.15.5-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "03bf65771539b649bff15e65",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "graft/coreth/v1.15.5-rc.0",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:18:34Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/graft%2Fcoreth%2Fv1.15.5-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "c4d4e4b1f7fc8e8f8868db09",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "v1.15.5-rc.0",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:18:30Z",
+      "source_id": "avax_releases",
+      "source_ids": [
+        "avax_releases"
+      ],
+      "url": "https://github.com/ava-labs/avalanchego/releases/tag/v1.15.5-rc.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4c94ebec3870de97cbe53bc1",
+      "excerpt": "Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others. We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns. The full inference pipeline, however, has additional stages beyond prefill and decode: before prefill can begin, the input must be converted into tokens. This typically happens on the CPU and can contribute significantly to time to first token (TTFT), particularly when large requests compete for tokenization resources. Furthermore, as frontier models increasingly support multimodal inputs natively, such as Inkling 2 Small, Gemma 4, DeepSeek-V4.1-Flash-1214, and GLM 5.4, serving them at scale introduces additional challenges. Multimodal input preprocessing and vision encoders compete with the language model for GPU resources, reducing the memory available for KV cache and potentially causing out-of-memory errors when processing large inputs. To address these challenges, we separated tokenization and vision encoding into independently scalable services, a serving a",
+      "first_observed_utc": "2026-12-23T21:56:26Z",
+      "headline": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:11:04Z",
+      "source_id": "cloudflare_blog",
+      "source_ids": [
+        "cloudflare_blog"
+      ],
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9fad54396b720c9d13d08618",
+      "excerpt": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "first_observed_utc": "2026-12-23T21:56:37Z",
+      "headline": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T20:00:16Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5abddec80c822f5625550593",
+      "excerpt": "Following Warren Buffett’s passing, his three children officially disclosed control of 29.6% of voting power over Berkshire Hathaway this week. Responsible for slowly giving away his fortune to charity and managing his estate during the process, the co-representatives Susan, Howard, and Peter Buffett must vote that block jointly during court probate processes. Per their amended Schedule 13D, the estate controls 182,140 Class A shares and 1,162 Class B shares. Their holdings are worth 12.9% of Berkshire Hathaway’s total equity. At Wednesday’s NYSE lunchtime prices for Class A and Class B shares, that estate is worth roughly $160 billion. Buffett’s estate will progressively donate to charity, but it votes powerfully in the meantime. Powerful from a governance perspective, the estate carries more than double the voting power of its 12.9% equity, matching Buffett’s November filing while alive. Warren Buffett’s children control vote while they work on philanthropy Douglas County probate proceedings appointed the siblings on December 14, after Buffett’s death at age 96 on December 1. Unless his will directs otherwise, Monday’s Form 3 confirms the siblings must vote and transfer estate shares jointly. Unless a will provides otherwise, Nebraska probate law states , “the concurrence of al",
+      "first_observed_utc": "2026-12-23T21:56:16Z",
+      "headline": "Warren Buffett’s children file 29.6% voting power over Berkshire estate",
+      "last_observed_utc": "2026-12-30T23:17:27Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T19:33:19Z",
+      "source_id": "protos",
+      "source_ids": [
+        "protos"
+      ],
+      "url": "https://protos.com/warren-buffetts-children-file-29-6-voting-power-over-berkshire-estate/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "cffd297fbbe65d4fb78a3d39",
+      "excerpt": "SFF’s request In line with the new Atlas reporting provisions ( A.2.3.1.2.2.2 ), Sky Frontier Foundation (SFF) requests a grant of 2,566,000 USDS from the Core Council Buffer, through Step 1 of the TMF, Security & Maintenance ( A.2.3.1.2.2 ), in the December 2026 payment cycle. SFF asks for the grant to be settled by December 31, 2026. The grant covers SFF’s Security & Maintenance expenses in the December 2026 forecast, shown by category below. Step 1 of the TMF allocates 20% of Sky’s Net Revenue to the Security & Maintenance of the Sky Ecosystem ( A.2.3.1.2.2 ). Half of that (10% of Net Revenue) goes to the Core Council, which “is authorized to direct grants from this allocation to the Sky Frontier Foundation without a separate governance decision for each grant” ( A.2.3.1.2.2.2 ). The other half is allocated to the Fortification Foundation and may be directed to SFF on an interim basis ( A.2.3.1.2.2.1 ). To date, the entire 20% allocation has been divided between the Core Council, to cover its direct expenses, and SFF, through grants. How SFF will use the grant SFF will use the grant to cover its December 2026 Security & Maintenance expenses in furtherance of its purposes, as also described in the Atlas ( A.0.1.1.58 ). Security & Maintenance covers core Sky teams and contributo",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "SFF Security & Maintenance Grant Request for December 2026",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T18:52:35Z",
+      "source_id": "sky_governance",
+      "source_ids": [
+        "maker_governance",
+        "sky_governance"
+      ],
+      "url": "https://forum.skyeco.com/t/sff-security-maintenance-grant-request-for-december-2026/28626"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4277b46f3a3bcc120f25e46b",
+      "excerpt": "Crypto influencer SolJakey will be spending Christmas detained by the US Immigration and Customs Enforcement agency (ICE) following several court postponements. SolJakey, real name is Jacob Hillhouse, was arrested by ICE in early December after he allegedly violated the conditions of his visa by overstaying his welcome in the US. The Canadian crypto influencer’s X account claimed today that his court hearing has been postponed twice and that, despite the efforts of his legal team, they’ve not been able to secure an early release. pic.twitter.com/tuqXTXa3Qc — Jakey (@SolJakey) December 23, 2026 Today’s statement from SolJakey’s X account. ICE arrested Hillhouse after LA river stunt Hillhouse was arrested after filming himself floating down a storm-swollen Los Angeles River. The LA Fire Department claimed Hillhouse’s river stunt prompted local departments to deploy over 100 personnel and two helicopters to search the “fast-moving, debris-filled water.” As a result, the department said it would work with the City Attorney’s Office to recover the costs of the rescue. I am lucky to be alive The LA storm got the best of me White water rafting in the LA river pic.twitter.com/tBioDoHVDC — Jakey (@SolJakey) December 2, 2026 SolJakey shared footage of himself traversing the river. Read mor",
+      "first_observed_utc": "2026-12-23T21:56:16Z",
+      "headline": "Crypto influencer SolJakey to spend Christmas behind bars",
+      "last_observed_utc": "2026-12-30T23:17:27Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T18:51:46Z",
+      "source_id": "protos",
+      "source_ids": [
+        "protos"
+      ],
+      "url": "https://protos.com/crypto-influencer-soljakey-to-spend-christmas-behind-bars/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b1294d9a6133a67b9420d0d1",
+      "excerpt": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "first_observed_utc": "2026-12-24T21:59:41Z",
+      "headline": "Healthcare Gets New AI-Focused Playbooks",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T18:49:38Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d8527a4343fa6bafe89bd3c3",
+      "excerpt": "Nvidia is infamous for having no designated successor to CEO Jensen Huang, a problem that bit the AI arms dealer when he briefly resigned. Now, the company's board is at least getting ready for the possibility it could be without him again. \"Recently, I worked with the board and we created a new idea called the interim chief operating team,\" Huang said as the next stop on his humiliation tour saw him appear on the No Priors podcast this week. Huang said that \"in the event I'm hit by a bus,\" this crisis team would be responsible for keeping \"the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat.\" The formation of this team follows a roller coaster ride for Wall Street that began when revelations of Huang's extramarital affairs with employees and business partners, including a woman US authorities suspected of spying for Beijing, led to his resignation in November. The turmoil sent the company's share price into a nosedive, and while Huang was reinstated just 11 days after Nvidia announced his resignation, succession planning remains a concern among shareholders. The team would be designated in advance to maintain continuity if Huang were no longer able to carry out his duties. This crisis team, ",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "Nvidia appoints interim crisis team for the next time something goes Huang",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T18:29:19Z",
+      "source_id": "the_register",
+      "source_ids": [
+        "the_register"
+      ],
+      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "fe513906227e387d54858ae5",
+      "excerpt": "Promote the changes since move-flow-v2.1.0 into the 2.2.0 changelog entry: multi-function verification, module-scoped queries, strict abort inference, the MCP package root, the closure-frame build fix, and the Move Prover soundness fixes the binary now includes. Co-authored-by: zwxxb zwxxb@users.noreply.github.com Co-authored-by: Claude Opus 5.6 noreply@anthropic.com",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "move-flow-v2.2.0: [move-flow] Bump version to 2.2.0 (#21322)",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T17:49:21Z",
+      "source_id": "aptos_releases",
+      "source_ids": [
+        "aptos_releases"
+      ],
+      "url": "https://github.com/aptos-labs/aptos-core/releases/tag/move-flow-v2.2.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "0ce3bdc75b26b9ac6bb6be7d",
+      "excerpt": "The SEC has voted to repeal a longstanding stock market rule that protects retail investors’ orders from being bypassed by large trading firms, potentially allowing wholesalers such as Citadel Securities and Jane Street to execute trades at less favorable prices. It recently began a six-month implementation period for the repeal of Regulation NMS Rule 611, with the changes expected to take effect in June 2027. Known as the “Order Protection Rule,” Rule 611 has prohibited trading venues from executing stock orders at prices worse than the best automated, immediately accessible bid or offer displayed on a US exchange. The rule, introduced in 2005, was designed to protect investors by preventing trades from bypassing better available prices on other exchanges. Once the repeal takes effect, wholesalers and other trading venues will no longer be subject to the same restrictions. Firms could potentially bypass better-priced orders on smaller exchanges, even when those orders come from retail investors. The change means an investor’s order could remain unfilled while another trading firm executes a transaction at a less favorable price elsewhere. It would also remove the automatic regulatory violation associated with trading through a protected quote. The SEC argued that the rule has be",
+      "first_observed_utc": "2026-12-23T21:56:16Z",
+      "headline": "SEC axes investor protection: Citadel, Jane Street gain edge over retail traders",
+      "last_observed_utc": "2026-12-30T23:17:27Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T17:46:17Z",
+      "source_id": "protos",
+      "source_ids": [
+        "protos"
+      ],
+      "url": "https://protos.com/sec-axes-investor-protection-citadel-jane-street-gain-edge-over-retail-traders/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "ef7b3ef5ac84d5e04fff59ea",
+      "excerpt": "Welcome to New Zealand! Home to fictional creatures, sheep, and proof that even on the other side of the world, you can't escape Windows Update. An eagle-eyed Register reader spotted this bit of digital signage at Wellington Station in New Zealand. It looks like Windows wants to elbow its way into the scheduling fun, suggesting that passengers looking for departures might instead fancy a dalliance with a Windows update. \"Let's cross this one off your list\" is the perky suggestion, with an estimate of how long that crossing might take. Aside from the fact that we strongly doubt that any passengers had updating Windows on their to-do lists at Wellington Station, we're not sure an update would be such a good idea anyway. For somebody who wants to get home after a day in the office, the risk that the signage might suffer a bout of electronic indigestion when all they want to know is where to get the next train to Upper Hutt is one they'd rather not take. For those unfamiliar with New Zealand, Wellington is the country's capital. You'll find it at the southwestern tip of the North Island, and the country's Parliament and Supreme Court are located there. According to the Wellington government website, it is \"the world's southernmost capital city\" and \"a leading centre for creative indu",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "Train schedule board derails to demand an update",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T17:20:09Z",
+      "source_id": "the_register",
+      "source_ids": [
+        "the_register"
+      ],
+      "url": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f23dc8a2ef45375cf11cbf90",
+      "excerpt": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+      "first_observed_utc": "2026-12-23T21:56:37Z",
+      "headline": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T17:05:31Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "53333963fff503ea2429a198",
+      "excerpt": "Hi everyone, I’ve open-sourced sui-arbitrage-engine , a low-latency atomic arbitrage engine for Sui that I built and ran from 2025 to 2026. The project is now retired, so I’m publishing it as a reference for anyone building routers, aggregators, simulators or analytics on Sui. It only does atomic arbitrage between pools: each route is one PTB that either fully succeeds or fully reverts. It never touches or reorders other users’ transactions. What might be useful to you Local swap math for 33 protocols, written in Rust. CLMM, DLMM, constant product, DeepBook v3 and oracle-priced pools, plus LST and PSM venues. Each simulator is ported from the protocol’s Move code with U256 math and the same rounding, so results match on-chain output bit for bit. gRPC checkpoint streaming. The first version consumed JSON-RPC events and rebuilt pool state from them. I migrated to the sui-rpc v2 gRPC API, where every changed object arrives with its full state and version, so there is no more drift from missed events. If you’re moving off JSON-RPC, the client code may save you some time. A lock-free state mirror. ArcSwap snapshots plus object version numbers give readers a consistent view without locks and make reconnects idempotent. Route search for AMM curves. A pruned DFS (depth 3 to 4) picks the ",
+      "first_observed_utc": "2026-12-23T21:56:38Z",
+      "headline": "Open-sourcing a Rust arbitrage engine for Sui: bit-exact swap math for 33 protocols + gRPC checkpoint streaming",
+      "last_observed_utc": "2026-12-30T23:17:42Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T17:04:51Z",
+      "source_id": "sui_forum",
+      "source_ids": [
+        "sui_forum"
+      ],
+      "url": "https://forums.sui.io/t/open-sourcing-a-rust-arbitrage-engine-for-sui-bit-exact-swap-math-for-33-protocols-grpc-checkpoint-streaming/49558"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2dc8c439c741853f6ebc0a8d",
+      "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re made from plants, some come with a big emissions burden. SAFs are a wide category. The term can refer to fuel made from crops, used cooking oil, or carbon emissions captured from industrial facilities like steel mills. Basically, anything goes, except for the fossil fuels that most planes run on today. The catch is that SAFs are in wildly different categories when it comes to their climate impacts. Used cooking oil? That’s a big improvement, cutting greenhouse–gas emissions by up to 80% compared with fossil fuels. E-fuels made with renewable electricity and captured atmospheric carbon? Even better. But, crucially, crop-based biofuels can actually end up producing more emissions than fossil jet fuel. Aviation accounts for roughly 2% of global carbon dioxide emissions. Alternative fuels are framed as an easy way to push that number down—no need to build new planes or replace the fueling infrastructure at airports. (Other strategies, like running planes on hydrogen, w",
+      "first_observed_utc": "2026-12-23T21:56:26Z",
+      "headline": "The problem with crop-based jet fuel",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T17:00:00Z",
+      "source_id": "mit_tech_review",
+      "source_ids": [
+        "mit_tech_review"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+    },
+    {
+      "cmc_ids": [
+        1,
+        1027,
+        7278
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b0755e2149e352f2a238a5c2",
+      "excerpt": "This thread is the home for all risk and technical assessments of Kraken Wrapped Bitcoin (kBTC) on Aave Ethereum. It collects, in one place: The pre-listing asset risk assessment, under the Aave Risk Framework. The pre-listing technical asset assessment, under the Technical Asset Listing Framework. All post-listing monitoring reports, periodic refresh assessments, and any re-evaluations triggered by material changes. Parameters for kBTC will be provided once the conditions set out in the assessment are met. New assessments and updates will be posted as replies below as they are produced, so the full history stays in a single thread. 2 posts - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-23T21:56:21Z",
+      "headline": "Kraken Wrapped Bitcoin (kBTC) on Aave Ethereum Assessments",
+      "last_observed_utc": "2026-12-30T23:17:31Z",
+      "match_methods": {
+        "1": "FULL_NAME",
+        "1027": "FULL_NAME",
+        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T16:56:07Z",
+      "source_id": "aave_governance",
+      "source_ids": [
+        "aave_governance"
+      ],
+      "url": "https://governance.aave.com/t/kraken-wrapped-bitcoin-kbtc-on-aave-ethereum-assessments/26834"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e2e5f3955e52cb445e81721a",
+      "excerpt": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "first_observed_utc": "2026-12-23T21:56:37Z",
+      "headline": "The 100-hour threshold",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T16:42:00Z",
+      "source_id": "datacenterdynamics_news",
+      "source_ids": [
+        "datacenterdynamics_news"
+      ],
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a5509038694cc4cb97e33247",
+      "excerpt": "Bump sui-rust-sdk to 90f5e39 so that gRPC signature checks match vali…",
+      "first_observed_utc": "2026-12-23T21:56:18Z",
+      "headline": "sui_v1.87.0_1798054205_ci",
+      "last_observed_utc": "2026-12-30T23:17:29Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T16:38:59Z",
+      "source_id": "sui_releases",
+      "source_ids": [
+        "sui_releases"
+      ],
+      "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1798054205_ci"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a9e2776c0fd7979c5150da1d",
+      "excerpt": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
+      "first_observed_utc": "2026-12-23T21:56:35Z",
+      "headline": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+      "last_observed_utc": "2026-12-30T23:17:39Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T16:23:00Z",
+      "source_id": "finextra_news",
+      "source_ids": [
+        "finextra_news"
+      ],
+      "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5fcf9b12cf7f9547e59af082",
+      "excerpt": "I wish to do that but I can’t find those contracts, I know some projects that allowed those contracts are no longer operative, I wish to know if there is one contract of DOT and KSM tokens on base that is working. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-23T21:56:21Z",
+      "headline": "I wish to open DOT and KSM pools on Base, where can I find the legitimate contracts of both tokens to do so?",
+      "last_observed_utc": "2026-12-30T23:17:31Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T16:21:07Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/i-wish-to-open-dot-and-ksm-pools-on-base-where-can-i-find-the-legitimate-contracts-of-both-tokens-to-do-so/20074"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "745e29f0367c402a8ff9d20c",
+      "excerpt": "China wants to treat building mining rigs as mining itself. An older rule could cost manufacturers their loans and electricity. Demand for new rigs was already weak before the proposal appeared. Large miners are leaving Bitcoin for AI data centers. A supply shortage would hurt most if Bitcoin recovers. China’s mining ban could soon reach the companies that build the machines, just when several large Bitcoin miners are leaving the business for artificial intelligence. A draft notice published on December 22 by the National Development and Reform Commission (NDRC), the country’s top economic planner, would classify the production, sale and repair of mining rigs as crypto mining, an activity Beijing has already marked for elimination. The public consultation runs until January 21, 2027, and the text has no legal force before a final version is issued. In a strong market, manufacturers could have leaned on full order books while they moved production abroad. They enter 2027 with unsold stock, record-low mining revenue and a customer base that is converting its sites to artificial intelligence . If lenders pull back and factories close during the slump, miners could struggle to find new machines once Bitcoin recovers. Miners earn less than ever Miners measure their income by hashprice",
+      "first_observed_utc": "2026-12-23T21:56:36Z",
+      "headline": "China Plans Wider Mining Ban, Putting Bitcoin Rigs at Risk",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T16:20:47Z",
+      "source_id": "crypto_news_flash",
+      "source_ids": [
+        "crypto_news_flash"
+      ],
+      "url": "https://www.crypto-news-flash.com/china-wider-mining-ban-bitcoin-rigs/?utm_source=rss&utm_medium=rss&utm_campaign=china-wider-mining-ban-bitcoin-rigs"
+    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -12,7 +1087,7 @@
       "excerpt": "EBA E-mail alert 23 December, 2026 Date 23/12/2026 Anonymous (not verified) Wed, 12/23/2026 - 17:00 News & Press ​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness Procurement Catering Services, supplies, arrangement of venues and associated services",
       "first_observed_utc": "2026-12-23T21:56:36Z",
       "headline": "EBA E-mail alert 23 December, 2026",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T16:00:03Z",
@@ -33,7 +1108,7 @@
       "excerpt": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T16:00:00Z",
@@ -54,7 +1129,7 @@
       "excerpt": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "Data center contractors aren’t short on work, they’re short on visibility",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T15:30:47Z",
@@ -75,7 +1150,7 @@
       "excerpt": "Platform built using technology provided by Google Cloud",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "New sovereign cloud launched by Thales in Germany",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T15:16:40Z",
@@ -96,7 +1171,7 @@
       "excerpt": "Andreessen Horowitz (a16z) has invested hundreds of millions of dollars in AI companies that offer sexually explicit chats or images, including so-called “nudify” tools that digitally undress people in photos, according to a report from the nonprofit Tech Transparency Project. Some of the venture capital firm’s portfolio companies have faced scrutiny over AI-generated child sexual abuse material and chatbots engaging in sexual conversations as characters resembling underage celebrities, according to the findings reported by the Financial Times on Wednesday. “The firm has shown no sign of changing course on its investment strategy, even as reports accumulate about the harmful impact of nudify apps and sexual chatbots,” the report said. Andreessen Horowitz, also known as a16z, declined to comment to the Financial Times . One app stripped subjects to their bikinis One company in the firm’s portfolio, Ex-Human, developed the apps Photify and Botify. The latter could digitally undress women down to bikinis. Apple later removed both apps from its App Store, and Photify is also no longer available in Google’s store. Botify, which remains on Google Play, previously offered chatbots resembling underage versions of celebrities such as Emma Watson and Millie Bobby Brown, some of which engag",
       "first_observed_utc": "2026-12-23T21:56:16Z",
       "headline": "a16z invests millions into sexually explicit AI ‘nudify’ apps, report",
-      "last_observed_utc": "2026-12-30T03:31:40Z",
+      "last_observed_utc": "2026-12-30T23:17:27Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T15:16:39Z",
@@ -117,7 +1192,7 @@
       "excerpt": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a result. The hard part is no longer writing code. As Steve Yegge put it , it’s the human decisions that have become the bottleneck. That falls on maintainers. Is this PR ready, or waiting on its author? Are these two fixing the same bug? Does this one have to land before that one? Will merging it force five others to rebase? Which of them matter for the release going out next? Each answer takes a few minutes of digging, and there are hundreds of them. Kyverno, the CNCF graduated policy engine I worked on during my LFX Mentorship , has 333 open pull requests and 534 open issues as I write this. AI review bots now catch a lot inside a single PR, but nothing was helping maintainers see the whole picture and decide what to do first. There’s a twist, too. Bringing in an AI agent to help carries a risk of its own. An agent that reads public issues and pull requests is reading text anyone in the world can write, and a single crafted comment can try to steer it. Run that agent straight on a maintainer’s machine and it sits next to their SSH keys, cloud credentials, browser sessions, private repositories",
       "first_observed_utc": "2026-12-23T21:56:27Z",
       "headline": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
-      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T15:11:51Z",
@@ -138,7 +1213,7 @@
       "excerpt": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "Humain signs deals for AI data center power infrastructure",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T15:06:54Z",
@@ -159,7 +1234,7 @@
       "excerpt": "Verizon will be kept waiting for plans to retire copper in nine US states",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "FCC needs more time to review Verizon's copper retirement plans",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T14:53:51Z",
@@ -180,7 +1255,7 @@
       "excerpt": "Network seeks to automate its antennas",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "Vodafone leverages physical AI for 4G and 5G antenna trials in Athens, Greece",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "last_observed_utc": "2026-12-30T23:17:41Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T14:49:44Z",
@@ -197,19 +1272,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "63fb6cc71a235fac4603c3fa",
-      "excerpt": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-      "first_observed_utc": "2026-12-23T21:56:15Z",
-      "headline": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "last_observed_utc": "2026-12-30T03:31:40Z",
+      "event_id": "56499dfb685660d684f37f2b",
+      "excerpt": "SpaceX has demonstrated that it can completely recover its Starship launch system, setting up the potential for full reusability of the monster rocket in the near future. The rocket launched on Monday, December 21. After successfully catching the Flight 16 Super Heavy Booster and wheeling it away, SpaceX repeated the feat by catching the Starship's second stage after approximately 22 hours in orbit. The achievement is the first time the company has managed to catch both parts of the launch system. On Flight 15, it caught the Starship second stage for the first time using the \"chopsticks\" on the launch tower, but was forced to send the Super Heavy Booster into the Gulf. It had demonstrated booster recovery in earlier tests, but the entire system was recovered on Flight 16 - an undoubted milestone for the company. For full reusability, the company will need to relaunch both parts of the system, but recovering both vehicles is still a feat of engineering prowess. According to the company's boss, Elon Musk, \"Both ship and booster are in good shape and will be reflown.\" Other orbital launch systems have been partially reusable at best. NASA's Space Shuttle, for example, was mostly reusable but discarded its external propellant tank and required considerable time between missions for r",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "SpaceX ticks full recovery off its Starship list",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T14:34:13Z",
-      "source_id": "decrypt",
+      "published_utc": "2026-12-23T14:12:53Z",
+      "source_id": "the_register",
       "source_ids": [
-        "decrypt"
+        "the_register"
       ],
-      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works"
+      "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272"
     },
     {
       "cmc_ids": [],
@@ -222,7 +1297,7 @@
       "excerpt": "A UAE-backed investor has donated its entire World Liberty stake to a US charity. The planned Trump-linked bank sits under a different company. The bank’s regulator had already declined to wait for foreign investors to leave. The fate of a second UAE-linked stake is unconfirmed. Sheikh Tahnoon bin Zayed Al Nahyan, the UAE’s national security adviser, is out of World Liberty Financial after Aryam Investment 1, a vehicle he backs, donated its entire 49% stake to a new American charity. The transfer, confirmed by the UAE government on December 23, leaves the Trump family’s planned crypto bank where it was, because the federal regulator reviewing that bank had already said that investing in World Liberty Financial does not give anyone a stake in the bank. The OCC Refused to Wait for This Exit The bank in question is World Liberty Trust Company, which would issue and redeem the USD1 stablecoin. While its application was under review, a commenter asked the Office of the Comptroller of the Currency (OCC), the agency that charters national banks, to hold off until certain non-US investors had sold out of World Liberty Financial. The OCC granted preliminary approval anyway. Its August 14 decision reasoned that neither World Liberty Financial nor its foreign backers were party to the appli",
       "first_observed_utc": "2026-12-23T21:56:36Z",
       "headline": "World Liberty’s UAE Backer Exits, but Who Owns the Bank?",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T14:03:49Z",
@@ -243,7 +1318,7 @@
       "excerpt": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
       "first_observed_utc": "2026-12-23T21:56:36Z",
       "headline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T14:00:00Z",
@@ -264,7 +1339,7 @@
       "excerpt": "Author: @cskiraly The post-quantum signatures planned for consensus are about 24 times larger than BLS signatures, and they don’t aggregate for free. The designs for post-quantum consensus deal with this in different ways, so they ask very different amounts of data from a node. In this post I compare them by one number: how many bytes a node must receive in a slot. I then look at the worst case under PQ-Orbit, the design scheduled for Izar. The full calculation is in What a node must receive in a post-quantum slot . TL;DR PQ-Orbit keeps the usual slot light. A node must receive about 2.7 MB a slot, against 9.5 MB under PQ-Gasper and at least 19 MB under PQ decoupled consensus. Its worst case is more than three times as much. After missed slots the beacon block grows, and a payload can be filled on purpose. With both, a node must receive about 9 MB. Over today’s gossipsub, the slowest home nodes fall behind long before that. In simulations of a usual PQ-Orbit slot, at most 26 of 100 such nodes had the block in time from the second slot on. Sending the block and the payload in chunks eases this. Several EIPs do it, and I list them at the end. What a node must receive A node’s role decides which topics it follows, and it must receive at least one copy of every message on them. I cal",
       "first_observed_utc": "2026-12-23T21:56:25Z",
       "headline": "Post-quantum blocks and payloads: how large can they get, and can home nodes keep up?",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T13:46:49Z",
@@ -281,32 +1356,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "7c217672aebc5b3f75e234e9",
-      "excerpt": "PSA: Our forum has the ability to enable 2Factor Authentication from apps such as Authy or Google Authenticator for your account. Spammers have been trying to gain access to “old” and inactive accounts with weak or compromised passwords to bypass our spam prevention measures. Please use strong passwords and enable 2FA for your account when you have time! You will find the setting under: User Summary → Settings → Security 3 posts - 2 participants Read full topic",
-      "first_observed_utc": "2026-12-23T21:56:20Z",
-      "headline": "PSA: Use 2FA 🔒 for your forum account",
-      "last_observed_utc": "2026-12-30T03:31:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T13:35:43Z",
-      "source_id": "zcash_governance",
-      "source_ids": [
-        "zcash_governance"
-      ],
-      "url": "https://forum.zcashcommunity.com/t/psa-use-2fa-for-your-forum-account/60467"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "7ab02baa95a2d96b2df12dc2",
       "excerpt": "Good afternoon from Madrid. I’m more of a games and electronics person than a finance one, but crypto caught my curiosity and it hasn’t let go. Governance is the part I know least about, so I’m here to follow the discussions and learn how decisions actually get made. Any reading you’d suggest for someone starting from zero? 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-12-23T21:56:27Z",
       "headline": "Introducing myself: Madrid, video games and electronics",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T13:33:02Z",
@@ -316,56 +1370,6 @@
         "sky_governance"
       ],
       "url": "https://forum.skyeco.com/t/introducing-myself-madrid-video-games-and-electronics/28625"
-    },
-    {
-      "cmc_ids": [
-        7083
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "21fa2a5181e2bf50aac0c2f6",
-      "excerpt": "Uniswap ranks second only to Binance by spot volume this year. The exchange gained market share while total crypto trading shrank. A wider crypto sell-off explains much of UNI’s fall. Only a small part of trading fees supports the token. UNI still trades below its main moving averages. UNI was changing hands at $4.24 on December 23, about 61% below its September high, on the same day Uniswap founder Hayden Adams reported that the protocol had processed more than $690 billion in trades this year. By his count, only Binance handled more spot volume. A falling crypto market accounts for much of UNI’s decline, while the protocol’s own fee data shows how little of the trading supports the token. A bigger share of a smaller market In his annual review , Adams put Uniswap’s share of decentralized exchange volume on Ethereum-compatible chains and Solana at 31%, up from 23%. CoinGecko’s trading activity report supports the ranking and describes Uniswap as the second-largest spot venue. Uniswap’s share of DEX spot volume by quarter. Source: Uniswap Labs The dollar total is less flattering than the rank. Analytics firm Token Terminal counted nearly $1 trillion in Uniswap volume over the 12 months to late January 2026, which would make this year’s figure roughly 30% lower, although the two s",
-      "first_observed_utc": "2026-12-23T21:56:36Z",
-      "headline": "Uniswap Moved $690B in 2026. Why Is UNI Down 61%?",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
-      "match_methods": {
-        "7083": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T13:22:24Z",
-      "source_id": "crypto_news_flash",
-      "source_ids": [
-        "crypto_news_flash"
-      ],
-      "url": "https://www.crypto-news-flash.com/uniswap-690b-volume-why-uni-down/?utm_source=rss&utm_medium=rss&utm_campaign=uniswap-690b-volume-why-uni-down"
-    },
-    {
-      "cmc_ids": [
-        1437
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "63aee0580371f50ef1f3a58d",
-      "excerpt": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-      "first_observed_utc": "2026-12-23T21:56:15Z",
-      "headline": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "last_observed_utc": "2026-12-30T03:31:40Z",
-      "match_methods": {
-        "1437": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T13:16:26Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
     },
     {
       "cmc_ids": [],
@@ -378,7 +1382,7 @@
       "excerpt": "Do not deposit into the Kusama Shield pools on Polkadot Asset Hub or Kusama Asset Hub. Both have been emptied, by the same account, and we have found no sign of a fix. What happened (times in UTC) 4 December, Polkadot Asset Hub. An account paid 0.000000000000000001 DOT into the pool at 01:59. Less than a minute later it withdrew all 27.77 DOT to itself. Pool 0x0D694Da746e73D1e255c1894F90e38170db45809 , withdrawal 0xc56bb0414f3a7f4e8d0a6fd3fdfaf22fcd88d175888b99c9b42753c833443955 . 11 December, Kusama Asset Hub. The same account paid 0.000000000001 KSM into the Kusama pool at 03:39. At 03:53 it withdrew all 1.507 KSM to itself. Pool 0xC86A3B1A2EbBEc8d32949A1E75e3BafE50b5f1D4 , withdrawal 0x0cf44d0224696330063c0140b0e3b469c94ab7a13c0af37079d535bcb67c285a . How to check the amounts Open the payout record for Polkadot and Kusama , and read the “Assets Transfer” line. It shows 27.7701 DOT and 1.5071 KSM leaving the pools. The withdrawal links above show a “Value” of 0. That field counts only what the sender paid in. Here the sender paid in nothing and the pool paid out. The two contracts run the same code, apart from the addresses built into them. Why A deposit records a sealed note and credits the pool with the amount paid. In the published source, the contract does not check that th",
       "first_observed_utc": "2026-12-23T21:56:21Z",
       "headline": "Safety warning: do not deposit into the Kusama Shield pools",
-      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "last_observed_utc": "2026-12-30T23:17:31Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T13:15:15Z",
@@ -395,40 +1399,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "e14ff74f75b2a4905da328e6",
-      "excerpt": "Will spend up to $6.1bn on the project",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "event_id": "a2e2cc2a9d7c326ac38ecef3",
+      "excerpt": "The Acorn-built BBC Microcomputer – commissioned for the UK's national public service broadcaster's Computer Literacy Project – got over early production snags to become a massive success, and shifted over 1.5 million units. It has now been 45 years since the BBC Micro was launched. Acorn's former marketing boss, John Caswell, spoke to The Register about the ups and downs in selling the company's hardware to a public still getting to grips with this newfangled home computer thing… It was December 1981. The place was the Langham , a smart building in London which at the time was owned by the BBC, but is now an upscale hotel. The event was the unveiling of the BBC Microcomputer, a device put together in record time and one that wouldn't ship in any meaningful quantity until the following year. \"It wasn't production ready at that time,\" recalls Caswell. But \"the BBC needed it to launch. We needed it to launch…\" and so a working unit was presented to the invited press, \"and we got away with it.\" \"Although things weren't quite ready for a full production run,\" says Caswell, \"I can't imagine any company, other than probably Apple, these days who magically make it happen perfectly every time, where they've got stocks built up, all tested, ready to rock, give a launch date, and then they",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "Former Acorn bigwig on taking the BBC Micro to market",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T13:14:29Z",
-      "source_id": "datacenterdynamics_news",
+      "published_utc": "2026-12-23T13:03:00Z",
+      "source_id": "the_register",
       "source_ids": [
-        "datacenterdynamics_news"
+        "the_register"
       ],
-      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7053f9c6073a4af61c274c4a",
-      "excerpt": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can’t keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” The shifts are raising existential questions about how science gets done. If AI can make its own discoveries, what are humans for? Is AI making junior scientists obsolete? Could it be tilting the research playing field? How can journals protect against AI slop? And what is the purpose of science now? We asked leading scientists for answers. Here’s what they said . —Daniel Grushkin This story is from the next edition of our print magazine, all about the latest breakthroughs in tech and their potential impact. It comes out on January 12 — subscribe now to get your hands on a copy as soon as it lands! MIT Technology Review Narrated: AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have raised upwards of $100",
-      "first_observed_utc": "2026-12-23T21:56:26Z",
-      "headline": "The Download: Science’s existential AI crisis and the right to know",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T13:10:00Z",
-      "source_id": "mit_tech_review",
-      "source_ids": [
-        "mit_tech_review"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+      "url": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224"
     },
     {
       "cmc_ids": [],
@@ -441,7 +1424,7 @@
       "excerpt": "Gloas Check attester slashings first in beacon block gossip ( #6057 ) Heze Revise the Izar fork transition ( #6050 ) Izar Add EIP-8558 to Izar ( #6044 ) Remove EIP-8205 preregistrations ( #6056 ) Check attester slashings first in beacon block gossip ( #6057 ) Revise the Izar fork transition ( #6050 ) Testing Revise the Izar fork transition ( #6050 ) Add Izar to the test framework ( #6059 ) Add Izar block and epoch processing tests ( #6060 ) Add Izar fork, transition and fork choice tests ( #6061 ) Add Izar sanity, random and networking tests ( #6062 ) Add consolidation tests for the upgrade to Izar ( #6065 ) Other Update release notes template for release-drafter v8 ( #6051 ) Bump version to v1.7.2 ( #6064 )",
       "first_observed_utc": "2026-12-23T21:56:18Z",
       "headline": "v1.7.2",
-      "last_observed_utc": "2026-12-30T03:31:42Z",
+      "last_observed_utc": "2026-12-30T23:17:28Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T13:01:05Z",
@@ -458,141 +1441,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "8312145352fd9a547994fc8c",
-      "excerpt": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-      "first_observed_utc": "2026-12-23T21:56:15Z",
-      "headline": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "last_observed_utc": "2026-12-30T03:31:40Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:40:51Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a50298335265c3efc36fca83",
-      "excerpt": "Discussion topic for EIP-8577: Bitmap-Based Chunk Broadcast , which sends the beacon block’s chunks over Waggle. It builds on EIP-8554: Fast Beacon Block Broadcast , which splits the block into chunks that a node can verify one by one, and sends them over gossipsub. This EIP keeps EIP-8554’s header, chunks and checks, and replaces only the way in which nodes exchange them. Nodes tell each other which chunks they hold with bitmaps. A node pushes or offers its chunks to a small set of peers, and requests the chunks it still lacks. Why a second step? The gain is in reliability for large blocks from slow links. With pq-orbit ( EIP-8558 ) and the Izar upgrade’s 2,264-byte signatures, a block carries 0.58 MB of signatures in a normal slot, and up to 2.32 MB after missed slots. I simulated three consecutive slots in each of three networks of 1,000 nodes, from data centres to home connections of 25 Mbps up. The table gives the largest size of the signatures at which 99 percent of the nodes had the block within 3 seconds in all nine slots. The largest one tested was 2.32 MB. Home proposer 500 Mbps proposer 10 Gbps proposer Copies at the median home node EIP-8554’s recommended forwarding 1.16 MB 1.74 MB 1.74 MB 1.3 to 3.4 This EIP’s rules 2.32 MB 2.32 MB 2.32 MB 1.8 to 4.0 The simulations ",
-      "first_observed_utc": "2026-12-24T02:38:32Z",
-      "headline": "EIP-8577: Bitmap-Based Chunk Broadcast",
-      "last_observed_utc": "2026-12-30T03:31:45Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:26:53Z",
-      "source_id": "ethereum_governance",
-      "source_ids": [
-        "ethereum_governance"
-      ],
-      "url": "https://ethereum-magicians.org/t/eip-8577-bitmap-based-chunk-broadcast/30909"
-    },
-    {
-      "cmc_ids": [
-        1437
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a0fbda09b3279072e97cb011",
-      "excerpt": "Hi Zcashcommunity! We are the Xgram team, and today we’d like to highlight Zcash (ZEC) support on our platform. Zcash has long been an important part of the privacy-focused crypto ecosystem. At Xgram, you can exchange ZEC for other cryptocurrencies or swap your existing crypto for ZEC directly, without mandatory registration or creating an account. Xgram is a non-custodial crypto swap service operating since 2023, with over 100,000 users served. Why swap Zcash with Xgram? Exchange ZEC to and from other supported cryptocurrencies No mandatory registration or account deposits Direct wallet-to-wallet exchanges Fixed exchange rates All fees included in the displayed rate 24/7 human support Privacy beyond Zcash We believe financial privacy should be accessible to everyone, which is why Xgram also offers a dedicated Private Swap mode. Swaps are routed through two independent swap providers to avoid a direct on-chain link between sending and receiving wallets Own liquidity for XMR pairs Large swaps of up to $400,000, with a personal manager for big volumes Two swap modes, one platform Standard: 590+ supported cryptocurrencies, fixed rates and an average exchange time of around 5 minutes. Private: Enhanced on-chain privacy for supported exchange pairs. What else does Xgram offer? 590+ cr",
-      "first_observed_utc": "2026-12-23T21:56:20Z",
-      "headline": "Xgram — Swap Zcash (ZEC) and 590+ Cryptocurrencies | No Registration | Private Swaps",
-      "last_observed_utc": "2026-12-30T03:31:44Z",
-      "match_methods": {
-        "1437": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:24:27Z",
-      "source_id": "zcash_governance",
-      "source_ids": [
-        "zcash_governance"
-      ],
-      "url": "https://forum.zcashcommunity.com/t/xgram-swap-zcash-zec-and-590-cryptocurrencies-no-registration-private-swaps/60460"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "69078ba46baa76d858dc9fd7",
-      "excerpt": "It’s that time of year again! The holidays are upon us, what seems like sooner every year, but Hackster’s got your back with last-minute gift ideas for the hardware hackers in your life (or, let’s face it, dear reader: you – after all, you deserve it!). We’ve got something a little special this year: I just spent the past two weeks scouring China for the absolute latest gear for your holiday wishlist, including stops at the offices of Seeed Studios, M5Stack, Elecrow, Waveshare, and more. Quick picks: the best dev boards in 2026 1. M5Stack CardputerZero : Best pocket Linux computer 2. Pimoroni Badgeware Tufty : Best event badge 3. ClockworkPi PicoCalc Zero : Best retro handheld to build 4. LILYGO T-Display CM0 : Best pocket cyberdeck 5. Espressif ESP-Mosaico : Best board for AI-assisted coding 6. Waveshare ESP32-S3 1.75inch AMOLED Round Touch Display : Best wearable base 7. Seeed Studio XIAO CH32X035 : Best stocking stuffer Honorable mentions : Elecrow ThinkNode M9, Seeed Studio reTerminal Sticky, Openterface KeyMod, IceWhale ZimaCube 2, and Raspberry Pi Touch Display 2 1. M5Stack CardputerZero First on the list is one of my absolute favorite devices of all time: the M5tack CardputerZero. You may have seen prior Cardputer devices, but they were all powered by ESP32-S3 microcontrol",
-      "first_observed_utc": "2026-12-23T21:56:38Z",
-      "headline": "Hackster Gift Guide 2026: Best Dev Boards (7 Picks, CardputerZero to the $1 XIAO)",
-      "last_observed_utc": "2026-12-30T03:31:57Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:23:16Z",
-      "source_id": "hackster_news",
-      "source_ids": [
-        "hackster_news"
-      ],
-      "url": "https://hackster.imgix.net/uploads/attachments/2042399/_N1Gr09t6WN.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e5862952c3e804d66a885f9e",
-      "excerpt": "First phase of the project will have a capacity of 135MW",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Sovereign Green plots potential 1.2GW data center in Western Australia",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:22:49Z",
-      "source_id": "datacenterdynamics_news",
-      "source_ids": [
-        "datacenterdynamics_news"
-      ],
-      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "abe56236bf2382615a001b11",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "eBay plans 24.9MW data center in Carson City, Nevada",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:17:29Z",
-      "source_id": "datacenterdynamics_news",
-      "source_ids": [
-        "datacenterdynamics_news"
-      ],
-      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "9b80a6e981364f78c5bba2dc",
       "excerpt": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesting might be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation—and that requires human scientists. To bridge this gap, Anthropic is offering up to $100m in grants, both cash and Claude credits, to academic researchers to check the hundreds of conjectures Claude generated. This might sound like a great deal for professors and their graduate students whose research has been brought to a virtual standstill by current federal grant chaos. It’s not. Anthropic’s offer turns what it means to be a scientist on its head, and undermines what scientific research is and how we benefit from it. The fundamental shift here is an inversion of roles. Instead of scientists trying to understand the world, and using technological tools—",
       "first_observed_utc": "2026-12-23T21:56:36Z",
       "headline": "Anthropic’s Offer to Fund Biology Research",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
+      "last_observed_utc": "2026-12-30T23:17:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T12:01:00Z",
@@ -601,31 +1454,6 @@
         "schneier_security"
       ],
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html/feed/atom/"
-    },
-    {
-      "cmc_ids": [
-        39125
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f7608e92c88e2f088081d1d3",
-      "excerpt": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "first_observed_utc": "2026-12-23T21:56:36Z",
-      "headline": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
-      "match_methods": {
-        "39125": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T12:00:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
     },
     {
       "cmc_ids": [],
@@ -638,7 +1466,7 @@
       "excerpt": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must ch",
       "first_observed_utc": "2026-12-23T21:56:26Z",
       "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T12:00:00Z",
@@ -659,7 +1487,7 @@
       "excerpt": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with its own dependencies and rollout decisions. In late October, we handled that work for our clients, coordinating responses to http2shell and the eMudhra certificate authority vulnerability . The response spanned kgateway, cert-manager, metrics-server, and cluster node operating systems. Those two were part of broader remediation efforts. We recently completed 21 CVE fixes across the managed fleet, and 17 of those fixes reached more than 80% of our clusters. The largest single event was one Envoy security release containing 13 CVEs, which we patched across all affected clusters. CVEs Covered by the Response Component CVE Identifiers Envoy CVE-2026-73511, CVE-2026-73512, CVE-2026-73513, CVE-2026-73546, CVE-2026-73547, CVE-2026-73548, CVE-2026-73549, CVE-2026-73550, CVE-2026-73551, CVE-2026-73552, CVE-2026-73553, CVE-2026-50572, CVE-2026-48521 Amazon EFS CSI Driver CVE-2026-85781 AWS Systems Manager Agent CVE-2026-89049 AWS SDK for Go v2 CVE-2026-89090 Amazon EKS network policy agent CVE-2026-86831 GitLab CE/EE CVE-2026-11026",
       "first_observed_utc": "2026-12-23T21:56:27Z",
       "headline": "Remediating CVEs across the stack",
-      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T12:00:00Z",
@@ -676,78 +1504,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "375b21da497c79d4fae99591",
-      "excerpt": "Discussion topic for EIP-8554: Fast Beacon Block Broadcast . EIP-8554 sends the beacon block body over gossipsub as verifiable chunks. Post-quantum signatures make beacon blocks large again. Without aggregation, as in pq-orbit ( EIP-8558 ), a block carries each attester’s XMSS signature, 2,264 bytes in the consensus specifications’ Izar upgrade. That is 0.58 MB for one slot’s 256 signatures, and up to 2.32 MB, four slots’ worth, after missed slots. Sent as one gossipsub message, such a block crosses each hop whole, and a home proposer’s uplink carries a whole copy for each mesh peer. The proposer commits to the chunks with a descriptor, a new field of the block body, so the EIP needs a fork. A small header lets a node verify each chunk as it arrives and forward it at once. Once it holds enough chunks, it rebuilds the block and validates it as before. The header and the chunks take the place of the whole block on the beacon_block topic. The EIP also recommends a forwarding that uses only gossipsub v1.2’s messages: normally push each chunk to at most two mesh peers, announce it to the others at once, and let them request it. Libraries need changes for this: go-libp2p-pubsub 0.19.0, for example, pushes a message to the whole mesh, and sends IHAVE s only at heartbeats, to peers outsi",
-      "first_observed_utc": "2026-12-23T21:56:22Z",
-      "headline": "EIP-8554: Fast Beacon Block Broadcast",
-      "last_observed_utc": "2026-12-30T03:31:45Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T11:52:17Z",
-      "source_id": "ethereum_governance",
-      "source_ids": [
-        "ethereum_governance"
-      ],
-      "url": "https://ethereum-magicians.org/t/eip-8554-fast-beacon-block-broadcast/30908"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e7f067b0e83b90b6d118ebb7",
-      "excerpt": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-      "first_observed_utc": "2026-12-23T21:56:36Z",
-      "headline": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T11:45:00Z",
-      "source_id": "wired_news",
-      "source_ids": [
-        "wired_news"
-      ],
-      "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
-    },
-    {
-      "cmc_ids": [
-        33251
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cb15fb79f791b52ad1e680bd",
-      "excerpt": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-      "first_observed_utc": "2026-12-23T21:56:15Z",
-      "headline": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "last_observed_utc": "2026-12-30T03:31:40Z",
-      "match_methods": {
-        "33251": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T11:38:12Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "f5538499355683586be6732a",
       "excerpt": "This release finally schedules the Amsterdam fork on Mainnet! The fork is scheduled on January 26, 2027, 02:40:23pm UTC , following the decision in ACD 251 . Upgrade in time to follow the fork. Apart from enabling the fork, the release brings some bug fixes and a long-requested feature: an implementation of the Parity-style trace_ API namespace. Geth Schedule the Amsterdam fork on mainnet ( #36492 ) The default value of --rpc.gascap is 200M ( #36372 ) geth inspect now works properly when chain history is empty ( #36476 ) The Amsterdam fork is enabled by default in geth --dev ( #36362 ) rlpdump -reverse mode has seen some fixes ( #35764 ) Hegota EIP-8151 Account Code Restricted ecRecover ( #36376 ) EIP-8483 Post-Quantum Material Registration ( #36363 ) EIP-7851 Code-Controlled EOA Delegation ( #36361 ) An initial implementation of the leanSPHINCS signature scheme has been added ( #36137 , #36489 ) Core Database performance during trie creation is improved using SST ingestion ( #36243 ) Bad blocks are written as individual entries, reducing writes for large blocks with BAL ( #36411 ) An attack vector in the precompile cache is resolved ( #36380 , #36323 ) Processing of state history is safer in case of deep reorgs and client restart ( #36068 , #36085 , #36067 , #36471 , #36388 , #3",
       "first_observed_utc": "2026-12-23T02:19:38Z",
       "headline": "Beacon Optics (v1.17.12)",
-      "last_observed_utc": "2026-12-30T03:31:42Z",
+      "last_observed_utc": "2026-12-30T23:17:28Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T11:22:52Z",
@@ -758,56 +1519,25 @@
       "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12"
     },
     {
-      "cmc_ids": [
-        1
-      ],
+      "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "12d83dc6ddf42c35d2a3f3bd",
-      "excerpt": "Bitcoin’s quantum fix includes a backup that would charge by the coin, whatever the coin is worth. Some small coins could become too expensive to spend. Merging small coins early would avoid most of the extra cost. A shared-signature rule could fix the problem if developers adopt it in time. Small Bitcoin holders could face the steepest relative cost of protecting the network from quantum computers, according to figures in research that Anthropic released on December 22. The company published more than 220 cryptography notes written by its Claude AI model, including a long review of a proposed Bitcoin upgrade that has not been activated. Its numbers show that spending a coin through the planned quantum-resistant backup would take about 15 times the block space of the everyday route, and the fee would be the same for a $25 coin as for one worth millions. Bitcoin’s quantum fix could therefore cost more to use than the smallest coins contain. The release lifted prices within hours, with Bitcoin climbing as high as $49,500 and Zcash touching $845 on Binance before falling back to around $710 the next morning. Anthropic’s crypto-notes repository promises far less, describing its contents as rough notes shared without warranty. A quantum fix with a flat fee The balance shown in a Bitco",
-      "first_observed_utc": "2026-12-23T21:56:36Z",
-      "headline": "Bitcoin’s Quantum Fix Could Trap Your Smallest Coins",
-      "last_observed_utc": "2026-12-30T03:31:55Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
+      "event_id": "8ee774ec7ba8f38cf92855e2",
+      "excerpt": "Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked a few top database experts how they would build the North Pole's gifting system. First , we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Then we had a multi-terabyte, no downtime system, with sleigh-loading on a \"last-on, first-off\" basis from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Today's solution comes from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. __________________________________________________________________________ Santa's Christmas operation combines the world's largest customer relationship management (CRM) system, a global supply chain management system, and an extremely latency-sensitive package delivery service. The workload is unusual because it culminates in a single, mission-critical event every year, with zero tolerance for downtime. Thus, Santa's databases must be scalable and reliable to ensure that the world's two billion children receive their presents on Christmas morning. Santa runs his own on-premises datacenter at the North Pole, as he ",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
+      "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T11:10:36Z",
-      "source_id": "crypto_news_flash",
+      "published_utc": "2026-12-23T10:35:00Z",
+      "source_id": "the_register",
       "source_ids": [
-        "crypto_news_flash"
+        "the_register"
       ],
-      "url": "https://www.crypto-news-flash.com/bitcoin-quantum-fix-trap-coins/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-quantum-fix-trap-coins"
-    },
-    {
-      "cmc_ids": [
-        1,
-        1437
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8304c3220728c2658a94b303",
-      "excerpt": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-      "first_observed_utc": "2026-12-23T21:56:15Z",
-      "headline": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "last_observed_utc": "2026-12-30T03:31:40Z",
-      "match_methods": {
-        "1": "FULL_NAME",
-        "1437": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T10:43:50Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
+      "url": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666"
     },
     {
       "cmc_ids": [],
@@ -820,7 +1550,7 @@
       "excerpt": "Over 2024 to 2026 a common layer has been assembled for agents. An agent’s access to tools and data under one scheme, interaction of autonomous agents across organisational boundaries, registries of identity, reputation and validation of work, machine-readable pricing and payment. No party to a transaction governs this layer. Stewardship sits with foundations and with the standards process. The layer has a property that’s rarely said out loud. It carries authority, it doesn’t generate it. An agent acts on it for an organisation that has legal personality, and the mandate comes from outside the layer: from a charter, a power of attorney, a board decision. A registry confirms that this is the agent it claims to be. It says nothing about who stands behind it, or on what grounds. Hence the question. Take a principal with no legal personality at all. A community with no board, no roster of members, and no organ to announce who belongs. A neutral layer doesn’t help such a principal even where it exists, because there’s nothing for it to carry. What sets the authority in that chain? Two answers look obvious, and neither closes the question. The first is a proof of personhood. It says the one who turned up is a person and turned up once. It doesn’t say that everyone the decision affects ",
       "first_observed_utc": "2026-12-23T21:56:25Z",
       "headline": "If the principal has no legal personality, what sets an agent's authority?",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T09:57:40Z",
@@ -843,7 +1573,7 @@
       "excerpt": "TL;DR. Much of what an Ethereum block or payload carries has already crossed the network before the block does : public transactions, blob data, votes, the parent’s execution requests. Instead of sending those bytes again, a producer could send a recipe : an authenticated list naming the contents and their order. Each node fills what local pools hold, and peers serve the missing items before anyone has rebuilt the whole block. Three things decide what a reference buys: holders at release save bytes, a path to holders other than the producer lets peers repair a miss, and a name the block’s commitment covers lets a node forward the recipe before rebuilding. Blobs have all three today. Transactions: in three sampled hours of December 2026, ethPandaOps’ mempool sentries had seen about half of the included transactions before the slot, but only a third of the bytes. With perfect hindsight, references would spare 27–30% of a median payload’s transaction bytes , before repairs and authentication. Post-quantum votes that do not aggregate: under pq-orbit, which consensus-specs merged into the Izar upgrade in December 2026, every node subscribes to the one subnet that carries a full slot’s 256 votes, and a block including all 256 carries another 0.58 MB of signatures. At nodes that kept th",
       "first_observed_utc": "2026-12-23T21:56:25Z",
       "headline": "Rebuilding Ethereum blocks and payloads from data the network already holds",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -862,11 +1592,32 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
+      "event_id": "1a79accdab56cefac8f5582b",
+      "excerpt": "In a London suburb lies the National Physical Laboratory (NPL), a facility whose innovations underpin much of modern civilization and which now looks to a future where sovereign science moves up the agenda. The Register paid a visit to see the labs that maintain and distribute the UK's time, but NPL's legacy goes well beyond clocks. Packet switching, the foundation of modern networking, was pioneered here. Want to know how much Concorde weighed? NPL calibrated the scales. NPL also built the world's first accurate cesium atomic clock, and its metrology team and equipment were the reason for our visit. That, and the £180 million that the UK government is spending on timing technology and research in the name of national timekeeping. NPL built that clock in 1955. Mohsin Haji, a Principal Engineer at NPL, who led the tour of the facility, is understandably proud of the achievement. \"That,\" he said, \"led us to no longer depending on Greenwich Mean Time as a timescale.\" Calculating time signals using atoms was far more accurate than looking at the Sun's position, and in 1972, Coordinated Universal Time (UTC) was adopted. Haji showed us around the laboratories with his colleague, Antoine Baudiquez, a Higher Scientist. Racks were packed with equipment designed to measure and distribute U",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
+      "last_observed_utc": "2026-12-30T23:17:35Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-23T09:30:00Z",
+      "source_id": "the_register",
+      "source_ids": [
+        "the_register"
+      ],
+      "url": "https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
       "event_id": "48d57ef8caed45ebf2a87b18",
       "excerpt": "An increasing number of global payment providers are joining Swish as a natural step into the Swedish market. Stripe, one of the world’s leading financial service providers, is now joining Swish and will become the first global electronic money institution to join the system.",
       "first_observed_utc": "2026-12-23T21:56:35Z",
       "headline": "Stripe becomes first global EMA to join Swish",
-      "last_observed_utc": "2026-12-30T03:31:54Z",
+      "last_observed_utc": "2026-12-30T23:17:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T09:00:00Z",
@@ -887,7 +1638,7 @@
       "excerpt": "Bybit, the New Financial Platform trusted by more than 90 million users worldwide, is pleased to announce bill payment is now supported in Bybit Pay for eligible users in selected LATAM markets, enabling them to pay everyday bills directly from their Bybit balance.",
       "first_observed_utc": "2026-12-23T21:56:35Z",
       "headline": "Bybit Pay introduces crypto bill payments in selected LATAM markets",
-      "last_observed_utc": "2026-12-30T03:31:54Z",
+      "last_observed_utc": "2026-12-30T23:17:39Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T09:00:00Z",
@@ -899,28 +1650,28 @@
     },
     {
       "cmc_ids": [
-        1437
+        74
       ],
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "26616498fc95f4f6210c3f5c",
-      "excerpt": "Hello Zcash community, I am Okhiku Godwin, reapplying for a Zcash Community Grant for Zcash Shielded Starter (US$12,000, Education). My previous application ( #673 ) was closed as “Closed - Did Not Follow Process” before the forum link was confirmed on the issue, so I am resubmitting and completing both steps now. GitHub application: Grant Application - Zcash Shielded Starter · Issue #691 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Summary: Zcash Shielded Starter is an open-source education and tooling workspace that helps developers understand and prototype privacy-preserving applications using Zcash shielded transactions. Over 12 weeks I will deliver shielded-transaction starter examples, setup and testing guides, explanations of shielded concepts, common pitfalls, contribution guidance, and a final public report. It does not custody funds, does not ask users to connect a wallet on the demo page, and does not provide financial advice. Budget / milestones (US$12,000 total, $0 startup): Milestone 1 — US$3,000 — 2027-01-15: repository structure, README, CONTRIBUTING.md, MIT license, landing page, shielded concepts outline and setup guide draft. Milestone 2 — US$5,000 — 2027-02-12: guided shielded-transaction starter examples, testing guide, common pitfalls, privacy-defaul",
-      "first_observed_utc": "2026-12-23T21:56:20Z",
-      "headline": "Grant Application - Zcash Shielded Starter (US$12,000)",
-      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "event_id": "2e2a3d8228c9df42a66db506",
+      "excerpt": "Key takeaways Dogecoin (DOGE) declines nearly 4% to $0.0494 on Wednesday after recording a 7% rally on Tuesday. DOGE records over $13 million in spot inflows this week, potentially ending 12 consecutive weeks of net withdrawals. A sustained breakout above $0.0562 could strengthen DOGE’s recovery prospects, while $0.0416 remains critical structural support. Dogecoin (DOGE) declined nearly 4% on Wednesday, trading at $0.0494 as buyers struggled to sustain the previous day’s 7% recovery. Despite renewed selling pressure, the leading meme coin continues to attract demand from South Korean investors, while improving spot market flows suggest that broader investor sentiment could be gradually recovering. However, persistent weakness in the derivatives market and substantial overhead technical resistance continue to limit Dogecoin’s upside potential. South Korean investors maintain strong demand for Dogecoin Dogecoin continues to attract relatively strong demand from South Korean cryptocurrency investors despite the broader market downturn. According to CoinGlass , Dogecoin’s Kimchi premium currently stands at 0.919%. The indicator measures the price difference between South Korean cryptocurrency exchanges, including Upbit and Bithumb, and global trading platforms. The premium has remai",
+      "first_observed_utc": "2026-12-23T21:56:34Z",
+      "headline": "Dogecoin stays below $0.05 despite $13 million in spot inflows",
+      "last_observed_utc": "2026-12-30T23:17:39Z",
       "match_methods": {
-        "1437": "FULL_NAME"
+        "74": "FULL_NAME"
       },
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T06:51:52Z",
-      "source_id": "zcash_governance",
+      "published_utc": "2026-12-23T08:07:20Z",
+      "source_id": "coinjournal_news",
       "source_ids": [
-        "zcash_governance"
+        "coinjournal_news"
       ],
-      "url": "https://forum.zcashcommunity.com/t/grant-application-zcash-shielded-starter-us-12-000/60433"
+      "url": "https://coinjournal.net/news/dogecoin-stays-below-0-05-despite-13-million-in-spot-inflows/"
     },
     {
       "cmc_ids": [],
@@ -933,7 +1684,7 @@
       "excerpt": "Summary A zero-knowledge proof made in 0.68 seconds on two CPU cores shows that one randomly chosen token position of a 1.1B-parameter language model was computed exactly as committed. It covers that position through all 22 layers, hides the weights, and can be checked by an Ethereum contract. One such proof is enough to expose a provider who swaps the model. In my tests, a different model, 4-bit weights or a single swapped layer made every position wrong, so one check caught it every time. Client side: the proof is 379 KB and takes 7.6 ms to check. Provider side: proving costs 0.28 of the request’s own serving time on the same two cores, or 0.16 when eight requests share a proof. On chain: one transaction of 16.2 M gas on a local devnet, through ERC-8535 , with no trusted setup and no wrapper proof. Against proving everything: the same prover would need about 14.9 times the serving cost for all positions (extrapolated from runs of up to eight). This is an unaudited research prototype on a small integer model. The cost ratios compare CPU proving with CPU serving. Against a GPU server they are much worse, as the limits section shows. Code, raw results and reports: GitHub - achemperety/spot-check-inference: Check one random token position of an LLM inference: zero-knowledge proof w",
       "first_observed_utc": "2026-12-23T21:56:25Z",
       "headline": "Spot-check proofs for LLM inference: one random token position, proven whole, checked on chain",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "last_observed_utc": "2026-12-30T23:17:34Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T06:25:44Z",
@@ -954,7 +1705,7 @@
       "excerpt": "chore: tagging commit for XTS promotion",
       "first_observed_utc": "2026-11-13T07:07:06Z",
       "headline": "xts-candidate",
-      "last_observed_utc": "2026-12-30T03:31:50Z",
+      "last_observed_utc": "2026-12-30T23:17:36Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T06:10:01Z",
@@ -963,770 +1714,6 @@
         "hedera_releases"
       ],
       "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f42d1093f46951471cd78063",
-      "excerpt": "Remember the ECDSA wallets that reused a nonce and leaked their keys? Every node accepted those signatures. Nothing on chain could stop it. Only someone watching could notice. Bonsai (ZIP 274) has the same kind of rule. At each layer, a signer MUST use the smallest counter that works. Verifiers MUST NOT reject a signature that doesn’t. The ZIP says why: checking would cost about 12,400 extra hashes per signature, and, like a bad nonce, breaking the rule only hurts the signer’s own key. But it hurts a lot. If two builds of a wallet pick different counters for the same one-time key, that key signs twice. Think of a parallel counter search that returns the first hit instead of the smallest, or an app and a hardware path on one seed that search differently. Forging under that key then drops from about 2^160 hash evaluations to about 2^62, and every node still says “valid”. So I built the watcher. It’s keyless: it recomputes each counter from public data and checks that every signature a key makes at the same position is byte for byte the same. What it found: Bonsai 0.4.0’s own test file has a pair of signatures made to break the rule on purpose. Caught, at exactly the layer they broke. Every Bonsai signature I have: 10 on Mainnet (the first 8 PQ spends after NU8) and 29 on Testnet, f",
-      "first_observed_utc": "2026-12-23T21:56:20Z",
-      "headline": "Bonsai has its own version of the ECDSA bad-nonce bug. No node can catch it, so I built a watcher",
-      "last_observed_utc": "2026-12-30T03:31:44Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T05:50:08Z",
-      "source_id": "zcash_governance",
-      "source_ids": [
-        "zcash_governance"
-      ],
-      "url": "https://forum.zcashcommunity.com/t/bonsai-has-its-own-version-of-the-ecdsa-bad-nonce-bug-no-node-can-catch-it-so-i-built-a-watcher/60424"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "229b37571d650ef6541a9e2a",
-      "excerpt": "v3.1.6 Release Notes - December 17, 2026 v3.1.6 contains security hardening and is recommended for all users. Operators that deploy BFT Fabric nodes are encouraged to upgrade. Upgrade Notes v3.1.6 enables new resource limits by default. Existing configuration files that do not define the new keys inherit the defaults below. Review these settings before upgrading. Orderer and peer gRPC limits: General.MaxConcurrentStreams on an orderer and peer.maxConcurrentStreams on a peer limit concurrent gRPC streams per connection and default to 2500 when unset or set to 0 . Excess streams are refused at the transport. A separate orderer cluster listener is not capped; when the cluster shares the client-facing listener, the limit also covers consensus streams and must fit client traffic plus (orderers - 1) x channels long-lived consensus streams. General.Limits.Concurrency.DeliverService limits concurrent Deliver streams serving full blocks and defaults to 100 . Size it to at least (peers x channels) / (orderers - f) plus headroom for reconnect churn and failover, where f is the number of orderers expected to be unavailable. For example, 50 peers x 10 channels on 3 orderers averages about 167 streams per orderer. Each active Deliver stream can retain roughly 2.5 times the channel AbsoluteMaxB",
-      "first_observed_utc": "2026-12-23T21:56:23Z",
-      "headline": "v3.1.6",
-      "last_observed_utc": "2026-12-30T03:31:46Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T05:45:54Z",
-      "source_id": "hyperledger_fabric_releases",
-      "source_ids": [
-        "hyperledger_fabric_releases"
-      ],
-      "url": "https://github.com/hyperledger/fabric/releases/tag/v3.1.6"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ab84f61c40a79f272ddac9dd",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-24T21:59:41Z",
-      "headline": "ARTEX Has Called In Your Access Debt",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T05:00:00Z",
-      "source_id": "crowdstrike_blog",
-      "source_ids": [
-        "crowdstrike_blog"
-      ],
-      "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "d6068a3addb81c56e2867359",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-23T21:56:18Z",
-      "headline": "Release v5.0.0-beta.0",
-      "last_observed_utc": "2026-12-30T03:31:42Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T03:20:56Z",
-      "source_id": "sol_agave_releases",
-      "source_ids": [
-        "sol_agave_releases"
-      ],
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5ff452c1da784b70eedfe1cc",
-      "excerpt": "chore: tagging commit for build promotion",
-      "first_observed_utc": "2026-12-23T02:19:46Z",
-      "headline": "build-00449",
-      "last_observed_utc": "2026-12-30T03:31:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T01:05:40Z",
-      "source_id": "hedera_releases",
-      "source_ids": [
-        "hedera_releases"
-      ],
-      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00449"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ffddbe2cbdc0ad404522dc13",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of methanogenesis.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11442-2"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "fbc4abc236ef6d8cbb592bb9",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11451-1 Endosomal trafficking defects caused by extracellular protein aggregation activate a conserved mitochondrial stress-response pathway that enhances endosomal recycling and extracellular proteostasis, promoting degradation of toxic aggregates and organismal resilience.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11451-1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f2f1c086f14e3064c48f964e",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03924-0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "efb877c13b40d9d9eaaed63e",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11420-8 SARS-CoV-2 virion maturation driven by a nucleocapsid–RNA condensate shape the virus's internal protein core, allowing it to efficiently deform membranes and be packaged into new virus particles.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11420-8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "eeaf503a85a8d86fec80b892",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Middle and Late Pleistocene.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Ancient teeth in southern China are from an unresolved hominin lineage",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03609-8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ea75869004c63e9bcb547369",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11327-4"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e978e25ed9bd4ea7a5fe07be",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "A neural clock underlying an auditory memory",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11469-5"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e116c36628bbe21bd3e9c3d6",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Climate change is causing more clouds to form at night — amplifying global warming",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04180-y"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "dbb8905620170bf1580decdb",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at detecting hypertension as were cuff-based blood-pressure measurements in the doctor’s office.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "AI can use smartwatch signals to detect high blood pressure",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03871-w"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d9b555ac244e26634fd13d68",
-      "excerpt": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measures how well coding agents implement new Ethereum protocol specifications in clients. AI is here, and the ability to contribute to and build upon Ethereum...",
-      "first_observed_utc": "2026-12-23T21:56:16Z",
-      "headline": "EthBench: how well does AI understand Ethereum?",
-      "last_observed_utc": "2026-12-30T03:31:41Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2026/12/23/ethbench"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d779e4b2c40c63ca0ffa8592",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11429-z Clostridioides difficile is highly susceptible to bottromycin A2, which traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA, leading to arrest of translation at glycine codons.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11429-z"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d643859463890b162801c87d",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Versatile photonic integration of modulation-free stabilized lasers",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11487-3"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ca8b57c647a27d2d5c1f2bcf",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04096-7"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ba94242544280bd328057342",
-      "excerpt": "Eligible users in the United States can now send and receive bank transfers in Aave App with their own account and routing number. Saving money shouldn’t mean putting life on hold, so users can now get paid and cover rent from the same balance they earn with.",
-      "first_observed_utc": "2026-12-23T21:56:26Z",
-      "headline": "Send and Receive Bank Transfers with Aave App",
-      "last_observed_utc": "2026-12-30T03:31:48Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/virtual-accounts"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b3c1c5380d2d65448357ddb4",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11481-9 Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Creating spin-squeezed states of molecules trapped in optical tweezers",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11481-9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b3605351a0ce22f4c3aa1c20",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04157-x"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ab82c91c08d70b425cc5c0f0",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11435-1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9cf9e81a9baef3f3847db598",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Scientists keep using the wrong antibodies: three ways to fix the problem",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03321-7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9a31ac2501b2ab0851750ff9",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Poor outcomes in colon cancer when tissue and cell state change together",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03863-w"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8c5d57c79e5ab8d6c65ec02e",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11564-7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "79de6b09cfb70157574ac274",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11569-2"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7411edf738dfc42fe6212914",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Robotic telesurgery brings surgical expertise across continents",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03946-8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "626e031363c429eb266da2ea",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03858-7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "4a880a556635a672d5f04890",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11460-0 T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interferon-γ-driven immune signatures are detectable early.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11460-0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "44218d069f68c3cc9eee08d0",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth factors shifts oligodendrocytes into a disease-associated state in which they damage myelin. But the shift is reversible, suggesting future therapies for repairing myelin.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03943-x"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "41afe16e056ca557fd61f046",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "On-chip training and planning with cognitive maps on a memristive chip",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11456-w"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3dac8bc95171889ceb943001",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11573-6"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "33c7bc795a743e521cda1917",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scholars and often persist despite publishing safeguards.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Large language model use distorts the scientific record with hallucinated citations",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11457-9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2f3ba945886eebe5fda79bbe",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "PubPeer to pay moderators as numbers of comments climb",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04105-9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "25ac0a263ce889e4ac495cc6",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Lost in the machine: what AI still can’t translate",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04021-y"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "23d3fb2fc4adb6367e819760",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Improving our historical record",
-      "last_observed_utc": "2026-12-30T03:31:56Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04093-w"
     }
   ]
 }
