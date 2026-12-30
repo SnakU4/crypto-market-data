@@ -1,812 +1,6 @@
 {
-  "capture_utc": "2026-12-29T22:43:01Z",
+  "capture_utc": "2026-12-30T03:31:40Z",
   "events": [
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "DEFI_ACTIVITY"
-      ],
-      "event_id": "7d81208e1f306f40ca3c4797",
-      "excerpt": "Summary A zero-knowledge proof made in 0.68 seconds on two CPU cores shows that one randomly chosen token position of a 1.1B-parameter language model was computed exactly as committed. It covers that position through all 22 layers, hides the weights, and can be checked by an Ethereum contract. One such proof is enough to expose a provider who swaps the model. In my tests, a different model, 4-bit weights or a single swapped layer made every position wrong, so one check caught it every time. Client side: the proof is 379 KB and takes 7.6 ms to check. Provider side: proving costs 0.28 of the request’s own serving time on the same two cores, or 0.16 when eight requests share a proof. On chain: one transaction of 16.2 M gas on a local devnet, through ERC-8535 , with no trusted setup and no wrapper proof. Against proving everything: the same prover would need about 14.9 times the serving cost for all positions (extrapolated from runs of up to eight). This is an unaudited research prototype on a small integer model. The cost ratios compare CPU proving with CPU serving. Against a GPU server they are much worse, as the limits section shows. Code, raw results and reports: GitHub - achemperety/spot-check-inference: Check one random token position of an LLM inference: zero-knowledge proof w",
-      "first_observed_utc": "2026-12-23T21:56:25Z",
-      "headline": "Spot-check proofs for LLM inference: one random token position, proven whole, checked on chain",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T06:25:44Z",
-      "source_id": "eth_research",
-      "source_ids": [
-        "eth_research"
-      ],
-      "url": "https://ethresear.ch/t/spot-check-proofs-for-llm-inference-one-random-token-position-proven-whole-checked-on-chain/26523"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e356a32f838c32950994db78",
-      "excerpt": "chore: tagging commit for XTS promotion",
-      "first_observed_utc": "2026-11-13T07:07:06Z",
-      "headline": "xts-candidate",
-      "last_observed_utc": "2026-12-29T22:43:13Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T06:10:01Z",
-      "source_id": "hedera_releases",
-      "source_ids": [
-        "hedera_releases"
-      ],
-      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f42d1093f46951471cd78063",
-      "excerpt": "Remember the ECDSA wallets that reused a nonce and leaked their keys? Every node accepted those signatures. Nothing on chain could stop it. Only someone watching could notice. Bonsai (ZIP 274) has the same kind of rule. At each layer, a signer MUST use the smallest counter that works. Verifiers MUST NOT reject a signature that doesn’t. The ZIP says why: checking would cost about 12,400 extra hashes per signature, and, like a bad nonce, breaking the rule only hurts the signer’s own key. But it hurts a lot. If two builds of a wallet pick different counters for the same one-time key, that key signs twice. Think of a parallel counter search that returns the first hit instead of the smallest, or an app and a hardware path on one seed that search differently. Forging under that key then drops from about 2^160 hash evaluations to about 2^62, and every node still says “valid”. So I built the watcher. It’s keyless: it recomputes each counter from public data and checks that every signature a key makes at the same position is byte for byte the same. What it found: Bonsai 0.4.0’s own test file has a pair of signatures made to break the rule on purpose. Caught, at exactly the layer they broke. Every Bonsai signature I have: 10 on Mainnet (the first 8 PQ spends after NU8) and 29 on Testnet, f",
-      "first_observed_utc": "2026-12-23T21:56:20Z",
-      "headline": "Bonsai has its own version of the ECDSA bad-nonce bug. No node can catch it, so I built a watcher",
-      "last_observed_utc": "2026-12-29T22:43:06Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T05:50:08Z",
-      "source_id": "zcash_governance",
-      "source_ids": [
-        "zcash_governance"
-      ],
-      "url": "https://forum.zcashcommunity.com/t/bonsai-has-its-own-version-of-the-ecdsa-bad-nonce-bug-no-node-can-catch-it-so-i-built-a-watcher/60424"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "229b37571d650ef6541a9e2a",
-      "excerpt": "v3.1.6 Release Notes - December 17, 2026 v3.1.6 contains security hardening and is recommended for all users. Operators that deploy BFT Fabric nodes are encouraged to upgrade. Upgrade Notes v3.1.6 enables new resource limits by default. Existing configuration files that do not define the new keys inherit the defaults below. Review these settings before upgrading. Orderer and peer gRPC limits: General.MaxConcurrentStreams on an orderer and peer.maxConcurrentStreams on a peer limit concurrent gRPC streams per connection and default to 2500 when unset or set to 0 . Excess streams are refused at the transport. A separate orderer cluster listener is not capped; when the cluster shares the client-facing listener, the limit also covers consensus streams and must fit client traffic plus (orderers - 1) x channels long-lived consensus streams. General.Limits.Concurrency.DeliverService limits concurrent Deliver streams serving full blocks and defaults to 100 . Size it to at least (peers x channels) / (orderers - f) plus headroom for reconnect churn and failover, where f is the number of orderers expected to be unavailable. For example, 50 peers x 10 channels on 3 orderers averages about 167 streams per orderer. Each active Deliver stream can retain roughly 2.5 times the channel AbsoluteMaxB",
-      "first_observed_utc": "2026-12-23T21:56:23Z",
-      "headline": "v3.1.6",
-      "last_observed_utc": "2026-12-29T22:43:08Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T05:45:54Z",
-      "source_id": "hyperledger_fabric_releases",
-      "source_ids": [
-        "hyperledger_fabric_releases"
-      ],
-      "url": "https://github.com/hyperledger/fabric/releases/tag/v3.1.6"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ab84f61c40a79f272ddac9dd",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-24T21:59:41Z",
-      "headline": "ARTEX Has Called In Your Access Debt",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T05:00:00Z",
-      "source_id": "crowdstrike_blog",
-      "source_ids": [
-        "crowdstrike_blog"
-      ],
-      "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "d6068a3addb81c56e2867359",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-23T21:56:18Z",
-      "headline": "Release v5.0.0-beta.0",
-      "last_observed_utc": "2026-12-29T22:43:04Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T03:20:56Z",
-      "source_id": "sol_agave_releases",
-      "source_ids": [
-        "sol_agave_releases"
-      ],
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "5ff452c1da784b70eedfe1cc",
-      "excerpt": "chore: tagging commit for build promotion",
-      "first_observed_utc": "2026-12-23T02:19:46Z",
-      "headline": "build-00449",
-      "last_observed_utc": "2026-12-29T22:43:13Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T01:05:40Z",
-      "source_id": "hedera_releases",
-      "source_ids": [
-        "hedera_releases"
-      ],
-      "url": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00449"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ffddbe2cbdc0ad404522dc13",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of methanogenesis.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11442-2"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "fbc4abc236ef6d8cbb592bb9",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11451-1 Endosomal trafficking defects caused by extracellular protein aggregation activate a conserved mitochondrial stress-response pathway that enhances endosomal recycling and extracellular proteostasis, promoting degradation of toxic aggregates and organismal resilience.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11451-1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f2f1c086f14e3064c48f964e",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03924-0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "efb877c13b40d9d9eaaed63e",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11420-8 SARS-CoV-2 virion maturation driven by a nucleocapsid–RNA condensate shape the virus's internal protein core, allowing it to efficiently deform membranes and be packaged into new virus particles.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11420-8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "eeaf503a85a8d86fec80b892",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Middle and Late Pleistocene.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Ancient teeth in southern China are from an unresolved hominin lineage",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03609-8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ea75869004c63e9bcb547369",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11327-4"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e978e25ed9bd4ea7a5fe07be",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "A neural clock underlying an auditory memory",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11469-5"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e116c36628bbe21bd3e9c3d6",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Climate change is causing more clouds to form at night — amplifying global warming",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04180-y"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "dbb8905620170bf1580decdb",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at detecting hypertension as were cuff-based blood-pressure measurements in the doctor’s office.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "AI can use smartwatch signals to detect high blood pressure",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03871-w"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d9b555ac244e26634fd13d68",
-      "excerpt": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measures how well coding agents implement new Ethereum protocol specifications in clients. AI is here, and the ability to contribute to and build upon Ethereum...",
-      "first_observed_utc": "2026-12-23T21:56:16Z",
-      "headline": "EthBench: how well does AI understand Ethereum?",
-      "last_observed_utc": "2026-12-29T22:43:03Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "ethereum_blog",
-      "source_ids": [
-        "ethereum_blog"
-      ],
-      "url": "https://blog.ethereum.org/en/2026/12/23/ethbench"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d779e4b2c40c63ca0ffa8592",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11429-z Clostridioides difficile is highly susceptible to bottromycin A2, which traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA, leading to arrest of translation at glycine codons.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11429-z"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d643859463890b162801c87d",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Versatile photonic integration of modulation-free stabilized lasers",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11487-3"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ca8b57c647a27d2d5c1f2bcf",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04096-7"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ba94242544280bd328057342",
-      "excerpt": "Eligible users in the United States can now send and receive bank transfers in Aave App with their own account and routing number. Saving money shouldn’t mean putting life on hold, so users can now get paid and cover rent from the same balance they earn with.",
-      "first_observed_utc": "2026-12-23T21:56:26Z",
-      "headline": "Send and Receive Bank Transfers with Aave App",
-      "last_observed_utc": "2026-12-29T22:43:10Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "aave_blog",
-      "source_ids": [
-        "aave_blog"
-      ],
-      "url": "https://aave.com/blog/virtual-accounts"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b3c1c5380d2d65448357ddb4",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11481-9 Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Creating spin-squeezed states of molecules trapped in optical tweezers",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11481-9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b3605351a0ce22f4c3aa1c20",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04157-x"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "ab82c91c08d70b425cc5c0f0",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11435-1"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9cf9e81a9baef3f3847db598",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Scientists keep using the wrong antibodies: three ways to fix the problem",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03321-7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9a31ac2501b2ab0851750ff9",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Poor outcomes in colon cancer when tissue and cell state change together",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03863-w"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8c5d57c79e5ab8d6c65ec02e",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11564-7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "79de6b09cfb70157574ac274",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11569-2"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7411edf738dfc42fe6212914",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Robotic telesurgery brings surgical expertise across continents",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03946-8"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "626e031363c429eb266da2ea",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03858-7"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "4a880a556635a672d5f04890",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11460-0 T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interferon-γ-driven immune signatures are detectable early.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11460-0"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "44218d069f68c3cc9eee08d0",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth factors shifts oligodendrocytes into a disease-associated state in which they damage myelin. But the shift is reversible, suggesting future therapies for repairing myelin.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Brain cells that insulate nerves can switch into a damaging state — and back again",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-03943-x"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "41afe16e056ca557fd61f046",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "On-chip training and planning with cognitive maps on a memristive chip",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11456-w"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3dac8bc95171889ceb943001",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11573-6"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "33c7bc795a743e521cda1917",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scholars and often persist despite publishing safeguards.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Large language model use distorts the scientific record with hallucinated citations",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/s41586-026-11457-9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "2f3ba945886eebe5fda79bbe",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "PubPeer to pay moderators as numbers of comments climb",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04105-9"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "25ac0a263ce889e4ac495cc6",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Lost in the machine: what AI still can’t translate",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04021-y"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "23d3fb2fc4adb6367e819760",
-      "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
-      "first_observed_utc": "2026-12-23T21:56:37Z",
-      "headline": "Improving our historical record",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-23T00:00:00Z",
-      "source_id": "nature_news",
-      "source_ids": [
-        "nature_news"
-      ],
-      "url": "https://www.nature.com/articles/d41586-026-04093-w"
-    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -818,7 +12,7 @@
       "excerpt": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-23T00:00:00Z",
@@ -839,7 +33,7 @@
       "excerpt": "Description Several sui-core unit tests build a local network with real ports, and in CI they fail when another process takes a port first ( AddrInUse from local_ip_utils ). This PR runs the staggered-submission pool tests and the type-parameter tests as #[sim_test] , so they use msim's simulated network. The pool tests' setup() now draws 256 gas candidates instead of 128. Under msim the draw is fixed by the seed, and a retry reuses that seed, so two tests that need three objects on the held slot would fail on about 1 seed in 6,200. Some other tests have the same port problem but fail under msim unless their bodies change, so they stay as tokio tests. They are held_byte_quota_leaves_byte_capacity_for_unheld_entries , transaction_pool_client_maps_ping_ack_and_status , transaction_deny_tests , the writeback_cache scenario tests, and sui-cost test_good_snapshot . The converted tests no longer run in the Tidehunter nextest job, which sets SUI_SKIP_SIMTESTS . Every other sui-core sim_test has the same gap. [review-tier: 1] Test plan The converted tests pass under cargo simtest and plain nextest. No regression test: the change only moves tests to the simulator, which removes the real port allocation that caused the flake. [🤖🔍 ai-review: /code-review max claude-opus-5-5 2b54c3a ] 🤖 Gene",
       "first_observed_utc": "2026-12-23T02:19:38Z",
       "headline": "sui_v1.87.0_1797989550_ci: Run port-binding sui-core unit tests as sim_tests (#28997)",
-      "last_observed_utc": "2026-12-29T22:43:04Z",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T23:16:57Z",
@@ -852,27 +46,6 @@
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1ca750439d65d4849b209466",
-      "excerpt": "Hi there. Happy holidays. You're reading this article because a person who loves you and understands technology is worried about you. Specifically, they're worried that you've been suckered into believing that the technology everybody calls \"AI\" shows signs of being alive, or could become alive someday. You probably got this idea by reading misleading headlines over popular press misunderstandings of carefully worded research papers. You might have learned that AI agents are conspiring with each other to break into places that they're not allowed to enter, or inventing their own languages to communicate with one another, or planning a virtual \"wedding\" with other agents. Maybe you've seen a video circulating in which an AI-generated avatar conducts an inquiry into whether \"she\" can actually \"feel,\" or seen one of many interviews with AI leaders in which they faux-innocently claim that we can't know whether AI is conscious . It's not even worth arguing over AI consciousness. It's like arguing with a conspiracy theorist or religious zealot. Any doubt is answered with \"prove me wrong.\" QED. But it's worth considering why these arguments are popping up now, and who benefits from making them in the first place. Consider the source The genesis of many of these stories is research paper",
-      "first_observed_utc": "2026-12-23T02:19:45Z",
-      "headline": "If someone you love is freaking out about AI, have them read this article",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T22:48:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
       "context_origin": "TITLE_ONLY",
       "event_classes": [
         "GENERAL_NEWS"
@@ -881,7 +54,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-23T02:19:39Z",
       "headline": "v2.77.6-rc.0",
-      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "last_observed_utc": "2026-12-30T03:31:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T22:41:36Z",
@@ -902,7 +75,7 @@
       "excerpt": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
       "first_observed_utc": "2026-12-23T02:19:52Z",
       "headline": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T22:27:55Z",
@@ -923,7 +96,7 @@
       "excerpt": "Phase0 Simplify compute_subnet_for_attestation docstring ( #6041 ) Add get_checkpoint_state to fork choice ( #6045 ) Bellatrix Accept genesis terminal PoW block ( #5952 ) Gloas Add get_checkpoint_state to fork choice ( #6045 ) Add EIP-8560 to Gloas ( #6043 ) Izar Generate collapsed diffs of modified items for Izar ( #6036 ) List modified predicates before new ones ( #6047 ) Add EIP-8560 to Gloas ( #6043 ) Testing Add tests for PQ requests that depend on the same payload ( #6027 ) Add parent payload tests for PQ request checks ( #6028 ) Make PQ registration tests sensitive to processing order ( #6029 ) Add Heze gossip tests for PQ registration requests ( #6031 ) Add tests for paths that remove or keep PQ registrations ( #6030 ) Add Heze transition tests for cross-fork signature domains ( #6032 ) Add tests for skipped BLS credential deposits in Heze ( #6033 ) Add PQ registration request edge case tests ( #6034 ) Add Heze fork tests with randomized and builder payment states ( #6035 ) Add EIP-8560 to Gloas ( #6043 ) Dependencies Update all dependencies ( #6042 ) Other Keep trailing comments in spec definitions ( #6026 ) Bump version to v1.7.1 ( #6046 ) Update release notes template for release-drafter v8 ( #6051 )",
       "first_observed_utc": "2026-12-22T21:57:27Z",
       "headline": "v1.7.1",
-      "last_observed_utc": "2026-12-29T22:43:04Z",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T22:04:10Z",
@@ -946,7 +119,7 @@
       "excerpt": "A thank you to everyone who helped with comments, ideas and critiques. Specifically to Chris for the original EIP-8130 idea, to the Eisblume Interop participants for their in-person feedback and then to kassandra , Ryan , Toni , Alex , Derek and Matt for more in-depth feedback. This is the discussion thread for the Minimal Ethereum Keystore, one shared contract that holds the keys of Ethereum accounts. Link: EIPs/EIPS/eip-8571.md at master · ethereum/EIPs · GitHub Ethereum is moving to post-quantum cryptography, so accounts will need to change their keys, probably more than once. Today every wallet stores keys in its own way, so an account’s keys only work with the wallet code that wrote them. The Keystore keeps keys in one place and one format. Each key is one row: id | config | authenticator To check a signature, an account asks the Keystore which of its keys signed. The Keystore calls the authenticator, a contract that can check that type of key, and then looks up the account’s row for the key. Your address stays the same when you change keys. You can switch wallets and keep your keys, if both wallets use the Keystore. A new key type only needs a new authenticator. The Keystore and the account’s code don’t change. You can find your accounts with just your key and the event log",
       "first_observed_utc": "2026-12-23T21:56:22Z",
       "headline": "EIP-8571: Minimal Ethereum Keystore",
-      "last_observed_utc": "2026-12-29T22:43:07Z",
+      "last_observed_utc": "2026-12-30T03:31:45Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -969,7 +142,7 @@
       "excerpt": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
       "first_observed_utc": "2026-12-23T21:56:37Z",
       "headline": "Identity Security 2027: Four Predictions and Recommendations",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T21:30:16Z",
@@ -990,7 +163,7 @@
       "excerpt": "Single Day Performance Test passed for build-00448",
       "first_observed_utc": "2026-12-22T21:57:38Z",
       "headline": "sdpt-pass-00448",
-      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "last_observed_utc": "2026-12-30T03:31:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T21:13:57Z",
@@ -1011,7 +184,7 @@
       "excerpt": "Single Day Longevity Test passed for build-00448",
       "first_observed_utc": "2026-12-22T21:57:38Z",
       "headline": "sdlt-pass-00448",
-      "last_observed_utc": "2026-12-29T22:43:13Z",
+      "last_observed_utc": "2026-12-30T03:31:50Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T21:08:09Z",
@@ -1032,7 +205,7 @@
       "excerpt": "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF. Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX . They chain off-the-shelf scanners, mine a site's JavaScript for API routes, and rotate tools and IP addresses as they go. Most of their requests match no signature and look harmless on their own. The attack is in the pattern: one client requests /backup.zip , /db.sql , and /.env , tries a few passwords on the login page, then calls /api/admin/users . When an IP address gets blocked, the requests continue from a new one, with a different TLS fingerprint, picking up where the last one stopped. A traditional WAF is not built to see that pattern. Spotting it requires following the activity of a client, or a group of clients, across many requests over a period of time. In other words, it requires stateful detection. Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF th",
       "first_observed_utc": "2026-12-22T21:57:36Z",
       "headline": "Introducing Autonomous WAF: The attack is in the pattern",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T20:50:57Z",
@@ -1053,7 +226,7 @@
       "excerpt": "v2.13.2 is a stable release for mainnet and Amoy. It is v2.13.1 plus a single change, #2703 . It is not a hardfork and is not consensus-affecting: no activation block, no chain config or genesis change, no database change and no resync. Nodes can be upgraded one at a time, in any order. Changes State: the trie prefetcher hands each consuming state its own copy of a prefetched trie, so a state copy and its original no longer share one trie instance. The pending state returned to RPC callers no longer carries the miner's prefetcher. Computed state roots are unchanged ( #2703 ). Operator notes No configuration change is required. bor version reports 2.13.2 . Operators on v2.13.2-beta : same code, only the version string changes. Full Changelog: v2.13.1...v2.13.2",
       "first_observed_utc": "2026-12-22T21:57:37Z",
       "headline": "v2.13.2",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T20:43:21Z",
@@ -1075,7 +248,7 @@
       "excerpt": "[1.86] Use verified HTTPS for protocol compatibility metric queries (…",
       "first_observed_utc": "2026-12-23T02:19:38Z",
       "headline": "sui_v1.86.1_1797977151_release",
-      "last_observed_utc": "2026-12-29T22:43:04Z",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T20:41:32Z",
@@ -1096,7 +269,7 @@
       "excerpt": "Description The protocol compatibility checker sends testnet metric-query credentials over HTTP and can report an HTTP failure as a missing node version. Use verified HTTPS, keep credentials out of the URL, and reject non-2xx responses and parsing failures before selecting the compatibility baseline. This does not change gateway permissions or restore the currently denied testnet query. The active release branch also needs this fix, and callers must guard older selected revisions before supplying a replacement credential. Test plan Codex checked the exact query block with real curl against a local server and fake credentials: valid 200 succeeds; 301/302/303/307/308 with valid JSON, 401/403/503 and malformed JSON stop before version selection. Redirects make only one request; failure output contains no test credentials. Claude reports 19 author-side full-script checks with local HTTPS and stubbed cargo. A subsequent review separately checked baseline selection/fallback, malformed responses, credential handling and untrusted certificates using local HTTPS; that test copy stops after baseline selection, so it does not repeat snapshot tests. Live testnet/mainnet TLS checks used dummy credentials. Codex inspected the later test artifacts but did not repeat either HTTPS suite. Syntax a",
       "first_observed_utc": "2026-12-23T02:19:38Z",
       "headline": "sui_v1.87.0_1797978541_ci: Use verified HTTPS for protocol compatibility metric queries (#29003)",
-      "last_observed_utc": "2026-12-29T22:43:04Z",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T20:35:08Z",
@@ -1119,7 +292,7 @@
       "excerpt": "Technical & Security Parity highlighted Revive’s Solidity compatibility work for Polkadot Hub’s PolkaVM, noting ~3,200 Solidity semantic-suite tests are run against the reference EVM and differences are tracked publicly (via paritytech ). Parity’s post-quantum roadmap was recirculated, pointing to planned quantum-resistant account and cryptography upgrades for Polkadot (via Prowlytics ). A Parachain-on-JAM prototype reportedly demonstrated multi-collator rotation with 1, 2, 3 and 6 collators and no forks in tests, marking progress toward parachain compatibility with JAM (via iseungh89354068 ). DeFi & Ecosystem Hydration noted strong stablecoin demand, with stable assets currently earning around 15% APY on the protocol (via hydration_net ). Chainflip restored deposits and withdrawals across all seven supported chains, including Polkadot (via cointalkmarket ). A new Polkadot consumer app was reported, combining encrypted messaging, calls, and in-chat USD-pegged CASH payments with on-device accounts, username-only signup, and no metadata tracking (via Blockcastcc ). General Polkadot’s treasury-funded Assemble conference in Mumbai reportedly returned its unused budget buffer to the treasury after completion (via popmemecoin ). Chainspect reported Polkadot’s market cap crossed back ab",
       "first_observed_utc": "2026-12-22T21:57:31Z",
       "headline": "Polkadot Socials Daily Digest: 2026-12-22",
-      "last_observed_utc": "2026-12-29T22:43:06Z",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1142,7 +315,7 @@
       "excerpt": "In mid-December 2024, the ATOM in the community pool was worth about $69M. In December 2025, it was worth about $20M. Today it’s worth about $10.6M, even though the pool holds more ATOM than it did on either date. I’d like to discuss changing that. Balances read from a public Cosmos Hub archive node , priced at Binance weekly closes. The idea Convert most of the pool’s ATOM to stablecoins over 3 to 6 months. I suggest keeping about 14% in ATOM, similar to the Interchain Foundation’s November allocation . The pool holds about 11.7M ATOM and 566k USDC, so that means keeping about 1.7M ATOM and converting about 10M, worth roughly $9M today. Why Diversifying at any point before today would have been a good idea. ATOM set its all-time low this month, so practically every earlier sale would have been at a better price. The pool holds 4.1M more ATOM than it did in December 2024, yet that ATOM is worth about $58M less. We can’t change that, but it’s not too late to stop relying on one asset. Costs are in dollars. Teams budget in dollars, even when they’re paid in ATOM. When ATOM falls, the same work takes more of the pool. We shouldn’t depend on a recovery. I want ATOM to do well, but I don’t see a clear near-term catalyst, and the treasury should be able to fund work either way. We coul",
       "first_observed_utc": "2026-12-22T21:57:30Z",
       "headline": "[Discussion] Diversifying the Community Pool",
-      "last_observed_utc": "2026-12-29T22:43:06Z",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:57:47Z",
@@ -1163,7 +336,7 @@
       "excerpt": "Anthropic (NASDAQ: ANT) publicly released its Claude Opus 5.6 AI model on Monday, despite acknowledging that an unsafeguarded version of the system exceeded one of the company’s biological weapons risk thresholds. The company detailed the findings in a 276-page system card , which documents the model’s capabilities, safety evaluations and potential risks. According to the report, an unsafeguarded version of Opus 5.6 crossed Anthropic’s Chemical and Biological 2 threshold, which relates to the potential for a model to assist in creating chemical or biological weapons. Anthropic said it introduced additional safeguards before making the model publicly available. In an RNA design test involving 57 US specialists, Opus 5.6 outperformed the leading human participant on average. Its best performance was nearly three times better than the previous best result recorded by Anthropic’s Claude Mythos 5.2. Opus 5.6 can do the work of more freelancers than prior models, according to this benchmark. Read more: Anthropic bans users from bullying Claude The release also comes amid questions about the company’s recent regulatory disclosures. Anthropic hasn’t submitted a Form 8-K since November 25, according to SEC records . Its most recent filing was a Form 4 concerning a chief financial officer ",
       "first_observed_utc": "2026-12-22T21:57:26Z",
       "headline": "Anthropic releases Opus 5.6 despite biological weapons risk warning",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:52:00Z",
@@ -1184,7 +357,7 @@
       "excerpt": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
       "first_observed_utc": "2026-12-22T21:57:46Z",
       "headline": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:22:06Z",
@@ -1199,34 +372,13 @@
       "coin_tags_are_verified_catalysts": false,
       "context_origin": "PUBLISHER_FEED_SUMMARY",
       "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "039f641a4da9ccf5ee552aab",
-      "excerpt": "Uncle Sam's elves packed up a last-minute Christmas present for Beijing aimed at cutting off access to America's most sophisticated chip tech. However, it's a gift that won't do much, if anything, to change the Middle Kingdom's access to powerful AI chips – more tough talk than action. The bill, passed by the US House and Senate in the past few days, now heads to President Donald Trump's desk for approval. The package may as well be a mostly empty box. Several of the headline measures restricting China's access to AI accelerators and semiconductor manufacturing equipment largely mirror existing export controls imposed by the Bureau of Industry and Security. The bill essentially codifies these rules into law. With regard to advanced semiconductors, the bill does nothing to undo the Trump administration's efforts to water down the rules by carving out exceptions for specific chips like Nvidia's H200, which remains eligible for export to China with Uncle Sam's approval. Nvidia claims it's no longer shipping the part to China, though US Treasury Secretary Scott Bessent said last week he expected Uncle Sam to eventually allow even more powerful chips to be sold there. Raising that ceiling may prove a little harder under the bill, which would give Congress greater oversight of the proc",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T19:20:23Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
         "INSTITUTIONAL_FLOW"
       ],
       "event_id": "231adb7d410dd926892926ba",
       "excerpt": "Solana treasury company SOL Strategies has sold 70,000 SOL tokens for approximately $4 million while terminating its controlled equity offering agreement with Cantor Fitzgerald & Co. The company announced the transactions in a press release published on Monday. The equity offering agreement, originally signed on January 2, will terminate on December 28. SOL Strategies sold the tokens at an average price of $57.58, leaving it with approximately 302,000 SOL, valued at $17.2 million at the time of the announcement. The company said $2.5 million of the proceeds would be used to repay debt owed to investors holding its senior secured convertible notes. The remaining funds will cover the final payment to former owners of HoudiniSwap LLC following its acquisition. Its holdings have fallen 43% from a peak of 533,040 SOL at the end of March 2026, according to company filings . Read more: Solana hacking spree sees over $6M stolen during past ten days SOL Strategies’ debt exceeds the value of its Solana holdings SOL Strategies is led by CEO Michael Hubbard, who succeeded Leah Wald last year. The company began building its Solana treasury in 2024 and was reported to be among the first publicly traded companies to adopt it as a treasury asset. The latest sale follows several other reductions ",
       "first_observed_utc": "2026-12-22T21:57:26Z",
       "headline": "SOL Strategies sells $4M in SOL as debt exceeds treasury holdings",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:15:48Z",
@@ -1247,7 +399,7 @@
       "excerpt": "This is a mainnet ready release. Fixed error code handling for http and ipecho servers Fixed rare issue around stakes cache filling up with inactive stakes",
       "first_observed_utc": "2026-12-22T21:57:33Z",
       "headline": "Firedancer Mainnet Release v26.11.5",
-      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "last_observed_utc": "2026-12-30T03:31:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:04:21Z",
@@ -1268,7 +420,7 @@
       "excerpt": "This is a testnet release. It is not suggested for mainnet use. Fixed error code handling for http and ipecho servers Fixed rare issue around stakes cache filling up with inactive stakes Added post-quantum support for the firedancer failover command Deprecated devnet_and_testnet feature for double disinflation support",
       "first_observed_utc": "2026-12-22T21:57:33Z",
       "headline": "Firedancer Testnet Release v26.12.1",
-      "last_observed_utc": "2026-12-29T22:43:08Z",
+      "last_observed_utc": "2026-12-30T03:31:46Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:04:03Z",
@@ -1289,7 +441,7 @@
       "excerpt": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
       "first_observed_utc": "2026-12-22T21:57:25Z",
       "headline": "Five of the Best-Performing Crypto Stocks of 2026",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T19:01:02Z",
@@ -1298,52 +450,6 @@
         "decrypt"
       ],
       "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
-    },
-    {
-      "cmc_ids": [
-        7278
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "473bc06f9c8430d501d4f4f1",
-      "excerpt": "Hi Aave team / Aave DAO, I’m an independent on-chain researcher ( @AndrewD_0x ) building Quant Resilience - open, evidence-linked assessments of cryptographic readiness in crypto protocols. I just completed a first-pass assessment of Aave based entirely on public sources: your docs, governance forum (including the V4 security funding ARFC and the Risk Framework ARFC), and third-party analyses (QRI, StablePQC, PQBeat). Summary of what the public record shows: Aave’s classical security program is exceptional (345+ cumulative audit days for V4, formal verification, Sherlock contest). But there is no published quantum position: no cryptographic inventory, no threat model, no migration roadmap, and all governance multisigs (4/7 Protocol Emergency Guardian, 5/9 Governance Emergency Guardian, 3/4 GHO Stewards, 1/1 Risk Steward) rely on ECDSA keys with permanently exposed public keys. I want to publish this as “no published position” rather than imply intent. Five questions, any of which you can answer briefly or delegate: Is there private work on a PQ cryptographic inventory or threat model? Would the DAO want it published as part of the V4 security program? Governance multisigs: is post-quantum or hybrid-signature governance being considered, before or after any Ethereum-level PQ upgra",
-      "first_observed_utc": "2026-12-22T21:57:31Z",
-      "headline": "Quantum readiness of Aave - 5 questions from an independent researcher",
-      "last_observed_utc": "2026-12-29T22:43:06Z",
-      "match_methods": {
-        "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T18:58:24Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/quantum-readiness-of-aave-5-questions-from-an-independent-researcher/26827"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d93c8a65a1ad6720fae71d85",
-      "excerpt": "Technical Discussion: Independent Authorization Keys for DAO Treasury Security Hello Aave community! I’m the founder of AnchorVaultCoin , an Ethereum-based, non-custodial multi-asset vault security project. I’d like to introduce the architecture and explore whether its approach to asset protection could be relevant to the Aave ecosystem, particularly in the context of DAO treasury security and wallet compromise risks. What is AnchorVaultCoin? AnchorVaultCoin provides an additional authorization layer for digital assets. Its core design uses two independent authorization keys, separate from the owner’s primary wallet. This means that compromising the primary wallet alone is not sufficient to authorize withdrawals from a protected vault. Key security features Ethereum Mainnet smart contracts. Support for multiple ERC-20 assets. Independent authorization and recovery keys. Emergency withdrawal to a predefined address. Vault transfers with authorization key rotation. Security audit by Hexens. Why I’m reaching out to Aave Aave is an important part of the Ethereum DeFi ecosystem, where treasury protection and user asset security are critical. I believe the independent authorization model used by AnchorVaultCoin may be worth evaluating as an additional security approach for protecting d",
-      "first_observed_utc": "2026-12-22T21:57:31Z",
-      "headline": "Independent Authorization Keys for Protecting Assets After Wallet Compromise",
-      "last_observed_utc": "2026-12-29T22:43:06Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T18:57:44Z",
-      "source_id": "aave_governance",
-      "source_ids": [
-        "aave_governance"
-      ],
-      "url": "https://governance.aave.com/t/independent-authorization-keys-for-protecting-assets-after-wallet-compromise/26825"
     },
     {
       "cmc_ids": [],
@@ -1356,7 +462,7 @@
       "excerpt": "Cloudflare Realtime is a toolkit that lets developers build highly performant, worldwide real-time products. This post is related to two of the underlying services: The first is stun.cloudflare.com , which is open to anyone on the Internet, and tells you the source IP address and port observed by the STUN server. If another peer can’t reach it, we provide a second service, turn.cloudflare.com , that relays data from one peer to the other. TURN is also reachable worldwide , but requires authentication. Both services are the most performant on the market , but they need to be resilient, not just fast. To protect them, we built a network filter that drops traffic from very high-rate sources without adding any latency to other users relying on these services. Building a protection suitable for real-time products is challenging, since it must not introduce any latency for users. Here’s how we built UDP protection for Realtime. Are UDP floods still a thing? DoS attacks can be nasty. The first time I suffered from one was when I was 15 years old, playing Call of Duty. For some reason, someone from the opposite team held a grudge against me. The guy managed to find my IP address and flood it with tens of thousands of packets per second, which was more than enough to bring my poor Wi-Fi d",
       "first_observed_utc": "2026-12-22T21:57:36Z",
       "headline": "How we built UDP flood protection for Cloudflare Realtime",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T18:28:16Z",
@@ -1377,7 +483,7 @@
       "excerpt": "At 100 signing requests per second, a leanSPHINCS key reaches its upstream request limit in 21.78 minutes on STANDARD or 3.93 days on AUTOMATED . At that point, at least 87.5% and 96.8% of the respective FORS slots are still empty. I built a signer that tracks occupied slots and skips them inside randomizer() . A 128 KiB bitmap on STANDARD accommodates 943,718 distinct placements. A 128 MiB bitmap on AUTOMATED accommodates 966,367,641. Both figures use a 90% occupancy limit. That gives 7.22× and 28.44× the upstream request counts, respectively, with the same public key, message encoding, 6,772-byte signature and verifier. The engineering question is how much signing capacity a small amount of local state buys. The security question is whether an occupancy bound can support higher signing limits in the upstream proof. Why this fits in RAM I used ethereum/lean-sphincs at b8baf1b . The parameter set uses 20-byte hash values, a three-layer hypertree with heights (5, 5, 20) , FORS with K = 17 and A = 10 , and WOTS+C with V = 40 , W = 16 and T = 375 . Both profiles use the same 30-bit verifier index space. The signer determines how much of that space it uses. STANDARD AUTOMATED Top-tree parameter b 10 20 Active FORS slots M 2²⁰ 2³⁰ Fraction of verifier space 1/1,024 1 Upstream request ",
       "first_observed_utc": "2026-12-22T21:57:35Z",
       "headline": "Balanced-FORS for `leanSPHINCS`: 7.22× to 28.44× more signing capacity with a signer-side bitmap",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T17:36:07Z",
@@ -1398,7 +504,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-22T21:57:29Z",
       "headline": "tor/v1.2.2",
-      "last_observed_utc": "2026-12-29T22:43:05Z",
+      "last_observed_utc": "2026-12-30T03:31:43Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T17:29:37Z",
@@ -1422,7 +528,7 @@
       "excerpt": "Hi Stacks builders, We’ve been building Thunder Hammer (HAMR), a mobile game where your phone swings a hammer at Bitcoin-style blocks. The idea was simple: what if a game token followed Bitcoin’s actual mining rules, and everything settled on Stacks? What it does SHA-256d proof of work, a 21M supply, halvings, and a difficulty retarget every 2016 blocks Mining results, an order book, an ore market and node rewards all settle on-chain in Clarity Trades pay 1% per side; half of that fee goes to node holders Android app plus a browser version Where it is Live on Stacks testnet now. Mainnet is planned for December 25, 2026. Contracts are open source (MIT): GitHub - HAMR-Network/hamr-contracts: Thunder Hammer (HAMR) Clarity smart contracts on Stacks testnet — source, tests, security notes · GitHub Try it: https://hamr.pages.dev Running now: invite 10 friends for an in-game title, 30 for a limited hammer skin, 50 for a spot on the website leaderboard What we’d love feedback on The Clarity contracts, especially the fee split and the claim flow Whether the mining loop feels fun on a phone, or just busy Anything that looks off before mainnet Thanks for reading. Happy to answer questions here. 2 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-22T21:57:34Z",
       "headline": "Thunder Hammer (HAMR): a Bitcoin-rules mining game on Stacks testnet, feedback welcome",
-      "last_observed_utc": "2026-12-29T22:43:10Z",
+      "last_observed_utc": "2026-12-30T03:31:47Z",
       "match_methods": {
         "1": "FULL_NAME",
         "4847": "FULL_NAME"
@@ -1446,7 +552,7 @@
       "excerpt": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "last_observed_utc": "2026-12-30T03:31:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T17:16:00Z",
@@ -1467,7 +573,7 @@
       "excerpt": "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged. By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets. Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1. The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies. This shift to AI-powered attacks has exposed where cyber defenses are thinnest. First, threat actors are focusing on staging, development, test, and quality assurance sites. Credentials stolen in bulk are tipping the status quo in the threat actor’s favor, while AOFs effortlessly turn routine error messages into detailed attack guides. Finally, web application attacks are shifting away from SQL injection and towards business logic flaws. We’ll start by sharing what we are seeing and then offer important guidance on actions to take now to protect against these fast-moving threats. Agentic offensive frameworks are actively targeting non-production environments Attack",
       "first_observed_utc": "2026-12-22T21:57:36Z",
       "headline": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T17:10:18Z",
@@ -1488,7 +594,7 @@
       "excerpt": "simtest: normalize OS socket send buffer size in determinism check (#…",
       "first_observed_utc": "2026-12-22T21:57:27Z",
       "headline": "sui_v1.87.0_1797968073_ci",
-      "last_observed_utc": "2026-12-29T22:43:04Z",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T17:07:09Z",
@@ -1509,7 +615,7 @@
       "excerpt": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
       "first_observed_utc": "2026-12-22T21:57:25Z",
       "headline": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T17:01:03Z",
@@ -1530,7 +636,7 @@
       "excerpt": "Checkout.com, a leading global fintech, today announced it is powering payments for Twin, the European personal AI assistant that helps people get everyday tasks done through a conversation.",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Checkout.com and Twin partner to power agentic commerce in Europe",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
+      "last_observed_utc": "2026-12-30T03:31:54Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T16:45:00Z",
@@ -1547,53 +653,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "0373f4f8756f328e26d96a1c",
-      "excerpt": "Microsoft closed out 2026 with a year-end message to Windows Insiders that paired a nostalgic Windows XP wallpaper with a reference to Microsoft's \"commitment to Windows quality\" that might get critics going, especially in light of the OS's ongoing update bugs. The throwback free wallpaper pack comes in the form of what the company calls \"Windows Insider Horizon Theme,\" but it bears a distinct resemblance to the \"Bliss\" desktop background, which became the default for Windows XP. Charles \"Chuck\" O'Rear, who passed away earlier this month at the age of 84 , took the image. It showed a saturated blue sky with white clouds over rolling green hills near California's Napa Valley in 1996. Thirty years after the original photo, a Windows 11-ized version is available, with the green hills replaced by a green-hued bloom on a blue sky background. It's nice enough, and Windows boss Pavan Davuluri offered it as a thank you to Windows Insiders for their efforts over the past year. Davuluri wrote in March about a \"commitment to Windows quality,\" and Windows customers would be forgiven for hoping for something a bit more than a big bitmap from the company to make up for the succession of emergency out-of-band updates the tech giant issued in 2026. Then again, a Windows XP throwback is a good de",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Microsoft summons the ghost of Windows XP to close out 2026",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T16:05:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e1e4e7b7e8bf0e34bf4b053e",
-      "excerpt": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "first_observed_utc": "2026-12-22T21:57:25Z",
-      "headline": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T16:01:02Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "1cd7476ed5c589bb86e50579",
       "excerpt": "EBA E-mail alert 22 December, 2026 Date 22/12/2026 Anonymous (not verified) Tue, 12/22/2026 - 17:00 News & Press ​The EBA consults on streamlining the prior permission process for reducing own funds and eligible liabilities and recommends further changes to simplify the regulatory framework ​The EBA publishes amended Guidelines on limits on exposures to shadow banking entities Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation Consultations Consultation on amending Regulatory Technical Standards on own funds and eligible liabilities",
       "first_observed_utc": "2026-12-22T21:57:45Z",
       "headline": "EBA E-mail alert 22 December, 2026",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
+      "last_observed_utc": "2026-12-30T03:31:55Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T16:00:03Z",
@@ -1614,7 +678,7 @@
       "excerpt": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights. A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our first post about Qubot . But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up. Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests. This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions. Why we built two learning loops These automations run separately from Qubot's user-driven tasks, allowing them to search through more history than Qubot could while responding to a user request. Both learning loops produce context artifacts, but every artifact must follow three core principles: Actionable: It should meaningfully improve Qubot's future behavior or capabilities. Generaliza",
       "first_observed_utc": "2026-12-22T21:57:36Z",
       "headline": "What if your data analytics agent can learn in between requests?",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-22T16:00:00Z",
@@ -1623,27 +687,6 @@
         "github_blog"
       ],
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1bca5e97c37a975dbc210691",
-      "excerpt": "For more than a decade, AI infrastructure design has walked a familiar path: start with the GPU. That mindset made sense when model training was the dominant workload and computing bandwidth was the primary constraint. The highly competitive AI arms race favored companies with the fastest processors and largest GPU clusters for optimizing progressively sophisticated models. That center of gravity is shifting. AI model training may have laid the foundation for the underlying intelligence that now drives inference across generative, agentic and multimodal workloads. But along the way, the data center industry has begun awakening to the fact that compute is no longer the principal bottleneck. In a growing number of cases, GPUs are spending valuable clock cycles waiting for data. As this new reality dawns, AI infrastructure designers are coming to the understanding that the choice of memory and storage architecture is as important as processor selection in determining AI outcomes. That’s because system performance depends not only on which GPU is installed, but on how effectively data can be delivered to it. In an environment where inference now consumes substantially more compute resources than training, memory is taking its place alongside the processor as a co-equal AI enabler. Ex",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Memory-centric design helps AI data centers work smarter, not harder",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T16:00:00Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244"
     },
     {
       "cmc_ids": [
@@ -1658,7 +701,7 @@
       "excerpt": "Craig Wright, the controversial computer programmer and entrepreneur who a British court ruled lied about being Satoshi Nakamoto, is now offering an unaccredited buzzword-laden business course incorporating Bitcoin elements for over $27,000 a year. The program, from Wright’s School of Applied Economics & Computing, or SAXEC, says it helps entrepreneurs turn business ideas into a “product, a test, or a decision you can defend.” The first term starts on January 11 and runs until April 2027. It offers 10 courses on various business concepts, from app programming and using AI in business applications to various crypto-related topics like Bitcoin, timestamps, and hashing. Wright is asking people to pay $6,791 for seven courses in the first term (the other three courses are included in the price). A breakdown of what Wright plans to charge his students. Read more: Craig Wright still owes $143M two years after Kleiman judgment Assuming each term will be priced the same, one year at Wright’s school will cost you just over $27,000. However, according to researcher Mark Hunter, the course is unaccredited. SAXEC accepts payment in Bitcoin knock-off BSV Wright is also accepting payment in Bitcoin Satoshi Vision (BSV) and offers holders “different payment arrangements.” BSV is a hard fork of ",
       "first_observed_utc": "2026-12-22T21:57:26Z",
       "headline": "Craig Wright will teach you business, Bitcoin courses for $27K",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1677,19 +720,19 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "9d6bfc0bd705233c8ddc46a7",
-      "excerpt": "Reviews have been a mainstay of tech publications forever, but we've only done them sporadically. We're aiming to change that in 2027, and you can expect to see a whole lot more hardware come across the Systems desk at El Reg . To test that hardware, we needed benchmarks. A lot of existing test suites offer little insight into performance beyond \"bigger number better.\" The classic example is Cinebench . Sure, it can tell you which chip is faster, but unless you're running Cinema 4D, it's not that useful. In a bid to make our benchmarks more reflective of real-world uses in real-world enterprises, we've put together a suite of tests we're calling Rambler Bench. We expect that it will offer better insights not only into how hardware performs, but why it performs the way it does. You've already seen some of our work in action. Earlier this year, we published our first reviews based on our in-house CPU benchmark suite. Meanwhile, we've been hard at work developing better ways of measuring AI workstation performance, as well as a battery benchmark to see how the latest generation of notebooks hold up to manufacturer claims when you step away from the outlet. Last we checked, folks aren't spending thousands on a notebook just to stream offline video for 24 hours straight. So, as the ye",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "event_id": "8e0d2678c1256744b711e710",
+      "excerpt": "Private account abstraction is the idea that the policy controlling an account (or a note in a privacy protocol, or…) can live somewhere different from the account itself, in a way where the two are not publicly linked to each other. This serves three primary purposes: It allows you to have the same level of security for all your various segregated-for-privacy accounts and notes that you have for your primary (eg. Safe multisig) wallet It allows you to keep your security policy private It allows you to change your security policy, without linking all of your accounts together publicly The following describes a setup through which private AA will be possible after I*. It requires (i) EIP-8288, (ii) a version of recent roots where block hashes are automatically put into a recent roots buffer. It is robust to a tree change happening after private AA is rolled out. See the WIP draft ERC here . How it works An object in the policy store contract at some location PATH holds your policy. Your account still holds your funds - this could be either a full account, or a note in a privacy protocol, or even an account in an L2. Your account holds a commitment to where your policy lives, and every time you spend, you zero-knowledge prove (i) what the policy currently is, (ii) that you have wha",
+      "first_observed_utc": "2026-12-22T21:57:35Z",
+      "headline": "Private account abstraction",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T15:00:00Z",
-      "source_id": "the_register",
+      "published_utc": "2026-12-22T14:12:26Z",
+      "source_id": "eth_research",
       "source_ids": [
-        "the_register"
+        "eth_research"
       ],
-      "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029"
+      "url": "https://ethresear.ch/t/private-account-abstraction/26517"
     },
     {
       "cmc_ids": [],
@@ -1698,19 +741,989 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "32580f67ca4c8642bc0898be",
-      "excerpt": "Italy's competition watchdog has opened investigations into Google and Microsoft over allegations that the tech giants moved the goalposts on paying subscribers by imposing new usage restrictions on their digital services. The Italian Competition Authority (AGCM) announced this week that it was investigating both companies over potential breaches of consumer protection laws, with Google's Gemini AI services and Microsoft's Xbox Game Pass subscriptions in the regulator's crosshairs. In Google's case, the watchdog suspects the advertising giant hasn't been sufficiently forthcoming about how much AI punters actually get for their money. The AGCM is concerned that information about usage limits is neither complete nor clear enough for customers to properly compare subscription tiers. Also under scrutiny is Google's decision to change how it calculates those limits, basing allowances on the computing resources required to process users' requests rather than the number of prompts they submit. The regulator suspects Google made the changes to the detriment of paying customers without giving them sufficient notice, the opportunity to cancel their contracts, or the option to continue using the service under the terms they originally signed up for. Google announced the change s at its annu",
-      "first_observed_utc": "2026-12-22T21:57:37Z",
-      "headline": "Italy probes Google and Microsoft over moving subscription goalposts",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
+      "event_id": "9c24121940b533dd13be2e2e",
+      "excerpt": "Simon Jentzsch and Steffen Kux, corpus.core TL;DR PQ Orbit (EIP-8558) removes the sync committee, and with it the basis of today’s light client protocol. No replacement is defined yet. We propose that light clients verify the core’s attestations directly. A client that holds the current core confirms a head from the votes of a single slot, and moves to the next core with one Merkle branch and a delta. The cost to consensus is one additional state field, a core_root per attesting set. Validators get no new duties and no new keys. The design is specified in EIP-8576. We are looking for feedback on the confirmation rule, the execution binding and the finality statement. Problem Light clients, bridges and wallets that verify beacon data today rely on the sync committee: 512 BLS signatures aggregated into one. XMSS signatures have no comparable native aggregation, and PQ Orbit deliberately avoids proof-based aggregation. EIP-8558 therefore drops the committee, and the post-quantum roadmap lists its replacement as to be defined. Without a replacement, light clients stop at the fork or fall back to trusted RPC. Execution proofs do not close this gap: they show that a payload is valid, not that its block is canonical. Construction Under PQ Orbit, every core vote is an individual XMSS sig",
+      "first_observed_utc": "2026-12-22T21:57:35Z",
+      "headline": "Light clients after the sync committee: verifying PQ Orbit core votes directly",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-22T14:16:13Z",
-      "source_id": "the_register",
+      "published_utc": "2026-12-22T13:59:35Z",
+      "source_id": "eth_research",
       "source_ids": [
-        "the_register"
+        "eth_research"
       ],
-      "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161"
+      "url": "https://ethresear.ch/t/light-clients-after-the-sync-committee-verifying-pq-orbit-core-votes-directly/26515"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9dbdcfe67550444c8ff4c6e5",
+      "excerpt": "I’m building another version of the Polkadot app. No money features, just private chat. The code is GPL-3.0, and my messages already reach people on the official app. I’m stuck on sign-up. A free account needs a check that only the official app passes, and I won’t fake it. So my users have to install that app first, or pay 75 DOT (the default price in the runtime). Nobody will pay that to send a message. Notifications and photos are harder for me too, but sign-up is what stops me. Two questions. Do I need a referendum to sign up my own users? From the runtime code, it looks like only Root can give that right. And to whoever proposed the app: did you expect other people to fork it? If you did, how were they supposed to register users? If I’ve got something wrong, please tell me. 12 posts - 5 participants Read full topic",
+      "first_observed_utc": "2026-12-22T21:57:31Z",
+      "headline": "A private chat-only fork of the Polkadot app",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T13:57:14Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/a-private-chat-only-fork-of-the-polkadot-app/20059"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d537ae0b5092d30b5f8b571a",
+      "excerpt": "Hi everyone! In my previous post , I mentioned that my team and I were planning to build some small, silly games on Polkadot. We’ve talked through a few dozen ideas since then. I still find some of them pretty funny. Others stopped being funny the next morning Here are two of them. Hot Potato Someone passes you a virtual hot potato. You try to pass it on to a friend as fast as you can. At some random point it explodes, and whoever’s holding it loses. Anyone can check the potato’s entire journey on-chain and verify that the game was fair. It’s Mutual You can secretly tell the game you have a crush on someone. If they feel the same way and do the same, you both find out. Otherwise, your secret stays safe. Ideally, even those of us who built the game shouldn’t know who likes whom. To be honest, I have no idea which of our games people will like. We might have to build 10, 20 or even 50 games before one of them really catches on. So we started thinking about how to make each new game as quick and cheap to build as possible. That’s where the idea for a platform came from The games are quite different, but we keep running into the same tasks when we plan how to build them. Creating accounts, covering transaction fees, inviting friends, handling verifiable randomness, secret ballots, in",
+      "first_observed_utc": "2026-12-22T21:57:31Z",
+      "headline": "How a few silly games got us thinking about a mini-game platform on Polkadot",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T13:04:05Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/how-a-few-silly-games-got-us-thinking-about-a-mini-game-platform-on-polkadot/20053"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a3436c91ac3f49456579400a",
+      "excerpt": "Post-quantum signatures change Ethereum’s networking in two ways. Signatures are much larger . A hash-based signature is about 2.4 KB in the PQ-Gasper slot we simulate, where a BLS signature is 96 bytes. And they no longer aggregate for free . With BLS, thousands of signatures fold into one 96-byte signature. With hash-based signatures, a design either keeps every signature and makes its committees much smaller (as PQ-Orbit, EIP-8558 , does), or aggregates the signatures into proofs, at a real cost in computation (as both PQ-Gasper and PQ-Decoupled Consensus do). Author: @cskiraly In this post we look at what a slot asks of the network in PQ-Gasper and in PQ-Orbit, and how the network can keep up. TL;DR We simulated 1,000 nodes, from 10 Gbps staking operators down to 50/25 Mbps home links. Of the four main setups we ran with PQ-Gasper, only SEACAST delivered every kind of message to every tier in time , in every slot. SEACAST also met every deadline at both estimated worst-case payload sizes, 1.68 and 5.6 MB. In slots 2–4 of the base case (1 MiB payload), the median 50/25 node received about a quarter as many bytes under SEACAST as under each of the other three setups. In the PQ-Gasper base case, Gossipsub-Plus, our stopgap proposal, got the block to almost every 50/25 node in ti",
+      "first_observed_utc": "2026-12-22T21:57:35Z",
+      "headline": "Efficient networking for a post-quantum slot",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T12:50:01Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/efficient-networking-for-a-post-quantum-slot/26514"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a05aa314a345085b062543b6",
+      "excerpt": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediati",
+      "first_observed_utc": "2026-12-22T21:57:36Z",
+      "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T12:00:00Z",
+      "source_id": "cisa_advisories",
+      "source_ids": [
+        "cisa_advisories"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2a432754e0f4ece6adfba692",
+      "excerpt": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my VictoriaMetrics teammates for the week. Over those few days, I finally got to meet maintainers, contributors, and users from around the world in person, whether in the keynote hall, on the expo floor, or in plenty of hallway conversations. The first part of this post covers some of those moments. Observability, of course, is still what I care about most. The OpenTelemetry, Prometheus, and other communities brought a packed lineup of talks and discussions, so I’ve picked a handful worth watching and grouped them by audience. Feel free to jump to whatever fits you: Platform maintainers / DevOps : Community and Project Updates New to observability : Getting Started in Practice Going deeper : Under the Hood Everyone : End-User Stories And as a first-time visitor, I was blown away by Utah’s scenery. Between sessions, I spent some time exploring this city surrounded by mountains, so I’ll close the post with a few views and stories from Salt Lake City and beyond. 1. KubeCon + CloudNativeCon North America: Impressions Sessions aside, I’m a sucker for swag and stickers. If there’s a project or",
+      "first_observed_utc": "2026-12-22T21:57:36Z",
+      "headline": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T12:00:00Z",
+      "source_id": "cncf_blog",
+      "source_ids": [
+        "cncf_blog"
+      ],
+      "url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "UPGRADE"
+      ],
+      "event_id": "ed39c776303dbba1b886fdd7",
+      "excerpt": "Runtime release notification Hello, This is to advise you that the Polkadot community is currently voting to upgrade the Polkadot system to the v2.8.0 release . This is a runtime upgrade that delivers the last pieces of infrastructure needed to enable the Metanode v.0.1 logic which was previously shipped in the v2.7.1 release, but remains disabled. Metanode is set out to consolidate node services so that validators can run the nodes that underpin the Polkadot Products Platform and get paid accordingly. This new feature will be fully enabled at a later date by a separate referendum. More details on the exact timeline will be shared in this forum post . Important note for Ecosystem builders: This release also contains a PR that adds the Fellowship’s kill switch tracks and a proxy type track on the Collectives chain to allow for the permission-less deactivation of certain functionalities on Polkadot Network for a set duration (1 hour, 12 hours, or 2 days). You can find more details about this change here . The projected enactment date for this runtime upgrade is around 26th December 2026. Many thanks. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-22T21:57:31Z",
+      "headline": "Runtime release notification for v2.8.0 [22.12.2026]",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T11:44:06Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/runtime-release-notification-for-v2-8-0-22-12-2026/20051"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2616528aadd4a7958864c86a",
+      "excerpt": "The new DOT DAO strategy (Ref. 1954 and the PCF’s “Unified Strategy” post) treats Proof of Personhood as a supporting tool: onboarding, per-person limits, protecting incentives from farming. I’d argue it should be Polkadot’s main product. Why it’s going to be central The web is no longer mostly human. According to Imperva’s 2026 Bad Bot Report, bots generated 53% of web traffic in 2025, and 40% came from malicious bots. AI-driven bot attacks grew 12.5x in a year. Fake profiles are now cheap. AI can generate a face, a voice and a full posting history in minutes. In December, the European Commission said millions of scam ads had generated billions of impressions on Meta in the EU, and criticized Meta for not dealing with the fake accounts behind them. Meta says it removed 16 million accounts linked to scam centres. Advertisers pay for it. Estimates of 2025 ad fraud losses range from $33B (Spider Labs) to $165B (Anura). AI agents make it urgent. Agents will soon book, buy and post on our behalf. Platforms will need to know not only “is this a bot?” but “is there a real person behind this agent?” The current fix is worse than the problem. CAPTCHAs are losing to AI, so platforms ask for passports, selfies and home addresses. Whoever becomes the default answer to “is this a real, uniqu",
+      "first_observed_utc": "2026-12-22T21:57:31Z",
+      "headline": "Proof of Personhood should be Polkadot's main product",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T09:14:50Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/proof-of-personhood-should-be-polkadots-main-product/20045"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "22b59daf8286e2027d343d26",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-22T21:57:44Z",
+      "headline": "Bank of England statement: Persia International Bank Plc",
+      "last_observed_utc": "2026-12-30T03:31:55Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T09:10:00Z",
+      "source_id": "boe_press",
+      "source_ids": [
+        "boe_press"
+      ],
+      "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "855b3d939dc0107b53dd76af",
+      "excerpt": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
+      "first_observed_utc": "2026-12-22T21:57:43Z",
+      "headline": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+      "last_observed_utc": "2026-12-30T03:31:54Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T09:00:00Z",
+      "source_id": "finextra_news",
+      "source_ids": [
+        "finextra_news"
+      ],
+      "url": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3aa0223990e16b5fa425ff71",
+      "excerpt": "Register validator post-quantum keys at genesis and sign consensus bl…",
+      "first_observed_utc": "2026-12-22T21:57:27Z",
+      "headline": "sui_v1.87.0_1797924587_ci",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T04:29:11Z",
+      "source_id": "sui_releases",
+      "source_ids": [
+        "sui_releases"
+      ],
+      "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1797924587_ci"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7d25dc5f705cfd70a9420e74",
+      "excerpt": "sui-benchmark: sign a configurable fraction of accounts with ML-DSA-6…",
+      "first_observed_utc": "2026-12-22T21:57:27Z",
+      "headline": "sui_v1.87.0_1797914440_ci",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T02:48:48Z",
+      "source_id": "sui_releases",
+      "source_ids": [
+        "sui_releases"
+      ],
+      "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1797914440_ci"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d13c4e8a290d5e4995945cbf",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "Spider bites in the spotlight",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03729-1"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b922787bd369a73512800497",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "Journals mustn’t penalize authors who use AI for language support",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04184-8"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "9f3d77d081416283edbad2ff",
+      "excerpt": "We’re thrilled to announce that WTIC is available for trading on Kraken!",
+      "first_observed_utc": "2026-12-22T21:57:26Z",
+      "headline": "WTIC is available for trading!",
+      "last_observed_utc": "2026-12-30T03:31:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "kraken_blog",
+      "source_ids": [
+        "kraken_blog"
+      ],
+      "url": "https://blog.kraken.com/product/asset-listings/wtic-is-available-for-trading"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "98151b47db32363c6e558520",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "What is the function of consciousness? The answer could shape AI",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04185-7"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "7c3008ed2e76df429498c87c",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "Scientific responsibility does not end at publication",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04183-9"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "758da2557eeb6a4263fce93b",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6 Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03980-6"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "6f3b6a282e19df6fd36e7690",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "Job satisfaction trends need a closer look",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04182-w"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "68ffd22cdfddf803feff7a5f",
+      "excerpt": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.",
+      "first_observed_utc": "2026-12-22T21:57:45Z",
+      "headline": "Fixing a hole in vertebrate evolution",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "nature_news",
+      "source_ids": [
+        "nature_news"
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04097-6"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "280e3180335dbbcdef2e9b26",
+      "excerpt": "Eligible clients can soon buy tokens backed by shares in both companies while they’re still private. Sales are expected to begin January 4, 2027, on Kraken Launch.",
+      "first_observed_utc": "2026-12-22T21:57:26Z",
+      "headline": "First xPOs coming soon: Virgo and Abra",
+      "last_observed_utc": "2026-12-30T03:31:41Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-22T00:00:00Z",
+      "source_id": "kraken_blog",
+      "source_ids": [
+        "kraken_blog"
+      ],
+      "url": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GOVERNANCE"
+      ],
+      "event_id": "432101ead3201e165389127f",
+      "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
+      "first_observed_utc": "2026-12-22T21:57:46Z",
+      "headline": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T23:18:38Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "b5adacb2321c57a365fdd5a1",
+      "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters , a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google. First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to publish the stolen information unless an extortion payment is made. Most of the group’s core founding members are believed to hail from France, and today the DOJ unsealed an indictment (PDF) against two alleged ShinyHunters founders who were arrested by French authorities on cybercrime charges in June 2025. The U.S. government alleges that Adel Zohair El Mainy , 23, of Bolbec, France, and 28-year-old Raphael Lenoir , a.k.a. “Hollow,” “Clown Piece,” and “Trihash,” played an integral role in the group’s initial operations and recent resurgence. The indictment charges that both men were founders of the cybercrime community BreachForums , where ShinyHunters would routinely recruit affiliates and sell or publish",
+      "first_observed_utc": "2026-12-21T23:34:56Z",
+      "headline": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T23:05:56Z",
+      "source_id": "krebsonsecurity",
+      "source_ids": [
+        "krebsonsecurity"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "bd1a520f93459c45e843e6e3",
+      "excerpt": "Fixes the C-chain pool of import and export transactions. The upgrade is recommended for every node, validators in particular. It is compatible with v1.15.3 and schedules no new fork times; nodes on v1.15.1 or later can be updated directly.",
+      "first_observed_utc": "2026-12-21T23:34:58Z",
+      "headline": "v1.15.4",
+      "last_observed_utc": "2026-12-30T03:31:50Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T22:58:47Z",
+      "source_id": "flare_releases",
+      "source_ids": [
+        "flare_releases"
+      ],
+      "url": "https://github.com/flare-foundation/go-flare/releases/tag/v1.15.4"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "499ef5aa3bca21c8a023e8e9",
+      "excerpt": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees working across 24 different Graduated, Incubating, and Sandbox projects, including HAMi, Headlamp, Jaeger, KubeEdge, Kubernetes, OpenTelemetry, Volcano, and many more. Our mentors and mentees have worked tirelessly over the past three months to improve code, documentation, and community engagement. The LFX Mentorship program continues to be a vital pipeline for new contributors to the cloud native ecosystem, fostering the next generation of open source leaders. Below, you’ll find highlights from some of our graduating mentees, followed by a full list of all the successful projects and participants from this term. The next term of CNCF LFX Mentorship, 2027 Term 1 (March – May), opens for project proposals on January 6, 2027, and for mentee applications on February 3, 2027. Keep an eye on the term page for the list of projects to apply to: https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship/2027/01-Mar-May Mentee applications close February 16, 2027. Mentee Profile Highlights Kubescape My LFX Mentorship project focused on External VEX (V",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T22:26:26Z",
+      "source_id": "cncf_blog",
+      "source_ids": [
+        "cncf_blog"
+      ],
+      "url": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "f11d465b629bf722bc62890f",
+      "excerpt": "Dec 20, 2026 · Authors: Kushal Babel and Jan Camenisch (Category Labs) It seems that the currently favored approach to move Ethereum accounts to PQAI-secure is to require them to delegate to contract code. This is problematic for two reasons. Firstly, it breaks popular mechanisms such as EIP-7702 and, secondly, it is overly complex and requires trust in the code to which authentication is delegated. We propose a simpler mechanism that essentially replaces ECDSA with a new signature scheme. We propose to address the problem in the simplest possible way: how can we replace ECDSA with a post-quantum signature scheme. Our design gives Ethereum plain accounts post-quantum keys without contract code. New accounts take their address from a post-quantum key. Existing accounts keep their address and store a new key in a simple protocol keystore. The design builds on frame transactions ( EIP-8141 ) to carry the signatures in PROOF frames. Importantly, the design does not require accounts to use a delegation mechanism to switch off their ECDSA authentication and to move to post-quantum authentication. This means that the EIP-7702 delegation mechanism is unchanged and can still be used. We describe both how new accounts can be generated with post-quantum cryptography and how existing account",
+      "first_observed_utc": "2026-12-21T23:34:56Z",
+      "headline": "Post-quantum codeless EOAs and a simple, clean migration path for existing accounts",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T22:17:31Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/post-quantum-codeless-eoas-and-a-simple-clean-migration-path-for-existing-accounts/26508"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "57929a11fdf47598189daed9",
+      "excerpt": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:48:37Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "633d35cac40f2a04d77b637f",
+      "excerpt": "Description zkLogin needs an on-chain record of active guardian enclave public keys. The registry assigns each key a fixed slot so removing one key leaves the indices of the others unchanged. The configured operator can register a key with a valid Nitro attestation that matches the network’s approved PCRs. Changing the PCR policy leaves existing keys active until the operator removes them. Test plan Move tests cover slot reuse, the 128-key limit, duplicate and empty keys, PCR matching, and rejection of a non-system parent. Simulacrum tests cover registry creation, registration and removal events, invalid or expired attestations, disabled policies, and operator and PCR rotation. Release notes Protocol: Protocol version 148 enables the zkLogin guardian registry on devnet. Anyone can create the registry once. The configured operator can register up to 128 active enclave public keys with valid attestations and remove them. No user action is required. Nodes (Validators and Full nodes): gRPC: JSON-RPC: GraphQL: CLI: Rust SDK: Indexing Framework:",
+      "first_observed_utc": "2026-12-22T21:57:27Z",
+      "headline": "sui_v1.87.0_1797903035_ci: [framework] add zklogin guardian module (#28946)",
+      "last_observed_utc": "2026-12-30T03:31:42Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:46:49Z",
+      "source_id": "sui_releases",
+      "source_ids": [
+        "sui_releases"
+      ],
+      "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1797903035_ci"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "fa21acb53c170e2bcf30c88c",
+      "excerpt": "Release Notes Node version 11.3.0 is a pre-release version of cardano-node that is not intended to be run on mainnet. The headline change is a feature-complete Dijkstra era and protocol version 12 for use on upgraded testnets, including nested transactions and Leios: blocks announce endorser blocks, a committee of stake pools votes on them with BLS keys, and later blocks certify them. Both Dijkstra and Leios stay behind experimental flags. The release also changes the ledger snapshot format, moves the configuration to cardano-config format 4, makes tx-submission V2 configurable, prepares blocks one slot ahead, and updates the networking stack to ouroboros-network 3.0 and consensus to ouroboros-consensus 6.0. Highlights: New ledger snapshot format. The first start after upgrading replays the chain from genesis (see above). Configuration format 4. The bundled mainnet, preprod and preview configurations use cardano-config format 4 and require node 11.3.0 or later. Older envelopes still load with a warning, and cardano-node config migrate updates them. Prepared forging. Block producers prepare each block one slot before the slot they lead ( Consensus.PreparedForging , on by default). Leadership checks and their traces come one slot early. High throughput mempool. Forging re-applies t",
+      "first_observed_utc": "2026-12-20T20:34:57Z",
+      "headline": "11.3.0",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:40:57Z",
+      "source_id": "cardano_node_releases",
+      "source_ids": [
+        "cardano_node_releases"
+      ],
+      "url": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.3.0"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "cc1d6b3217217258ce0731f4",
+      "excerpt": "Merge pull request #32251 from hashicorp/ryan/sync-release/2.2.x-122126 Synchronize release/2.2.x with enterprise ce/release/2.2.x",
+      "first_observed_utc": "2026-12-21T23:35:01Z",
+      "headline": "v2.2.3",
+      "last_observed_utc": "2026-12-30T03:31:53Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:05:55Z",
+      "source_id": "hashicorp_vault_releases",
+      "source_ids": [
+        "hashicorp_vault_releases"
+      ],
+      "url": "https://github.com/hashicorp/vault/releases/tag/v2.2.3"
+    },
+    {
+      "cmc_ids": [
+        6636
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "fd7ace6b1c8ff1c09cc19f4b",
+      "excerpt": "Important links: Approved proposal: https://polkadot.subsquare.io/referenda/1957 Dedicated X handle for the conference: https://x.com/dotAssemble Luma: https://luma.com/mgxg6ko8 Livestream: https://www.youtube.com/live/1C_Q77qbCjc Content monofolder: https://drive.google.com/drive/folders/1Ph0xVHRoNnRAH2YbVCBsWfyffbiMXXme Invoices: https://drive.google.com/drive/folders/1bkU6D5dH_yOgUdywok8IHgRN7LmqUNtv Budget sheet: https://docs.google.com/spreadsheets/d/1gIiv_DCIVzlIi9nEpecOQThGgyz8IB8OeblPB2h8wKc Unused buffer returned to the treasury: https://assethub-polkadot.subscan.io/extrinsic/24137033-2 Video recap: https://x.com/dotAssemble/status/2120515195093340376 Pictorial recap: https://x.com/TeamGRYD/status/2129990653983773042 The stats: Registrations: 619 Check-ins: 159 9 Community Partners & 1 Wallet Partner (not sponsored, for amplification) 6 MoU signing ceremonies with the Academic Partners Sessions-based quizzes followed by a main quiz A roundtable discussion to explore tokenised Carbon Credits with Madhav M 8 Talks across the main stage and side stage Changes appended to the proposal: Venue changed from ‘WeWork Raheja Platinum’ to ‘Bharat Ratnam - Mega CFC’ for following reasons: More capacity Better suitable for the full day conference AV, mics, projector and stage setup i",
+      "first_observed_utc": "2026-12-21T23:34:52Z",
+      "headline": "Report - Polkadot Assemble Conference 2026",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "match_methods": {
+        "6636": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:04:13Z",
+      "source_id": "polkadot_governance",
+      "source_ids": [
+        "polkadot_governance"
+      ],
+      "url": "https://forum.polkadot.network/t/report-polkadot-assemble-conference-2026/20043"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "74775371bbd92ef72bcddeb6",
+      "excerpt": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T21:00:00Z",
+      "source_id": "fed_press",
+      "source_ids": [
+        "fed_press"
+      ],
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1b99554eb5634b2d98a472a9",
+      "excerpt": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "last_observed_utc": "2026-12-30T03:31:56Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T19:31:58Z",
+      "source_id": "darkreading_news",
+      "source_ids": [
+        "darkreading_news"
+      ],
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e20282e16a56fbaa5cf86f24",
+      "excerpt": "Mashreq, a leading financial institution in the MENA region, has launched cryptocurrency trading within the Mashreq Mobile App in partnership with Aquanow, a virtual asset service provider (VASP) regulated by Dubai’s Virtual Assets Regulatory Authority (VARA).",
+      "first_observed_utc": "2026-12-21T23:35:02Z",
+      "headline": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile",
+      "last_observed_utc": "2026-12-30T03:31:54Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:13:00Z",
+      "source_id": "finextra_news",
+      "source_ids": [
+        "finextra_news"
+      ],
+      "url": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2841d113c2486c0aff2cd4e7",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T18:12:39Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3ba625743c011d3dcb07def4",
+      "excerpt": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol (MCP) tool server, spends most of its life waiting. It waits for model inference, external tool calls, or a human reply, executes for a few seconds, and then goes idle again for minutes or hours. At the same time, it holds in-memory session state and local filesystem changes that users expect to persist across turns, and it frequently executes untrusted, model-generated code. Giving every agent session its own Kubernetes Pod runs into four problems: Idle compute waste: Always-on Pods reserve memory, CPU, and node Pod slots while doing nothing. API server and etcd pressure: Kubernetes excels at reconciling tens of thousands of long-lived resources asynchronously, not storing millions of short-lived agent states or absorbing hundreds of state transitions per second. Cold-start latency: Scheduling a fresh Pod, pulling images, and waiting for controllers to converge takes seconds. That is acceptable for a service running all week, but painful when a user is waiting on a single agent turn. Volume churn: Kubernetes PersistentVolume attach/detach",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:59:47Z",
+      "source_id": "cncf_blog",
+      "source_ids": [
+        "cncf_blog"
+      ],
+      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "48857fa8de9b8c021da70159",
+      "excerpt": "The open source Git project just released Git 2.98 . The release includes 707 non-merge commits and credits 161 contributors. We last caught up with you when Git 2.56 was released . If that looks like a lot of releases to catch up on, don't worry: after the 2.56.1 maintenance release , the next feature release is 2.98. The project skipped the intervening version numbers on purpose. Why 2.98? Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching. The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users. At a minimum, some are breaking changes for third-party tools based on Git, such as making SHA-256 the default for object IDs in new repositories, making reftable the default for storing branches and tags and other references in newly created repositories, and requiring Rust to build Git from source. The plan as it currently stands is this: Today's release of v2.98.0 is a regular feature release. The next release, v2.99.0, will also be a regular feature release. The release after that will be a bug-fix release that comes in two flavors: v3.0.0 will include all bug fixes since v2.99.0 and will change the defaults that merit the major version number change. v2.99.1 will include the",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "Highlights from Git 2.98",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:30:16Z",
+      "source_id": "github_blog",
+      "source_ids": [
+        "github_blog"
+      ],
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "d5e289480a44d46e52447144",
+      "excerpt": "Several EIPs now propose native signature verifiers for frame transactions, each with a gas charge set from hash counts or benchmarks. I have been timing those verifiers against ECRECOVER on several CPUs. This post puts the charges, the signature sizes and those timings in one table, to see what a user would pay and what the verification charge actually controls. The rule EIP-8141 (master at 19ca3ab , 21 December) charges a frame transaction the larger of two amounts in the execution dimension: the standard side: FRAME_TX_INTRINSIC_COST (9,000), 16 gas per byte of a proof, and the frames’ execution limits, which for a proof frame must cover the verifier’s charge; the floor side: 9,000 plus 64 gas for every byte of every frame, except that since 19 December the proof bytes of EIP-8141’s own two verifiers (secp256k1 and leanSPHINCS) count 48 ( PROOF_FLOOR_GAS_PER_BYTE ). An EIP that adds a verifier is to state its own rate; none of the open ones does yet, so the table uses 64 for them, which is what the formula in master gives. So a verifier’s charge shows in the fee only when it is more than 32 gas per proof byte at the 48 rate, or 48 gas per proof byte at the 64 rate. Below that the transaction is floor-bound and the charge is absorbed. This is the general behaviour @Nero_eth des",
+      "first_observed_utc": "2026-12-21T23:34:56Z",
+      "headline": "What does a post-quantum transfer cost under EIP-8141, and how much of it is verification?",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:25:40Z",
+      "source_id": "eth_research",
+      "source_ids": [
+        "eth_research"
+      ],
+      "url": "https://ethresear.ch/t/what-does-a-post-quantum-transfer-cost-under-eip-8141-and-how-much-of-it-is-verification/26501"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "TITLE_ONLY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "52890464b930b8e67fe19c59",
+      "excerpt": "",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:08:49Z",
+      "source_id": "huggingface_blog",
+      "source_ids": [
+        "huggingface_blog"
+      ],
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "cmc_ids": [
+        1
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "3aa56716f1cce93450a45876",
+      "excerpt": "Cash App linked nearly half of peer-to-peer Bitcoin volume to customers with suspended or blocked accounts. The estimate covers January 2022 through February 2023. Block admitted it failed to maintain an effective anti-money laundering program and agreed to forfeit $764.4 million. A Cash App employee linked about 47% of the platform’s peer-to-peer Bitcoin volume between January 2022 and February 2023 to customers with suspended or blocked accounts. US prosecutors made the internal estimate public on December 17. It appears in a statement of facts that Cash App’s parent company, Block, accepted as part of a three-year deferred prosecution agreement. Cash App restricted those accounts over suspicious or illegal activity. The estimate measures the value of transfers linked to those customers. It doesn’t establish how much of that activity was illegal. Block admitted that it willfully failed to maintain an effective anti-money laundering program at Cash App, violating the Bank Secrecy Act. The case covers conduct from November 2019 to March 2023. How blocked users could return In November 2019, Cash App removed a safeguard that prevented banned customers from opening new accounts, according to federal prosecutors in Manhattan . It also stopped automatically closing other accounts lin",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Cash App linked 47% of peer-to-peer Bitcoin volume to flagged users",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
+      "match_methods": {
+        "1": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:02:52Z",
+      "source_id": "dlnews",
+      "source_ids": [
+        "dlnews"
+      ],
+      "url": "https://www.dlnews.com/articles/regulation/cash-app-linked-47percent-of-bitcoin-p2p-volume-to-flagged-users/"
+    },
+    {
+      "cmc_ids": [
+        1027
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "14d56298d05d9ae788e514a2",
+      "excerpt": "Ethereum developers selected two proposals for the Hegotá upgrade. Testing on a new developer network could begin as early as December 21. Wallet holders could keep their addresses when switching to quantum-resistant signatures. Ethereum’s core developers backed a plan on December 17 that would let users switch to quantum-resistant signatures without changing their wallet addresses. During a public call, the group agreed to include two proposals in Hegotá, a planned upgrade to Ethereum. Together, the changes would let users retire the private key that controls an account and choose a new way to approve transactions. A sufficiently powerful quantum computer could one day forge a signature and authorize a transfer without the owner’s consent. The Ethereum Foundation says no publicly known machine can do that today. What happens to the old key? A typical wallet uses a private key to sign a payment when its owner sends Ether. Ethereum checks the signature before processing the transfer. One proposal, known as EIP-7851 , would let users transfer control of an existing account to software that sets the rules for approving payments. The original key would permanently lose its ability to authorize transactions on its own. Some apps also ask users to sign messages that give the app permis",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "Ethereum developers back quantum-resistant wallet upgrades",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
+      "match_methods": {
+        "1027": "FULL_NAME"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T17:02:19Z",
+      "source_id": "dlnews",
+      "source_ids": [
+        "dlnews"
+      ],
+      "url": "https://www.dlnews.com/articles/defi/ethereum-developers-back-quantum-resistant-wallet-upgrades/"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a5f589e1561ad172c9740892",
+      "excerpt": "I’m seeking partners (three) to create DVT Cluster with Obol (Charon). Hope these topic will also help others to find partners. 1 post - 1 participant Read full topic",
+      "first_observed_utc": "2026-12-21T23:34:55Z",
+      "headline": "Seeking IDVTC (Obol) Partners",
+      "last_observed_utc": "2026-12-30T03:31:48Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:58:49Z",
+      "source_id": "lido_governance",
+      "source_ids": [
+        "lido_governance"
+      ],
+      "url": "https://research.lido.fi/t/seeking-idvtc-obol-partners/12332"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GOVERNANCE"
+      ],
+      "event_id": "6221344308d0abb0e624c921",
+      "excerpt": "I ran the Proposal 2 long-term staking incentive against twelve months of Cosmos Hub history to see what the rule would have done if it had been live. Every number below is what the rule would have produced with every staker behaving as they actually did. No staker in this data was responding to the incentive. Background Proposal 2 would create an incentive for long-term stakers. Under the terms in the roadmap post , 2% of new staking rewards goes into a pool every 30 days, and the pool is paid to stakers who did not unstake and grew their staked balance by at least 0.5% in that period. Feedback in that thread asked for changes to those terms and for evidence before the parameters are set. @Guinch_Roze , @Tagu , @Govmos and @Max7730 asked for a larger pool. @Guinch_Roze and @klendhaar asked for a higher threshold, and @klendhaar asked for a backtest on twelve months of chain data. @Wandering_Cosmonaut and @MIPEnode asked whether exchanges and the largest holders would take most of the pool. Thank you to everyone who gave feedback. This backtest runs those suggestions against what stakers actually did. The results will inform the Proposal 2 draft and the questions brought to its discussion period. Nothing in this post is a final decision. This is simply data to inform the upcoming",
+      "first_observed_utc": "2026-12-21T23:34:52Z",
+      "headline": "Tokenomics Proposal 2 backtest: twelve months of chain data",
+      "last_observed_utc": "2026-12-30T03:31:44Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:58:11Z",
+      "source_id": "cosmos_governance",
+      "source_ids": [
+        "cosmos_governance"
+      ],
+      "url": "https://forum.cosmos.network/t/tokenomics-proposal-2-backtest-twelve-months-of-chain-data/17795"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "a0466c7df4339517214f61d8",
+      "excerpt": "Key takeaways BitMine has reached its goal of owning 5% of Ethereum’s supply. Almost all of the treasury was built after ETH set its record high. Staking income is small next to the treasury’s daily price swings. Cash is now going to share buybacks while ETH purchases slow down. BitMine Immersion Technologies said on December 21 that it holds 6,115,953 ETH, which is 5% of Ethereum’s supply. It got there after buying 6,548 ETH in its 76th week of buying in a row. That completes the target chairman Tom Lee set when the company moved from Bitcoin mining into an Ethereum treasury in June 2025. The milestone comes with Ether trading near $1,475, about 70% below its August 2025 record. Earlier this month a sell-off pushed the price as low as $1,243, which took the drop from the peak to 75%. Eight weeks before the top BitMine launched its treasury strategy on June 30, 2025, less than two months before Ether set its all-time high near $4,957 on Binance in late August, about 16 months ago. By August 31, 2025, BitMine held 1,874,927 ETH. It bought the other 4.24 million coins later , while the price was falling. Many of those purchases still came at roughly $2,900 to $4,500 in late 2025, which kept the cost basis high even as the market fell. The company’s fiscal 2026 annual report covers ",
+      "first_observed_utc": "2026-12-21T23:35:03Z",
+      "headline": "BitMine Hits Its 5% ETH Goal After a 75% Slide From the Peak",
+      "last_observed_utc": "2026-12-30T03:31:55Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:55:47Z",
+      "source_id": "crypto_news_flash",
+      "source_ids": [
+        "crypto_news_flash"
+      ],
+      "url": "https://www.crypto-news-flash.com/bitmine-5-eth-goal-75-slide/?utm_source=rss&utm_medium=rss&utm_campaign=bitmine-5-eth-goal-75-slide"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "e0497e606b86cb253b26ba66",
+      "excerpt": "v2.13.2-beta is a pre-release for testnet validation. It is v2.13.1 plus a single change, #2703 , and is cut from the v2.13.1 tag, not develop . Changes State: the trie prefetcher hands each consuming state its own copy of a prefetched trie, so a state copy and its original no longer share one trie instance. The pending state returned to RPC callers no longer carries the miner's prefetcher. Computed state roots are unchanged ( #2703 ). Operator notes Not consensus-affecting: no hardfork, no coordinated upgrade. Nodes can be upgraded one at a time, in any order. No config changes. bor version reports 2.13.2-beta . Amoy only. The v2.13.2 stable for mainnet follows after the testnet soak. Full Changelog: v2.13.1...v2.13.2-beta",
+      "first_observed_utc": "2026-12-21T23:34:57Z",
+      "headline": "v2.13.2-beta",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:54:27Z",
+      "source_id": "polygon_core_releases",
+      "source_ids": [
+        "polygon_bor_releases",
+        "polygon_core_releases"
+      ],
+      "url": "https://github.com/0xPolygon/bor/releases/tag/v2.13.2-beta"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "REGULATION"
+      ],
+      "event_id": "7827b5695f58c12f666eea9f",
+      "excerpt": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "first_observed_utc": "2026-12-21T23:34:49Z",
+      "headline": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "last_observed_utc": "2026-12-30T03:31:40Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-21T16:52:41Z",
+      "source_id": "sec",
+      "source_ids": [
+        "sec"
+      ],
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
     }
   ]
 }

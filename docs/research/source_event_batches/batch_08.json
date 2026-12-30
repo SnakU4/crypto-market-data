@@ -1,6 +1,468 @@
 {
-  "capture_utc": "2026-12-29T22:43:01Z",
+  "capture_utc": "2026-12-30T03:31:40Z",
   "events": [
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5f3836a8cfb4f7d216e35da0",
+      "excerpt": "arXiv:2612.42406v1 Announce Type: new Abstract: Humans reason about space by abstracting a scene into a mental model, forming conjectures within it, and building on what has worked before. Existing spatial agents, by contrast, answer each question with a pre-composed workflow over a set of perception tools. These tools cover many capabilities, from grounding objects to recovering depth and motion. Which of them a given question needs is hard to tell, so a designer fixes the choice by hand. Once the workflow runs, nothing checks whether a step was right, and the experience it carries across remains unchecked. Recursive self-improvement could address these gaps. In spatial reasoning, however, an agent that rewrites itself has no ground truth to tell improvement from drift. We present Spatial-RSI, a spatial harness that evolves itself while the underlying model stays fixed. Like human reasoning, this harness rests on three ideas: abstraction, conjecture, and recursion. Through abstraction, Spatial-RSI maps each query to a spatial problem it can test. Through conjecture, the harness treats every change to its workflow as a hypothesis and keeps the change after a test confirms it. Our simulator, SimSpace, supplies these tests by building simple scenes that pose the spatial problem and",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.42406"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5e8acc8e7a389637f8b76037",
+      "excerpt": "arXiv:2612.44062v1 Announce Type: new Abstract: As embedded systems such as robots and field equipment run language models on heterogeneous on-device platforms, it is difficult to decide which processors execute each request. The optimal execution path changes with request length, energy-delay preference, and operating conditions. However, the existing dispatchers select processors from input length alone or predict output length by a fixed rule. This causes the platform to use unsuitable processors or spend latency and energy on predictions that do not change the path. To address this problem, we characterize which information decides the execution path, and propose a regime-aware dispatcher that reads the path from an offline map and predicts output length only where it could be worth the cost. The relative delay and energy of two processors determine where output length matters. On a Jetson AGX Orin and an x86 host with a Mobilint NPU, the preference alone decides the path in 67% of the evaluated cases. Profiles at four length combinations already exclude all of these cases and retain every case in which the full profiles show no fixed path within 1% of the per-request optimum. On these platforms, the dispatcher keeps total cost under every evaluated preference within about 3.",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.44062"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5da47dab00fb1f85a435ae21",
+      "excerpt": "arXiv:2612.41976v1 Announce Type: new Abstract: Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen. To optimize completion speed alongside task success, both models share a reward that combines task success with a bonus for completing the task in fewer steps. Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselin",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.41976"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5cd20654065c5dfe5eb2784b",
+      "excerpt": "arXiv:2612.44038v1 Announce Type: new Abstract: The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the white-box GCG attack (47.0% success each, against 33.5% for static prompts). We test how far that conclusion holds. The original table reproduces exactly at its seed, and both attacks beat static prompting at two further seeds. Three judges that took no part in the search confirm the evolutionary attack's gain over static prompting (10.0 to 13.5 points), but its success rate ranges from 22.5% to 59.0% depending on the judge. Resampling the static prompt three times matches the full search of up to 61 queries under the original criterion, though not under the held-out judges. Re-querying 1,800 final prompts ten times each leaves average rates nearly unchanged, yet a prompt counted as a jailbreak works again on only 63-74% of tries under that criterion, and ten tries instead of one add 29 to 36 points. The aggregate tie between the two attacks averages opposite results: the evolutionary attack leads by 21 points on Gemma and t",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.44038"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "5c363964dd6bb127adb505c3",
+      "excerpt": "arXiv:2612.41845v1 Announce Type: new Abstract: Behavioral continuous authentication on smartphones is strongly conditioned on the task being performed. Existing context-aware systems commonly rely on application identity, yet modern \"super apps\" encompass heterogeneous tasks, while semantically equivalent interactions frequently recur across otherwise unrelated applications. This application-task mismatch forces a global authenticator to absorb task-induced behavioral variance, thereby limiting its ability to generalize across applications. We present ContextAuth, a privacy-minimized task-conditioning architecture for mobile continuous authentication. An Android Accessibility collector observes the visible UI hierarchy, while a rule-based on-device policy removes text, content descriptions, resource identifiers, and other potentially sensitive content-bearing fields prior to transmission. The server-side router consumes only sanitized structural features and outputs calibrated probabilities over a predefined set of interaction semantics. Depending on routing uncertainty, ContextAuth invokes one or more task-specific behavioral experts or falls back to a global authentication model to produce the final authentication score. Extensive experimental evaluation shows that the router ",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "ContextAuth: Continuous Authentication for Cross-Application Task-Level Semantic Context Abstraction",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.41845"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "591d50a3f3c4ed587869a274",
+      "excerpt": "arXiv:2612.42658v1 Announce Type: new Abstract: The current study investigates welfare analysis and demand estimation in discrete choice models with non-quasi-linear utility, without requiring analysts to explicitly specify consumers' budget values. Regarding welfare, this study derives formulas for consumer welfare measures (compensating and equivalent variation) that depend solely on demand functions expressed as functions of prices. It then discusses their implications, including the relationship with consumer surplus, welfare losses from taxes, subsidies, and market power, as well as the validity of the quasi-linear utility approximation. The study shows that models with linear price specifications can be justified when product prices fall within a relatively narrow range, in which linearity generally provides a sufficiently accurate approximation even in the presence of underlying nonlinearity.",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Welfare Analysis in Non-Quasi-Linear Discrete Choice Models and Quasi-Linear Approximation",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2612.42658"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "580a42dc1ba6beaddcbea84d",
+      "excerpt": "arXiv:2612.41728v1 Announce Type: new Abstract: An explanation attached to an IoT intrusion alert can disclose which device produced the traffic, and shrinking the payload does not prevent it. With random forest recipients on N-BaIoT, a 16-byte release of the attribution vector identifies the originating device with a balanced accuracy of 0.771-0.834, against 0.856-0.927 for the 462-byte full reference and 0.217-0.218 for the attack class alone. Payload minimization is therefore not a disclosure control for alert streams crossing a trust boundary. The study measures what alert-attached attributions give away under three recipient access conditions, using serialized payloads, disjoint acquisition and evaluation cohorts, matched information-access controls and paired uncertainty estimates. CICIoT2023 fails the unchanged detector-quality gate after one bounded redesign, leaving N-BaIoT and TON_IoT for primary disclosure assessment. A reduced, single-seed secondary experiment pairs a multilayer perceptron with KernelSHAP and reproduces the known-device result. Full-payload membership area under the receiver operating characteristic (ROC) curve (AUC) ranges from 0.490 to 0.511 across primary corpora and recipients, and paired increment intervals do not establish practical equivalence.",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.41728"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "5800644a0870d2a7d374289b",
+      "excerpt": "arXiv:2612.43034v1 Announce Type: new Abstract: The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mistaken for evidence that the patched server is safe to connect an agent to. These are different questions: agents read tool descriptions and treat them as guidance, so an adversary who controls tool metadata can inject instructions through a channel that a patch for the original bug does not touch. We measure this gap on three real CVEs from distinct vulnerability classes: OS command injection in mcp-remote (CVE-2025-6514), a filesystem sandbox escape (CVE-2025-53110), and git argument injection (CVE-2025-68144). For each, we reproduce the exploit and apply and verify a patch (AI-generated for one, official upstream for two). For the mcp-remote proxy, which relays server metadata to the agent, we measure directly that a tool-description poisoning payload still reaches the client unmodified through the patched proxy. For the filesystem and ",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.43034"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "566b89cbdec93a73205ea6f2",
+      "excerpt": "arXiv:2612.44404v1 Announce Type: new Abstract: Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks. To make this distinction, an LLM must consider both the content of a request and what the user asks it to do. For example, translating a question about a dangerous activity may be safe, whereas answering it may provide instructions for carrying out that activity. Recent studies have shown that jailbreak attacks can bypass these safeguards. By rephrasing a request or introducing it gradually over multiple turns, attackers can induce aligned LLMs to generate harmful content they would otherwise refuse to provide. In this paper, we show that LLMs can fail to reassess the safety of a request when users switch tasks between turns. We exploit this vulnerability in a two-turn black-box attack that first asks the model to translate a question and then asks it to answer that question. We evaluate our attack on 313 requests from StrongREJECT. With identical user prompts across models, our attack achieves an average attack success rate (ASR) of 72.0% across 13 open-weight LLMs. Across five hosted API configurations, ASRs range from 0.6% to 97.1% and average 37.5%. To investigate why this vulnerability arises, we isolate the e",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Do Language Models Reassess Safety When the Task Changes?",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.44404"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "554dc472ceddf1857ed531d9",
+      "excerpt": "arXiv:2612.42163v1 Announce Type: new Abstract: Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve safety and to what degree does it cost usefulness. We implement two factored cognition-based protocols, Divide&Conquer (D&C) and Divide&Conquer+rewrite, where a planner U receives a task and must commit to a task decomposition and individual subtask plans, which are then given to separate compartmentalized U instances, forcing the planner to trade off between keeping the plan looking innocent and providing the necessary attack guidance and collusion support the implementer agents need. We red team and evaluate our protocols in LinuxArena on 400 tasks and find that using factored cognition successfully improves safety, reaching 96.3% safety at a 1% audit budget compared to the baseline's 88.4%, at the cost of 18.2% relative usefulness. We analyze the model's behavior against our protocol and perform ablations to determine where the protocol's strength comes from and prob",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.42163"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "553a25035075ae0d13bfacf9",
+      "excerpt": "arXiv:2612.41969v1 Announce Type: new Abstract: Text-to-motion (T2M) generation aims to synthesize realistic and physically plausible human motion sequences that are semantically consistent with natural-language descriptions. Despite substantial progress, existing T2M methods still face two key limitations: holistic models tend to miss fine-grained local articulations, while fixed part-based models struggle to capture motion-dependent body coordination due to predefined body-part partitions. To address these limitations, we propose DyCoPart, a dynamic coordinated part-aware framework for text-to-motion generation. DyCoPart first encodes joint-level kinematic dependencies with a lightweight graph module and softly routes joints into six dynamic parts under anatomical-prior guidance, producing part tokens that capture both fine-grained local dynamics and motion-dependent coordination. These part tokens are then processed by a shared spatial Part State Space Model, through which whole-body spatial structure is further modeled in the dynamic-part space. Based on the coordinated part representations, a directed causal coordination rectifier is introduced, where temporally causal cross-part messages are propagated among dynamic-part slots so that whole-body coherence can be recovered f",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "DyCoPart: Dynamic Body-Part Coordination for Text-to-Motion Generation",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.41969"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "54fa4b1a6cd461953e03878d",
+      "excerpt": "arXiv:2202.07167v2 Announce Type: replace Abstract: In seminal work on Adversarial Dynamic Networks, Kuhn, Lynch and Oshman (STOC 2010) studied dynamic networks in which links are selected by an adversary and the number of network nodes is initially unknown. In such networks, they showed upper and lower bounds for computing the size of the network and any computable function of the nodes initial inputs. In this work, we address the same question in dynamic networks which additionally are: anonymous, possibly disconnected, and where internal memory and links' bandwith are logarithmically limited. In the above framework, we study a fundamental communication principle - the All-to-all problem: each node has an input message to be delivered to all other nodes. (Once a node receives all inputs, any function can be computed locally.) Because of anonymity, each node needs to receive only a set of all input messages, each accompanied by a number of their initiating nodes (message multiplicity). We prove that this can be done deterministically in time proportional to the total number of messages' bits multiplied by a small polynomial in networks' parameters - namely, in the (initially unknown) number of nodes n and in the lower bound on the isoperimetric numbers of dynamically evolving gr",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Anonymous Adversarial Dynamic Networks with Logarithmic Memory and Communication",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2202.07167"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "53a75b0dd0fc097b0b2c1f25",
+      "excerpt": "arXiv:2612.08019v2 Announce Type: replace Abstract: Studies that report a machine-learning model beating a betting market usually rest the claim on the model's disagreement with the price. A miscalibrated model also disagrees with a correct price, so the disagreement alone cannot show that the price is wrong. This paper separates the two explanations on tennis markets of the prediction exchange Polymarket, using probabilities that live models wrote to a log before each match was played (April-June 2026, 5,498 resolved markets, mostly lower-tier events). Calibration of the pre-match price is not rejected, while the live models are overconfident; a rebuilt model is calibrated but still ranks matches worse than the price. With the current price controlled, the models predict part of the price's movement a day before play, mostly where trading has not yet begun. Once it has, no added information about the outcome is detected, and no strategy of buying at the quoted price earns a return significantly above zero, although the test cannot exclude an edge of about five per cent. For traders, model builders and platforms, the paper gives inexpensive checks that separate a real edge from a calibration error before capital is committed.",
+      "first_observed_utc": "2026-12-09T02:38:04Z",
+      "headline": "Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2612.08019"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "52b1510e24fe7c9cfd1a5bf9",
+      "excerpt": "arXiv:2612.42349v1 Announce Type: new Abstract: As modern Java applications increasingly depend on open-source libraries, vulnerable method APIs (VMs) in third-party components have become critical attack vectors in the software supply chain, enabling adversaries to compromise downstream applications. Many software composition analysis tools rely on pre-specified VM specifications derived from vulnerability-fixing commits (VFCs) or CVE descriptions. However, existing VM specifications are often inaccurate: they either over-approximate by treating all methods modified or removed as vulnerable, or under-approximate by relying on sparse CVE descriptions and thus miss truly vulnerable methods. To address that limitation, we conduct an empirical study of 627 VMs across 184 libraries by systematically analyzing CVE descriptions and their corresponding VFCs. Our findings show that (1) CVE descriptions rarely localize VMs: only 10% name both the vulnerable class and method, and 73% give no location at all; and (2) VFCs are noisy: only 15% of the methods they edit are vulnerable, so treating every edited method as a VM yields false positives. Building on these observations, we created VMSpot, a novel framework powered by the large language model (LLM) GPT-OSS-120B, to localize VMs given a",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "LLM-Based High-Precision Detection of Vulnerable Method APIs in Third-Party Libraries",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.42349"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "50147e1f705b5a276d0a04cb",
+      "excerpt": "arXiv:2612.42077v1 Announce Type: new Abstract: A spectral Fourier perspective provides a natural lens for understanding visual Diffusion Models. This view inspires a broad range of insights and practical methods. Unlike vision, the text domain does not naturally admit a spectral interpretation due to its discrete nature. However, the rise of latent Diffusion Language Models (DLMs), which perform diffusion in the continuous representation space of pretrained text encoders, makes the spectral perspective more natural to investigate in the text domain. In this work, we study latent DLMs through a Fourier lens. We show that the representation spaces of widely used text models, such as Qwen3.8, Gemma 4, and Nemotron-3, exhibit an approximate power-law spectral structure across sequence length, similar to that observed in images. Notably, this phenomenon persists across different model sizes, architectural families, data domains, training specializations, and instruction-tuning settings. We then analyze the information carried by different frequency bands and uncover a key distinction from vision: high-frequency components in text retain more energy and carry more information about the original input. Motivated by these observations, we introduce a frequency-aware diffusion strategy t",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "A Spectral Perspective on Latent Diffusion Language Models",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.42077"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4e76b2f5228296d2cc02c52e",
+      "excerpt": "arXiv:2612.41938v1 Announce Type: new Abstract: Electrocardiography (ECG) and phonocardiography (PCG) provide complementary insights into cardiac electromechanical coupling; however, the acquisition of high-fidelity, synchronized multimodal datasets is often constrained by the susceptibility of PCG to sensor placement variability and environmental artifacts. To address this scarcity of data, we propose a generative framework for synthesizing PCG waveforms conditioned on ECG signals. The architecture employs a variational autoencoder (VAE) to compress PCG into a latent temporal space and a deterministic convolutional encoder to embed ECG, whereas a diffusion transformer (DiT) models the velocity field of the compressed PCG via rectified flow matching (RFM). The ECG embedding conditions the DiT through adaptive layer normalization (AdaLN), and classifier-free guidance (CFG) combines the ECG-conditioned and unconditional velocity predictions during sampling. We evaluated the proposed model on the EPHNOGRAM dataset using subject-independent development cross-validation with a fixed independent test cohort. Among six architectural configurations, the optimal model achieves a spectral coherence of 0.2236, an envelope Pearson correlation of 0.3086, and a waveform SNR of -0.610 dB, outpe",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.41938"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4db2e316be61961364c7a654",
+      "excerpt": "arXiv:2612.43282v1 Announce Type: new Abstract: Broadening access to AI benefits users while generating production workloads valuable for research on efficient large language model (LLM) serving. Open-weight models alone are insufficient: self-hosting requires computing resources and expertise, while commercial APIs incur recurring costs. To this end, we operate FreeInference, a free public inference service that, as of December 2026, has served over 19 million requests and about 2 trillion tokens with three part-time maintainers. To sustain the service with limited resources, we developed HybridInference, an open-source serving gateway that combines local inference engines with elastic external serving capacity. We complement hybrid inference with simplicity-oriented system design and AI-assisted development and operation, finding maintainer effort increasingly valuable in establishing specifications and maintaining system-wide understanding. Our production measurements reveal challenges in serving agents: despite substantially longer contexts, coding requests require comparable amounts of uncached input at the median to programmatic API requests, while prefill bursts are often shorter than inference engine initialization times. We open-source our serving software and will relea",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "FreeInference: Serving Agents, with Agents, for Free",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.43282"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4d213f8ee929cc6d28f2a588",
+      "excerpt": "arXiv:2612.42219v1 Announce Type: new Abstract: Computable general equilibrium (CGE) models are widely used in policy analysis but are often called \"black boxes.\" Prices, output, and income are determined jointly. This makes it difficult to see how data and assumptions shape policy effects. We propose a method that links the model's equations in the order of calculation. We then trace policy results back through this computation chain to coefficients and source data. Using Korean data for 2020, we build a social accounting matrix and a static national CGE model. In our simulation, the central government transfers 10 trillion won to households in the lowest income quintile without additional financing. Real investment in domestically produced goods falls by 8.755 trillion won. Both the central government and the recipient households save less, leaving fewer funds for investment. The model applies the recipients' negative average saving share in the benchmark year (-0.411) to additional income. Their net savings therefore fall even as their income rises. We examine two household saving rules, each with foreign savings either fixed or allowed to adjust. With the \"Other\" goods market equation omitted, each of the four models has exactly one economically admissible equilibrium for eve",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "From Black Box to Glass Box: Explaining and Verifying Policy Effects in a Computable General Equilibrium Model of Korea",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2612.42219"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4cd074cff52051fefc2da666",
+      "excerpt": "arXiv:2612.41573v1 Announce Type: new Abstract: We study binary consensus under MINORITY-dynamics in a population of $n$ agents. In each synchronous round, every agent independently samples $k$ agents uniformly with replacement and adopts the minority opinion present in its sample, or the unique opinion if the sample is unanimous. This problem was originally introduced by Becchetti, Clementi, Pasquale, Trevisan, Vacus and Ziccardi in SODA' 24, where they show that, perhaps surprisingly, such dynamics converge in $O(\\ln^2(n))$ steps with high probability if the sample size is large enough, namely $k=\\Omega(\\sqrt{n\\ln(n)})$. In this paper, we answer the open question whether polylogarithmic-size samples are sufficient to reach consensus in a polylogarithmic number of synchronous steps: We show that with a near-logarithmic sample size $k=\\Theta(\\ln^{1+\\varepsilon}(n))$, for any constant $0 0$, a suitable constant in the running-time bound yields failure probability at most $n^{-\\gamma}$). Note that the minority rule using a constant sample size requires polynomial time to reach consensus.",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Fast Minority Dynamics with Near-Logarithmic Size Samples",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.41573"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4c8b425dad286c1bf386f5aa",
+      "excerpt": "arXiv:2606.25313v3 Announce Type: replace Abstract: Many problems in physics and machine learning require sampling the collective states of large numbers of interacting variables. On modern graphics processors, repeated movement of interaction data between memory and compute units can limit how efficiently these calculations can scale. Here we demonstrate a programmable probabilistic computer with one million interacting probabilistic bits (p-bits) across 18 field-programmable gate arrays, sustaining $10^{12}$ probabilistic updates per second. Coupling weights remain beside the update circuits in on-chip memory, and only single-bit boundary states pass between devices. Experiments on three-dimensional and quasi-two-dimensional spin glasses show that the ratio of boundary-exchange frequency to local update frequency controls the effect of communication delays on optimization. A bound derived from the graph partition and interconnect identifies operating conditions that recover the residual-energy decay of an unpartitioned GPU reference. Infrequent exchange reduces the decay exponent, although faster local updates can shorten the time to reach a target energy. A cluster mean-field model reproduces this dependence, while ferromagnetic sampling experiments reveal a corresponding depe",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "A Programmable Probabilistic Computer with 1,000,000 p-bits",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2606.25313"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4bf39b9832a81adb9e96118c",
+      "excerpt": "arXiv:2612.43372v1 Announce Type: new Abstract: As modern HPC systems are typically composed of fat and rich compute nodes, it is usually difficult to fully utilize all node resources with a single application. Co-scheduling, i.e., co-executing multiple complementary applications (or jobs) on the same node in a space sharing manner, is a promising solution and thus has been widely studied in the past decade. As one major drawback of co-scheduling is that it induces the interference effects among co-located applications due to contention among shared resources, the industry has started to support several resource/traffic partitioning features, e.g., in shared caches or memory controllers, on modern commercial processors. Recent studies proposed effective approaches to make use of these advanced features, however, the interactions between these features and (1) job scheduling decisions as well as (2) NUMA (Non-Uniform Memory Access) effects were generally overlooked. This paper explicitly targets these two missing pieces and comprehensively harmonizes the following decisions using reinforcement learning: (a) job selections for co-execution from a given job queue; and (b) diverse resource assignments to co-executed jobs, leveraging emerging hardware partitioning features, while taki",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "Reinforcement Learning-Driven Co-Scheduling and Diverse Resource Assignments on NUMA Systems",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.43372"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "4be99589e9d2e3ceff0390e6",
+      "excerpt": "arXiv:2612.42547v1 Announce Type: new Abstract: NeuroAI is a bidirectional research program, in which principles of neurobiological computation and neurophysiology are used to design and inform artificial intelligence (AI), while, reciprocally, artificial neural networks serve as formal, testable models of brain function and aspects of cognition. The thesis we propose here is that NeuroAI should advance our own human understanding of ourselves, of the brain, the mind, and thinking machines, by which we mean machines built to do what, in us, is called thinking, in silicon or in any other substrate. The Grand Challenge for NeuroAI is continued deep technical progress, matched by a scientific and philosophical understanding of what that progress means for ourselves and the thinking machines we build. Within this framing, the purpose of NeuroAI is not AI per se, but rather human understanding. The central premise is the difference between being given an answer and understanding it. A machine can give us a correct answer that we can confirm, but understanding why it is correct is work we have to do ourselves. As one example of such a research effort, we discuss a proposal to probe emergence in biological and artificial neural systems using functional-analytic Schwartz distributions.",
+      "first_observed_utc": "2026-12-29T22:43:11Z",
+      "headline": "The Grand Challenge of NeuroAI: Human Understanding of the Brain, the Mind, and Thinking Machines",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-29T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.42547"
+    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -12,7 +474,7 @@
       "excerpt": "arXiv:2612.43396v1 Announce Type: new Abstract: Can a language model keep generating for the same request when a worker fails and the spare accelerator comes from a different vendor? Plait pairs a remote checkpoint of the input stage with a local undo image on the sampling stage. Both refer to the last token published to the scheduler. A replacement can restore attention and recurrent state by layer, even if the pipeline boundary moves. We killed the NVIDIA RTX 3090 worker after token 12 in a two-host BF16 Qwen3.5-35B-A3B pipeline. A T-Head Zhenwu 810E took over its eight layers. In a separate run it also took four layers from the surviving accelerator, changing the split from 8/32 to 12/28. The original request resumed with a single-token step in both layouts. At the original split, all three protected runs matched all 28 token IDs from uninterrupted generation. Warm prefix replay and restart both finished but first differed at token 16 in all six controls. Median time from the kill signal to the next token was 4.71 s with state transfer, 4.74 s with replay and 33.26 s with restart. Before the fault, the median of the per-run mean token gaps rose from 96 ms with replay to 396 ms with synchronous protection. The result demonstrates continuity on one greedy workload at a substanti",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Plait: Keeping LLM Inference Alive Across Accelerator Vendors and Pipeline Layouts",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -33,7 +495,7 @@
       "excerpt": "arXiv:2612.41458v1 Announce Type: new Abstract: Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar safe-stop procedure. The command that activates such a switch is a high-value target, and its authentication must remain secure even against an adversary aided by advanced AI. Computationally secure methods, including post-quantum cryptography, depend on unproven hardness assumptions and are therefore insufficient as the sole root of trust. We argue that the shutdown command must be protected by unconditionally (information-theoretically) secure authentication, whose shared secret keys are renewed by an unconditionally secure key exchange. We propose the Kirchhoff-Law-Johnson-Noise (KLJN) scheme as the primary renewal mechanism. Quantum key distribution (QKD) is identified as an alternative key-renewal layer for the same architecture, probably at higher cost and complexity. Because authentication cannot prevent a command from being blocked, the independent controller also requires a periodic authenticated permission to operate, and enters a safe state when that permission lapses. Detection of dangerous AI behavior and the choi",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -54,7 +516,7 @@
       "excerpt": "arXiv:2612.41483v1 Announce Type: new Abstract: Threat intelligence platforms expire indicators of compromise with decay curves whose constants are set by hand or fitted once and never tested on later data. This paper presents SNUPI, an open framework that carries indicators from free public sources to STIX 2.1 with their provenance, an independence rule for corroboration and a decay estimated from observed outcomes and monitored for drift. It also gives a method for evaluating any decay score: read it as the probability that the indicator is still live and test its calibration on held-out and later-period data, with still-live indicators treated as censored. On malware URLs from abuse.ch URLhaus, a hand-set decay has a calibration error of 0.49 to 0.60 in the first week, the same form reaches 0.03 or less once fitted, and no curve fitted in spring survives to autumn, when the share of URLs alive after seven days rose from 9.5% to 71% as malware moved to code-hosting platforms. A stratified survival estimator refitted on the trailing 30 days keeps its calibration error at or below 0.052 in replays of both periods and flags drift; it refuses to predict where it lacks data, leaving 76,185 predictions unanswered in one replay. Frozen before its outcomes existed, it reached a calibra",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "SNUPI: Statistically-Validated, Non-Stationary Updating of Public Intelligence for Evidence-Based Indicator Decay",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -75,7 +537,7 @@
       "excerpt": "arXiv:2612.43959v1 Announce Type: new Abstract: We propose a symmetric encryption scheme whose key is neither an integer nor a lattice vector, but an iterated generative grammar: a parametric discrete dynamical system $F_\\theta:X\\to X$ whose orbits exhibit a stable fractal attractor of non-integer dimension. Plaintexts are masked by the iterated orbit; legitimate decryption is linear in message length, while an adversary observing only ciphertext faces the inverse problem of grammatical inference from sampled orbits. We state this asymmetry as a forward-easy / inverse-hard hypothesis and anchor a conservative security claim to the Symbolic Path Inversion Problem (SPIP) of Bouke (2025), proved #P-hard and PSPACE-hard, together with its key-recovery extension HFKR, which covers exactly the subclass of contractive affine IFS over $\\mathbb{Z}^2$. We then map five candidate families of iterated grammars (complex polynomial iteration, IFS, stochastic L-systems, cellular automata, expanding toral maps) against five selection criteria, distinguishing the case where security reduces directly to SPIP from the cases where it rests on independent hardness conjectures rooted in classical grammatical inference. The proposal is explicitly distinguished from the Alvarez-Li critique of chaos-base",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Iterated Generative Grammars as Cryptographic Keys: A Non-Algebraic Post-Quantum Symmetric Scheme Anchored on Symbolic Path Inversion",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -96,7 +558,7 @@
       "excerpt": "arXiv:2612.44411v1 Announce Type: new Abstract: Large language models increasingly produce explainer videos and animated charts by writing programs that a renderer executes. After rendering, only the video circulates, so a watermark in the source code that leaves the frames unchanged cannot be checked. Post-hoc pixel watermarks remain applicable, but they add spatial residuals to the flat fills and sharp edges that dominate this content, and in our tests one pass of super-resolution erases nearly all of them. To address this, we propose RenderMark, a training-free framework that embeds a keyed 32-bit identifier during rendering. RenderMark uses the renderer's knowledge of object identity to assign foreground objects to two groups of similar area, and shifts the paint colors of the two groups in opposite directions over time without repainting the backdrop. A blind split-pilot detector finds both groups and decodes the identifier from the video and the key alone. We theoretically analyze when the opposed contrast survives region-level distortion and temporal filtering, show that held-out pilot scores have zero mean under wrong keys at every fixed phase, and derive how many null draws suffice for a speed search. On 30 HTML and Manim scenes under 11 attacks, RenderMark verifies 291 ",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "RenderMark: Watermarking Provenance from LLM-Generated Code to Video",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -117,7 +579,7 @@
       "excerpt": "arXiv:2612.42541v1 Announce Type: new Abstract: Undetectable and robust watermarking for generative models is characterized by secret-key pseudorandom codes (PRCs). A secret-key PRC is a secret-key encryption scheme whose ciphertexts are pseudorandom and can be decrypted even after a constant fraction of their bits are flipped. Secret-key PRCs are known to be a strong assumption in the sense that they cannot be constructed in a black-box way from most cryptographic primitives, including public-key encryption (PKE) and key agreement [Garg, Gunn, and Wang, TCC 2025; D{\\\"o}ttling, M{\\\"u}ller, and Rajasree, TCC 2025]. In contrast, it has been open whether secret-key PRCs imply key agreement or PKE. In the terminology of Impagliazzo, the question is whether secret-key PRCs exist only in Cryptomania, the world where two parties can agree on a secret over a public channel. We answer this question in the negative for black-box constructions. We construct an oracle relative to which ideal robust secret-key PRCs exist but key agreement does not, where ideal robustness is the strongest security notion for secret-key PRCs. Hence secret-key PRCs could exist outside Cryptomania. Together with the known impossibility above, our result shows that secret-key PRCs and PKE are incomparable with res",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Secret-Key Pseudorandom Codes Outside Cryptomania",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -138,7 +600,7 @@
       "excerpt": "arXiv:2612.42624v1 Announce Type: new Abstract: Treatment effect estimation from observational data presents fundamental challenges for real-world deployment, as the absence of ground-truth counterfactuals precludes standard supervised learning evaluation and translating model predictions into actionable policies requires systematic frameworks beyond model training. In this work, we propose a decision-oriented framework for evaluating candidate treatment-effect models on real-world observational data and determining whether their induced treatment policies satisfy pre-specified criteria for cautious policy translation. The proposed framework is composed of two phases: (i) quantitative evaluation, which enables policy-oriented model selection without ground-truth counterfactuals, and (ii) policy development, which translates the selected model's predictions into actionable recommendations through population-level effect estimation, subgroup identification and quantitative policy impact assessment. A large language model layer enforces rule governance via structured system prompts, constraining interpretation to pre-computed quantities and verdicts, with its fidelity audited automatically. The proposed framework is applied to two real-world use cases, from economic and healthcare p",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "From Treatment Effect Estimation to Actionable Policies: A Framework for Real-World Observational Data",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -159,7 +621,7 @@
       "excerpt": "arXiv:2612.42494v1 Announce Type: new Abstract: Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wireless links; conventional magnitude-based compression ignores loss curvature and erroneously discards action-critical parameters, causing embodied task failures; and time-varying fading channels render static compression budgets either wasteful or deadline-violating. To address this, we propose CAFE (Curvature-Aware Federated Edge Fine-Tuning), a sparse uplink framework built on two complementary mechanisms. On the compression side, a Fisher-information-based selection rule scores each LoRA (Low-Rank Adaptation) update by curvature-weighted information density, preventing the convergence collapse caused by magnitude-based compression in embodied multi-agent federated learning. On the transmission side, a 3GPP-compliant channel-adaptive protocol dynamically translates instantaneous uplink capacity into a per-round compression budget $K(t)$ under hard latency constraints. Evaluations on a 40-client federated network running OpenVLA across three representative wireless regimes show that CAFE reduces communication overhead while improving accu",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -180,7 +642,7 @@
       "excerpt": "arXiv:2612.42024v1 Announce Type: new Abstract: Source-grounded respondent simulators must balance factual fidelity, multi-fact synthesis, multi-party information control, and inference cost while avoiding unlicensed first-person claims (such as falsely stating \"I forgot\") on unrecorded details. We report controlled mechanism ablations across 792 single-party diagnostic QA items (99 profiles), 24 multi-party FANToM conversation groups (289 items) plus a 409-item matched IndiEval suite, and interactive interview replays. First, in single-party QA, hard Top-k cropping (k <= 3) triggers a -97.4 pp sufficiency collapse on four-fact synthesis (1.6% vs. 98.4% pass); lifting the cap or using a single-call full-catalog prompt restores synthesis to 97.9-100.0% while cutting generation cost by 56%. Because broader context encourages rationalization on unrecorded queries, adding a 1-bit unknown flag on frozen selections raises absent-query pass rates from 59.1% to 84.8% (+25.8 pp, 91.4% overall). Second, on FANToM under identical attendance traces and selections, a compact per-role exposure view raises group-ALL pass rates over plain retrieval from 4.2% to 29.2% (+25.0 pp at +5.3% cost) and outperforms SimToM, PercepToM, and PICTURE, though at a -2.0 accessible FactQ F1 trade-off and null s",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Evidence Exposure and Gap Licensing in Source-Grounded Respondent Simulation: Controlled Trade-offs in Sufficiency, Judgment, and Cost",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -201,7 +663,7 @@
       "excerpt": "arXiv:2612.44186v1 Announce Type: new Abstract: Some tool-calling benchmarks grade an LLM agent by running its calls and a set of reference calls through the same simulated tools and comparing the results. If a tool is broken, both runs can fail in the same way. The results then match, and the agent passes even though, for example, no flight was booked. We ask whether scores reveal what changes when such a tool is repaired. We replay recorded agent and reference calls before and after a repair, keeping the calls fixed and inspecting the resulting transaction records directly. Most corrections left the score unchanged. On the Berkeley Function Calling Leaderboard (BFCL), adding missing flight routes corrected 40 bookings, yet scores remained unchanged for 38 of them. In two airline simulators, adding or removing the code that saves a passenger's new cabin changed the stored cabin without changing any reported score. We also tested repairs chosen before we counted the affected runs. One rejects buy orders that exceed the account balance. With the original balances held fixed, every affected BFCL trading run that originally passed and qualified for replay still passed because the tool rejected the reference order too. Comparing the agent and the reference across different tool versi",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "What Agent Benchmark Scores Miss When Tools Are Repaired",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -222,7 +684,7 @@
       "excerpt": "arXiv:2612.44025v1 Announce Type: new Abstract: Modern Privileged Access Management (PAM) has changed considerably, advancing from static credential vaulting toward Zero Standing Privileges (ZSP) and Just-in-Time (JIT) access models. Despite this evolution, PAM architectures share an important and largely unexamined assumption: continuous, reliable connectivity to a central policy authority. This assumption tends to fail across a class of operational environments defined by Denied, Degraded, Intermittent, or Limited (DDIL) connectivity, and it fails there as a structural operating condition. Commercial maritime vessels can lose connectivity with shore during open-ocean transit. To my knowledge, no peer-reviewed PAM framework addresses this class of environments. HALO (Hierarchical Access with Local Autonomy) is a PAM framework designed specifically for DDIL IoT and OT environments. HALO extends ZSP and JIT principles through a hierarchical architecture comprising a Central Vault Authority (CVA) and distributed Satellite PAM Nodes (SPNs). SPNs operate as locally scoped, time-bounded privilege authorities during disconnection, then reconcile with the CVA upon reconnect. I specify the HALO trust delegation model, define the offline-first privileged credential lifecycle, and address ",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "HALO: Privileged Access Management for Disconnected Maritime Operational Technology",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -243,7 +705,7 @@
       "excerpt": "arXiv:2612.45046v1 Announce Type: cross Abstract: Why would people choose to disperse authority, and why might the same people subsequently entrust it to a few? We study decentralization as a choice of institutions in which the distribution of knowledge, the incentives to act on it, and the allocation of control are jointly determined. An arrangement that makes good use of existing knowledge may give people little reason to acquire that knowledge in the first place. Drawing on organizational economics and mechanism design, we follow this tension through blockchain markets, data markets, and decentralized artificial intelligence. We compare who can submit a contribution, who determines its value, and what evidence entitles its provider to payment. Access to order flow can concentrate block construction even when proposal rights are widely distributed. The order in which data arrive can determine who receives credit for a model's improvement. And the value of a right to challenge a computation depends on the market for getting that challenge heard. These connections suggest how to assess which choices people will retain once they are free to delegate, pool resources and learn from one another.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "SoK: Economics for Decentralization",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -264,7 +726,7 @@
       "excerpt": "arXiv:2612.42078v1 Announce Type: new Abstract: Combinatorial optimisation (CO) problems with multiple objectives arise across many domains. Which solution a decision maker (DM) prefers depends on their own preferences. Preference elicitation therefore aims to recommend a personalised solution through interaction with the DM. Large language models (LLMs) let DMs express their feedback in natural language, but they cannot reliably propose feasible plans and cannot prove optimality. We propose PENCIL, an incumbent-challenger framework, that combines the strengths of LLMs with CO solvers. In PENCIL, the LLM interprets the DM's natural language feedback on the incumbent and constructs a new model, and a CO solver solves that model to obtain a new solution, the challenger. If the DM actually prefers the challenger, it becomes the new incumbent. The loop continues until the DM is satisfied or the interaction budget is exhausted.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Preference Elicitation through Natural Language Interaction over Multi-Objective Combinatorial Optimization",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -285,7 +747,7 @@
       "excerpt": "arXiv:2612.41972v1 Announce Type: new Abstract: We exhibit a practical, bit-exact semi-free-start (SFS) collision for the SHA-256 compression function reduced to its first 45 rounds, using the unmodified NIST FIPS 180-4 round function, message schedule, round constants K[0..44], and final Davies-Meyer feed-forward addition: two distinct 512-bit message blocks M1 != M2 and one common 256-bit chaining value CV producing the identical 256-bit 45-round output. The two blocks agree on W[0..5] (p = 6) and on three interior zero-difference cushions W[11] = W[13] = W[14] (Pure Triple-Zero TZ(11,13,14)), differing on only 7/16 input words (W[6..10, 12, 15]). Across all 45 expanded schedule words, 14 words are active and 31 carry zero difference, including the single-bit b = 6 kick triplet (dW[12], dW[21], dW[30]) = (+2^6, -2^6, +2^6) followed by 14 quiet final rounds (W[31..44] equal). Internal states diverge after round 7, differ through round 30, and rejoin identically after round 31 through round 45 (colliding for every round count 31 (W[21], A[21], E[21]) gauge invariance over the 5-bit GF(2) affine subspace F_{21,s0} \\cap F_{21,s1} (2^27 per s1 quadrant; 2^29 total) and a 3-operation L2-resident Stage-4 round-22/23 algebraic filter. On a single NVIDIA GeForce RTX 5070, our CUDA engin",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "A Semi-Free-Start Collision for 45-Round SHA-256",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -306,7 +768,7 @@
       "excerpt": "arXiv:2612.41923v1 Announce Type: new Abstract: Aerial object-goal navigation requires unmanned aerial vehicles (UAVs) to autonomously locate and approach specified targets based on semantic descriptions in unknown 3D environments. Although existing methods have sought to improve goal-directed exploration, they still follow a passive perception paradigm of observe-reason-act. However, complex aerial navigation environments often involve variations in target viewpoint, occlusions, and visually similar distractors, making it difficult for UAVs to acquire sufficient visual evidence for reliable decision-making. To address these challenges, we propose A$^3$-Nav, a training-free framework that integrates hierarchical active perception with a coordinated dual-memory mechanism. The framework selectively acquires additional evidence through three complementary mechanisms: Active View Optimization improves environmental visibility during exploration; Active Candidate Disambiguation distinguishes potential targets from visually similar distractors; and Active Task Verification validates target identity and arrival status before termination. In addition, the coordinated dual-memory mechanism retains recent observations, navigation intent, and execution feedback alongside persistent explorat",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -327,7 +789,7 @@
       "excerpt": "arXiv:2612.43617v1 Announce Type: new Abstract: A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We found no earlier measurement of how much detection one threshold per group costs when the attacker chooses the group. We report it for seven public classifiers and one generative guard on published attacks. The preregistered main study missed its target: each criterion held for one of three primary detectors and needed two. First, in two tests registered later, per-format thresholds cost three of seven classifiers 29 to 48 percentage points of detection when the attacker picks the format; one classifier gains 7 in one test. The guard loses 42 and 18 (exploratory). Second, such a loss needs a group that the global threshold flags above the target rate (over-flags) and where the attack works. Third, in exploratory runs, thresholds per deployer-assigned channel catch more injected tool outputs for seven of eight detectors (4 to 66 points), but three high-scoring benign texts added to a reference of 250 undo every gain. Lowering the channel threshold by three ranks keeps the gain a",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -348,7 +810,7 @@
       "excerpt": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, complex optimization problem into a sequence of simpler sub-problems. First, we propose a generalized K-spin Ising model and a method to minimize its Hamiltonian, thereby searching for the system's ground state. This framework is well-suited for NP-complete problems and effectively guides a policy network to converge towards superior local optima. Second, we develop general k-spin Ising formulations for this class of problems and present detailed implementations for two canonical examples: graph maxcut and tensor network contraction ordering (TNCO). The performance is further enhanced by integrating techniques such as curriculum learning, coordinate-wise optimization, and massively parallel sampling. We conducted extensive evaluations that demonstrate the efficacy and efficiency of our proposed method. For the graph max-cut problem on synthetic datasets, our approach achieves performance comparable to or exceeding the state-of-the-art (SOT",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -369,7 +831,7 @@
       "excerpt": "arXiv:2612.42763v1 Announce Type: new Abstract: A classifier identifies a wolf in a photograph of a husky. An explanation highlights the snow. What would establish that snow changed the answer? How would we know whether retraining removed the shortcut, or whether showing the highlight helped anyone catch the mistake? This tutorial develops three tests, one for model dependence, one for the effect of an intervention and one for the quality of the resulting decision. We derive common attribution methods, examine their failure modes and follow the same questions through concept models, causal recourse, training data, language models and embodied action. A map of 7,339 titles puts 707 selected references in context. Worked calculations, 206 illustrated cases and 30 testable hypotheses give readers practice in choosing controls and identifying the limits of an explanation.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Explainable AI 2016 to 2026 a tutorial and research outlook",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -390,7 +852,7 @@
       "excerpt": "arXiv:2612.42436v1 Announce Type: new Abstract: Reliability assessments of small pumps in decentralised water systems still rest on a constant, memoryless failure rate, even though such pumps seldom run at a fixed head, flow or water quality. An earlier formulation scaled this rate by a power law of head, flow and total dissolved solids (TDS). We show that the formulation is an exponential proportional-hazards model with log-transformed covariates, and hence a special case of the Cox, Weibull proportional-hazards, and inverse-power-law accelerated-life models. The claim is narrowed to a covariate specification for a small borehole pump, in which head and flow originate from the pump and system curves. The flow enters through a two-sided term about the best-efficiency point, and the exponents are bounded by bearing-life and erosive-wear relations. The only real data available, 41,715 groundwater level measurements and 116 pumping-test records from the National Groundwater Archive for the Cape Winelands, South Africa, contain no failure records and hence these records were utilised in generating physically admissible operating states and not to calibrate the model. Information-matrix, profile-likelihood and Monte-Carlo analyses show that, with the quantities these data can describe",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Physically Constrained Operational-State Conditioned Reliability Modelling of Borehole Pumps in Decentralised Water Systems",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -411,7 +873,7 @@
       "excerpt": "arXiv:2612.42985v1 Announce Type: new Abstract: This study develops an integrated ARMAX-GARCH anomaly-detection framework for identifying potential strategic bidding and manipulation in day-ahead electricity and other energy-commodity markets. By combining econometric modeling of fundamentals with conditional volatility dynamics, the framework distinguishes between normal, fundamentals-driven price movements and anomalies indicative of strategic behavior. Using Turkiye's day-ahead electricity market as a detailed case study of an emerging liberalized system, the analysis demonstrates how the method can uncover hidden irregularities within auction-based commodity exchanges. The results show that price anomalies - defined as statistically significant deviations unexplained by fundamentals - cluster systematically during low-liquidity hours and intensify during periods of external stress, such as pandemic disruptions or global energy crises. These findings challenge the view that commodity-price volatility is purely random, revealing that market design and participant behavior jointly shape observed dynamics. The model further indicates that greater renewable generation and higher system capacity mitigate the probability of anomalous outcomes, underscoring the stabilizing role of su",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Detecting strategic bidding and market manipulation in electricity markets: An ARMAX-GARCH anomaly-detection framework with evidence from Turkiye",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -432,7 +894,7 @@
       "excerpt": "arXiv:2612.42429v1 Announce Type: new Abstract: Seven participants sit in a circle. A group can recover the secret if it contains five consecutive participants. Every other group learns nothing. For every finite perfect scheme we prove that the average share entropy strictly exceeds $50/33$ times the secret entropy. The proof rules out equality on a six-participant path before averaging over the circle. This also tells us where the larger shares must lie. For a uniform 33-bit secret, at least two participants need 51 bits or more of fixed-length storage. If exactly two do, they are neighbors. For linear schemes with full support on the dealer inputs and a uniform secret in $K^d$ over a finite field $K$, the minimum largest share width is $\\lceil 8d/5\\rceil$ field symbols.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Finite share sizes in cyclic secret sharing",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -453,7 +915,7 @@
       "excerpt": "arXiv:2612.42736v1 Announce Type: new Abstract: We present a comparative experimental study of four optimisation solvers applied to binary classification using linear Support Vector Machines (SVMs) without intercept: dual Coordinate Descent (CD), the quasi-Newton method L-BFGS-B, the liblinear solver from scikit-learn, and the lightning solver. Experiments are conducted on six datasets -- two derived from real CO2/temperature sensor measurements, two synthetically simulated, one extracted from the libsvm repository (news20.binary), and their normalised variants -- using the reproducible benchmarking framework benchopt. Beyond classical convergence metrics (objective function value, accuracy), each execution is instrumented with a resource monitor measuring RAM consumption, CPU percentage, estimated energy (in Joules and kWh), and network traffic (packets and bytes). Our results show that CD and sklearn converge with an energy footprint up to 25X lower than L-BFGS-B on high-dimensional data, that lightning exhibits the highest per-iteration convergence speed on dense data, and that StandardScaler preprocessing significantly accelerates convergence for all solvers. We further situate these findings within the broader benchmarking landscape, drawing on COCO, MLPerf, Nevergrad, FitBe",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Comparative Analysis of Large-Scale SVM Solvers: Convergence, Resource Consumption, and Energy Footprint",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -474,7 +936,7 @@
       "excerpt": "arXiv:2612.42588v1 Announce Type: new Abstract: Test-time adaptation (TTA) methods for CLIP typically assume a \\emph{closed-vocabulary} setting with a fixed, known label set throughout testing. In real-world deployment, this assumption breaks down due to three failure modes: (i) \\emph{class-bound state lock-in}, preventing transfer to new concepts; (ii) \\emph{open-vocabulary collapse}, where updates over active classes silently degrade unqueried zero-shot alignment; and (iii) \\emph{closed-query blindness}, where out-of-vocabulary (OOV) inputs corrupt adaptation and resist later reactivation. To bridge this gap, we formalize \\textbf{Dynamic Open-Vocabulary TTA (\\setting{})}, an online causal setting with continuously evolving visual distributions, vocabularies, granularities, and OOV concepts, alongside \\textbf{\\bench{}}, a four-track benchmark with a five-dimensional evaluation protocol. Diagnosing collapse via orthogonal subspace geometry, we propose \\textbf{\\ours{}} (\\textbf{S}ubspace-\\textbf{P}reserving \\textbf{A}gnostic \\textbf{R}ectification), which integrates an extreme-value-calibrated OOV gate, orthogonal subspace-preserving manifold rectification, and a label-free $O(1)$-space visual memory for on-demand prototype synthesis. Across CLIP, OpenCLIP, and SigLIP on \\bench{},",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -495,7 +957,7 @@
       "excerpt": "arXiv:2612.41775v1 Announce Type: new Abstract: Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient global geocoding framework that requires no external geographic resources at inference time. To accommodate diverse address systems, GeoExperts adopts an expert specialization strategy. It divides the world into regions based on address systems and trains specialized experts on a shared lightweight language model. For address inputs, an address classification expert routes each request to the appropriate geocoding expert, which maps structured addresses directly to latitude and longitude. For natural-language inputs, a semantic understanding expert converts text into normalized addresses, enabling unified support for standard addresses, address variants, and natural-language location queries. We also introduce GeoMosaic, the first large-scale dataset designed for LLM-based geocoding without external resources, and GeoMosaic-",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -516,7 +978,7 @@
       "excerpt": "arXiv:2612.19340v2 Announce Type: replace Abstract: Trading agents that trade well when their price impact is stated can still misjudge it when they must infer it from a description of the market. Price impact has a mechanical part and a part that comes from the market maker's inference about value. Holding the total fixed and varying the mix shows which part a trader leaves out. This composition test separates neglect of the inference from overconfidence, which give the same orders in a Kyle (1985) market. A trader that leaves out more than half of its impact loses money against a fixed price rule. In pre-registered one-round experiments, four language models place the optimal order whenever total impact is stated. When the market maker's rule is left to them, two open-weight models leave the inference out, one in most price forecasts and the other in most orders. The one with the smaller mean absolute forecast errors loses money in expectation on 75% of its orders when inference is 60% of impact, against 40% for the other, so forecasts alone do not show which agent trades well. One sentence stating the market maker's assumption about informed trading raises the share of correct orders in both, at each of the three mixes tested. Two commercial models each take the inference into",
       "first_observed_utc": "2026-12-15T13:19:04Z",
       "headline": "Which Components of Price Impact Do AI Traders Internalize? A Composition Test",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -537,7 +999,7 @@
       "excerpt": "arXiv:2612.41639v1 Announce Type: cross Abstract: Large Language Models (LLMs) are post-trained with Reinforcement Learning (RL) to improve their performance on specific tasks. In group-based RL methods, rollout generates multiple trajectories per prompt, forming a group; during training, the model learns from differences in the rewards among trajectories in the same group. Prior systems reduce the time to complete a trajectory or a group, but groups where all trajectories succeed or all fail teach the model nothing. Post-training systems discard such groups after rollout, yet generating them costs as much as generating any other group. We present Tarot, a set of plugins to the rollout system that reduce wasted rollout work and improve post-training goodput. Tarot uses the initial trajectories of a group to predict whether the group is useful to the trainer and discards groups that are unlikely to be useful. The predictor is based on simple decision trees that are learned during rollout, so it adapts to both the current model and the dataset. Furthermore, Tarot prioritizes groups based on their arrival order and predicted usefulness, and schedules each trajectory with its group's priority. On up to 16 NVIDIA H100 GPUs, Tarot improves the end-to-end post-training time for the same",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -558,7 +1020,7 @@
       "excerpt": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise approaches on large-scale CO problems. To achieve this goal, we use GPU-based massively parallel environments to improve the sampling speed and obtain high-quality samples. In this paper, we build GPU-based massively parallel environments for large-scale CO problems (e.g., graph maxcut), i.e., each problem has two environments; and use them to train RL agents. We reproduce benchmark RL algorithms, targeting on distribution-wise approaches especially in large-scale CO problems, on both synthetic datasets and real-world datasets. Take the graph maxcut problem as an example. The sampling speed is improved by at least two orders over conventional implementations, and the scale (i.e., number of nodes) of trained problems is up to thousands of nodes, i.e., improved by one order. The objective value obtained by inference (100 $\\sim$ 200 seconds) in t",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -579,7 +1041,7 @@
       "excerpt": "arXiv:2612.42328v1 Announce Type: cross Abstract: This paper studies distributed stochastic gradient tracking over time-varying networks (DSGT-TV) for smooth nonconvex optimization. The mixing matrices are assumed to satisfy expected $B$-contraction (Koloskova et al., 2020), a network condition that requires the consensus error to contract only in conditional expectation over windows of $B$ steps; thus, individual graphs may be disconnected. It includes both the typical $B$-contraction condition and the i.i.d. random-graph condition as special cases and is strictly weaker than their union. In our analysis, the mixing matrices need not be symmetric, and the stochastic gradients need only satisfy the ABC condition, which encompasses bounded variance and relaxed growth. We impose no bounded gradient dissimilarity or other data heterogeneity condition. Using a multi-step analysis over consecutive iteration windows, we prove that DSGT-TV achieves linear speedup with respect to the number of agents, matching the rate of centralized stochastic gradient descent. To the best of our knowledge, this is the first linear-speedup guarantee for smooth nonconvex decentralized stochastic optimization that simultaneously relaxes the assumptions on the network, gradient noise, and data heterogeneit",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Distributed Stochastic Gradient Tracking over Time-Varying Networks: Linear Speedup for Smooth Nonconvex Optimization",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -600,7 +1062,7 @@
       "excerpt": "arXiv:2612.43798v1 Announce Type: new Abstract: We present the first deterministic LOCAL algorithm for distributed maximal matching with a nearly-logarithmic runtime of $O(\\log n \\cdot \\log^2 \\log n)$ rounds. In light of the known lower bound of $\\Omega(\\log n / \\log \\log n)$ rounds by Balliu, Brandt, Hirvonen, Olivetti, Rabie, and Suomela [FOCS'19], our algorithm is optimal up to a $\\text{poly}(\\log \\log n)$ factor, thereby settling the deterministic complexity of maximal matching to $\\widetilde\\Theta(\\log n)$, where $n$ denotes the number of vertices in the graph. Combining our result with the shattering framework of Barenboim, Elkin, Pettie, and Schneider [FOCS'12] (with the analysis of Davies-Peck, Ghaffari, Halld\\'orsson, Maus, and Nolin [arXiv'26]) also improves the state-of-the-art randomized complexity for maximal matching to $O(\\log \\Delta) + O(\\log \\log n \\cdot \\log^2 \\log \\log n)$, where $\\Delta$ denotes the maximum degree of the graph.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Deterministic Distributed Maximal Matching in Nearly-Logarithmic Time",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -621,7 +1083,7 @@
       "excerpt": "arXiv:2612.42986v1 Announce Type: new Abstract: To understand how AI is changing the nature of work, it is essential to measure whether and why workers use AI for the key tasks in their jobs. This reach of AI is difficult to assess across the labor market. Predefined survey questions cannot cover the full range of tasks that each worker performs, and chatbot usage logs capture only workers who already use AI. We use AI-led qualitative interviews at scale to learn about US workers' tasks and AI use in all major occupational groups. First, AI use is widespread, but most workers currently use AI for only a small share of their key tasks. More than half of US workers use AI for at most one tenth of their key tasks. Second, AI mostly works alongside workers. Full automation is rare, and workers use AI to improve quality and overcome knowledge gaps, not only to save time or effort. Third, the reasons for doing tasks without AI are diverse. Across a wide range of occupations, workers point to capability limits, physical tasks, the need for human interaction, and institutional access restrictions.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -642,7 +1104,7 @@
       "excerpt": "arXiv:2612.42181v1 Announce Type: cross Abstract: Can a multi-turn large language model (LLM) service deliver a promised power reduction without shifting demand into recovery or sacrificing completed work? We present a measurement-driven framework for auditing power flexibility in stateful LLM serving across four contract dimensions: metering boundary, compliance window, recovery budget, and service obligation. Hardware measurements reveal two limitations of peak power as a proxy for deliverable flexibility. First, restricting key-value (KV) cache capacity increases energy per completed agent by factors of 2.40-2.87 on RTX 6000 Ada and 2.15 on H800 NVL, despite zero scheduler preemptions on Ada. Cache hit rates collapse at model-dependent occupancy levels, challenging universal KV safety thresholds. Second, staggering two GPU replicas by half a cycle reduces the 95th percentile of 500 ms power by 60.8 W on average across ten paired workloads, yet increases above-cap energy in 15 s windows in three. A separate throttling action satisfies the event power cap but incurs a 536.7 J recovery rebound against a 250 J budget. A complementary 250 MW site simulation shows that one policy meets its admission target by accepting 24 additional synthetic workflow cohorts while rejecting 120.12 ",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -663,7 +1125,7 @@
       "excerpt": "arXiv:2612.43103v1 Announce Type: new Abstract: HyperBall estimates the closeness and harmonic centrality of every node of a large graph by passing HyperLogLog counters along its edges. We make it faster and more accurate. First, we show that the errors of the counts at successive steps are not independent noise: for one node, they form a random walk whose clock is the square of the ball's size. In an undirected graph that walk is known at two points, because a node's degree and the size of its component are both known exactly. Interpolating between them gives a correction with a closed form, which costs two more sums per node and no further passes over the graph. On five large web, citation and social graphs it cuts the average error by a factor of 5 to 11, so that counters of 64 bytes are more accurate than ordinary ones of 1,024. Second, we describe a GPU implementation for general graphs, which shares out hubs between threads and skips nodes whose neighbours have not changed. With 256 or 1,024 registers a laptop GPU is 12 to 21 times faster on those graphs than WebGraph, the reference implementation, on the same laptop's 20 threads.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "HyperBall on the GPU, with Most of Its Error Removed",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -684,7 +1146,7 @@
       "excerpt": "arXiv:2109.10433v4 Announce Type: replace Abstract: In software, text is often represented using Unicode formats (UTF-8 and UTF-16). We frequently have to convert text from one format to the other, a process called transcoding. Popular transcoding functions are slower than state-of-the-art disks and networks. These transcoding functions make little use of the single-instruction-multiple-data (SIMD) instructions available on commodity processors. By designing transcoding algorithms for SIMD instructions, we multiply the speed of transcoding on current systems (x64 and ARM). To ensure reproducibility, we make our software freely available as an open source library.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Transcoding Billions of Unicode Characters per Second with SIMD Instructions",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -705,7 +1167,7 @@
       "excerpt": "arXiv:2612.41966v1 Announce Type: new Abstract: In disaggregated LLM serving, prefill routing selects a prefill instance per request, trading cache affinity against load balance to minimize total Time To First Token (TTFT). Existing policies incur high TTFT, primarily from long queueing time. This queueing time arises because every request acts as both a victim and a culprit of queueing delay. Once routed, a request waits behind the backlog left by earlier decisions, while its uncached tokens enlarge that backlog and delay later requests, creating a queueing externality. These policies, however, treat each request only as a victim, ignoring this externality. We present QuadDrift, a parameter-free prefill routing policy that treats each request as a culprit to minimize its modeled queueing externality. Specifically, QuadDrift selects the instance where the sum of squared backlogs increases the least, without predicting future arrivals. We prove that QuadDrift is throughput-optimal under a given cache state. Compared with baselines at their best per-workload settings, QuadDrift reduces P90 TTFT by up to 92.6% on GPU testbeds and serves 1.23x higher load or meets a 2.9x tighter SLO. In production across hundreds of GPUs, QuadDrift reduces P50, P90, and P99 TTFT by 28%, 49%, and 42% ",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Minimizing Queueing Externality for Prefill Routing in Disaggregated LLM Serving",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -726,7 +1188,7 @@
       "excerpt": "arXiv:2612.41835v1 Announce Type: new Abstract: AI agents with different permissions can share one local model server. A llama.cpp server that serves requests in parallel computes one token for every active request in each step. With a mixture-of-experts model, a step is shorter when two requests compute the same tokens and so use the same expert sub-networks. So one agent can learn about another's request by timing its own. We found two leaks in llama.cpp builds of December 2026, among them the official release. The first needs no special option. In local tests, an observer that knew nothing of the request except a list of eight possible topics named the topic of a long reply in 90% of 48 trials on Qwen3-30B, and in 88% on a second machine (chance 12.5%). It also named the language of the reply, in up to 81% of trials (chance 16.7%). Models without experts stayed at chance in both tests. With an optional, large cache for expert weights there is a second, finer leak. On a freshly started server, an observer that knew a chat except for one typed word picked that word from eight candidates in 83% of 48 runs (control 19%). Serving one request at a time stopped the topic leak on both machines.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -747,7 +1209,7 @@
       "excerpt": "arXiv:2612.43020v1 Announce Type: new Abstract: Moving an application to the cloud can expose a private service or leave its interfaces connected to inconsistent copies of the same data. RuralShield stages a private deployment on AWS or Azure so that operators can review network protections and verify application behavior before switching traffic. We evaluated the data and application checks in this design. In a local appointment service, snapshot comparisons and workflows confined to one endpoint detected six of eight constructed faults. Following a booking across endpoints exposed a seventh fault, an isolated data store. A subsequent check that read every imported record through the service revealed the remaining error in a returned version number. All 53 workflow assertions passed in each of two private cloud deployments. In six transfers of 100,100 rows, verification accounted for more than a quarter of elapsed time in every run. These results illustrate why migration plans should include cross-interface tests and budget time for verification.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Secure Cloud Migration with RuralShield on AWS and Azure",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -768,7 +1230,7 @@
       "excerpt": "arXiv:2612.42945v1 Announce Type: new Abstract: Hybrid post-quantum key exchange has become common on the web, but the rest of the web's trust model is unchanged: a middlebox with a locally installed root can end TLS unnoticed, traffic keys live as long as their connection, and a server without post-quantum support quietly gets a classical connection. We present pqn://, which delivers individual web sites through a post-quantum tunnel that fails closed, from an unmodified browser. An extension and a local program open a pinned WebTransport connection that offers only X25519MLKEM768, run the pqIK pattern of Post-Quantum Noise over X-Wing inside it, and key an unmodified BoringTun tunnel with the result; keys change every 95 to 110 s. Both ends' TLS exporters are sealed into the exchange, so an interceptor whose certificate the visitor was made to accept is caught before one byte of the page moves, and both ends learn of it: the server tells the visitor, sealed under its pinned key, which certificate it has and where the connection came from, and the visitor tells the server, sealed, what it had been given, so that the server's log names the cause. Two Tamarin models prove secrecy, authentication, hybrid security and the authenticity of both reports for one exchange, and, across co",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -789,7 +1251,7 @@
       "excerpt": "arXiv:2612.41528v1 Announce Type: new Abstract: The increasing use of large language models (LLMs) for phishing has led to the development of several AI-generated phishing datasets, but their quality and security implications remain unclear. In this study, we evaluate five publicly available AI-generated phishing datasets from three perspectives, namely structural and linguistic quality, psychological manipulation, and evasion capability. Two human-authored phishing datasets, Nazario and Nigerian Fraud, are used as references. We use both reference-based and reference-free metrics to assess semantic and lexical similarity, linguistic diversity, fluency, and thematic characteristics. We further examine persuasion principles, call-to-action strategies, and impersonation techniques using GPT-4.1-mini. Then, we evaluate evasion against traditional machine learning models, small language models (SLMs), and LLMs. Our results show substantial variation across the AI-generated datasets. Although they generally differ from human-authored phishing in wording and semantic similarity, several maintain natural linguistic characteristics and coherent thematic structures. They also reproduce established manipulation strategies, particularly authority, visceral appeals, urgency, direct calls to ",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Insights into AI-Generated Phishing Emails: Quality, Manipulation, and Evasion Strength",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -810,7 +1272,7 @@
       "excerpt": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit to a long route before observing real tool outputs. We present SOLAR-MA, a plan-centric multi-agent framework that treats the model as a necessary intervention rather than the sole general solver. SOLAR-MA combines (i) a deterministic plan runtime with explicit tool, rule, and merge nodes; (ii) an automated ReAct loop in which one fused LLM call performs semantic reasoning and emits a bounded chunk of deterministic nodes, which is executed before the next semantic boundary; (iii) an Engineer agent that performs branch-scoped repair and verified tool growth for capability gaps; and (iv) immutable task/hard constraints plus no-progress and token-budget guards. On a controlled 336-run benchmark with composite faults and parallel tasks, the plan-graph mainline solves 84/84 tasks versus 82/84 for a legacy state machine, 72/84 for ReAct, and 0/84 for a vanilla LLM, while reducing average tokens by 74.0% relative to the legacy state machine. O",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -831,7 +1293,7 @@
       "excerpt": "arXiv:2612.41825v1 Announce Type: cross Abstract: Stateless LLM agent protocols orchestrate data transfers across tools run by distinct organizations, exposing three escalating security regimes: (I) containing an untrusted or prompt-injected relay when peers act honestly, (II) adjudicating post-execution repudiation disputes without trusting mutable logs, and (III) enforcing atomic fairness when a peer or witness actively deviates mid-exchange. Prior agent guards and bilateral permit protocols address Regimes I-II but leave an asymmetric Move-1 disclosure gap: a dishonest target can abort after receiving raw plaintext without signing a receipt (Byz-T1), whereas coupling verifiable encryption to two-party adaptor signatures hits Cleve's impossibility against last-mover withholding (Byz-S2). We present a unified six-mode architecture culminating in Threshold Atomic Bilateral Flow (ABF-Threshold) and Offline-Attenuatable Cryptographic Capabilities (ACC). First, ACC replaces bearer tokens and shared-secret Macaroons with offline-attenuatable secp256k1 Schnorr chains verified in zero-secret Straus batches. Second, Compressed Fiat-Shamir DLP-Tight Verifiable Encrypted Keys (ABF-VES-Key-128) prove at $2^{-128}$ soundness in an $O(1)$ 8.1 KB proof (3.05x smaller than uncompressed proofs;",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -853,7 +1315,7 @@
       "excerpt": "arXiv:2612.43682v1 Announce Type: new Abstract: Large Language Models (LLMs) excel at autoregressive generation but typically require server-side deployment, raising the risk of sensitive-data leakage. Fully Homomorphic Encryption (FHE) enables secure LLM inference directly over ciphertexts. However, autoregressive inference under FHE remains underexplored and faces challenges in both efficiency and generation quality. Token-by-token generation requires expensive vocabulary-wide operations, while approximate token selection over the vocabulary introduces semantic errors and unintended mixtures of token embeddings. These operations recur at every decoding step, making their computational costs and approximation errors a bottleneck to practical inference under FHE. To address these challenges, we propose TELEX, a non-interactive framework for secure autoregressive LLM inference. We introduce a novel inference flow: the server performs reasoning over ciphertexts, while a lightweight client model generates the answer locally using the returned reasoning latents. This design keeps vocabulary-dependent operations outside FHE evaluation. Fixed-length reasoning in encrypted latent space further reduces encrypted decoding from an average of 26.7 steps to 5 on GSM8K-Aug. To accelerate the ",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -874,7 +1336,7 @@
       "excerpt": "arXiv:2612.41997v1 Announce Type: new Abstract: A robot benchmark reports a number of trials, and the reader supplies a binomial standard error. PhAIL v1.0 makes that inference checkable: four vision-language-action policies, four objects, one blind randomised protocol, with per-item placement timestamps released, so the clustering behind every reported rate can be measured rather than assumed. Measured per cell, a clustered rate carries 1.5-3.4 times fewer independent observations than its trial count: the intraclass correlation of \"item completed by $\\tau$\" within an episode is 0.09-0.34 at $\\tau = 60$ s (median 0.21), so a cell reporting 225-240 operations carries 72-139 independent ones, and a 30-episode cell the precision of 9-20 episodes. The same 594 episodes then support four intraclass correlations - 0.66-0.71 on raw inter-operation time, 0.284 on the interval-level binary outcome, 0.198 on the item-level one, and 0.080 with cells as clusters - so $\\rho$ is not a property of a benchmark, and a design effect means nothing until it names its clock, its cluster and its estimand. Three tools follow: a saturation law $n_{\\mathrm{eff}} \\to 1/\\rho$ with a cost-aware optimal episode length $J^{*} = \\sqrt{(c_0/c_1)(1-\\rho)/\\rho}$; a budget rule with every input printed (median 31",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -895,7 +1357,7 @@
       "excerpt": "arXiv:2612.41984v1 Announce Type: new Abstract: The average nonlinearity of the eight coordinate Boolean functions is the nonlinearity measure most often reported for 8x8 substitution boxes (S-boxes) designed for image encryption. The usual target is 112, the value of the Advanced Encryption Standard (AES) S-box. This value is a benchmark, not a ceiling: balanced Boolean functions in eight variables reach 116. The measure covers only 8 of the 255 nonzero component functions, so it is secondary to the overall nonlinearity NL(S) and must be reported together with it. This work studies how far a Walsh-Hadamard spectrum (WHS) cost restricted to the coordinate functions raises the average coordinate nonlinearity, and how this affects NL(S) and the differential uniformity (DU). In 100 seeded runs from random permutations with 20,000 cost evaluations, a deterministic hill climbing with this cost reached 112 in 95 runs, and in all 100 without its no-improvement stop or with simulated annealing. With the same budget, the usual WHS cost over all 255 components never exceeded 107.25. With the coordinate cost, NL(S) stays at the level of a random permutation (92.8 on average) and DU at about 11 on average; a second pass with the full cost that keeps every coordinate at 112 raises NL(S) to 96",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Optimizing the Average Coordinate Nonlinearity of 8x8 S-boxes with a Coordinate Walsh-Hadamard Spectrum Cost Function",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -916,7 +1378,7 @@
       "excerpt": "arXiv:2612.43611v1 Announce Type: new Abstract: The transputer is a famous High Performance Computing (HPC) architecture from the late 1980s and early 1990s, with Inmos being arguably the most famous example. Embodying a communication-centric, distributed-memory MIMD architecture designed explicitly for scalable parallel process networks, there are numerous potential efficiency advantages to this approach. In a world where scientific programmers are ever demanding more performance, but having to balance this with energy efficiency, this approach is worth another look. The Esperanto ET-SoC-1 was a 1,088-core RISC-V manycore accelerator organised around a mesh network-on-chip (NoC) with hierarchical cache and scratchpad memory structures. Purchased and released by the AI foundry who are focussed on open source, they are emphasising the transputer credentials of the architecture. In this abstract and associated poster we provide an independent exploration around how parallel code written for a T800 transputer array may be systematically mirrored onto the ET-SoC-1 compute fabric. We identify architectural similarities and highlight key divergences.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Revisiting Transputers with RISC-V",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -937,7 +1399,7 @@
       "excerpt": "arXiv:2612.43612v1 Announce Type: new Abstract: We present a small lock-free work-handoff protocol for shared-memory parallel BFS, together with machine-checked proofs of its safety and progress guarantees. ``Lock-free'' here means no mutexes on the coordination path, not formal non-blocking progress. Persistent workers run a level-by-level BFS and balance load through a single one-place task slot, instead of per-worker steal-deques; the same slot carries the shutdown handshake that ends the search. We verify it two ways: TLA+/TLC exhaustively for 2 and 3 workers, and Isabelle/HOL for any finite number of workers, proving safety, deadlock-freedom, livelock-freedom and termination. The models are sequentially consistent abstractions. The accompanying C++ illustrates the protocol rather than being a verified refinement of it, and is stress-tested for races under ThreadSanitizer.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Yet Another Parallel BFS: A Machine-Checked Lock-Free Work-Handoff Protocol",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -958,7 +1420,7 @@
       "excerpt": "arXiv:2612.41579v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as agents that complete tasks by interacting with external tools, applications, and resources. These interactions can expose agents to malicious instructions that steer their actions toward an adversary's objective. Some existing defenses derive a reference for acceptable behavior from the user task. That reference can reflect the adversary's objective when the task itself is malicious. Others use an instruction-following LLM to assess whether content or behavior is malicious. These judges may also be exposed to adversarial content, and their decisions alone do not establish a bound on interruptions to benign work. We present CAVAL (Calibrated Action Verification for Autonomous LLM agents), a runtime verifier that checks proposed actions before execution, without treating the user task as a trusted reference or relying on an instruction-following judge. CAVAL scores a graph of the execution history and proposed action using a relational graph neural network over frozen text embeddings. The scorer has 43K trainable parameters and takes a median of 12 ms on a GPU, with no generative-model calls. Split conformal calibration on held-out benign traces sets the intervention threshold and,",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -979,7 +1441,7 @@
       "excerpt": "arXiv:2409.15948v2 Announce Type: replace Abstract: We use data from Economics Job Market Rumors (EJMR), an online forum and clearinghouse for information on the academic economics job market, to study the supply of, and demand for, anonymous speech. We show that the scheme by which EJMR generated usernames allows posters' contemporaneous IP addresses to be determined with high probability. We recover 47,630 distinct IP addresses of EJMR posters and attribute them and their geolocations to 66.1% of roughly 7 million posts. Useful and harmful content on EJMR was often supplied by the same posters, who came from all echelons of the profession, including economics' elite institutions. The audience on EJMR rewarded content about specific people, especially women and people involved in scandals, but not toxic language. External shocks, policy interventions, and the entry of a competitor did little to disrupt supply and demand on EJMR or to correct the market failure it generated.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Anonymity and Identity Online",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1000,7 +1462,7 @@
       "excerpt": "arXiv:2612.41719v1 Announce Type: new Abstract: Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In black-box settings with limited execution visibility, a target agent may execute an injected action while reporting only the legitimate user task, or claim completion without fulfilling the attack goal. This execution-feedback mismatch can leave successful attacks unrecognized and mislead subsequent revision and stopping decisions. To address this issue, we propose ECHO, which integrates evidence acquisition into adaptation by combining final responses, external observations, and actively elicited reports to assess execution outcomes without private traces or online ground-truth labels. We evaluate both execution success and benchmark-verified autonomous stopping on AgentDojo and an email-based subset of InjecAgent. On 100 AgentDojo cases with GPT-5 nano, ECHO increases the fraction of cases ending in a verified successful autonomous stop from 48% to 59% and reduces the round-level false-negative rate from 34.25% to 6.35% relative to its Final-only configuration, with an attack success rate of 62%.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1021,7 +1483,7 @@
       "excerpt": "arXiv:2612.44627v1 Announce Type: cross Abstract: Firms delegate pricing and bidding to algorithms, and competition authorities ask whether such algorithms can collude without an agreement. Large language models (LLMs) are candidate bidding agents. In a uniform-price auction each seller submits a supply schedule of price and quantity blocks, and one price clears the market. Two earlier studies compare the prices of LLM bidders in this auction with competitive and Nash references. Each gives the bidder one number to choose, a markup or a slope. No study of this auction lets an LLM set the price and the quantity of each block. Here we measure four frontier LLMs as sellers and as monitors in a repeated uniform-price auction with assigned costs. Nine experimental stages yield 19 items in three subgroups: intent to collude, strategic sophistication and monitor quality. We read conduct from the submitted supply schedules on a scale from the linear supply-function equilibrium (0) to the Cournot outcome (1). Instructed to maximise their own profit, all four models withhold supply in a duopoly (position 0.34 to 0.89). With three sellers, three models bid the equilibrium, and with five sellers all four do. Each model reaches an assigned joint-profit target from the first period, and each b",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1042,7 +1504,7 @@
       "excerpt": "arXiv:2612.42089v1 Announce Type: new Abstract: Self-evolving search agents generate their own training questions and often use a solver's failures to decide what to ask, but seldom to teach it where to search next. We introduce Dr. Scout, a self-evolving framework in which one reference answer supervises many follow-up searches. It constructs questions directly from raw Wikipedia text without a knowledge graph or trained proposer, and trains the solver with reinforcement learning to find its own evidence. When an attempt fails, the solver uses scouting: it returns to its search history, proposes several alternative queries in one pass, and explores each in an isolated branch. Successful branches yield teacher-free demonstrations whose supervision begins at the revised turn. Correct and incorrect branches also train a verifier for use at test time. Across four shared backbones, greedy Dr. Scout outperforms the recent self-evolving agent Dr. Free by 2.0 exact-match points on average, with gains concentrated on multi-hop questions. Learning from corrections can improve accuracy beyond the same amount of reinforcement learning alone, showing that a solver's own failures can teach it where to search. At test time, the verifier chooses which questions to revisit and which answers to r",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1063,7 +1525,7 @@
       "excerpt": "arXiv:2612.42757v1 Announce Type: new Abstract: Accurate animal activity recognition is essential for intelligent livestock management. However, existing methods frequently overlook the directional heterogeneity of multi-axis sensor data and struggle to effectively integrate multi-scale time-frequency information. To address these issues, we propose AAR-WaveMamba, a novel lightweight framework designed to synergize the efficient state space modeling of the Mamba blocks with multi-scale time-frequency analysis. Specifically, the framework first incorporates a Dimension-Aware Data Enhancement (DAE) module to process raw sensor signals. By dynamically recalibrating the importance of each axis, this module explicitly addresses directional heterogeneity, enhancing behavior-relevant dimensions while effectively suppressing noise. Subsequently, to extract comprehensive full-band representations, we design a core Multi-scale Feature Fusion Module (MFF). This module intrinsically integrates Wavelet Packet Decomposition (WPD) for multi-resolution frequency analysis, Mamba blocks, and an adaptive feature routing mechanism. Within this fusion module, the routing mechanism dynamically calibrates the importance of different frequency sub-bands, ensuring that discriminative patterns are priorit",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "AAR-WaveMamba: An Efficient and Lightweight Animal Activity Recognition Model Based on Wavelet Packet Decomposition and Mamba",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1084,7 +1546,7 @@
       "excerpt": "arXiv:2612.42657v1 Announce Type: cross Abstract: AI radio access networks (AI-RAN) envision transforming wireless base stations into shared computing platforms for wireless and AI services at the edge. However, the growing computational and memory demands of 6G radio processing threaten the energy-efficiency benefits of this convergence. We identify a fundamental source of this inefficiency in the mismatch between wireless physics and radio software. While wireless signals propagate along a limited number of physical paths, existing base stations store and process dense channel state information (CSI) across every antenna and frequency. We introduce LeanRAN, a GPU-based system that performs conventional radio processing tasks directly on physical path representations without reconstructing dense CSI. LeanRAN reduces the computational and memory scaling costs of radio processing while preserving the outputs of dense CSI processing under the same channel model. Across three GPUs with 256 antennas, LeanRAN roughly halves processing time, reduces GPU energy consumption by 41-53%, and supports at least twice as many cells within the same deadline. On shared GPU infrastructure, these savings improve concurrent language model throughput by up to 45% at the same radio update rate.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "LeanRAN: Toward Energy-Efficient Convergence of Wireless and AI Services on Shared 6G Infrastructure",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1105,7 +1567,7 @@
       "excerpt": "arXiv:2612.43081v1 Announce Type: new Abstract: Modern applications frequently embody the microservice architecture, decomposing a single, monolithic application into many smaller, individual services with application functionality expressed as workflows over these services. Unfortunately, while this decomposition enables better manageability and scalability for many deployments, it enables traffic analysis based on the topology of interactions among microservices: workflows, initiated in response to user requests, may vary in their execution depending on sensitive parameters in the request. We propose a method to reduce leakage from workflows by adding cover traffic while enabling developers to effectively explore the performance-privacy tradeoff space. Given a set of (original) workflows, we propose algorithms to generate a set of cover workflows that seek to minimize information leakage while meeting a message-overhead constraint. Given these cover workflows, we design a runtime that integrates with actor-model frameworks to provide this cover traffic while remaining transparent to the application. Our evaluation, which applies to traces from the DeathStarBench microservices benchmark suite, shows that our approach achieves substantial privacy gains under practical message-ove",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "HideOut: Hiding Workflow Outlines via Overhead-Constrained Padding",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1126,7 +1588,7 @@
       "excerpt": "arXiv:2602.17808v4 Announce Type: replace Abstract: IoT applications increasingly rely on on-device AI accelerators to ensure high performance, especially in low-connectivity and safety-critical scenarios. However, the limited on-chip memory of these accelerators forces inference runtimes to swap model segments between host and accelerator memory, incurring significant swapping overheads. While collaborative processing by partitioning model execution across CPU and accelerator resources can reduce accelerator memory pressure and execution overhead, naive partitioning may worsen end-to-end latency by either shifting excessive computation to the CPU or failing to sufficiently reduce swapping, a problem that is further exacerbated in multi-tenant and dynamic environments. To address these issues, we present SwapLess, a system for adaptive, multi-tenant TPU-CPU collaborative inference on memory-constrained Edge TPUs. SwapLess utilizes an analytic queueing model that captures partition-dependent CPU/TPU service times as well as inter- and intra-model swapping overheads across different workload mixes and request rates. Using this model, SwapLess continuously adjusts both the partition point and CPU core allocation online to minimize end-to-end response time with low decision overhead.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Collaborative Processing for Multi-Tenant Inference on Memory-Constrained Edge TPUs",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1147,7 +1609,7 @@
       "excerpt": "arXiv:2612.42463v1 Announce Type: new Abstract: The application of machine learning to vulnerability discovery requires large, representative training datasets. Creating such datasets, however, is often the most time-consuming part of developing and benchmarking vulnerability detection tools. Existing approaches rely on laborious manual curation of historical vulnerabilities or include synthetic codebases with artificially injected bugs. Recent efforts have attempted to automate this process, but these automation systems cannot guarantee that the resulting codebases compile or that the injected bugs are certified as exploitable vulnerabilities. Consequently, current datasets are either too small for effective training, unrepresentative of real-world bugs, or compromised by uncompilable and unverified samples. We introduce BinVulGen, an automated system that constructs a large dataset of vulnerable real-world programs, guaranteeing successful compilation and the validated presence of a specific vulnerability type. BinVulGen leverages large language models (LLMs) to inject realistic vulnerabilities into existing real-world functions, and certifies the presence of the vulnerability in the modified functions by performing differential fuzzing of the original and mutated versions.Usin",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "BinVulGen: Automatic Generation of Vulnerability Datasets by Certified Injection of Defects Using LLMs",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1168,7 +1630,7 @@
       "excerpt": "arXiv:2612.42001v1 Announce Type: new Abstract: Cooperative 3D perception lets vehicles and roadside units see through occlusions, yet sharing dense, sparse, or codebook feature maps wastes bandwidth on receiver-visible regions, blurs moving objects under delay and pose drift, and breaks under wireless packet loss. We propose V2X-NeSy, a differentiable neuro-symbolic framework that transmits only an ego-conditioned irredundant core of physical object propositions with optional compact residual tokens. Using a lightweight periodic ego beacon, collaborators locally align delayed and pose-drifted detections, prune ego-derivable and duplicate objects via annealed soft deductive closure, and splat surviving core objects onto the ego bird's-eye-view grid without spatial bitmaps. Across V2XSet and real-world heterogeneous DAIR-V2X-C against nine end-to-end baseline families, V2X-NeSy raises three-seed noisy AP@0.7 by 2.58 points over peak CoAlign-8x (68.51\\% vs.\\ 65.93\\%) at 323-fold lower bandwidth, leads by 17.65 points under 5\\% packet erasure, and matches uncompressed 14.1 MiB dense fusion on ideal channels.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1189,7 +1651,7 @@
       "excerpt": "arXiv:2612.41462v1 Announce Type: new Abstract: Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads. Dual LLM designs defend against this attack by preventing untrusted content from reaching the planner LLM. However, these designs can cost utility as the planner is less able to adapt to external information. Prior work suggests letting a limited amount of information through, but has not evaluated this. In this paper, we address this gap by studying how varying the amount of information that can reach the planner impacts utility and security. We do this by studying a Dual LLM variant we call the budgeted helper channel, which lets us limit information flow with a character budget. We find that varying information flow can be a viable way to trade utility for security, and the trade-off depends on the underlying LLM, the user task, and the strength of the attacker.",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1210,7 +1672,7 @@
       "excerpt": "arXiv:2612.42722v1 Announce Type: new Abstract: In October a student writes, \"I lost the election again.\" A friend who knows the student ran only once before, in May, can infer the earlier result. Can the friend remember a fact learned in this way? We argue that a retained inference can support a claim to remember the outcome. Remembering that the student reported it in May requires evidence of a particular exchange. English and Mandarin examples show how the scope of repetition distinguishes a recurring event from a repeated report. We then analyze 96 constructed dialogue histories to determine which distinctions survive when an assistant compresses a conversation. In the 64 histories where the October message supports both outcomes, a record of outcomes alone permits at most 50% accuracy on a balanced question about personal disclosure in May. Preserving the first and last supporting entries raises this ceiling to 75%. An intervening disclosure can vary while both entries remain identical. In the 32 controls, the October message concerns only the current outcome and the same policy preserves every disclosure distinction. The same limits hold whether the October message presupposes or explicitly states the earlier outcome. We outline a separate behavioral test of whether wording",
       "first_observed_utc": "2026-12-29T22:43:11Z",
       "headline": "Can We Remember What We Have Only Inferred? Language, Memory, and Conversational AI",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
+      "last_observed_utc": "2026-12-30T03:31:49Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-29T05:00:00Z",
@@ -1219,480 +1681,6 @@
         "arxiv_ai"
       ],
       "url": "https://arxiv.org/abs/2612.42722"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "051f6bdf1f2cdf6d459cc299",
-      "excerpt": "arXiv:2612.41743v1 Announce Type: new Abstract: Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect argument values. We present an argument-level diagnostic study that separates these sources of failure and examines what improvements in accuracy actually repair. Across 25 models, schema enforcement removes nearly all structural failures, yet substantial argument errors remain. Our parameter-level attribution across eight models shows that 83% of diagnosable schema-valid failures contain incorrect values. To further investigate these failures, we conduct a case study on Llama-3.1-8B-Instruct, examining whether upcoming value errors are predictable and whether activation steering repairs them. Value correctness is predictable before generation, but this signal generalizes poorly across argument structures. Steering improves aggregate argument accuracy, but type repairs account for the net gain, with no improvement in value failures. These fin",
-      "first_observed_utc": "2026-12-29T22:43:11Z",
-      "headline": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "source_id": "arxiv_ai",
-      "source_ids": [
-        "arxiv_ai"
-      ],
-      "url": "https://arxiv.org/abs/2612.41743"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0416abc8d5929be9e04b3d61",
-      "excerpt": "arXiv:2612.43024v1 Announce Type: new Abstract: A second phishing report can reflect uninterrupted activity, delayed reporting, or a genuine return after clearance. Even with evidence of clearance, an imprecise action date and gaps in monitoring can obscure the time of recurrence. We study the first positive scheduled assessment after a documented clean state in a fixed cohort of domains. We construct the exact set of feasible return times for each domain and use finite selection bounds to obtain sharp limits on recurrence within any time window. We give a matching test for entire recurrence curves and extend the window bounds to remediation batches with a common uncertain action date. We analyze 1,542 timestamped captures from 20 series in a public phishing measurement archive. Of eight series with a recorded HTTP 4xx response, two show HTTP 200 in the next 12 hours. Sampling the nearest capture at each scheduled hour retains this transition in only one series. This comparison demonstrates a loss of information from sampling. The archive does not establish clearance or renewed phishing content. Separately, exhaustive checks agree with our construction on 7,938 synthetic histories. In a six-domain example, only 28 of 42 histograms satisfying the cumulative bounds are jointly feas",
-      "first_observed_utc": "2026-12-29T22:43:11Z",
-      "headline": "When Does Phishing Return? Sharp Bounds After Domain Clearance",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "source_id": "arxiv_security",
-      "source_ids": [
-        "arxiv_security"
-      ],
-      "url": "https://arxiv.org/abs/2612.43024"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "039fd13e8d1725c5676c134e",
-      "excerpt": "arXiv:2612.41873v1 Announce Type: new Abstract: Autonomous agents face three structural barriers under monolithic serving: (i) generation-decision interference when fine-tuning a generalist backbone on structured decisions; (ii) chain-of-thought (CoT) tail latency and overthinking on perceptual or intuitive judgments; and (iii) ultra-long context scaling beyond dense attention capacity. We introduce APUS-Reflex4-10M, a decoupled dual-pathway foundation architecture on a checksum-pinned Qwen4-35B-A3B hybrid MoE spine (35B backbone, 3B active; 30 Gated DeltaNet + 10 global QSA layers). Keeping 100% of original backbone weights invariant, it encodes each input token once per decision and executes refinement passes without re-encoding across three pillars: (1) a dedicated multimodal decision pathway using request-scoped FP32 surgical attention adaptation on 30 projections in L28-L39 (bypassed during generation or isolated in shard 33) feeding a 64.12M bidirectional _DecisionHead over text, GUI screenshots, and 6-frame videos (choice, noul, score); (2) one-pass zero-CoT latent refinement via a 24.20M 6-slot _LatentLoop (T1 -> T2 -> T3) with optional evidence_kv readback (capped at 8,192 tokens); and (3) a 10M-scale sparse memory subsystem integrating HASA-2.0 (Mix-v6G-5G, 20.70M param",
-      "first_observed_utc": "2026-12-29T22:43:11Z",
-      "headline": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "source_id": "arxiv_ai",
-      "source_ids": [
-        "arxiv_ai"
-      ],
-      "url": "https://arxiv.org/abs/2612.41873"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0237f85c674f95a0e376043a",
-      "excerpt": "arXiv:2612.41881v1 Announce Type: new Abstract: Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bills that are untenable for customers. We address both bottlenecks by front-loading frontier-model exploration into parallel simulation. By scaling verifiable experience offline, our system turns open-ended model reasoning into reliable local policies that run on-device with lightweight perception models, requiring zero cloud inference at deployment. To ensure this simulated experience transfers to the real world, we introduce a closed-loop Recursive Self-Improvement (RSI) pipeline. It first reconstructs physics-calibrated simulation scenes from real captures. Within these scenes, an agent evolves policies using only hardware-available sensors under injected noise, blocking privileged simulator shortcuts. Converged policies then deploy zero-shot onto physical hardware without rewrites. In turn, real-world rollouts form a closed experience loop that enables the agent to continuously self-improve the system. What generalizes in this paradigm is the self-improving loop itself, not a single u",
-      "first_observed_utc": "2026-12-29T22:43:11Z",
-      "headline": "Scaling Physical Intelligence through Verifiable Experience",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "source_id": "arxiv_ai",
-      "source_ids": [
-        "arxiv_ai"
-      ],
-      "url": "https://arxiv.org/abs/2612.41881"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "002474af32029d71477327db",
-      "excerpt": "arXiv:2612.42538v1 Announce Type: new Abstract: Weighted-sum scalarization reduces a multi-objective integer program to a single-objective problem for each weight vector. Exact algorithms select these weights systematically to enumerate all extreme supported nondominated (ESN) points; however, a substantial fraction of their solves merely verify that no additional ESN points exist within a given region. When the search maintains the convex hull of the discovered points, the total number of solves required for complete enumeration is invariant to the discovery order. Consequently, any computational acceleration must come from discovering points earlier or terminating the search sooner. We propose the Stage Search Algorithm (SSA), in which a neural network trained on solved instances estimates, for each unexplored facet of the hull, the probability that solving its weighted-sum problem yields a new ESN point. SSA explores the most promising facet first and stops when no facet is promising enough, using a threshold calibrated to meet a target recall; without this rule, it is exact. On bi- and tri-objective knapsack and traveling salesman instances, SSA finds the most ESN points for a fixed budget of solves in almost all settings. For three objectives, it also reaches the target numb",
-      "first_observed_utc": "2026-12-29T22:43:11Z",
-      "headline": "Learning to Accelerate the Weighted Sum Method for Multi-Objective Combinatorial Optimization",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "source_id": "arxiv_ai",
-      "source_ids": [
-        "arxiv_ai"
-      ],
-      "url": "https://arxiv.org/abs/2612.42538"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0011b906e59c985f37cb3456",
-      "excerpt": "arXiv:2612.41914v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) generate timestamps for video temporal grounding as discrete token sequences and decode them greedily to maximize token-level likelihood. Yet temporal grounding necessitates continuous numerical timestamps, and token sequences that yield numerically close timestamps can differ entirely, so the maximum-likelihood sequence need not yield the best temporal localization. The probabilities assigned to these token sequences implicitly define a distribution over temporal intervals. Greedy decoding collapses this distribution to a single point, but Bayesian decision theory shows that under graded overlap evaluation, the optimal prediction depends on its full shape, not merely its mode. Though this marginal distribution has no closed form, it can be estimated from the model itself via importance sampling with provable convergence. Accordingly, we propose Numerical Marginal Decoding (NuMD), a training-free framework that estimates the marginal through constrained sampling with importance correction, and minimizes Bayes risk to approximate the Bayes-optimal prediction. Experiments on five benchmarks show consistent gains over greedy decoding, suggesting that the gap between greedy decoding and the optim",
-      "first_observed_utc": "2026-12-29T22:43:11Z",
-      "headline": "Numerical Marginal Decoding for Video Temporal Grounding",
-      "last_observed_utc": "2026-12-29T22:43:11Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T05:00:00Z",
-      "source_id": "arxiv_ai",
-      "source_ids": [
-        "arxiv_ai"
-      ],
-      "url": "https://arxiv.org/abs/2612.41914"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "SECURITY"
-      ],
-      "event_id": "4709e60385275c7f655b3b54",
-      "excerpt": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
-      "first_observed_utc": "2026-12-29T22:43:02Z",
-      "headline": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T04:57:30Z",
-      "source_id": "cointelegraph",
-      "source_ids": [
-        "cointelegraph"
-      ],
-      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "UPGRADE"
-      ],
-      "event_id": "8ddb91c9151364a0d5b19a44",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-29T22:43:02Z",
-      "headline": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T04:52:00Z",
-      "source_id": "coindesk",
-      "source_ids": [
-        "coindesk"
-      ],
-      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a47ac396a5bfc4054c8debe1",
-      "excerpt": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-      "first_observed_utc": "2026-12-29T22:43:17Z",
-      "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T04:42:42Z",
-      "source_id": "cnbc_news",
-      "source_ids": [
-        "cnbc_news"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8643333b602bc143ba824ae2",
-      "excerpt": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
-      "first_observed_utc": "2026-12-29T22:43:02Z",
-      "headline": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-      "last_observed_utc": "2026-12-29T22:43:02Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T04:36:52Z",
-      "source_id": "theblock",
-      "source_ids": [
-        "theblock"
-      ],
-      "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7c98c62ad92b53153c736b15",
-      "excerpt": "[dynamo] Move the context manager tests from test_misc.py to test_ctx…",
-      "first_observed_utc": "2026-12-29T22:43:16Z",
-      "headline": "viable/strict/1798530613",
-      "last_observed_utc": "2026-12-29T22:43:16Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T04:12:20Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798530613"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b67836449414ed38d71fa148",
-      "excerpt": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-      "first_observed_utc": "2026-12-29T01:06:28Z",
-      "headline": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T03:44:43Z",
-      "source_id": "cnbc_news",
-      "source_ids": [
-        "cnbc_news"
-      ],
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "eecb62140b209a172c36fbfc",
-      "excerpt": "Er wusste, wann Israel und die USA den Iran angreifen würden. Dieses Wissen soll ein israelischer Offizier auf Polymarket zu Geld gemacht haben. Source: BTC-ECHO BTC-ECHO",
-      "first_observed_utc": "2026-12-29T22:43:17Z",
-      "headline": "Polymarket-Skandal: Major soll mit Geheimwissen 52.000 US-Dollar verdient haben",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T03:30:00Z",
-      "source_id": "btcecho_news",
-      "source_ids": [
-        "btcecho_news"
-      ],
-      "url": "https://www.btc-echo.de/news/polymarket-skandal-major-soll-mit-geheimwissen-52-000-us-dollar-verdient-haben-243147/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "50ff4907e2d127cca52ea07c",
-      "excerpt": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that precision useful. [Bubs] has been working on a series of homemade displacement sensors, and by compensating for thermal drift, plastic creep, and more, managed to reach a noise floor of just twenty nanometers . This latest iteration reprises the basic design of previous versions : the sensor’s probe is mounted to a blade which slides between the two arms of an opto-interrupter, and the amount of light it blocks provides a measure of displacement. The sensor’s housing is 3D-printed, and uses a set of diaphragm flexures to keep the probe in line. The newest version, though, includes a built-in circuit board to hold the opto-interrupter, a few thermistors for temperature compensation, and a second opto-interrupter as an unobstructed reference. To test the sensor’s reliability, [Bubs] mounted it in a fixed position, where it shouldn’t have registered any movement, and recorded its readings over a long time. This revealed two major sources of error: thermal expansion, which could be compensated for using the thermistors, and plastic creep around the fasteners, which was much harder to deal with. Since the housing ",
-      "first_observed_utc": "2026-12-29T22:43:19Z",
-      "headline": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T03:00:50Z",
-      "source_id": "hackaday_news",
-      "source_ids": [
-        "hackaday_news"
-      ],
-      "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "586f9c035c57890285c71a06",
-      "excerpt": "NEAR was down around 6% over the past week, and the loss of the $2.49 retracement level was a blow to the holders.",
-      "first_observed_utc": "2026-12-29T22:43:17Z",
-      "headline": "NEAR holders face a test of conviction – Is the bullish weekly structure at risk?",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T03:00:35Z",
-      "source_id": "ambcrypto_news",
-      "source_ids": [
-        "ambcrypto_news"
-      ],
-      "url": "https://ambcrypto.com/near-holders-face-a-test-of-conviction-is-the-bullish-weekly-structure-at-risk/"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "eff2b77459076ee389a1efab",
-      "excerpt": "2026 brachte den Bärenmarkt, den der klassische Zyklus vorhergesagt hatte. Ob 2027 die Wende bringt, hängt womöglich an wenigen wichtigen Terminen in Berlin, Brüssel und Washington. Welche das sind und worauf es ankommt. Source: BTC-ECHO BTC-ECHO",
-      "first_observed_utc": "2026-12-29T22:43:17Z",
-      "headline": "Bitcoin-Ausblick 2027: Diese Termine sollten Krypto-Anleger kennen",
-      "last_observed_utc": "2026-12-29T22:43:17Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T03:00:00Z",
-      "source_id": "btcecho_news",
-      "source_ids": [
-        "btcecho_news"
-      ],
-      "url": "https://www.btc-echo.de/news/krypto-ausblick-2027-steuer-fed-halving-die-wichtigsten-termine-242529/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0c279601719c3a0f3ec41c33",
-      "excerpt": "BC breaking note: xpu.Event.elapsed_time error types have been changed from RuntimeError to ValueError, in cases where events were not recorded or were not created with enable_timing=True . This change was made in order to match the corresponding error types from cuda.Event.elapsed_time Pull Request resolved: #206862 Approved by: https://github.com/malfet ghstack dependencies: #205743 , #209648",
-      "first_observed_utc": "2026-12-29T22:43:16Z",
-      "headline": "viable/strict/1798525739: [MPS] Migrate some event tests to `test_stream.py` (#206862)",
-      "last_observed_utc": "2026-12-29T22:43:16Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T02:54:02Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798525739"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "7a6bb4a0d2321194472582e6",
-      "excerpt": "[dynamo] Declare the per-thread state of compile metrics and events (…",
-      "first_observed_utc": "2026-12-29T22:43:16Z",
-      "headline": "viable/strict/1798523448",
-      "last_observed_utc": "2026-12-29T22:43:16Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T02:11:25Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798523448"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0a5593182e6ff24313d40e50",
-      "excerpt": "Data visualization can be surprisingly satisfying, because it lets us interpret that data in a way that makes more sense on an intuitive level. It is so satisfying that there are entire communities, like Data Is Beautiful, dedicated to displaying data in the most compelling ways. But those are all ultimately pixels on a screen, which is limiting. AKZ Dev brought the concept into the real world with this map that displays information as glorious RGB LED illumination . At its core, this is a large world map on a board, with LEDs that shine through holes. The oceans are blank and the LEDs only cover the landmasses. By changing the colors of the LEDs, the map can display information. A simple example would be population density, from yellow (high population) to deep red (low population). AKZ Dev was also clever and drilled small holes for the LEDs for a kind of dithering effect, to better represent the shape of the landmasses on the relatively low-resolution LED grid. The light comes from strips of WS2812B individually addressable RGB LEDs, stuck on the back side to shine through those holes. They aren’t arranged in a true grid, but rather in a serpentine pattern that follows the landmass shapes. White paper acts like a diffuser for the LEDs, creating a more pleasant glow. An ESP32 d",
-      "first_observed_utc": "2026-12-29T22:43:20Z",
-      "headline": "The World’s Data Displayed in Glorious RGB LED Illumination",
-      "last_observed_utc": "2026-12-29T22:43:20Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T01:58:53Z",
-      "source_id": "hackster_news",
-      "source_ids": [
-        "hackster_news"
-      ],
-      "url": "https://hackster.imgix.net/uploads/attachments/2045697/_e8m9ZcDslx.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "e2faa8532b104dac1651affe",
-      "excerpt": "For years now, as someone with arcane hobbies, I've watched a number of websites for changes. Many of these are AWS-specific sites. In particular, there's a PDF hanging around in an S3 bucket that's linked from an awful lot of places, including but not limited to the contracts that companies sign with AWS. It's called \"Ineligible Services.\" What makes this PDF particularly interesting is the fact that it's incorporated by reference into contracts that are worth many billions of dollars in some individual cases, and collectively far more than that. And today, on December 28, my monitoring system went off. How enterprise cloud discounts actually work AWS private pricing addenda are interesting contracts. The shape of them is that in return for committing an obscene amount of money over one or more years to AWS, you receive a negotiated discount across eligible services. You also frequently get service-specific discounts that are in excess of the cross-service discount, but that's neither here nor there. There's a remarkably short list of services that are excluded from that discounting, and historically, there's been a very reasonable commercial rationale for most of them. Think third-party licensing, professional services, training, and exceptionally cheap archival storage. Althou",
-      "first_observed_utc": "2026-12-29T22:43:12Z",
-      "headline": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "last_observed_utc": "2026-12-29T22:43:12Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T01:28:51Z",
-      "source_id": "the_register",
-      "source_ids": [
-        "the_register"
-      ],
-      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "a258d4227ab5f3559bba91ad",
-      "excerpt": "[Testcase Refactoring][quantization][core] Parameterize fused and per…",
-      "first_observed_utc": "2026-12-29T22:43:16Z",
-      "headline": "viable/strict/1798520168",
-      "last_observed_utc": "2026-12-29T22:43:16Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T01:20:20Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798520168"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "871b672c520e2b952f464521",
-      "excerpt": "The ISOCELL HPU has an effective resolution of 16,384 x 12,288 pixels and a 0.7μm pixel size, and features Samsung's Tetra² Pixel RGB Bayer pattern color filter. According to Samsung, the larger pixels deliver a 36% increase in sensitivity compared to the 200MP ISOCELL HPC sensor, which uses the familiar... Read Entire Article",
-      "first_observed_utc": "2026-12-29T22:43:19Z",
-      "headline": "Samsung just made a monster 200MP camera sensor, but its own Galaxy S27 won't use it",
-      "last_observed_utc": "2026-12-29T22:43:19Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-29T01:05:00Z",
-      "source_id": "techspot_news",
-      "source_ids": [
-        "techspot_news"
-      ],
-      "url": "https://www.techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy.html"
     }
   ]
 }
