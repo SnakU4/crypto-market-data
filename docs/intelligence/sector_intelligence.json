@@ -2,7 +2,7 @@
   "open_ended_scope": true,
   "sectors": [
     {
-      "lead_count": 150,
+      "lead_count": 154,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -14,247 +14,247 @@
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45839v1 Announce Type: new Abstract: Microscaled 4-bit weight and activation quantization (W4A4) accelerates LLM inference, but maintaining accuracy at such low precision remains challenging. Activation quantization is a major source of this degradation, yet its effects on training dynamics remain underexplored. In this work, we show that this accuracy gap stems partly from optimization bias in the backward approximation, rather than solely from the limitations of low-bit representation. We consistently observe sustained growth in activation magnitudes and Pre-FFN RMSNorm weights during standard MXFP4 W4A4 quantization-aware traini",
-          "id": "adjacent:1793e3a033ded2e4ee",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
-          "url": "https://arxiv.org/abs/2612.45839"
+          "excerpt": "arXiv:2612.47705v1 Announce Type: new Abstract: AI-and-RAN shares a GPU between radio access network (RAN) physical-layer (PHY) processing and large language model (LLM) serving in the mobile networks. To be practical, it must provide both 1) PHY reliability, meeting the 1 ms slot deadline in 99.999% of all slots, and 2) high LLM throughput. State-of-the-art (SOTA) frameworks pursue both goals by adjusting the streaming multiprocessor (SM) quotas for the PHY and LLM as PHY load varies. However, we show that they achieve neither: the PHY misses its deadline in 5.4-37.9% of slots, and the LLM reaches only 0-68% of its ideal throughput. We ident",
+          "id": "adjacent:fdbddac07059390a50",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN",
+          "url": "https://arxiv.org/abs/2612.47705"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.47031v1 Announce Type: new Abstract: Accelerators designed for machine learning often have no double-precision (fp64) units. In this paper, we study how to use four Tenstorrent Blackhole chips for linear algebra with fp64-level accuracy, with the StarPU task-based runtime system. We present a StarPU driver for these chips, the first published one to our knowledge, which copies data directly between them over their Ethernet links. On top of it, we build Cholesky, LU and QR factorizations, in which the CPU factorizes the diagonal blocks and the panels in fp64, and the chips compute the matrix products. As the matrix units of the chip",
-          "id": "adjacent:f3697959470f43ec85",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Task-Based double-precision linear algebra on Tenstorrent Blackhole",
-          "url": "https://arxiv.org/abs/2612.47031"
+          "excerpt": "arXiv:2607.28848v2 Announce Type: replace Abstract: LLM serving systems are provisioned for peak load to meet strict latency targets, leaving substantial GPU compute idle whenever traffic falls below peak. We present DeltaServe, a host-agnostic co-serving design that converts this idle inference capacity into LoRA fine-tuning throughput while preserving inference service-level objectives (SLOs). DeltaServe requires only multi-LoRA batching support from the inference engine and runs on unmodified vLLM as a plugin. It exploits the shared execution structure of inference prefill and LoRA fine-tuning forward passes to execute fine-tuning samples",
+          "id": "adjacent:79dd0f3e158eedeed8",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs",
+          "url": "https://arxiv.org/abs/2607.28848"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently across GPUs and CPUs, enabling flexible resource allocation and GPU sharing while expanding the deployment design space. Cetus characterizes execution strategies across ten MoE models and one dense model. Our measurements reveal that latency-o",
-          "id": "adjacent:8eef205c47ed050dbd",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
-          "url": "https://arxiv.org/abs/2612.45601"
+          "excerpt": "arXiv:2612.47670v1 Announce Type: new Abstract: Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the search space by introducing new decisions, exposing additional solver state and revisiting interacting ru",
+          "id": "adjacent:01e0eb3fa98044e9ff",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+          "url": "https://arxiv.org/abs/2612.47670"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46264v1 Announce Type: new Abstract: Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving. Generating each token requires rescanning the growing key-value (KV) cache, placing high demands on memory bandwidth and matrix computation efficiency. Servers equipped with the Arm Scalable Matrix Extension (SME) and multiple high-bandwidth memory (HBM) domains combine high bandwidth with outer-product compute capability to accelerate decoding. However, existing implementations use fixed tile layouts that leave many SME tiles idle under narrow query groups. Whole-request sched",
-          "id": "adjacent:3c706189612da52ac3",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
-          "url": "https://arxiv.org/abs/2612.46264"
+          "excerpt": "arXiv:2612.47674v1 Announce Type: new Abstract: Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1, arXiv:2612.35695), this fixed boundary caused KV hit rates to drop from 70.1% to 28.7% at N=96 while sandbox RAM sat idle. We present CoPack (v0.0.2), an elastic memory and admission-control layer for single-node Linux unified-memory hosts (TP=1) req",
+          "id": "adjacent:22e50891dc93293807",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+          "url": "https://arxiv.org/abs/2612.47674"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2609.32375v2 Announce Type: replace-cross Abstract: We present GPUPhot, an open-source Python framework for GPU-accelerated real-time photometry and astrometry of CCD and scientific CMOS images. Four of its seven stages run entirely on the GPU through CuPy: background estimation, source detection, point spread function modeling and aperture photometry. The catalog crossmatch selects a CPU or GPU backend by problem size, and the zero-point and astrometric calibrations run on the CPU. The framework runs as a containerized distributed system. Checkpoint-based GPU memory monitoring and an opt-in spatial-binning fallback let a single contain",
-          "id": "adjacent:3abde0b8eb45c33c9e",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction",
-          "url": "https://arxiv.org/abs/2609.32375"
+          "excerpt": "arXiv:2612.47627v1 Announce Type: new Abstract: In inverse transform sampling, a token's probability gives the width of its sampling interval but leaves its location unknown. Even an accurate estimate of that probability can therefore lead a drafter to favor the wrong branch. We present PA-Tree, which predicts the target model's sampling intervals by distilling its cumulative distribution function (CDF) over a sparse set of candidates. We partition the target vocabulary into 16 candidate tokens and 17 gaps in token ID order, then fit both the probability masses and their cumulative sums. At inference, PA-Tree scores branches by where the targ",
+          "id": "adjacent:fa05d512b3ddd54e0a",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding",
+          "url": "https://arxiv.org/abs/2612.47627"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45654v1 Announce Type: new Abstract: Delay differential equations (DDEs) evolve on infinite-dimensional history spaces, making history representation central to prediction. We develop DDE Latent Twins, a scientific machine learning approach that learns finite-time solution operators from data. The model encodes a history, evolves its latent representation, and decodes the complete future history at a requested time. Direct evaluation avoids numerical time stepping during inference. We derive an error bound separating discretization, reconstruction, and latent evolution, and construct compatible latent representations that enforce h",
-          "id": "adjacent:3805de104aa2eeb234",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Latent Twins for Delay Differential Equations",
-          "url": "https://arxiv.org/abs/2612.45654"
+          "excerpt": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single opt",
+          "id": "adjacent:ffb9b8737c7cba3041",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2612.47304"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45821v1 Announce Type: new Abstract: We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which becomes maximally amplified for evolution times that place the QPE phase in between two grid-points because of boundary discontinuity effects, and small evolution times then cause coarse energy resolution further amplifying decoded eigenvalue errors. In addition to spectral leakage, these mid-point evolu",
-          "id": "adjacent:4e512cc7182c6e436f",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Pathological Examples of Quantum Phase Estimation Ringing Error",
-          "url": "https://arxiv.org/abs/2612.45821"
+          "excerpt": "arXiv:2612.47552v1 Announce Type: new Abstract: Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian",
+          "id": "adjacent:4774fc92d9997b617a",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+          "url": "https://arxiv.org/abs/2612.47552"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45905v1 Announce Type: new Abstract: Scientific ideation sets the direction of a research project and is the starting point of automated research systems. Existing methods either wrap the model in workflows that imitate the visible process of human ideation or train it to map a research gap directly to an idea. Both tell the model to think but not how to think, so the reasoning behind an idea stays unstructured and the idea it produces is often vague. Drawing on how scientists actually think, we propose \\textbf{CreaThink}, which teaches a language model how to think by turning the methods of creative thought into typed cognitive op",
-          "id": "adjacent:64945dbf0c064b9f4f",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
-          "url": "https://arxiv.org/abs/2612.45905"
+          "excerpt": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate el",
+          "id": "adjacent:552768857a0169b778",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "url": "https://arxiv.org/abs/2612.47202"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46294v1 Announce Type: new Abstract: Streaming text-to-speech (TTS) and speech-output omni-modal serving balances time-to-first-audio (TTFA) and playback-continuity service-level objectives (SLOs) against per-GPU goodput. Unlike text generation, where prefill produces the first token, typical streaming TTS runs several autoregressive (AR) decode steps before the vocoder emits the first audio chunk, whereas subsequent decode steps only need to keep pace with playback. Prefill-decode disaggregation still places all decode steps on the same GPUs, trading TTFA-bounded step latency against large-batch throughput. We present LegatoServe,",
-          "id": "adjacent:7feda55c944ad41016",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech",
-          "url": "https://arxiv.org/abs/2612.46294"
+          "excerpt": "arXiv:2612.47585v1 Announce Type: new Abstract: Pruning experts reduces the memory footprint of mixture-of-experts language models but can sharply reduce arithmetic accuracy. We study where to allocate a fixed recovery budget. Training one vector per retained expert matches the router's parameter count. We use next-token knowledge distillation (KD) to learn channel scales or rank-one corrections and merge them into the expert weights before inference. With learning rates tuned separately, both expert output updates outperform router-only distillation (Router KD) in every paired run on GSM8K and SVAMP across three heavily pruned models. On OLM",
+          "id": "adjacent:191db4a396852faa0e",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
+          "url": "https://arxiv.org/abs/2612.47585"
         }
       ],
       "theme": "AI_COMPUTE"
     },
     {
-      "lead_count": 88,
+      "lead_count": 97,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45463v1 Announce Type: new Abstract: Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning",
-          "id": "adjacent:135d07aa499e839b3e",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Adapting Quantum Codes to New Errors",
-          "url": "https://arxiv.org/abs/2612.45463"
+          "excerpt": "arXiv:2612.47228v1 Announce Type: new Abstract: In quantum mechanics, the Born rule assigns probabilities as functions of parameters relating preparation and measurement. These real-valued parameters presuppose classical reference structures of effectively unbounded precision, e.g. two sharp directions in space. This idealisation loses its operational footing when the resources needed to define such structures are finite. We argue that Penrose's spin-networks are a natural framework for this regime. Departing from his construction, we build them from the bare logic of relations, presupposing no specific physical instantiation (such as spin),",
+          "id": "adjacent:08eddd0894b38fce89",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "The Spin-Geometry Theorem and a possibility for subquantum physics",
+          "url": "https://arxiv.org/abs/2612.47228"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45890v1 Announce Type: new Abstract: Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Here we present SQUID, a generative model of protein-bound ligands conditioned on quantum-mechanical electrostatic potential (ESP) fields computed at the GFN2-xTB level on surface point clouds. SQUID uses three ESP channels: ligand, pocket, and the interaction residual from their combination. Each can be supplied or withheld, letting one model perform ligand- and structure-based scaffold hopping and de novo design. We train atomistic (SQUID-A) and fragment-wise (SQUID-F)",
-          "id": "adjacent:f6820b6a3e67af4549",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
-          "url": "https://arxiv.org/abs/2612.45890"
+          "excerpt": "arXiv:2612.47319v1 Announce Type: new Abstract: In noisy phase estimation, accessible phase information is set by surviving coherence and the population of the subspace carrying it. We prove that any finite-dimensional probe---single-system, bipartite, or multipartite---in which only the relative phase of two isolated levels varies, while their populations, coherence magnitude, and complementary subspace remain phase independent, has quantum Fisher information $F_Q = 4\\,\\mathrm{TS}^2/s$, where $\\mathrm{TS}$ is the trace speed (the state's phase-shift rate) and $s$ is that pair's population. We realize this law in two noninteracting qubits pre",
+          "id": "adjacent:d08d8b5d50450fe0b1",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Trace-speed metrology: measurement nonseparability and metrological entanglement in noisy two-qubit probes",
+          "url": "https://arxiv.org/abs/2612.47319"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45429v1 Announce Type: new Abstract: How far is a quantum error-correcting decoder from the best possible one? The optimal, coset maximum-likelihood error rate cannot be computed at useful sizes, so decoders are compared only with one another. We introduce QEDO, an open-source software package that gives a statistically certified upper bound on the headroom of any fixed decoder: the fraction of its logical failures that any decoder could avoid. On each simulated failure, it searches for competing fault configurations and marks the failure with a probability chosen so that marked failures are no more frequent than failures of the op",
-          "id": "adjacent:40927b6a89e0c8ef3c",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "QEDO: software for certified audits of decoder optimality",
-          "url": "https://arxiv.org/abs/2612.45429"
+          "excerpt": "arXiv:2612.47385v1 Announce Type: new Abstract: We show that the internal logic of a sheaf topos can be constituted as a natural, layerwise, general logic for classical feed-forward networks in which early layers evaluate overlapping contexts with unique local constraints that need not be jointly satisfiable. Later layers act to reconcile these contexts to the extent that the discrimination problem requires it. Our exemplar paradigm is a classical ReLU classifier that represents a zero-loss solution of a simple binary problem whose weights implicitly encode the 18-vector quantum mechanical Kochen-Specker set of Cabello et al. Treating this ne",
+          "id": "adjacent:1e07aad830cdf349e3",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "A Paraconsistent Logic of Contexts for Feed-forward Neural Networks: a Kochen-Specker Analogue of Layerwise Representation and Reconciliation",
+          "url": "https://arxiv.org/abs/2612.47385"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45638v1 Announce Type: new Abstract: We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key distribution, Greenberger-Horne-Zeilinger quantum secret sharing, and deterministic quantum secure direct communication. Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of environmental records. Numerical results show that joint access to the environments of separated laboratories can improve key-bit guessing in E91 and reveal the parity information underlying secret sharing. Increasing isolation suppresses the environmental ad",
-          "id": "adjacent:c60709f49073f0a744",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Decoherence-based vulnerabilities in entanglement-based quantum networks",
-          "url": "https://arxiv.org/abs/2612.45638"
+          "excerpt": "arXiv:2612.47638v1 Announce Type: new Abstract: Influenced by the success of the Mandelstam-Tamm bound, most existing tools for describing the quantum speed limit (QSL) are lower-bound-type tools. In experimental studies, lower-bound-type QSLs are typically evaluated using measured dynamical observables, such as state overlaps or expectation values. These measurements allow the bounds to be assessed from the observed dynamics, but do not necessarily establish whether a bound is attainable as the minimum time required to reach a prescribed target. Here, using a photonic platform with a calibrated effective evolution time, we experimentally inv",
+          "id": "adjacent:d8c88039e17443b862",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Experimental observation of the operational quantum speed limit",
+          "url": "https://arxiv.org/abs/2612.47638"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45747v1 Announce Type: new Abstract: A detector can distinguish sectors that a control line must rotate together. Can these labels help certify an energy decrease on a fresh copy? For a fixed projective readout and sectorwise Pauli rotations, the optimal exponent for strict descent with adjustable small angles equals the largest observational entropy drop retained by an executable grouping. The generator restricts the classical binary channel quantizer. At a positive target, one compatible state minimizes the gain of every allowed pulse. We use this state to select and test rotations under simultaneous limits on angle size and the",
-          "id": "adjacent:e2cb3323d31bcd4d69",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Observational entropy and the cost of certifying energy descent under restricted quantum control",
-          "url": "https://arxiv.org/abs/2612.45747"
+          "excerpt": "arXiv:2612.47360v1 Announce Type: new Abstract: Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators. Across late-2026 systems such as MIT FormalGen, fracture_lean, and Google DeepMind's formal-quantum-computation, reduced formal models pass kernel checks (Lean PASS) yet fail in unmodified simulators (Simulator FAIL), leaving counterexamples uncompiled. We introduce SeamForge (v0.5.0), a counterexample-guided scientific compiler implementing Dual-Oracle Epistemic Inversion: it qualifies physical failures through",
+          "id": "adjacent:a684b8e3132aa9fddf",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+          "url": "https://arxiv.org/abs/2612.47360"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45821v1 Announce Type: new Abstract: We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which becomes maximally amplified for evolution times that place the QPE phase in between two grid-points because of boundary discontinuity effects, and small evolution times then cause coarse energy resolution further amplifying decoded eigenvalue errors. In addition to spectral leakage, these mid-point evolu",
-          "id": "adjacent:4e512cc7182c6e436f",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Pathological Examples of Quantum Phase Estimation Ringing Error",
-          "url": "https://arxiv.org/abs/2612.45821"
+          "excerpt": "arXiv:2612.47574v1 Announce Type: new Abstract: Entangled photons constitute the key resources for various applications in quantum communica- tion, quantum sensing, and quantum computing. Here, we theoretically investigate the generation of time-bin entangled photon pairs from a self-assembled quantum dot. The unavoidable coupling between the excitons and the phonon bath is incorporated using polaron theory, and the impact of phonon-bath temperature on the degree of time-bin entanglement is analyzed through concurrence. Then, we investigated the BBM92 quantum key distribution (QKD) parameters, such as qubit error rate and secure key rate, wit",
+          "id": "adjacent:2f49be0a27b002ed01",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Quantum Key Distribution with Time-Bin Entangled Photon Pairs from Quantum Dots",
+          "url": "https://arxiv.org/abs/2612.47574"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45847v1 Announce Type: new Abstract: We construct explicit quantum circuits and derive exact gate counts to assess how Bramble--Pasciak--Xu (BPX) preconditioning affects the cost of solving the $d$-dimensional Poisson equation by finite differences. We prove that the condition number of the preconditioned matrix on its positive spectrum is $O(d)$ uniformly in the mesh size $h=2^{-L}$. This bound is sharp when $dh^2\\le 1$. Applying quantum singular value transformation (QSVT) to the preconditioned gradient and its adjoint, we prepare the normalized multilevel coefficient state to accuracy $\\epsilon$ with constant success probability",
-          "id": "adjacent:e66a68ec36a110b5db",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations",
-          "url": "https://arxiv.org/abs/2612.45847"
+          "excerpt": "arXiv:2612.47236v1 Announce Type: new Abstract: Free fermions with loss, post-selected on the absence of quantum jumps, can reach steady states whose entanglement grows logarithmically with subsystem size. The logarithm stems from imaginary Dirac points, where only the decay rates of two bands cross. When two such points merge and annihilate in a sawtooth chain, the coefficient of the logarithm drops abruptly to zero, while the entropy of a finite subsystem is a crossover function of its size times their momentum separation, set by the overlap of the exchanged Bloch states. We derive it from the sine kernel and confirm it numerically.",
+          "id": "adjacent:a0b03c20bb7c8d0732",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Entanglement crossover at the merging of imaginary Dirac points",
+          "url": "https://arxiv.org/abs/2612.47236"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45422v1 Announce Type: new Abstract: Entanglement is a central resource in quantum information science and a key diagnostic of many-body systems, yet quantifying it for mixed states remains a formidable challenge. Even computable measures such as the logarithmic negativity require the full many-body density matrix. Two-point correlations, by contrast, are efficiently computable with standard many-body methods and routinely measured in quantum simulators. Here we develop a framework for detecting and estimating mixed-state entanglement in interacting fermionic systems from two-point correlations alone, and obtain easily computable e",
-          "id": "adjacent:421b7e7075ad3cb084",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Fermionic mixed-state entanglement from correlations alone",
-          "url": "https://arxiv.org/abs/2612.45422"
+          "excerpt": "arXiv:2612.47545v1 Announce Type: new Abstract: In this work, we propose a measurement-based scheme for mixed-boundary punctures on the toric code that exhibits non-Abelian anyonic statistics. The advantage of this scheme lies in its ability to achieve communication protocols through a series of measurement operations on fixed-position mixed-boundary punctures, without the need to move them. This study presents a teleportation protocol based on measurement-based mixed-boundary punctures, a braiding protocol, and a prelim?inary quantum masking scheme. This measurement-based scheme not only preserves the robustness of topological protection but",
+          "id": "adjacent:db228a2c71f96c8b68",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "A scheme for measurement-based mixed-boundary punctures on the toric code",
+          "url": "https://arxiv.org/abs/2612.47545"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45661v1 Announce Type: new Abstract: We investigate the non-Markovian dynamics and charging performance of a two-atom quantum battery embedded in a zero-index metamaterial. The dynamics are governed by symmetric and antisymmetric collective modes coupled to a structured reservoir. We quantify information backflow using the BLP measure and optimize the initial-state pair within the single-excitation subspace. An analytical reduction of the trace distance enables this optimization via a one-dimensional search. We compare the optimized measure with that of the symmetric antisymmetric state pair and examine the information backflow acc",
-          "id": "adjacent:6bc06fe1ea655caaf4",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Information Backflow and Charging Performance of a Two-Atom Quantum Battery in a Zero-Index Metamaterial",
-          "url": "https://arxiv.org/abs/2612.45661"
+          "excerpt": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework fau",
+          "id": "adjacent:ee0c61fb924634c959",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+          "url": "https://arxiv.org/abs/2612.47351"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45820v1 Announce Type: new Abstract: The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an expli",
-          "id": "adjacent:ee66419375d18fed46",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Distcert: certified bounds on the distance of quantum CSS codes",
-          "url": "https://arxiv.org/abs/2612.45820"
+          "excerpt": "arXiv:2612.47410v1 Announce Type: new Abstract: Uhlmann's theorem is a fundamental result in quantum information theory. It expresses the fidelity between two quantum states as the supremum of the squared overlap of their purifications. In this work we prove that, for bosonic Gaussian states on finitely many modes, not only can this optimization be restricted to Gaussian purifications, but the supremum is in fact a maximum. From a practical point of view, this result makes it possible to reduce an optimization over infinitely many parameters to one over just $2m^2+3m$ real parameters, where $m$ is the number of ancillary modes. We prove an an",
+          "id": "adjacent:37cd597ebad93da5cd",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "A Gaussian Uhlmann theorem",
+          "url": "https://arxiv.org/abs/2612.47410"
         }
       ],
       "theme": "QUANTUM_SECURITY"
     },
     {
-      "lead_count": 63,
+      "lead_count": 58,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "### Summary When a `forge.tls` connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to `process()` before its `tlsDataReady` handler returns, a server with an untrusted certificate can ignore the alert, complete the handshake, and exchange application data. Fixed in node-forge 1.4.6. ### Details On a fatal error, the connection called the `tlsDataReady` handler with the alert, and only then set its `fail` flag, called the",
-          "id": "adjacent:8c74d45061216ea12a",
-          "published_utc": "2026-12-30T00:45:55Z",
-          "title": "Forge: TLS certificate verification bypass when replies are processed synchronously",
-          "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p"
+          "excerpt": "arXiv:2607.28848v2 Announce Type: replace Abstract: LLM serving systems are provisioned for peak load to meet strict latency targets, leaving substantial GPU compute idle whenever traffic falls below peak. We present DeltaServe, a host-agnostic co-serving design that converts this idle inference capacity into LoRA fine-tuning throughput while preserving inference service-level objectives (SLOs). DeltaServe requires only multi-LoRA batching support from the inference engine and runs on unmodified vLLM as a plugin. It exploits the shared execution structure of inference prefill and LoRA fine-tuning forward passes to execute fine-tuning samples",
+          "id": "adjacent:79dd0f3e158eedeed8",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs",
+          "url": "https://arxiv.org/abs/2607.28848"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently across GPUs and CPUs, enabling flexible resource allocation and GPU sharing while expanding the deployment design space. Cetus characterizes execution strategies across ten MoE models and one dense model. Our measurements reveal that latency-o",
-          "id": "adjacent:8eef205c47ed050dbd",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
-          "url": "https://arxiv.org/abs/2612.45601"
+          "excerpt": "arXiv:2612.47942v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) lets large language models answer questions using a continuously updated knowledge base. Frequent updates and concurrent retrieval strain the system. Requests can share the work of updating and searching the knowledge base, but they still compete for limited inference resources. Sharing this work may therefore have little effect on end-to-end answer latency. We present ReTempo, a deadline-aware RAG serving system that exploits sharing to deliver more complete answers on time. ReTempo divides scans between a CPU and a data processing unit (DPU) by index partit",
+          "id": "adjacent:2e2112d5908249b5c4",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "ReTempo: Deadline-Aware RAG Serving with Shared Retrieval over Evolving Knowledge Bases",
+          "url": "https://arxiv.org/abs/2612.47942"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in practical applications. The current work employs a t",
-          "id": "adjacent:2eed50f281b1f02e63",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-          "url": "https://arxiv.org/abs/2612.45484"
+          "excerpt": "arXiv:2612.47940v1 Announce Type: new Abstract: Robot factories offload heterogeneous vision-language-action (VLA) inference to shared multi-GPU servers under strict latency service-level objectives (SLOs). Executing one stage at a time underutilizes streaming multiprocessors and stalls urgent requests. Although overlapping heterogeneous stages reclaims idle GPU capacity, it introduces asymmetric interference across combinations too numerous to profile. Our characterization of VLA serving reveals that this interference decomposes into per-stage properties when multiple stages run concurrently under CUDA stream priorities. We present ROCADE, a",
+          "id": "adjacent:37c9c11555e73b7e26",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving",
+          "url": "https://arxiv.org/abs/2612.47940"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46294v1 Announce Type: new Abstract: Streaming text-to-speech (TTS) and speech-output omni-modal serving balances time-to-first-audio (TTFA) and playback-continuity service-level objectives (SLOs) against per-GPU goodput. Unlike text generation, where prefill produces the first token, typical streaming TTS runs several autoregressive (AR) decode steps before the vocoder emits the first audio chunk, whereas subsequent decode steps only need to keep pace with playback. Prefill-decode disaggregation still places all decode steps on the same GPUs, trading TTFA-bounded step latency against large-batch throughput. We present LegatoServe,",
-          "id": "adjacent:7feda55c944ad41016",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech",
-          "url": "https://arxiv.org/abs/2612.46294"
+          "excerpt": "arXiv:2612.47611v1 Announce Type: new Abstract: When generation pauses mid-draft, many chat APIs and agent harnesses close the assistant turn and open a new exchange, yet recent studies pull in opposite directions: closing the turn breaks syntax and continuity on working drafts, whereas staying open leaves models stuck on broken drafts during error corrections or task switches. We trace both failures to one localized internal shift, the Turn-Start Reset. Comparing open continuation against an empty user turn containing zero words across three pretrained base models and their instruction-tuned counterparts shows that chat post-training raises",
+          "id": "adjacent:8fcef13bc7c7540f38",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+          "url": "https://arxiv.org/abs/2612.47611"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45959v1 Announce Type: new Abstract: Functions as a Service (FaaS) simplifies the deployment and elastic execution of cloud applications, but provider-specific function and workflow interfaces limit application portability across public clouds. Further, differences in function execution, workflow orchestration, payload limits, and pricing make it non-trivial to determine where the functions of a workflow should execute. We present XFaaS, a system that compiles a provider-independent FaaS workflow into provider-native sub-workflows and automatically generates the wrappers, queues, and connector functions required to execute it acros",
-          "id": "adjacent:2250b9419c06ee377b",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "XFaaS: Cost- and Latency-Aware Placement and Fusion of FaaS Workflows across Public Clouds",
-          "url": "https://arxiv.org/abs/2612.45959"
+          "excerpt": "arXiv:2612.47759v1 Announce Type: new Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements.",
+          "id": "adjacent:42322f583d61e33e33",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "SQLAct: SQL as the Action Space for Web Agents",
+          "url": "https://arxiv.org/abs/2612.47759"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46330v1 Announce Type: new Abstract: Hardware faults grow more likely as distributed computations scale, making fault tolerance essential. Matrix multiplication is a fundamental computational kernel across scientific computing and machine learning. We measure a fault tolerant algorithm's cost as its overhead over a fault-free algorithm with $P$ processors, $BW$ communication, and latency $L$, when protecting against $f$ faults in total. Birnbaum et al. gave the first fault-tolerant Strassen algorithm, trading additional processors against latency, and using recomputation for the point-wise multiplication phase. We give a fault tole",
-          "id": "adjacent:12ddd6d9665f54346c",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Reducing the Latency and Communication of Fault Tolerant Fast Matrix Multiplication Algorithms",
-          "url": "https://arxiv.org/abs/2612.46330"
+          "excerpt": "arXiv:2612.47289v1 Announce Type: new Abstract: Two giant atoms, each coupled to a waveguide at several points, can exchange an excitation without losing it to the waveguide when their coupling points alternate (braided atoms). This decoherence-free interaction is established within the Markov approximation, which neglects the travel time of light between the coupling points. We determine what happens beyond this approximation, using the exact single-excitation dynamics of giant atoms coupled to a cavity array. We find that the coupling between the atoms shifts their collective states away from the frequency at which they do not radiate, so t",
+          "id": "adjacent:0ad8568c5b99fa0845",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Decoherence-free interactions between giant atoms in a cavity array beyond the Markov approximation",
+          "url": "https://arxiv.org/abs/2612.47289"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2608.03051v2 Announce Type: replace-cross Abstract: Model Predictive Control (MPC) delivers constraint-aware control, but its reliance on online optimization limits its use on robotic systems with fast dynamics, high-dimensional models, or long horizons. Existing GPU implementations typically treat the device as a linear-algebra accelerator, incurring repeated kernel launches and high-latency memory transfers. This paper introduces CUDAMPC, a GPU-native MPC framework that co-designs the optimization algorithm, execution model, and memory architecture for CUDA hardware. CUDAMPC pairs a parallel-in-horizon alternating direction method of",
-          "id": "adjacent:34dd9a0b3179fe8c52",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "CUDA MPC: A GPU-Native Solver for Model Predictive Control",
-          "url": "https://arxiv.org/abs/2608.03051"
+          "excerpt": "arXiv:2612.47232v1 Announce Type: new Abstract: We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We use data obtained from simulations of variational quantum deflation (VQD) to parameterize local density and generalized gradient approximations to the ensemble exchange-correlation functional. This workflow extends the applicability of these functionals to larger molecular systems and higher excited states than those represented in the training data. When parameterized using noiseless data, both approximations yield lower median a",
+          "id": "adjacent:a2f4453c4badaa045b",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
+          "url": "https://arxiv.org/abs/2612.47232"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46010v1 Announce Type: cross Abstract: We find all row minima of a fully defined $r\\times c$ totally monotone matrix deterministically in $O(N)$ work and $O(\\log N)$ span, where $N=r+c$. Both bounds are optimal in the binary fork-join model with constant-time entry access, one initial task, and explicit output. A CREW PRAM simulation uses $O(N)$ work and $O(\\log^2 N)$ time, answering a question of Raman and Vishkin (SODA 1994). Two columns can exchange order at most once. A binary tree walk finds an approximate median of the switch positions in linear work. Using this walk to eliminate columns gives a first algorithm with $O(N)$ wo",
-          "id": "adjacent:84d754cbea1911cd7d",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Optimal Deterministic Parallel Search in Totally Monotone Matrices",
-          "url": "https://arxiv.org/abs/2612.46010"
+          "excerpt": "arXiv:2612.48300v1 Announce Type: new Abstract: Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer's MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received sma",
+          "id": "adjacent:6f1eedc61f22b6f69d",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence",
+          "url": "https://arxiv.org/abs/2612.48300"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45869v1 Announce Type: new Abstract: Multi-agent systems employ diverse collaboration paradigms to divide work, exchange information, and coordinate decisions. Understanding when each paradigm performs well is essential for designing effective multi-agent systems. However, existing benchmarks can introduce paradigm bias by prescribing roles and workflows or covering only a narrow range of coordination demands. We introduce TeamworkBench, a paradigm-neutral benchmark and extensible framework comprising 50 Minecraft construction tasks across five building families and ten difficulty levels. TeamworkBench allows teams to freely organi",
-          "id": "adjacent:0a1dcc6f246e1c4dc9",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
-          "url": "https://arxiv.org/abs/2612.45869"
+          "excerpt": "HashKey Exchange, the licensed digital asset platform operated by HashKey Group (3887.HK), announced today that it has completed the first phase of a… HashKey Exchange, the licensed digital asset platform operated by HashKey Group (3887.HK), announced today that it has completed the first phase of a…",
+          "id": "adjacent:6be8a63f2d71eae2ca",
+          "published_utc": "2026-12-30T11:45:00Z",
+          "title": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post - Quantum Threats",
+          "url": "https://www.thehindu.com/pr-release/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats/article71872287.ece"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45969v1 Announce Type: new Abstract: A resonantly driven atom accumulates the time integral of a signal in its rotation angle. Can a second atom integrate the signal a second time? We derive the response of two atoms coupled by coherent excitation exchange. In the weak-drive limit the response kernel is sinusoidal. Over times short compared with the exchange time it approaches the linear kernel of a double integrator. Adding a third atom gives a quadratic response kernel at short times and hence a triple integral. A transverse spin measurement recovers the signed output in either case.",
-          "id": "adjacent:ebf2003ee5756eb8fc",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Quantum analogue integration",
-          "url": "https://arxiv.org/abs/2612.45969"
+          "excerpt": "Brazilian crypto exchange hack exposes the limits of proof of reserves CryptoSlate",
+          "id": "adjacent:a394bb082fb1de6408",
+          "published_utc": "2026-12-30T11:31:03Z",
+          "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves - CryptoSlate",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFdLSmtBWXUxcEEyUUc3Zm1JMHdsakthQUZKaXRaRDA0NVh2cUR6Y29ta1lIeFF4cGJiVkxFNXVPM052LVRCZkhGVVc1eE9JdnA4UDVnM3RmQmJoQ3ZwZlBPNjc2UmVfRzFjZXVYZXFEYjlQR3Jma3dScE1MbHVlU1VKSGlYTXVIZ29RLWdyRUtPaURQam1FbDNEQQ?oc=5"
         }
       ],
       "theme": "EXCHANGE_INFRA"
@@ -264,33 +264,57 @@
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2604.19968v3 Announce Type: replace-cross Abstract: Neoclassical growth models assume continuous equilibrium and frictionless institutional adaptation, missing discontinuous regime collapses, partial-reform arbitrage traps, and network-mediated contagion. We introduce the Stochastic Networked Governance (SNG) model, a discrete-time, mass-conserving agent-based framework grounded in Ludwig von Mises's economic calculation thesis. Encoding each jurisdiction's policy matrix as a 5-bit Boolean hypercube vector with complementarity penalties and non-Markovian reform friction (the \"J-Curve\"), we derive the exact break-even fitness $F_{\\mathrm",
-          "id": "adjacent:dd3ee5958012e237d0",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Stochastic Networked Governance: Misesian Institutional Dynamics and Critical Topological Fragility in a Positive-Sum Agent-Based Model",
-          "url": "https://arxiv.org/abs/2604.19968"
+          "excerpt": "Bitcoin Rebounds Above 48000 as ETF Inflows Return cwibc.co.id",
+          "id": "adjacent:55602df9a777e789bb",
+          "published_utc": "2026-12-31T01:36:21Z",
+          "title": "Bitcoin Rebounds Above 48000 as ETF Inflows Return - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQU5ONXNrNVJsOFhzUHExVXFWSUJlQW1KTENLb3hjblRIWWl4SDZzUWZzX08zeWZuUS1Jc2Z4MWRRZlg2WmNWRnRIVGxQbmFMT2ZkSWJZeHlYbEpuUGlMWQ?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "A Notable Divergence Between BlackRock and Fidelity in Bitcoin and Ethereum ETFs! Bitcoin Sistemi",
-          "id": "adjacent:77383df52240cf47f4",
-          "published_utc": "2026-12-30T12:50:11Z",
-          "title": "A Notable Divergence Between BlackRock and Fidelity in Bitcoin and Ethereum ETFs! - Bitcoin Sistemi",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVFpdDhVdXNVRnl3RGNGZ09tS0VTaFNvV2o3TDdjdlBOTjUyN1BoT0RtT0hEUVhnaldQb0pRZm9ZUzUtd1NKMkVxRU44RXBwYVQ0WkZnVkRCQjZTcXJUX3RnWEVDY1dqTkZIWDRRS2poUDE5RjBhNTRVRFZHRDRlS2lZQWZLWG1aTUFzaWQzZ01ISUJ0RDhJT2l0bV9POUxZU29hVFFfR3JISGdUemNmZA?oc=5"
+          "excerpt": "Bitcoin recovers as institutional outflows and monetary policy concerns limit gains Economies.com",
+          "id": "adjacent:23b51403fc6ee9ab98",
+          "published_utc": "2026-12-30T16:34:29Z",
+          "title": "Bitcoin recovers as institutional outflows and monetary policy concerns limit gains - Economies.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb241WjBLZ01MNmhwUE0yU1RyLUliWUF2d2wzOWYxZTE5Q2NvUnVkOWNRenUxZWx5Njh1NC0xXzJUS0hMRmdUX3JZblI0aElLaDFfb0ctcXRqbllieTJEczJBeGRVSERtVTNscWZ6a2tnQ2RacE1OeDBFRVlZdjByaXlaVEtSYkt6UFNkSGJNQmhBLS1jak9NQzhEZEhDd05xd3hseWFHUnhCM0NuOXZUVmcwRkpaWWZoUVppUWdaTkEyeEtRYXc?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Crypto industry looks beyond market cycles to institutional adoption, regulatory clarity in 2027: ZebPay, WazirX SME Futures",
-          "id": "adjacent:fcfaf1a06cb26e3e70",
-          "published_utc": "2026-12-30T11:55:40Z",
-          "title": "Crypto industry looks beyond market cycles to institutional adoption, regulatory clarity in 2027: ZebPay, WazirX - SME Futures",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUc0OVVyb3RsX1VkdkRULURhSGRMOEpncHRCLS0wamtxd0tOdzJQTEhSWk4xamd3X2VoZWZQY1BVYXBZRFJ5NTJ0WFlHeml4bEVIMDd5Ykl3TU52T2lxN1NsQ0ZrT3lnSkljd1lkTDE3WHgxcFVkcThxaFFrdnM3TkNrZ3l5LTByb2EtR28yZWtKdXVnSG5SMnEzRnlFdnhubERWeUQxRzc1SUF5LVJzQVB0aXdqWUlBOFVrWnhrb05RTlhpOHI4RTFLbURIdw?oc=5"
+          "excerpt": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows The Economic Times",
+          "id": "adjacent:46ed70177865c04d28",
+          "published_utc": "2026-12-30T15:28:18Z",
+          "title": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVF9CTGdlZzE2ZGs4bGVuTlNBWDFqWWF3ZV9tOUYxdHVJUmFzRzV5NklLeFgwZElMOEE1NFM3X09RQ3ZvTFJCd3d1eVpLYmptME9EamNBZjJEOEJWRlpyYkpUWHA4TWhkM0R1NGd6MEFnbFNDNUc3aTFkTE5wNERMT2p0YUxiR0dIRDg3eFp2aFpmTnJfdDRJYU1fM2tYelJ0MHJKWHotZnN1ZmJVTkxtblR3bm5kRktfN1pkOUdPdmplVHdzbFd4VFU5Qk9RaC05bk5UQmlDelZYNzNKR1ozX2pEOE1JS2dudXJ0TDFfZjhJUTZYbnRXb3E3WUR2TWc5bXB30gGIAkFVX3lxTE1XSnVkeG91T0w5aVRBdi0xdGZJcEdXUDhhTUdSR25ySkJ1LVJZb1kyR2ZjaXVsLUFqRjIza2JXZmVKZ1BibFNrU3Q3dWU5R0pYOWh1aWdyOTNaOTBNNWk4RzdQUmFxdF9nOVl3YUt2dmVoUWNrb"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 CryptoRank",
+          "id": "adjacent:7fcf630b74e4851703",
+          "published_utc": "2026-12-30T14:19:06Z",
+          "title": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWJzVWs5TENLWV9sWFRFekY3bWo3b3BDczRxMC1iS2I0QTB6T2hNUFlLNHcydDB6MGNVbmEyYnNsR2VqeE5KX1dPMXc4X0hvWV9USnZrOU02WXVRZDdkM0NqRzdhUDBkdWxlUm1EZmhaN0ttNzlqZW40QWxleVd2NE5WNF9iNXhlZXNoanY5dFZRMk9DTzYzeTZRQmZNNmJTZjVTTzVqWEFwdW1XX2Y2a19Hbw?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "BNDX ETF Outlook: What Investors Should Watch as Markets Reprice Risk and Returns into 2027 kalkine.ca",
+          "id": "adjacent:d153ff15761155a426",
+          "published_utc": "2026-12-30T13:58:00Z",
+          "title": "BNDX ETF Outlook: What Investors Should Watch as Markets Reprice Risk and Returns into 2027 - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZGc0X2lUR0x4TUJsYXR4YUpUb05Rc1ZxQk1LQi1vM213aGZXX2JXY01wSkUzUWtrR1d2VHY1alVQcWhVUFVERFFSOGJLZWNicGl5YVlaMjEtYU9RTXp3eDF6dzkyMUJUR202elRUQXA2TUQxckVlUHdiWkwyenRmS2tGUzJ4UHhoZ0pqc2E5YjJnT3hXVlVZOW55ckRRdVo0ZTRlcXZMZC1OS0dySU93cV9ENGx3c2Y2NkItTVZjcFdfMDloWEhlNW45azg3ektBU2c?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "IVV ETF Outlook: What Investors Should Watch as Markets Reprice Risk and Returns into 2027 kalkine.ca",
+          "id": "adjacent:eabe63553d7b686877",
+          "published_utc": "2026-12-30T13:58:00Z",
+          "title": "IVV ETF Outlook: What Investors Should Watch as Markets Reprice Risk and Returns into 2027 - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZUhzNm4wLUs4amxFQ3c1TlA1dlk2ZmZ5LUdqVnJpcnRlTFlSSXNxY2c3LWlGSC1PNm10Mjd3YmxWVU5TbGlDVDhIakZBSlpDNm10ZjRwb3pLSHJpVWhvNDh0TFVLSExNbjRvekhSYkl6eE1LOXVmSjVUZXhXTmhaaFFGMFlpa1VvMDlaSzZaUGp0cG1nS1dwbFhTMWo1UXU4cDRONzNuNHFSS3JzRlQtWEJsN1NzOG42dHMxVHUySlRBN2FfcnlxVHFlRngtbjk0?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 Coinpaper",
           "id": "adjacent:9e42680c3ddf23af01",
-          "published_utc": "2026-12-30T09:15:55Z",
+          "published_utc": "2026-12-30T09:15:56Z",
           "title": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 - Coinpaper",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFc0R1ZuTktXM2RJUmtISm5BYVhoeS1qaGZSenVaSm1EVUE3TGJ3ODhqbjNRREZ4UGVPR0JsM2cxa2tlRUxsOFNYS3NaS3F3TkpLSDFmSFhRUUJRSFdwZEs4MjVxSV9EYVp3RmxIYlpUYy1kSGk5ZFZyRDB1T1ljUHk4OUI0ZjBacnRsNnYtQnkzdEp0QTFhSEduQXlWNDJqTEx1UHpR?oc=5"
         },
@@ -317,44 +341,20 @@
           "published_utc": "2026-12-29T12:44:19Z",
           "title": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Cryptonews.net",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DQktKbmR0VTd0LTJsSVNrQ0N0bWRYSC1KUFU5XzJPZmNtdkJJRDhFTmJTS0VqSXNUSUx6ek1pY3JHSzUya2RycnhiUnAxaGwyT0V0T0pOeDE?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "",
-          "id": "adjacent:5f238e143719b2be4d",
-          "published_utc": "2026-12-29T11:15:00Z",
-          "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
-          "url": "http://www.shanghainews.net/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "",
-          "id": "adjacent:0cd834417739f599dc",
-          "published_utc": "2026-12-29T11:00:00Z",
-          "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
-          "url": "http://www.floridastatesman.com/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "",
-          "id": "adjacent:545ad650cc843d2b8a",
-          "published_utc": "2026-12-29T11:00:00Z",
-          "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
-          "url": "http://www.parisguardian.com/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services"
         }
       ],
       "theme": "ETF_INSTITUTIONAL"
     },
     {
-      "lead_count": 45,
+      "lead_count": 42,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "KuCoin Highlights Key Crypto Custody Considerations for Users Cryptonews.net",
-          "id": "adjacent:65c806e63582f4fb7b",
-          "published_utc": "2026-12-29T17:54:23Z",
-          "title": "KuCoin Highlights Key Crypto Custody Considerations for Users - Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tUlY5ZXF4Wk1fZ0FkTE5yVWsyUERaZjliSHdmSG1CYXFEdF83YmVVb3Q2c1U1Z0J2bXVpaDhnTUt4M1I3QnhFQlhFZk8ySExxTnpudjhDVQ?oc=5"
+          "excerpt": "Real World Assets (RWA): Top Tokenized Assets by Market Cap Coingecko",
+          "id": "adjacent:a059331eee82e4eb52",
+          "published_utc": "2026-12-30T13:09:28Z",
+          "title": "Real World Assets (RWA): Top Tokenized Assets by Market Cap - Coingecko",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ydkViTHdfSkhRYkJuWEJqcXlzdjl2MjNoZ0M3WnF0WU9WRGZrVENuY2FkSU5fZERvbGVoNVpvQ183RWE1aFdR?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -407,6 +407,14 @@
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "",
+          "id": "adjacent:12bfe7293d65300c19",
+          "published_utc": "2026-12-29T10:30:00Z",
+          "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
+          "url": "http://www.kenyastar.com/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "",
           "id": "adjacent:aaefbe4bb6b75f4e2b",
           "published_utc": "2026-12-29T10:15:00Z",
           "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
@@ -419,20 +427,12 @@
           "published_utc": "2026-12-29T10:15:00Z",
           "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
           "url": "http://www.greekherald.com/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "",
-          "id": "adjacent:67a499a63bd8613523",
-          "published_utc": "2026-12-29T10:15:00Z",
-          "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
-          "url": "http://www.singaporestar.com/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services"
         }
       ],
       "theme": "TOKENIZATION"
     },
     {
-      "lead_count": 32,
+      "lead_count": 38,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -518,90 +518,176 @@
       "theme": "DEVELOPER_NETWORKS"
     },
     {
-      "lead_count": 30,
+      "lead_count": 35,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45967v1 Announce Type: new Abstract: Streaming data-driven evolutionary algorithms (SDDEAs) have emerged as a promising paradigm for dynamic optimization problems relying solely on streaming data, where objective landscapes change under concept drift. Although recent drift-aware SDDEAs can detect drift from streams, their post-drift adaptation still relies on handcrafted knowledge-reuse heuristics and static search configurations, ignoring the tight coupling between historical transfer and evolutionary search and limiting cross-task adaptability across diverse drifts. To address these limitations, we propose CHASE, a closed-loop ho",
-          "id": "adjacent:916040833c6d24aa3d",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization",
-          "url": "https://arxiv.org/abs/2612.45967"
+          "excerpt": "arXiv:2612.47674v1 Announce Type: new Abstract: Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1, arXiv:2612.35695), this fixed boundary caused KV hit rates to drop from 70.1% to 28.7% at N=96 while sandbox RAM sat idle. We present CoPack (v0.0.2), an elastic memory and admission-control layer for single-node Linux unified-memory hosts (TP=1) req",
+          "id": "adjacent:22e50891dc93293807",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+          "url": "https://arxiv.org/abs/2612.47674"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45476v1 Announce Type: cross Abstract: AI agents are becoming a new kind of database user. They build and operate enterprise applications whose business data is as large as any, and they keep state of their own: they explore and back out, keep append-only records of what they did, run everywhere from a browser tab to a cloud fleet, and know the database interfaces in their training data. Zeta is a family of databases, written from scratch in Rust, built on one decision: transaction state lives in the log and in memory, never in the stored data, and the stores that serve reads, from the row store and its indexes to a columnar store",
-          "id": "adjacent:433cf1a5c9ee37c1b5",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
-          "url": "https://arxiv.org/abs/2612.45476"
+          "excerpt": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate el",
+          "id": "adjacent:552768857a0169b778",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "url": "https://arxiv.org/abs/2612.47202"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46021v1 Announce Type: new Abstract: Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to search, formulate a query and reason over retrieved evidence. We define this setting as agentic retrieval-augmented SQA (RagSQA). To learn this policy, we introduce RagSQA-Corpus, containing 11,332 audio-grounded tool-use trajectories over 38.68 hours of audio. Building on this corpus,",
-          "id": "adjacent:2ac7647ca6160d6496",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
-          "url": "https://arxiv.org/abs/2612.46021"
+          "excerpt": "arXiv:2612.48021v1 Announce Type: new Abstract: Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill-decode (PD) disaggregated clusters with distributed DRAM and SSD key-value (KV) cache pools, routing and retention are coupled: routing determines where KV state is produced and fetched, while retention determines future prefix accessibility. Optimizing them separately causes hotspot queueing under session affinity, excessive cross-node transfers under load balancing, or premature demotion of active sessions under recency-based eviction. We jointly optimize prefill routing",
+          "id": "adjacent:acfcbcdfdd09d0fba7",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving",
+          "url": "https://arxiv.org/abs/2612.48021"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for validation purpose after a successful solve. The Python program recomputes the objective and constraint values purely based on the problem specification to check whether the obtained objective value and cons",
-          "id": "adjacent:712a23dfb30f7ee56f",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-          "url": "https://arxiv.org/abs/2612.45556"
+          "excerpt": "arXiv:2612.47560v1 Announce Type: new Abstract: Long agentic trajectories make supervised fine-tuning expensive because history grows faster than useful supervision. We conduct our experiments in agentic SFT and introduce Summary--Witness, a causal history-compression algorithm that rewrites retired tool history into a compact state Summary and source-grounded Witness excerpts, while keeping recent interactions and their supervision targets available. The Summary+Witness combination is the strongest compressed strategy in our comparison: Summary+WitnessFill-2,048 attains the highest joint average while matching or exceeding the 256K full-hist",
+          "id": "adjacent:de76dfeeefe2c79adb",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+          "url": "https://arxiv.org/abs/2612.47560"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45895v1 Announce Type: new Abstract: Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language mode",
-          "id": "adjacent:c07ad62878059fdb27",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
-          "url": "https://arxiv.org/abs/2612.45895"
+          "excerpt": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven cod",
+          "id": "adjacent:815a91d1fd7d53c5bb",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Machine Studying",
+          "url": "https://arxiv.org/abs/2612.47254"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "AI agents are planning their own weddings. What they need is rules The Observer",
-          "id": "adjacent:572ee8af65cec0ba1c",
-          "published_utc": "2026-12-30T11:03:45Z",
-          "title": "AI agents are planning their own weddings. What they need is rules - The Observer",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQU9VRE9KYU96ZGJnR0VpdDg0WlhBcERqdFUwcEtITEJEZm45Q1N4SmtjaU9KN2diVENXV3h4LU9scVJ0S210YUhKaThpLTV0cTlqYmF0eG9sWHFqcDVhRFNTYUVBUWRScHZyLUJvODJkS1IwbG1tU1FSck0wY2hFamhHUFg1YTZrbk9NSDhaZDRFYlN4UDB2a29ZZ2JCUU5Rc2F1ZUNvbUhlYXdtNU9TUG9LNXRzNEFULVdxdQ?oc=5"
+          "excerpt": "arXiv:2612.48596v1 Announce Type: cross Abstract: Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up. We present TokenArb, a training-free serving system that raises the intelligence per dollar by offloading part of the frontier model's decode to small-model deployments with asymmetric test-time scaling. Th",
+          "id": "adjacent:ecd5e88c3c92730aff",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+          "url": "https://arxiv.org/abs/2612.48596"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Experts warn AI agents could run tailored disinformation campaigns dukagjini.com",
-          "id": "adjacent:160b7e990c73a30107",
-          "published_utc": "2026-12-30T10:33:47Z",
-          "title": "Experts warn AI agents could run tailored disinformation campaigns - dukagjini.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdWo2aVdSbm9yTXFsRk95bG5vRGpLMXp1S0lvVG4tZGdHeTd0N3lRd2xpY2E0Smtuai1tRGZMUC0yUkIwbjBZc0NxT1JtTllITmRiQVFPQ25VWXRXQWx6Y2ozX0ExUUtwWUZZdllJU1htMWstcVpKRE84RXVTTUFEVTdDajc4S1ZodFFJWHBnUG9tRFktS1E?oc=5"
+          "excerpt": "arXiv:2612.47838v1 Announce Type: new Abstract: Benchmarking coding agents beyond localized patches requires a scalable supply of executable feature-implementation tasks. While prior work extracts features from a single repository snapshot, we observe that repository histories capture real-world feature development, providing a rich source of task candidates. We therefore build two agentic pipelines to automate task synthesis from these histories. FIRE reconstructs coherent features from changes scattered across pull requests and composes related features into stacks for joint implementation. FAST translates historical implementations into ex",
+          "id": "adjacent:9711edc12ee9745ac7",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Scaling by Stacking: From Repository History to ML System Design Tasks",
+          "url": "https://arxiv.org/abs/2612.47838"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Linux glibc Vulnerability: AI Agents Find Old Flaw KarloBag.eu",
-          "id": "adjacent:ab831f3c6e9e83216d",
-          "published_utc": "2026-12-30T10:32:42Z",
-          "title": "Linux glibc Vulnerability: AI Agents Find Old Flaw - KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU1BxeWxIcHhqekVNNzlqVW9XdlBjQm1POUFpaFRITW9BcDF4akE4WS1LZjZXcGNJcGQ4d0ppR0QtZkk5aXUwZER3bGhNX0FHdzdxcnVsZVhxbmRGNHJSa0NlV1laeWVIVW1rTmptYnRmbHVELTNnWUxfTjljMU1VR0pIU2lDWDh4UWpxcl8wZVB5VWlXWkpEYzViZlpsUFpUM3c2M3MwX0pPYldMYUtBR0VKZ21PUG9DSTFaRVVn?oc=5"
+          "excerpt": "arXiv:2607.20781v4 Announce Type: replace-cross Abstract: When should an organization assign a task to AI rather than a human? We develop a model of Human-AI Task Allocation (HAT) in hierarchical organizations, which allows us to compare humans and AI agents at every level of the hierarchy by their full risk-adjusted costs, which are asymmetric: human costs rise with skill and hierarchical position, while AI costs include training costs amortized across deployments, plus operating and capability costs. Risk enters both sides' effective costs; AI risk includes reliability, compliance and reputational exposure. Our contribution is a set of exac",
+          "id": "adjacent:660949d660119d2416",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?",
+          "url": "https://arxiv.org/abs/2607.20781"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "AI agents could be tasked with running disinformation drives, experts warn The Guardian",
-          "id": "adjacent:86e34ada83ae9af9bc",
-          "published_utc": "2026-12-30T08:00:00Z",
-          "title": "AI agents could be tasked with running disinformation drives, experts warn - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc4blhhcVFzM2FGLVVCLW15TFMxVmtPT1VyWXNIS2FINHZfSzV4aktVREJuYi1vN29OZUJiN1RlNk1QLXhIWmtjTFROZ040SkVOWHRERl93RzJGZFdhM3hfdzVWSGFuX2MwYlZHeHpvT2d2bzh2aXRuamh2b3pjd2x4NS1JRzh3cXNzLXpUMk9UajBDR0RLRm52d0hKR1MyQl8zbEMyMUVrMUdBNFE?oc=5"
+          "excerpt": "arXiv:2612.48473v1 Announce Type: new Abstract: Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller. We capture these needs as three requirements: step-up authentication, asynchronous long-running tasks, and a rich set of identity and context cl",
+          "id": "adjacent:2baa0f58c54b0639c9",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+          "url": "https://arxiv.org/abs/2612.48473"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Korea opens door to AI agents, blockchain in finance as mega crypto deal blocked The Korea Herald",
-          "id": "adjacent:0899df976d99e24224",
-          "published_utc": "2026-12-30T05:32:30Z",
-          "title": "Korea opens door to AI agents, blockchain in finance as mega crypto deal blocked - The Korea Herald",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UcDgwSUlkQ3V2M202bFZ2ME15aURyX1RRVmVhVHdrSE5FZmMxdUtPWnhJdVZ5U1N6SmV6RE1MZ3pqN2MyOGZHRl85d3ozRTlZbEhTUWFLMA?oc=5"
+          "excerpt": "arXiv:2612.48687v1 Announce Type: new Abstract: Multi-step agentic workflows may require authorization to evolve as participants restrict permissions and incorporate information produced at runtime. Such evolution should remain verifiable without repeated issuer interaction, while supporting selective disclosure of authorization information. This paper presents Selective Authorization for Cooperative agenTs (SACT), an issuer-rooted token construction combining locally authenticated extensions with selective presentation of committed authorization states. Extensions are authenticated through identity-bound signatures or bearer continuation mat",
+          "id": "adjacent:a485ac59cfb3820a21",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "SACT: Selective Authorization for Cooperative agenTs",
+          "url": "https://arxiv.org/abs/2612.48687"
         }
       ],
       "theme": "AUTONOMOUS_AGENTS"
+    },
+    {
+      "lead_count": 29,
+      "sample": [
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "# ⚠️ Security: CVE-2026-98432 (Linux kernel) [CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432) is a use-after-free in the Linux kernel's IPv4 TCP stack. It is not specific to MPTCP, but the [demonstrated remote exploit](https://www.openwall.com/lists/oss-security/2026/10/30/1) requires an MPTCP listener, which Go 1.24+ enables by default. **This release disables MPTCP listeners in lnd by default**, which closes the demonstrated exploit path through lnd. It is a mitigation, not a fix: the kernel patc",
+          "id": "adjacent:9705ba6d58655a3fbb",
+          "published_utc": "2026-10-30T23:21:55Z",
+          "title": "lnd v0.21.6-beta",
+          "url": "https://github.com/lightningnetwork/lnd/releases/tag/v0.21.6-beta"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "# ⚠️ Security: CVE-2026-98432 (Linux kernel) [CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432) is a use-after-free in the Linux kernel's IPv4 TCP stack. It is not specific to MPTCP, but the [demonstrated remote exploit](https://www.openwall.com/lists/oss-security/2026/10/30/1) requires an MPTCP listener, which Go 1.24+ enables by default. **This release disables MPTCP listeners in lnd by default**, which closes the demonstrated exploit path through lnd. It is a mitigation, not a fix: the kernel patc",
+          "id": "adjacent:8d0b8a3884f52572ab",
+          "published_utc": "2026-10-30T22:37:06Z",
+          "title": "lnd v0.20.7-beta",
+          "url": "https://github.com/lightningnetwork/lnd/releases/tag/v0.20.7-beta"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single opt",
+          "id": "adjacent:ffb9b8737c7cba3041",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2612.47304"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.48624v1 Announce Type: cross Abstract: Conventional Spiking Neural Network (SNN) simulators use a globally synchronised, time-stepped execution model: neuron states advance in discrete time steps, after which spikes generated during the step are communicated to all connected neurons before subsequent steps proceed. This synchronous approach does not fully exploit the sparse and localised connectivity commonly found in SNNs. A globally synchronised execution model requires all neurons to progress together, even when some groups of neurons have little or no activity. We propose an alternative approach that instead uses asynchronous e",
+          "id": "adjacent:e72efbe3323c842345",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Fully asynchronous simulation of sparse spiking networks",
+          "url": "https://arxiv.org/abs/2612.48624"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47206v1 Announce Type: new Abstract: Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models (LLMs) need only a few to a few tens of flips to degrade the model or to control its answers. Protecting the full model memory with Error Correction Codes is expensive, while the set of bits that an attacker can actually use is very small. This paper proposes CAM-Shield, a hardware primitive that stores the addresses and correct values of the critical weights in a small Content Addressable Memory (CAM) and restores them in par",
+          "id": "adjacent:3e3c7564a5300c13f5",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+          "url": "https://arxiv.org/abs/2612.47206"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47456v1 Announce Type: new Abstract: Machine learning-based malware detectors degrade in performance over time as malware and benign software evolve, a phenomenon known as concept drift. While a decade of research has produced numerous adaptation techniques to keep a detector reliable by updating it with new samples, some malware is still missed after the update. In this paper, we study why. We first show that these techniques, despite their differences, rely on two assumptions: that a detector is uncertain about its false negatives (the malware it misses) and that these false negatives are novel compared to its training data. To e",
+          "id": "adjacent:29dfa9afdc541336b2",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "What You See Is What You Fix: Measuring the Blind Spots of Concept Drift Adaptation",
+          "url": "https://arxiv.org/abs/2612.47456"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47473v1 Announce Type: new Abstract: The importance of cyber security education for children is increasing due to the risks associated with their interaction with digital platforms and the need to introduce technical cyber security concepts early. As teachers and parents are at the forefront of this mission, their perspectives are important to identifying gaps and designing effective interventions. However, little has been reported about the perspectives of teachers and parents regarding the extent to which children apply their cyber security lessons in their everyday online interactions. Our work addresses this gap by conducting a",
+          "id": "adjacent:56154ec500119756e0",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Perspectives of Teachers and Parents on Cyber Security Education for Children in England",
+          "url": "https://arxiv.org/abs/2612.47473"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2605.01086v2 Announce Type: replace Abstract: Many sensing systems generate signal data that must be compressed efficiently on resource-constrained acquisition devices and decompressed at scale on centralized servers. Lossy compression reduces storage and transmission costs, yet existing methods rarely combine low-complexity encoding, highly parallel decoding, and effective exploitation of signal structure. We introduce FPTC, an asymmetric signal codec pairing a lightweight sequential encoder with a parallel GPU decoder for server-side batch decompression. FPTC applies a discrete cosine transform (DCT) to exploit frequency-domain sparsi",
+          "id": "adjacent:d3b60244b69c82e59a",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression",
+          "url": "https://arxiv.org/abs/2605.01086"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47437v1 Announce Type: new Abstract: We have entered an era where, alongside traditional cyber risks, new and even more sophisticated AI-related risks have emerged. These must be taken into account so that computer systems and networks are prepared for the latest cyber and AI threats. Companies and institutions often rush to implement artificial intelligence to remain competitive in the market, without fully assessing or considering the associated new AI risks. This approach makes them an easy target for malicious hackers who leverage newly available AI models to launch attacks. The solution proposed in this paper addresses this da",
+          "id": "adjacent:307d11218662e0deeb",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Human-in-the-Loop, Telemetry-Assisted Risk Assessment for Cyber and AI Risks",
+          "url": "https://arxiv.org/abs/2612.47437"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47482v1 Announce Type: new Abstract: Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage. To counter MAS-enabled autonomous binary exploitation, we propose DefCode, a defensive strategy that injects carefully constructed code fragments before compilation to hinder autonomous vulnerability discovery and exploitation. These injections preserve normal program behavior, introduce no new true vulnerabilities, and serve as plausible but non-exploitable targets f",
+          "id": "adjacent:0f59a783dc538f0f06",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+          "url": "https://arxiv.org/abs/2612.47482"
+        }
+      ],
+      "theme": "CYBER_SECURITY"
     },
     {
       "lead_count": 28,
@@ -624,81 +710,145 @@
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46549v1 Announce Type: new Abstract: We present Tandem, a from-scratch inference system for the Comfy-Org W8A8 ConvRot quantized MiniMax-H3-Image diffusion transformer on the AMD Ryzen AI MAX+ 395 (40-CU RDNA 3.5 iGPU, 32-AIE XDNA 2 NPU, 128 GB unified memory). The 50-block DiT's four linear projections and the 50-layer pruned Qwen3-VL text encoder use int8 weights and int8 activations with 256-way Hadamard rotation and per-channel scales; attention, elementwise operations, and the VAE stay bf16 (the VAE stores fp16 weights); DiT+TE occupy 48.1 GB. We do not evaluate bf16, and quality is compared only against SGLang int8 on the sam",
-          "id": "adjacent:5be170f39f9fdf3e3d",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395",
-          "url": "https://arxiv.org/abs/2612.46549"
+          "excerpt": "arXiv:2612.47674v1 Announce Type: new Abstract: Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1, arXiv:2612.35695), this fixed boundary caused KV hit rates to drop from 70.1% to 28.7% at N=96 while sandbox RAM sat idle. We present CoPack (v0.0.2), an elastic memory and admission-control layer for single-node Linux unified-memory hosts (TP=1) req",
+          "id": "adjacent:22e50891dc93293807",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+          "url": "https://arxiv.org/abs/2612.47674"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal Boston Herald",
-          "id": "adjacent:6cc344c1990f33eeb6",
-          "published_utc": "2026-12-30T13:00:40Z",
-          "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - Boston Herald",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56YTVnZGdnRlZtOW5HYWliM1YtVVFEZzlrNjZLTS1oN0RsTWhfWUVlS3h2bVV0TGotTVdnQXpoSGp3WEV2Mi0xbi1kcjBvUmRKTEl0R3dhckprSnJHUFp5YVdNTGt0SmFHNFE?oc=5"
+          "excerpt": "arXiv:2612.47605v1 Announce Type: new Abstract: In semiconductor manufacturing, the demand for high and spatially uniform etch rates across the wafer motivates efforts to maximize the mean ion flux while minimizing its radial nonuniformity. This requires joint optimization of operating conditions and reactor geometry. However, space-filling sampling can require many costly plasma simulations, while direct solver-based optimization entails repeated simulations. In this work, the effectiveness of surrogate-assisted multiobjective optimization is investigated for capacitively coupled plasma processing, with particular emphasis on training data c",
+          "id": "adjacent:ad9050dc1368c9af30",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing",
+          "url": "https://arxiv.org/abs/2612.47605"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Investigation Ties Nvidia China Sales to Executive Relationship Limapagi",
-          "id": "adjacent:11b3b0aa389c91fd78",
-          "published_utc": "2026-12-30T11:34:12Z",
-          "title": "Investigation Ties Nvidia China Sales to Executive Relationship - Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVckVBUV9xS2REY21IdGdiQWZsSW5famx4YzhrUUlqaXlKZm9BVV9JV2VQbzJFbzh0SzY3ZzNtV05SRWoyTUdPTmhYRlZPNm0yMFp1aXZ4ZDFua2FRb2FuWE1YRG5ZOThtdm1B?oc=5"
+          "excerpt": "arXiv:2612.47288v1 Announce Type: new Abstract: We present the first release of the Parallel Power Measurement Toolkit (PPMT), a C++20 library with a C interface that measures the energy consumed by user-defined code regions of MPI applications on CPUs (through RAPL) and NVIDIA GPUs (through NVML). PPMT extends the single-process Power Measurement Toolkit (PMT) to distributed memory: it aggregates the measurements of all MPI processes along the hardware topology and reports them per process, per socket, per node and for the whole run. We characterise the instrumentation overhead and the measurement error of the CPU back-end and show that both",
+          "id": "adjacent:99f617cffb1cd57d5b",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "PPMT: A Scalable and Hardware-Aware Power Measurement Toolkit for Distributed HPC Applications",
+          "url": "https://arxiv.org/abs/2612.47288"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Why Nvidia (NASDAQ:NVDA) Slipped on the Dow: Chip Stocks Retreated Before the China Export Law Takes Effect Friday Kalkine Media",
-          "id": "adjacent:8f35127eec1ab1fa0a",
-          "published_utc": "2026-12-30T10:40:00Z",
-          "title": "Why Nvidia (NASDAQ:NVDA) Slipped on the Dow: Chip Stocks Retreated Before the China Export Law Takes Effect Friday - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRjJfb1Utc3BuRWgwN3NJRHJZeW1WZ2ZSeUtlR3liT2dYd1pncEJXWnBVM2pvS0JMVGhuLXdmUTJIUnR0Nzl1UG5SRGtzVlotdl9sYW1qX0pkdUhsbjJoMkxVbTJnTHRSbV8zM0w5c3Bfb2pBYldJUHJYRlJQRmVoRHdkeFV4RjI5eFBHSnhTVTZnOUtRRlE5bnZTOGVYMjZxeUE4UmRTN1ZEaS1KVlB6QllTcmM0RDlTS29VU1VQamY5MExJTG5ncC1oUlctOVdCRHUyaTBwWEdHb3A4VEpXWVdPVXJNOERvNlpSeUpPQ2g0cHpNVnVGZ3JUNmdWdw?oc=5"
+          "excerpt": "arXiv:2612.48625v1 Announce Type: new Abstract: How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-hour. Across rigid, soft-body, and cloth workloads on eight NVIDIA A800 GPUs, we find that tuned cloth simulation outpaces storage and that cloning parallel environments masks this bottleneck. Randomizing initial poses reduces lossless compression ratios from 7.07x to 1.13x on cloth and from 14.75x to 1.07x on a small Incremental Potential Contact (IPC) scene. Switching solvers costs 15-30 s per scene rebuild, making frequent work",
+          "id": "adjacent:734bdcdf30bd092e7e",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+          "url": "https://arxiv.org/abs/2612.48625"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Jensen Huang Political Storm Continues: Google's AI Chip Output Said to Match Nvidia Next Year as Customers Turn Away BigGo Finance",
-          "id": "adjacent:f5a74129e1eedd70a0",
-          "published_utc": "2026-12-30T01:55:00Z",
-          "title": "Jensen Huang Political Storm Continues: Google's AI Chip Output Said to Match Nvidia Next Year as Customers Turn Away - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rd0ZRQUl5TzhuX2lJSGFWUGlIS1FXaDRONzlxOXBvNFpuQWFBNzc4U0pMQ1JMV2EtSXVvWHBsQkhqNS1ReXJMQm91Vzdaamt1WDd0YXJTQzFZLTFPWjdxdUc0cm9EUUFDcFdVaGdLdWFUc0VJQ3c?oc=5"
+          "excerpt": "NVIDIA Faces Growing Financial Pressure Amid Mounting AI Market Challenges Telecom Review Asia",
+          "id": "adjacent:8fe2587e9877a35943",
+          "published_utc": "2026-12-31T05:18:57Z",
+          "title": "NVIDIA Faces Growing Financial Pressure Amid Mounting AI Market Challenges - Telecom Review Asia",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVdDNlQyUUlDRWl2aml2MzhJc2dweV94b2tCb1lwblotWFJnVk9PU1REVm9OYnFuelp4X1ZvMFIwMGZtRy1rTlQ3dXVuV0FXLVkxdGJXN3o5WkNBdUloMWc0cTZENF9xYUVuZkpqU2wxQ0NjTVcybTFLaDFHcGZGbl80eUFiYlo1cFFaQnZzYUNNU3pybmJTdWpsNjZCeTJqR0NPTWgzVnh1SW5rMkl4N0lZSXBTdDNYWXQ0eHdDS0RRdmxrVGlvUTBLUG83MjBIUHVfMg?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "“$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? TIKR.com",
-          "id": "adjacent:d0d48e2b072ac65e7d",
-          "published_utc": "2026-12-30T00:11:15Z",
-          "title": "“$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjFEWXJxQjN4aXk3b3NtcnZydG1PREMzWFNQOHNKR2x5YU1sZlpkMkZ3Rk1xV2Jub1JIamV2MmIzUE5icEFocGw2cFFUdVFxaVpTWGxxS0pmdG94MlBkWE5LZHpYTTlzZGJyWnhTY1J3eXNFR29NVHc5Q3g0Z1g1WHV2bTRnQWNQS2ZiNnJLTXFSOFdvTld6UW4wRTNuazZyRHpjRlV6ckMtVVVqeHc?oc=5"
+          "excerpt": "AMD Stock Forecast for 2026, 2027, 2028–2030 and Beyond LiteFinance",
+          "id": "adjacent:da30ecd8bba6014b50",
+          "published_utc": "2026-12-31T00:14:11Z",
+          "title": "AMD Stock Forecast for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHJoMzFPekd2UWJ5dWt1TVl5RU9DQkRZdm9FZnlvdWxnVVVHVzJNbWx6eUwtcnROSXl2MHZCdDVuUXdjbDlqZmF6SGpGc2Exck9keE5wTHAxSkN0SzVEdFBMekdFaEFyM050bGdFaGtMQ19BZ0FCT0E3VkJDYUZjLWF0UUU?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain BigGo Finance",
-          "id": "adjacent:fa435566f74eed1c3c",
-          "published_utc": "2026-12-29T18:25:00Z",
-          "title": "Taiwan's Information Technology Total Services Partners with Odin Info to Bring Okta and Gurucul Cybersecurity Product Lines into the Semiconductor Supply Chain - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2U1dTb0J0dmV4Q2dfMmc0UzA5aGVmanJQRnFCaFhUWmZvUVpCSXdFZjZxXzZISnZYRER5dVFLVnlTc3BBV3dmT3FaajAzZWJvak00SWZFenlsOFBzT1dyemVWREtLb3NDNXU2M0FQYThfWG85OGc?oc=5"
+          "excerpt": "How Broadcom Stacks Up Against Nvidia And Micron Technology Benzinga",
+          "id": "adjacent:a5bb78d879e5eba0a0",
+          "published_utc": "2026-12-30T14:30:21Z",
+          "title": "How Broadcom Stacks Up Against Nvidia And Micron Technology - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTBKQ1pJa0Y4SXlfZExfRUttR29Od1Z0aFhoTl9BcXFFV2toTjBBVmsySnhES1dGQWVpWTJBN2t2cWEzcVdGVFRVX2d1cEtscGFSblVtem5UclB4SDEzWWNESzduaHlxMFVmS1ptVHJyNmIzZU9RRmZmM3BvaW42aTREeGlCZUhYOEtkblowZ1BTUGlzSTNfVjZhOW85UWVFWnEweHlSMA?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140 AOL.ca",
-          "id": "adjacent:07cbbd6eea80300a66",
-          "published_utc": "2026-12-29T17:36:13Z",
-          "title": "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140 - AOL.ca",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42T2pXbDhCVHJfMlNSdEZwQnozV0FjYXlmTWQwS0NnYTlqYmE5eXNKTmtXZ3dUWlhuSVQ0NTlNNUxHeFZhb0xJRFRSRHQyWWc2akFKeFdxcTRxU2JicElOSzBPdTd6RXlqMmJ0VHQ2LU1ib19Kb1c5Mg?oc=5"
+          "excerpt": "AMD Shares Rebound 1% in Premarket as Chip Stocks Shake Off Export-Rule Fears BigGo Finance",
+          "id": "adjacent:1c273c25705e81cf42",
+          "published_utc": "2026-12-30T13:25:00Z",
+          "title": "AMD Shares Rebound 1% in Premarket as Chip Stocks Shake Off Export-Rule Fears - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FTklpUktGWEg4QWg2amYwc3J1Ym42aVBVeFpaMWRWalhGQlY1cVdvbjRlNV8wQlpJOC15T21FVm53Y3VGZU44d0FNVlNOVWpGeVN4THRidncxYm9FMkZJYkZJT0gwX0xBd3hLd3ZqeHR3UlV0eEE?oc=5"
         }
       ],
       "theme": "SEMICONDUCTORS"
     },
     {
-      "lead_count": 27,
+      "lead_count": 26,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45895v1 Announce Type: new Abstract: Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language mode",
-          "id": "adjacent:c07ad62878059fdb27",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
-          "url": "https://arxiv.org/abs/2612.45895"
+          "excerpt": "arXiv:2612.26328v2 Announce Type: replace Abstract: Each node of a directed cycle draws a private random label, reads the labels of its two neighbors and chooses one of two colors. We determine the minimum expected fraction of monochromatic edges over all common measurable rules. For every cycle of length at least four it is $p_*=\\frac{1}{4}-\\frac{u_T(1-u_T)^2}{16}=0.2411583850844628\\ldots$, where $r$ is the positive root of $r^3+3r=1$ and $u_T$ is the smallest positive root of $(4-6r^2)u^3-9u^2+6u-1=0$. An explicit recursive rule attains the bound. To prove optimality, we allow a payment for an omitted interval of labels. Among maximizers wi",
+          "id": "adjacent:541f795ecb24652a53",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "The exact optimum for 2-coloring cycles in one round",
+          "url": "https://arxiv.org/abs/2612.26328"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "FedNow Cross-Border Payments (Jan 4, 2027): Scope vs. Blockchain Settlement Rails Phemex",
+          "id": "adjacent:45f78bec99cb34c268",
+          "published_utc": "2026-12-31T04:09:11Z",
+          "title": "FedNow Cross-Border Payments (Jan 4, 2027): Scope vs. Blockchain Settlement Rails - Phemex",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kaDJTVTdVQnFZbUZFRmdaMFFpak5QblY3U2NLYU44bXR5eHNZdHdmWHhwUUhqZUhBQ0VQTG5ISHlvTzdsdENVemJ4UjVkTS1KLUR6czZyM1FwZTVQc19xbmxIczFxWjhsc0Y1LXJLQl9WU25LN21vc0dOeHY?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market The Block",
+          "id": "adjacent:8ba902091b33ee370b",
+          "published_utc": "2026-12-30T22:31:02Z",
+          "title": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market - The Block",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Zcash Targets January 2027 For Post-quantum Private Payments Quantum Zeitgeist",
+          "id": "adjacent:41b9cb9ae8cb0c0cc7",
+          "published_utc": "2026-12-30T22:28:52Z",
+          "title": "Zcash Targets January 2027 For Post-quantum Private Payments - Quantum Zeitgeist",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZQlNoeUdvQ0NKTUdfZEdoVDdiZ1hNTExUXzhZSXltSUlYa2txdklWMmpSbDR3YVFTWGoxSFNuVHdZX0ozOWdBYm9DamJkVTFKSE1KN3M2N2lOeWotUndBdXBLeVh2dFhPNlF6REZhdzdyNTZuZlJNcTZlWEdyZw?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Ripple USD (RLUSD) Missing From 7-Firm US Stablecoin License List Howl.Link",
+          "id": "adjacent:d7f9986be588a537f4",
+          "published_utc": "2026-12-30T22:14:38Z",
+          "title": "Ripple USD (RLUSD) Missing From 7-Firm US Stablecoin License List - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCWUNPTWlPaHlSOEJyTnptX3hxdDB3cjJuRzFUYmRpYzBRckxEZU4xc3JxY1A3S2NvSDRZ?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Zcash Targets January 2027 for Post-Quantum Private Payments The Manila Times",
+          "id": "adjacent:38d1a76f4b305537d7",
+          "published_utc": "2026-12-30T20:58:09Z",
+          "title": "Zcash Targets January 2027 for Post-Quantum Private Payments - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcG44WF9mTmk4eTg1b3d4dC1GOFdfc2JENjNhWlN2REk3RW03d2lyUFJiLWFKVkRaeDBYOHV0S1owZnVSRHZWX2VIWVM4SHpzOVNIOW5CVDBhNnlOMVNCVHJvNEZmWWFOQk84TWdxT3p0bGtFWlVjMjd3Y0x6VGFGU3RyRjc0amR6T0FVVUFVbjNWVlUyWG9vNWJkX0Fsb2ZCVmhadFZYTGt1LW03V2tqOTRVTFBYU2wtaVlRSU5BaXNOYi1Bc01ncEdtSDNkWlnSAdQBQVVfeXFMTkd0eE5IQUVLSDlxQ2RlNXV1aEJhc3pnakw0UkJqcTV5V29jS1MzNWZhbDF1Rnd3NG01aDJycW5vVjN3OW1Hd25oajhnSWpiVXFQOHpCXy1FRUNESW9iOU04Ums0R09oeVFkaHJ4akRSMXpDUEhGTUkxeWxmQy1NUXRuWWswczhxalM3Yk5HQXh5eFBCZVVQT2tLdXhkYlkxYnkwWUpzQWtmR"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Starknet’s STRK rises 23.8% after plan to move settlement to a quantum-resistant Layer 1 Crypto Briefing",
+          "id": "adjacent:856e999aad95b367b4",
+          "published_utc": "2026-12-30T20:25:54Z",
+          "title": "Starknet’s STRK rises 23.8% after plan to move settlement to a quantum-resistant Layer 1 - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6VWhOMG81aGtMcWk3aXRDZlp3X3lZelluc2dqNnN3TG84SzFlV0x0d2JDekhVVkhiZ1VhVWxSeWtMemR6blFoa3BVUDNyLW41WEROSXlmbTIyLWpaVWRCYlYwNlFfV25rU3hqRzNCQW9qV01VWHc?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "New York says new stablecoin regime meets GENIUS Act standards CoinDesk",
+          "id": "adjacent:38722c11e4e6055adc",
+          "published_utc": "2026-12-30T16:47:55Z",
+          "title": "New York says new stablecoin regime meets GENIUS Act standards - CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmJTUEYxclh6Wms3U2JNdk5CcmZoT0RPZU9wWjljTTNITjdkME5nSmVxMDYyVG91MGVoSnNyREhpd2tYOWJkeGNqQUpOSlNQTkdkMm1Oa1NqZnRNRzBnLUVqQl9aQlZvbWtDQmNWdGhrQWRFOTI1SUpGeFFiOC1WZHl5XzJYQ0U5ellPZThtTDdNNEdBZUZBd3lZSGhGOTRWdW9vekRkeHA?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Starknet proposed moving Layer 2 settlement fro... Pluang",
+          "id": "adjacent:ef9be2a1731315a7f8",
+          "published_utc": "2026-12-30T16:45:34Z",
+          "title": "Starknet proposed moving Layer 2 settlement fro... - Pluang",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUkJGdk1Cd0dZWEZpQkNQX2cyLVJpSmpQYURLdWtBbEg2T1I2eEl3dGFZRklvWHUxd2xEdEFmTWVhNGVWS3BFajZLUzlyX1RtN05iSjkwUVF4Umg4bjRlUXZsaV8zWVNtaW01MDBkMFNITVdub2dlMHBCbFFYTTNNMk92Yml1Y0tRSjFITGpzeWlZeVdDUzdHU3NqZEYxQzA?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -707,77 +857,147 @@
           "published_utc": "2026-12-30T12:00:00Z",
           "title": "Key facts: Starknet tests in 45 days; plans L1 settlement; community backs proof-of-work - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd0U0cnpMdVk4Sk1mQ2gtMU9pUXhsMlZ1MWhaZU0ydGlmQ0ptUlF6Q2FOUEdabG5YYkM0QldQRFBlVXJnTWJfQzM4Rmh2eEo5M1E1WGVITWZJdjFsRGN3VGpYTHpzRUxWdTNSV0N4YUFhWmNrem93TndIQWxyU1c3MmZHczRwdDVnSS1EclQ5Ty0wVjk2QnVvRXZ5NE9pMjlHRWQyZG5faWo0b2JERHo5V3RDWUdzdnFaNExnQmp1TzQtX1hvMlI4bXZHMVFQUnpBXy1ZcmREOVpMZVRhbU0zbw?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "South Korea's FTC Blocks Naver-Dunamu Merger as Overseas Stablecoin Payment Networks Accelerate BigGo Finance",
-          "id": "adjacent:81ef9815700b7073f8",
-          "published_utc": "2026-12-30T08:56:00Z",
-          "title": "South Korea's FTC Blocks Naver-Dunamu Merger as Overseas Stablecoin Payment Networks Accelerate - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QT3Q3UE5Xb014YXlQcUxlSU5hM3FVNGdscDVqb1pLcldUOFFTblFqLWpsR2tEZE43TEJpVHlCODdGZEdmZ0FGZkpsbjFBbXAtNWQ1MmZzaHBDN3pWUUFJamxVNDEyc2xqV0c2U1dmYTlJOVlLTGc?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Zcash Unveils Hinoki to Make Shielded Payments Quantum-Proof Altcoin Buzz",
-          "id": "adjacent:d2dffd5ec507edf3db",
-          "published_utc": "2026-12-30T08:12:41Z",
-          "title": "Zcash Unveils Hinoki to Make Shielded Payments Quantum-Proof - Altcoin Buzz",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LOG5obmV1bVRwZU1qc2VqY2h3SWVlN2FFYzcwRG9iXzdFb0xLalhjaDYtb1VpZ3VfT19Rem5XM1JmYVVyUXdJWkM3UUdlZGxIaDBCc2JDaUlkNTVEMXFVdFNGaWxNaHE5bnBmZG43SzZBSUJ0aXFubU9n?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "China Merchants Bank Joins Ant’s 24/7 Settlement Network The Defiant",
-          "id": "adjacent:e3ebe5510765370de4",
-          "published_utc": "2026-12-30T07:23:38Z",
-          "title": "China Merchants Bank Joins Ant’s 24/7 Settlement Network - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRGgxWEZ5Nkdkd3pKR2dOdDdSck8tQzNHYXNhUUg0b194eVRuRWFkTllJOTNvRU1fMHhBclhtYnhoZ1ozZk93Uml3M2ZhZjY1NXExNS13ZEpfRU85MnBFOHV5M3BFZGNsendqbUJlMnZIT0k1OWZVTG1ubVFmaGFLaTkxelZTdE05cGt5SjcwN3ZUc3VSZTYxMzZJdDdXM3EtNUhnaVVqU0NMZw?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Japan Enables Bitcoin Payments as Korea's Merger Review Drags On 조선일보",
-          "id": "adjacent:37431c4fd62b99e200",
-          "published_utc": "2026-12-30T05:16:38Z",
-          "title": "Japan Enables Bitcoin Payments as Korea's Merger Review Drags On - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnJNUEdzcWRqWE5iOGJtUGhMdW9Sa2psM3BGZFVzUXB2dDBndjNVWE1INXc1Nk9GV29ITmhUcXJDRjJ1WURia0cyZV9oRjZFR3Naa1cwWkJEdlFjUzdPZnJfX2Q5eVV6VFRERUZuY2ttdFZOMmV4Znd4RDRlald3RWh4czgyUVVM?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Why 2027 Will Expose the Importance of Payments’ Invisible Layers By PYMNTS | December 29, 2026 | Listen to Article Listen Highlights Layered security is a competitive advantage. Independent protections give established payment networks greater resilience against emerging threats. New payment rails inherit old risks. AI agents, digital wallets and stablecoins create fresh demand for established risk management capabilities. Cheaper payments don’t guarantee lower costs. Fraud, resilience and customer trust could determine which payment ecosystems win in 2027. The more innovation removes friction from payments, the more valuable the infrastruct",
-          "id": "adjacent:2a57939f5a446fceb3",
-          "published_utc": "2026-12-30T03:45:00Z",
-          "title": "PYMNTS | Why 2027 Will Expose Importance of Payment Invisible Layers",
-          "url": "https://www.pymnts.com/news/payments-innovation/2026/why-2027-will-expose-the-importance-of-payments-invisible-layers/"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "The Case for Accepting Stablecoin Payments May Be Getting Stronger Asbury Park Press",
-          "id": "adjacent:d56094a010bdcea99f",
-          "published_utc": "2026-12-29T22:10:00Z",
-          "title": "The Case for Accepting Stablecoin Payments May Be Getting Stronger - Asbury Park Press",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQenpLaTJGTkYzaVRlWjBkZUNKbTFGMHFSeDhiUk12aGhPY2dTa0hsajltWGF3a1piRmRwdDREV1k2R3VqeHBzcGItWVpmaVAtd29nYUdmUFY0dnM0aE5pQTk4N01HRHFNbnNXZzY0NTB3cnFjRmhGMVQyYWQxVVE4YzNiWW1rVEx1azJGSVVtVEpDQU5vWXJUNlg1Z2UxZlgwdEJzN0pyV2pVOWFLOTl1bW5LSEhFYkx2RkFhV2NMWUMzUEItMjAwbE02ZWhGWXE1N3p2Z1dqVHhEMW1D?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "What 2027 holds for payments: Marqeta's predictions Marqeta",
-          "id": "adjacent:575f695ff031b8bce7",
-          "published_utc": "2026-12-29T21:01:17Z",
-          "title": "What 2027 holds for payments: Marqeta's predictions - Marqeta",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEdoalhCTWMzbUFiQUpEdXdlUFF0S3B0QzBVeXRZV25xVkx3dDNMVzVvMi00emVjZGdLQXJxeWlMdDJzMjljSEtOQUF6dk5xUEpOWkl5aE1SU1ZDSklKNXJING1SejZPblRDSUZyTUk0Sk1ZYzJlaHhZdEMzSDBISWdaZw?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "AI Agents Made 68 Million Crypto Payments Worth Pennies Forbes",
-          "id": "adjacent:24ed2c429ca805b77b",
-          "published_utc": "2026-12-29T18:41:45Z",
-          "title": "AI Agents Made 68 Million Crypto Payments Worth Pennies - Forbes",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWp3UWZCSUxwM1NCdnZVbXlaM1Z2VE5ZTVV0WHlSZ2RqVklrckpUWVRXVzlSWndWanJhUENfZEN6VGxWeTI1YzdWaUVnclE2Q3RCbjl2c2ZiLXlWWExjWmZ4MUxiXzVoaHlJRDVTVWh4eXBIQnFXeXZGS1U2ZmdkZVVOQXpLM0lULThTaVNvU1BmaVVOckQ1bUcwb2MtWVBDblBYRnRzYk5va19IOVhSX3RRMA?oc=5"
         }
       ],
       "theme": "PAYMENTS"
     },
     {
-      "lead_count": 22,
+      "lead_count": 24,
       "sample": [
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47288v1 Announce Type: new Abstract: We present the first release of the Parallel Power Measurement Toolkit (PPMT), a C++20 library with a C interface that measures the energy consumed by user-defined code regions of MPI applications on CPUs (through RAPL) and NVIDIA GPUs (through NVML). PPMT extends the single-process Power Measurement Toolkit (PMT) to distributed memory: it aggregates the measurements of all MPI processes along the hardware topology and reports them per process, per socket, per node and for the whole run. We characterise the instrumentation overhead and the measurement error of the CPU back-end and show that both",
+          "id": "adjacent:99f617cffb1cd57d5b",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "PPMT: A Scalable and Hardware-Aware Power Measurement Toolkit for Distributed HPC Applications",
+          "url": "https://arxiv.org/abs/2612.47288"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47982v1 Announce Type: new Abstract: Digitalisation of energy systems has become a matter of statutory obligation as much as of commercial strategy. European Union law sets binding 2030 targets for renewable penetration and energy efficiency, requires interoperable access to machine-generated data, assigns a smart-readiness rating to buildings, and classifies artificial-intelligence components of electricity, gas and heating infrastructure as high-risk. The investment case for the enabling layer of digital twins, data platforms and machine-learning pipelines nevertheless remains weakly articulated, because conventional return-on-in",
+          "id": "adjacent:17fdd904283aa08664",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Return on Technology: A TOGAF-Aligned Reference Architecture for AI-Enabled Digital Twins and Green Energy-as-a-Service",
+          "url": "https://arxiv.org/abs/2612.47982"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47369v1 Announce Type: new Abstract: We study the conical intersections (CIs) of the water molecule with variational quantum algorithms (VQAs), in a CAS(8,6)/6-31G** model mapped to 12 qubits and with noiseless statevector simulations. A small energy gap is not enough to prove a CI. We therefore write the properties of a two-state CI as eleven conditions, and we apply them to every candidate found in a classical SA-CASSCF scan of the three internal coordinates. Five points among eight are accepted. They are the two known intersections between the ground state and the second excited state at the linear H--O--H and O--H--H arrangemen",
+          "id": "adjacent:61b6cbefdeace54172",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Characterizing Conical Intersections in Water Beyond Energy Gaps with Quantum Algorithms",
+          "url": "https://arxiv.org/abs/2612.47369"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47472v1 Announce Type: new Abstract: We study perturbation theory in Witten's supersymmetric quantum mechanics. Inspired by Kolmogorov--Arnold--Moser theory, we use Hamiltonian twists to construct a superconvergent perturbation series. Each twist modifies the superpotential, uses only the ground state of the current reference Hamiltonian, and improves both the energy and the wave function; the order of accuracy doubles at every step. The resulting iteration is a form of the Riccati--Newton method used in the nonlinearization procedure. We ask what a finite number of twists has actually summed. A diagrammatic rule identifies which t",
+          "id": "adjacent:d0ee524bc50dac2751",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Superconvergent Supersymmetric Quantum Mechanics: Hamiltonian Twists, Finite Orders and Analytic Continuation",
+          "url": "https://arxiv.org/abs/2612.47472"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47783v1 Announce Type: new Abstract: Markovian open quantum dynamics govern processes across quantum optics, condensed-matter physics, chemistry, and biology, from radiative decay and spin transport to energy transfer in photosynthetic complexes. Accurate simulation of these dynamics remains a central computational challenge in quantum science. We develop LINSIC, a quantum algorithm for estimating observable expectation values in states evolved under time-independent Lindblad dynamics. The algorithm uses a collision-model construction that needs only a single reusable ancilla qubit. At a fixed evolution time, observable expectation",
+          "id": "adjacent:2f1d4c72180cee3afa",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Practical Lindbladian simulation via interpolated collision models",
+          "url": "https://arxiv.org/abs/2612.47783"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47737v1 Announce Type: new Abstract: Accurate wind power forecasting is essential for improving the efficiency, reliability, and stability of modern power grids, enabling better scheduling, load balancing, and renewable energy integration. However, existing deep learning models face critical challenges in practical deployment: (1) underutilization of spatial dependencies among turbines, (2) difficulty in modeling non-stationary temporal dynamics, and (3) high computational cost, which limits use in remote or resource-constrained wind farms. To address these issues, we propose DSTA-Net, a lightweight and efficient deep learning fram",
+          "id": "adjacent:abbaff29b2d88a9f7e",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network",
+          "url": "https://arxiv.org/abs/2612.47737"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.48300v1 Announce Type: new Abstract: Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer's MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received sma",
+          "id": "adjacent:6f1eedc61f22b6f69d",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence",
+          "url": "https://arxiv.org/abs/2612.48300"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Bitcoin mining data centre will also heat water piped to guests at Tofino oceanfront resort KelownaNow",
+          "id": "adjacent:666f12de0225cf3d43",
+          "published_utc": "2026-12-30T22:00:00Z",
+          "title": "Bitcoin mining data centre will also heat water piped to guests at Tofino oceanfront resort - KelownaNow",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMF8waW9BbmZLV1NyVzJYdW1VR29hMENsd0NBT0dPVjJYRG1OYTM1Zk5pSVBDWlZvRGVvMVVjcFlUd25lejFNMnh5X3dlb1I3OGFiOFU4RVNOaXVBWkx6dFdYSndTOGo4MUVmU3hwblVZdjlKM0dlZExLaWNXM0x4U2JBRHhPUzBTNnJFN21oa2c1bWgtM296MkYzenlkQmtsNUdnSmI5N1V1dXA4MHBSbEJ0U1VZbzhhQ0MydTVSRHozMkpSY01z?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "China’s Bitcoin Mining Crackdown and the Global Battle for Computing Power https://debuglies.com",
+          "id": "adjacent:2a14bf41fdaa60349e",
+          "published_utc": "2026-12-30T21:49:11Z",
+          "title": "China’s Bitcoin Mining Crackdown and the Global Battle for Computing Power - https://debuglies.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTE43RS1ZVWw5T1VyV2tkWjlZNm9uV2VfXzRJUnpqS0pMVFJTMjlCcDZTeUhqWG51ODRrenEwLWF0SlJqcFpwdnE2MUlsRHcxYm5wLXQyLUVpeTdXcktEV2lsTThvX0NKcy1YUkNUWVlBLWFPUS1GYk9aWG5HZnRBc3dWNEFLUU9PRnBLZ2ZwOF9hc0ZqVGMwM3RBNHRfQVlsUlI0X3Z2SHh1cGc?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Conor Grogan Links 21,000 More BTC to Satoshi in New Mining Analysis Bitcoin Foundation",
+          "id": "adjacent:742a7501bb2c999e0b",
+          "published_utc": "2026-12-30T17:19:34Z",
+          "title": "Conor Grogan Links 21,000 More BTC to Satoshi in New Mining Analysis - Bitcoin Foundation",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEhhZ0tvekwtRHlDOVRwUWQzUkZUdThSZ2tFc0hLQng0T2NDUG0wX1VsWUUwdHNMRHpPUE9PbnljbHAtNzc3VVBqMmk2UGJ5aURvNGI1cGxKT2lBOHFiZDdmbHVkSGp6S0cxdU9RNUNBcy1Kc0JSQ1Y2QlVGMGlpMlBNR0dmWVRfX3RLb040NUtqOUk3S2pJdU9BUzEzeXNmLTN6aDN3dnRYOGZEeGxzS2V3?oc=5"
+        }
+      ],
+      "theme": "ENERGY_MINING"
+    },
+    {
+      "lead_count": 16,
+      "sample": [
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "### Impact When `permessage-deflate` is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other connections and the process. ### Proof of concept ```js // server.mjs import assert from 'node:assert'; import http from 'node:http'; import process from 'node:process'; import { WebSocketServer } from 'ws'; const maxPayl",
+          "id": "adjacent:d32d310674be66d462",
+          "published_utc": "2026-12-31T00:23:09Z",
+          "title": "ws: DoS via unaborted decompression after payload limit exceeded",
+          "url": "https://github.com/advisories/GHSA-8862-65x6-997w"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.48596v1 Announce Type: cross Abstract: Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up. We present TokenArb, a training-free serving system that raises the intelligence per dollar by offloading part of the frontier model's decode to small-model deployments with asymmetric test-time scaling. Th",
+          "id": "adjacent:ecd5e88c3c92730aff",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+          "url": "https://arxiv.org/abs/2612.48596"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Cryptocurrency Volatility Reflects Liquidity, Regulation and Risk Appetite kalkine.co.uk",
+          "id": "adjacent:3478dc7eb799375fa0",
+          "published_utc": "2026-12-31T04:18:00Z",
+          "title": "Cryptocurrency Volatility Reflects Liquidity, Regulation and Risk Appetite - kalkine.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlR2ZG9nOVRpNDJFbXVPeHBmMzlweFJ1eTJPU3R5Qlc4N180S1VvT2xNVjZRTDBwa3ZWbml5c2NnYW1MTnVjdmpKekFCanl0blctbG1SZGRaWXpCQVJuWWYyTTVhb1M0QXF4OHl3TmkyMU9hbXYtbGNOclZqZWNHenB0OUdqQmIybGN2UUxEX2NqNDFSYlRjVm1HcDJ4LWtPbllGRkFJQ2NEMlk3RmlFWlY1VUM?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Ripple USD (RLUSD) Missing From 7-Firm US Stablecoin License List Howl.Link",
+          "id": "adjacent:d7f9986be588a537f4",
+          "published_utc": "2026-12-30T22:14:38Z",
+          "title": "Ripple USD (RLUSD) Missing From 7-Firm US Stablecoin License List - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCWUNPTWlPaHlSOEJyTnptX3hxdDB3cjJuRzFUYmRpYzBRckxEZU4xc3JxY1A3S2NvSDRZ?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Fed minutes: Some see restrictive policy for 2% inflation risking labor market Crypto Briefing",
+          "id": "adjacent:88e62bcf3cf253275e",
+          "published_utc": "2026-12-30T19:07:14Z",
+          "title": "Fed minutes: Some see restrictive policy for 2% inflation risking labor market - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzV1ZlJkeF9nNGZJUkN6eHVIZnZnb3FsNlF0dkN1YllSeUdKZEVkNTBlZjlaQUdHQUc4MVAxV2RWbERSWEJ6SjVYR2dtdUFpZWZOeG9LQnJRM1djNzhHME9oTzRycEtEYmYzdDFxOVNZTVIyekJCVkRMZDBrWjEyRm5PdDI4LUhUWnJCZmlhcERIanFxbzJZa2lpNndFX2xXWWtrcXNsWQ?oc=5"
+        },
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "Are China Memory Jitters Why Micron Technology (NASDAQ:MU) Slumped 4.5% to 712.35 USD? Kalkine",
+          "id": "adjacent:9f44723bfbbc85c1b0",
+          "published_utc": "2026-12-30T16:25:00Z",
+          "title": "Are China Memory Jitters Why Micron Technology (NASDAQ:MU) Slumped 4.5% to 712.35 USD? - Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWFNSzl5TEJDWjMzdTJwamhqUzRmRmJzMWcwQzYwZmZqTVpwWVYwblB6cDEwRXI3Vm1LVk9LUTNCc19EanFQMlh2VFhrTXl1bkJ0VUh4bk83cVBDVEk3Nk9kTUxjMGZSems3d2VxOGxCc0Joa1d5MzdIZ0lMLVhheUxlYThZU3QyUWxVXzZEbk1taHJDQUNTX2NoR2l2U1JKaVNadXhJV2pQQlh0UVotNWVzS1RkbjB6RVE?oc=5"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "Gold Slips Below $3,550 as Hawkish Fed Bets Test Year-End Liquidity BigGo Finance",
@@ -788,51 +1008,11 @@
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "A billion-dollar cybersecurity business takes shape at Infosys Livemint",
-          "id": "adjacent:477c20603952be3f1f",
-          "published_utc": "2026-12-30T13:16:50Z",
-          "title": "A billion-dollar cybersecurity business takes shape at Infosys - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZDgwNEUxem5IOExQbWdtZ1FqbndYTHg5djk5MW0tQW85NE1WTkRqeHhQelZnb09EbTNGTllwSzBGYXc0V1NtWHNUN3NNVEFLSnVYeUllZUJ6UnU2OWJlbDgySm9Ca1k3MnhHcFpkMkV0azJXb1YwWmpzTU92ZHdiUlZpdk1RTUJMYnY4ck9BSjNRVW9IRXVSODBTMS1MODVGbEZCcWFZRFU0MFhPelNiQjFoT0xlMFNVSlZRNVJzdTNhVWl0NmJoUkhlYjjSAdIBQVVfeXFMT0ZYR2RqVjhETzhHWURoaEs4dXFKRmhCeVpGRGx1cEh6aGE5UXpreExxQkt0THUyNm9Gd2tIa3d1VmlydlZzNF9CSUtzN3NUQ0xoSDNMQkVsYUk0NjlWNmhBWkxTak02WGxyMXZuQldRczNNMWtCQ2JrX1hwSktqSEx5eWFjNkFxNkpuN2tvcldXbHE1NHdZLWhncnE0V1FhYVdES1YwdTlvSXpvT"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "US Dollar Hits 2025 High, Leads BofA Crowded Trade List KuCoin",
-          "id": "adjacent:001ef07d83c33255a9",
-          "published_utc": "2026-12-30T12:40:25Z",
-          "title": "US Dollar Hits 2025 High, Leads BofA Crowded Trade List - KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb25ndFhtOE5OSEw3aDc0eDZMWGVhekZ5SXdROVhNQk9ubWZSbmFfZDZDV3BISXBLMEwwbk40R1dZY3VkUm11YUFPOWloQzZaSW1tOHF1aHRCY2Vmc2R0dnp1T3NvUTJCS3ZyZTd6MGsySFdpLXVlaExMdlE0MFlycWFlUDNBMFpmOExhdFphdDA3Zw?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "KiiChain price today, KII to USD live price, marketcap and chart CoinMarketCap",
-          "id": "adjacent:9a4aabb47934e679a9",
-          "published_utc": "2026-12-30T10:30:58Z",
-          "title": "KiiChain price today, KII to USD live price, marketcap and chart - CoinMarketCap",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TRVNmemluY3UxQU93eG5Iem9qWnFUVmZPTHdFZ0wyRDZFWEYwOTBSX3huMEh3VUc3bTRPUDBldGpUWEh0UjRFdFRwZVBQbTlHTnZwZ3Z4RGZqUQ?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "o1.exchange price today, O to USD live price, marketcap and chart CoinMarketCap",
-          "id": "adjacent:4fd1250e7e9bf4aadd",
-          "published_utc": "2026-12-30T08:00:46Z",
-          "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIVEJ4V3oyZ3FWczlDSTFWSWotYzhDUm56U2drX084TTVPODNGQ3dTdVdJemdDVEF3aVJsVC1FQV9BMmliQkRYN29GV2dTbjFRUl9aWnFoRXl5UHZyR2c?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Stable price today, STABLE to USD live price, marketcap and chart CoinMarketCap",
-          "id": "adjacent:9659ae29d3af7e3270",
-          "published_utc": "2026-12-30T05:32:39Z",
-          "title": "Stable price today, STABLE to USD live price, marketcap and chart - CoinMarketCap",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SUVRtU3Z5dVZsNURDbl8tLWo2b0oxTUE0VVQyZ1U5di1jMkNrY19PMGhjbVdSX3RuZlJvNk5EV3BCWklTOVlyOC0zM3dYTGNyQkt2cktFcw?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "TermMax price today, TMX to USD live price, marketcap and chart CoinMarketCap",
-          "id": "adjacent:cfd2a89c9598617901",
-          "published_utc": "2026-12-30T04:49:45Z",
-          "title": "TermMax price today, TMX to USD live price, marketcap and chart - CoinMarketCap",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSnNKZTYxTmNyVkQwZ3lkTUhkWFpBSEQwYm50emhUN2ZSbkczVlpQU01GXzBRODVfMmZwM3hwazZzcnRGTUhsTHNtQm5OQUlKMDBFWFpXc1I?oc=5"
+          "excerpt": "Venezuela’s bolívar falls 68.6% against the US dollar in 2026 Crypto Briefing",
+          "id": "adjacent:5ea579d76f33f72735",
+          "published_utc": "2026-12-30T11:38:24Z",
+          "title": "Venezuela’s bolívar falls 68.6% against the US dollar in 2026 - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdVdFVDQzUWxvWDdod2ZMUWt5ckRSYm85Z1RrYmZoTlhZYV8zQUdESG1ZTHhIVTVSNWM4Q295b3hvcDNvY0ZSNWt0c2Y1WG9RSUJ0TTZmd1BTbUVNeXFqeWpOdmJBS2ZFSlRhb2cwWmRGYlpfbEE?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -844,253 +1024,159 @@
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Year-end overseas markets: Selling everything but the U.S. dollar? Market focus shifts to the Fed's December meeting minutes. 富途牛牛",
-          "id": "adjacent:2f37034a8f0d3cb083",
-          "published_utc": "2026-12-30T03:00:27Z",
-          "title": "Year-end overseas markets: Selling everything but the U.S. dollar? Market focus shifts to the Fed's December meeting minutes. - 富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVmpoYlRTM2p3V1VhUGt2OXlJRGVzRUxQc25mZTRrT1pqRDdjVC1XNmRvWHdFMmxjeHdQekhkR1VndEc5YzNEMnVGajVRcklyOHhiSndMVGRuemM4djZGR3JMSUx3MzJkTnV4LWxVbFE1OHhfMlpINXRCZkd6SFhmZ1lOUHdtNGZ6TTl6LVItY1VKZklxcExlQmpKdXAxUEFxT2dmR0llMFU?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Bitcoin Hovers Near $48,000 as Treasury Yields and Regulatory Fears Fuel Extreme Fear Businesskorea",
-          "id": "adjacent:9fa3df352f82e46a69",
-          "published_utc": "2026-12-30T00:50:02Z",
-          "title": "Bitcoin Hovers Near $48,000 as Treasury Yields and Regulatory Fears Fuel Extreme Fear - Businesskorea",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xUFhzTFJIeVhiOXhvWEZwV3Y5N1I3c3RKVllWdm84bmk5cmhYNHFwZVhpclVEQjNzMXlxcHFSbDJQU0prM3JzQ1JfRHdaTkZJVHNQQUZmT3oyTmZMcUdLam9aYkx1VmdVSkdsMFE4YTVISElP?oc=5"
+          "excerpt": "Overseas Markets at Year-End: Sell Everything, Buy Only the Dollar? WEEX",
+          "id": "adjacent:bd71f230ca9fc17213",
+          "published_utc": "2026-12-30T03:27:58Z",
+          "title": "Overseas Markets at Year-End: Sell Everything, Buy Only the Dollar? - WEEX",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemdhclY1WlNuRjU2Y1RMVm4wajRJZjFOQV9DTVhjWnZxaTZMeVh0cG9FOU4wcVh4MFRyRzl2RXRRSGhZN2ZUQV95RXNOOE11QTdrLWY4Unp4VVZXaXU2YjRGd1RsdmpUNVRfT1lKNVNzNzNfTTc5SVg2UnYtaDRpRG5RX1dtemVlZzg2bk1DRzc4Y3FYVU1xb1ozN0tBQWJnMFpJa2tJM3hFSzRrT0Y3QXFreG5IemgwRmFVZ2hLWQ?oc=5"
         }
       ],
       "theme": "MACRO_LIQUIDITY"
     },
     {
-      "lead_count": 21,
+      "lead_count": 14,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "# ⚠️ Security: CVE-2026-98432 (Linux kernel) [CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432) is a use-after-free in the Linux kernel's IPv4 TCP stack. It is not specific to MPTCP, but the [demonstrated remote exploit](https://www.openwall.com/lists/oss-security/2026/10/30/1) requires an MPTCP listener, which Go 1.24+ enables by default. **This release disables MPTCP listeners in lnd by default**, which closes the demonstrated exploit path through lnd. It is a mitigation, not a fix: the kernel patc",
-          "id": "adjacent:9705ba6d58655a3fbb",
-          "published_utc": "2026-10-30T23:21:55Z",
-          "title": "lnd v0.21.6-beta",
-          "url": "https://github.com/lightningnetwork/lnd/releases/tag/v0.21.6-beta"
+          "excerpt": "arXiv:2612.48150v1 Announce Type: new Abstract: Information-Theoretically Private Federated Submodel Learning (IT-PFSL) conceals clients' submodel access patterns from each server, but the same symmetry that enables this privacy also amplifies Byzantine damage because one malicious upload can contaminate many submodels in a single round. The rollback-only passive baseline recovers prior states but does not remove adversarial clients; in the storage-constrained stress setting, it also loses the required clean anchor and terminates before reaching the retained-update target. Motivated by these protocol-level failures, we develop active and hybr",
+          "id": "adjacent:471e3950ca0f40cd16",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Passive, Active, and Hybrid Mechanisms against Adversarial Clients in Information-Theoretically Private Federated Submodel Learning",
+          "url": "https://arxiv.org/abs/2612.48150"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "# ⚠️ Security: CVE-2026-98432 (Linux kernel) [CVE-2026-98432](https://nvd.nist.gov/vuln/detail/CVE-2026-98432) is a use-after-free in the Linux kernel's IPv4 TCP stack. It is not specific to MPTCP, but the [demonstrated remote exploit](https://www.openwall.com/lists/oss-security/2026/10/30/1) requires an MPTCP listener, which Go 1.24+ enables by default. **This release disables MPTCP listeners in lnd by default**, which closes the demonstrated exploit path through lnd. It is a mitigation, not a fix: the kernel patc",
-          "id": "adjacent:8d0b8a3884f52572ab",
-          "published_utc": "2026-10-30T22:37:06Z",
-          "title": "lnd v0.20.7-beta",
-          "url": "https://github.com/lightningnetwork/lnd/releases/tag/v0.20.7-beta"
+          "excerpt": "arXiv:2612.48374v1 Announce Type: new Abstract: As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driv",
+          "id": "adjacent:5a017fcd6fbbdc8233",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+          "url": "https://arxiv.org/abs/2612.48374"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45890v1 Announce Type: new Abstract: Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Here we present SQUID, a generative model of protein-bound ligands conditioned on quantum-mechanical electrostatic potential (ESP) fields computed at the GFN2-xTB level on surface point clouds. SQUID uses three ESP channels: ligand, pocket, and the interaction residual from their combination. Each can be supplied or withheld, letting one model perform ligand- and structure-based scaffold hopping and de novo design. We train atomistic (SQUID-A) and fragment-wise (SQUID-F)",
-          "id": "adjacent:f6820b6a3e67af4549",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
-          "url": "https://arxiv.org/abs/2612.45890"
+          "excerpt": "arXiv:2608.15660v2 Announce Type: replace Abstract: Federated learning (FL) enables privacy-preserving distributed model training but faces challenges from heterogeneous model architectures and limited communication resources at the network edge. Federated knowledge distillation (FedKD) alleviates model heterogeneity by combining prototype-wise parameter aggregation and knowledge transfer across heterogeneous models. However, transmitting gradients still introduces considerable communication overhead, while existing compression approaches typically apply a uniform strategy across clients and ignore the diverse computation overheads for differ",
+          "id": "adjacent:3b0e598aefba2873dd",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Adaptive Heterogeneous Compression for Resource-Efficient Federated Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2608.15660"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45406v1 Announce Type: new Abstract: Standard approaches to detecting Gaussian entanglement exploit second-moment EPR-type correlations of phase-space variables via local, variance-based uncertainty relations. We extend these concepts to non-Gaussian states, specifically targeting Gottesman-Kitaev-Preskill (GKP) states. Starting from higher-moment uncertainty relations for characteristic functions, we develop a mathematical framework yielding a general family of state-optimizable entanglement witnesses. By construction, these witnesses are never triggered by Gaussian entanglement, regardless of its strength. Moreover, our optimized",
-          "id": "adjacent:eac30d646d8426afef",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Detecting bound and unbound entanglement in GKP states",
-          "url": "https://arxiv.org/abs/2612.45406"
+          "excerpt": "arXiv:2612.47826v1 Announce Type: new Abstract: Federated learning (FL) enables clients to train a shared model without sharing their data: clients send their local updates to a server, which aggregates them into a global update. However, these updates can still leak training data through inference attacks, which motivates differential privacy (DP). Since the server cannot inspect client data, a malicious client can poison its own data so that its local model classifies inputs carrying a trigger as an attacker-chosen label while behaving normally on clean inputs. Its local update then carries this backdoor into the global update. Two views de",
+          "id": "adjacent:8e90814bcdff75eec6",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+          "url": "https://arxiv.org/abs/2612.47826"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46833v1 Announce Type: new Abstract: Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public safety. The current contribution studies how such political cycles affect AI safety research. In particular, we exploit a U.S. policy change in January 2025 as a natural experiment. We draw on a newly",
-          "id": "adjacent:4615c5a304e70f1486",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Political Cycles in AI Safety Research",
-          "url": "https://arxiv.org/abs/2612.46833"
+          "excerpt": "arXiv:2612.47714v1 Announce Type: new Abstract: Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing",
+          "id": "adjacent:c8a74ee3ca9e272e70",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+          "url": "https://arxiv.org/abs/2612.47714"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Bittensor to restart chain after RISC Zero bug led to 230,000 TAO exploit Crypto Briefing",
-          "id": "adjacent:e92ee6208e16d02393",
-          "published_utc": "2026-12-30T12:51:33Z",
-          "title": "Bittensor to restart chain after RISC Zero bug led to 230,000 TAO exploit - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oRHlvdVJLQXRlSDl0WUgzM2RMemNyVjlmeUMzMHRFVXlOOUhuNEkzT2pOTUlRUlQzeENUYW5CSmNmTXl0SFZIeGlaV1RpeVhDVEhEYUt6dDhwV0dOZzNhZk9rN3hQdndCM2VEcUVqa2JhaEE?oc=5"
+          "excerpt": "arXiv:2612.48084v1 Announce Type: new Abstract: Sensitive tabular records, such as clinical, financial, or census data, are valuable for research but often cannot be shared. Synthetic data is an alternative, and differential privacy (DP) limits the influence that any single record can have. We present SAGE, a configurable pipeline that turns small language models (SLMs) into tabular data synthesizers with optional DP, designed to keep the generated records valid even under the noise of DP training. SAGE serializes each record as a JSON object inside the chat template of an instruction-tuned SLM, fine-tunes it with low-rank adapters (LoRA), op",
+          "id": "adjacent:82cb7a52a3f567ebb7",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+          "url": "https://arxiv.org/abs/2612.48084"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Linux glibc Vulnerability: AI Agents Find Old Flaw KarloBag.eu",
-          "id": "adjacent:ab831f3c6e9e83216d",
-          "published_utc": "2026-12-30T10:32:42Z",
-          "title": "Linux glibc Vulnerability: AI Agents Find Old Flaw - KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU1BxeWxIcHhqekVNNzlqVW9XdlBjQm1POUFpaFRITW9BcDF4akE4WS1LZjZXcGNJcGQ4d0ppR0QtZkk5aXUwZER3bGhNX0FHdzdxcnVsZVhxbmRGNHJSa0NlV1laeWVIVW1rTmptYnRmbHVELTNnWUxfTjljMU1VR0pIU2lDWDh4UWpxcl8wZVB5VWlXWkpEYzViZlpsUFpUM3c2M3MwX0pPYldMYUtBR0VKZ21PUG9DSTFaRVVn?oc=5"
+          "excerpt": "arXiv:2612.47658v1 Announce Type: new Abstract: Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data. Cryptographic validity, however, is not population validity. A private model may have been selected after inspecting the hidden test set, and a correctly evaluated dataset may not be an authentic sample from the claimed deployment distribution. We give a source- and selection-aware characterization of zero-knowledge probably approximately correct (ZK-PAC) auditing. Its central quantity is the selection-transfer risk: the worst probability that an allowed sample-dependent private wi",
+          "id": "adjacent:90620dbd7937162f6a",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation",
+          "url": "https://arxiv.org/abs/2612.47658"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password CyberSecurityNews",
-          "id": "adjacent:5c14e5e2523940511f",
-          "published_utc": "2026-12-30T10:31:56Z",
-          "title": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password - CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0VUpsVVR0N2kteUg1UTV2Qm1EMTF4ZE9BSTg4TjhxM3NjX01ITFR0Z01rRmNRaGdhdnlDMkZTZG5kRFZGN0lkbVY2NmxVblhTR1pDMGczQl9UUE9NOFRMTnBpb2RGbzJBU2g00gFwQVVfeXFMTTVHb0QtUGtYcWJPVVZTc3ItajJYWjBBYkcyanhzNlV1RzVLa3Q5R3I3V0xVbEZXWHhKRVJSbUFpaU5ZVTdPdm1pVXFRWU1NUm9rWlZUZ3Y5UlRLTjdBaXhIYXpPc0VPOEVJcmN0NkNyMg?oc=5"
+          "excerpt": "arXiv:2612.47906v1 Announce Type: new Abstract: Federated learning (FL) keeps raw data on user devices, but non-IID data bias the global classifier toward common classes. Because large language models (LLMs) can read neural network weights as text, a server operator could repair this bias without training: an LLM reads the global output layer, estimates the class prior, and the server adjusts the logits. We show that this convenience is also a privacy risk. Applied to a single device update, the same inference recovers the private label distribution of that device. We evaluate both uses under a blinded, information-matched protocol in which L",
+          "id": "adjacent:809584dfd7c6600b54",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+          "url": "https://arxiv.org/abs/2612.47906"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Google Gemini breach sends Cybersecurity stocks higher The Financial Express",
-          "id": "adjacent:f631fc5b1ee0ab8a44",
-          "published_utc": "2026-12-30T03:16:58Z",
-          "title": "Google Gemini breach sends Cybersecurity stocks higher - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVROVkFsemVBMnJwaGlaWVVPbzdJTGlaMnJEUjlqZ2RRbEwyZ1VMblkyazYwWTNMcko3Y1BHLTQyVVBsdzJ5TnFLck1fNEtQc216T3Z4R05lc3JBb1BRUTd4TW9jQ2JvcGZjUTUxX0lWa3EyTHhRdEFtQzFEdnRVRTE2cmotWmV2eGhYeXZiOWlGWFJWOTRmUHpob2RVbC00UHFRZ3UwSGk1cUVvS2dzazRFOHhNZEV4OEHSAcABQVVfeXFMTXBuakktNFZFOXkyUmJ2RXJKSGlhaE5QRzN3cVVBM1hVY25yelpObThOblpXcXdkcHVSM2hGRkhqclBRYWhLdWdaRjk4TjdhcUQweFZyR2Z5cEczbXlMQ3N1UTdBeERldVc2WWwwS2J3ODRQTVFrNEhqLWdCdU14bVFUVDhLWkstWVp0LU1xRFgxUHRnWDYzblhLckw5WnZ1YjBvS3B6b3ZYbmVrVzFzbXFGUjhiM3cwbE5HUXp0Q"
+          "excerpt": "Zcash Co-founder Says Privacy Proofs Will Be Made Post-quantum Within Weeks Briefs Finance",
+          "id": "adjacent:19780debe88ad8f38e",
+          "published_utc": "2026-12-30T20:15:00Z",
+          "title": "Zcash Co-founder Says Privacy Proofs Will Be Made Post-quantum Within Weeks - Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3BZM0RpSnh2MEU1YUZqSkZyME1pZmNzX0NCWjhQTmpYOG9hdDNLQkRUUzRLbXU2ZEVuellaRWFZbWFvczkxNDhBWk52NGJnMVdjOHZtelhYN0RkZEJkUzBfZUNKSmg3NFA4LXc1NEdsWmU4dmxPazYzSVhXUHliZU4yWmxMV0M2ZnJDRk0zdnJMdw?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
-          "id": "adjacent:9dbc131a7b15e9fbf1",
-          "published_utc": "2026-12-29T22:13:28Z",
-          "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+          "excerpt": "Zcash Co-Founder Targets Quantum-Resistant Privacy Proofs In Weeks MenaFN",
+          "id": "adjacent:2e401d0df2e78e8e87",
+          "published_utc": "2026-12-30T15:10:21Z",
+          "title": "Zcash Co-Founder Targets Quantum-Resistant Privacy Proofs In Weeks - MenaFN",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLTVxeEdiM0RqcHdLNWJuUXA1eXdFdld1Wld5ak5LVUt0R2pBWV9VNk1keVRiTDRqRUEtYW40Z3VCdldfYWlJZWVqQ0dtMGpaMXlNRC1yMnZNNjFpS2NuYjBZaEs5a2Zuam8tNkVlUFdKSUxwUU82YWtkTGx1SG5BZ1R3eWVnWWxHQWRsM0p2VWxPcVc3WDdfRXF6bFY?oc=5"
         }
       ],
-      "theme": "CYBER_SECURITY"
+      "theme": "PRIVACY_ZK"
     },
     {
-      "lead_count": 21,
+      "lead_count": 11,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for clim",
-          "id": "adjacent:acc9e0c6febafd1c5e",
-          "published_utc": "2026-12-30T10:00:00Z",
-          "title": "Here are the climate highs and lows of 2026",
-          "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+          "excerpt": "arXiv:2607.20781v4 Announce Type: replace-cross Abstract: When should an organization assign a task to AI rather than a human? We develop a model of Human-AI Task Allocation (HAT) in hierarchical organizations, which allows us to compare humans and AI agents at every level of the hierarchy by their full risk-adjusted costs, which are asymmetric: human costs rise with skill and hierarchical position, while AI costs include training costs amortized across deployments, plus operating and capability costs. Risk enters both sides' effective costs; AI risk includes reliability, compliance and reputational exposure. Our contribution is a set of exac",
+          "id": "adjacent:660949d660119d2416",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?",
+          "url": "https://arxiv.org/abs/2607.20781"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently across GPUs and CPUs, enabling flexible resource allocation and GPU sharing while expanding the deployment design space. Cetus characterizes execution strategies across ten MoE models and one dense model. Our measurements reveal that latency-o",
-          "id": "adjacent:8eef205c47ed050dbd",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
-          "url": "https://arxiv.org/abs/2612.45601"
+          "excerpt": "Cryptocurrency Volatility Reflects Liquidity, Regulation and Risk Appetite kalkine.co.uk",
+          "id": "adjacent:3478dc7eb799375fa0",
+          "published_utc": "2026-12-31T04:18:00Z",
+          "title": "Cryptocurrency Volatility Reflects Liquidity, Regulation and Risk Appetite - kalkine.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlR2ZG9nOVRpNDJFbXVPeHBmMzlweFJ1eTJPU3R5Qlc4N180S1VvT2xNVjZRTDBwa3ZWbml5c2NnYW1MTnVjdmpKekFCanl0blctbG1SZGRaWXpCQVJuWWYyTTVhb1M0QXF4OHl3TmkyMU9hbXYtbGNOclZqZWNHenB0OUdqQmIybGN2UUxEX2NqNDFSYlRjVm1HcDJ4LWtPbllGRkFJQ2NEMlk3RmlFWlY1VUM?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45747v1 Announce Type: new Abstract: A detector can distinguish sectors that a control line must rotate together. Can these labels help certify an energy decrease on a fresh copy? For a fixed projective readout and sectorwise Pauli rotations, the optimal exponent for strict descent with adjustable small angles equals the largest observational entropy drop retained by an executable grouping. The generator restricts the classical binary channel quantizer. At a positive target, one compatible state minimizes the gain of every allowed pulse. We use this state to select and test rotations under simultaneous limits on angle size and the",
-          "id": "adjacent:e2cb3323d31bcd4d69",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Observational entropy and the cost of certifying energy descent under restricted quantum control",
-          "url": "https://arxiv.org/abs/2612.45747"
+          "excerpt": "Ohio Supreme Court to hear AEP data center power-tariff fight Jan. 5 MLQ.ai",
+          "id": "adjacent:1ddbc87a172409ae1e",
+          "published_utc": "2026-12-30T20:05:51Z",
+          "title": "Ohio Supreme Court to hear AEP data center power-tariff fight Jan. 5 - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmlBeUhCSWxGTDJoaENJRzg0U0tHaWFPc2p4Z1BqRkhrX3Q0QTdWcmh3bkhsMm5kT1NMUzdiaGFieTYwMC1hTzBvRTZOeGJrak9HOGpOYkgwcEVNQlgtT0lJLVVBYjV3WGRidElpRW5mSkZUY3FBcjlOUVdwWE1SaTZOUkUtY0ZyNTdJT3hfb3VZZw?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45821v1 Announce Type: new Abstract: We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which becomes maximally amplified for evolution times that place the QPE phase in between two grid-points because of boundary discontinuity effects, and small evolution times then cause coarse energy resolution further amplifying decoded eigenvalue errors. In addition to spectral leakage, these mid-point evolu",
-          "id": "adjacent:4e512cc7182c6e436f",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Pathological Examples of Quantum Phase Estimation Ringing Error",
-          "url": "https://arxiv.org/abs/2612.45821"
+          "excerpt": "CBN vs SEC: What Nigeria’s new crypto regulations mean for virtual asset businesses TechCabal",
+          "id": "adjacent:0011d92ce7c6243ac4",
+          "published_utc": "2026-12-30T16:06:58Z",
+          "title": "CBN vs SEC: What Nigeria’s new crypto regulations mean for virtual asset businesses - TechCabal",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWZWOC1nekhzYUxMVmpYLW1sX1EyWHE1Q0dzaXBHUUlJWnYxdUJScTh3MnpneWdFWHFCR0tkRVcyTUxPTFFqQXlIRHdhTmUtSjlPT1pOOVJRNVBKeFVNcDVodXdybG94TTJYS21wSmFyTnA5ck5xdmVqQVV4bDB4d0g4cVZWYmVRQTIwVEhFWEhQNzk5NFlnSGg0VWNkNkhweU02dk94YThXTEZ3eTk4R3Q3TjZkZw?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45444v1 Announce Type: new Abstract: Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts support the integration of compressed air energy storage as a buffer in flexible manufacturing environments. This study investigates how retraining strategies improve forecast robustness and reduce reliance on large historical datasets. Using two real-world industrial datasets, we benchmark three representative forecasting models: Ridge regression, Ex",
-          "id": "adjacent:c7374a4a808616063c",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
-          "url": "https://arxiv.org/abs/2612.45444"
+          "excerpt": "'Protect Investors, Preserve Rupee': Parliamentary Panel Cautions Against Crypto Regulation Outlook India",
+          "id": "adjacent:62596ee06fcc1865ca",
+          "published_utc": "2026-12-30T11:39:57Z",
+          "title": "'Protect Investors, Preserve Rupee': Parliamentary Panel Cautions Against Crypto Regulation - Outlook India",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVIzSzNiZkhMLUw1cmJfUDlpNWlOOTQ0WmFTTlp2dnA1NUVubmJVXzkweVR1cUNkZlVWSndtZWctYWV2cVJweUxDNTNtREFIb0gyeHIyWjZuRHVqc09ld0hqYVVJS1BlQ2hkbzRnbXNtX0FHOUtPSW9kcXJYNnc1T09HVzZFakEyUy1SanZROEt5cUxIU19ISURidU1KbEFOZTNKaHJCSTlVbEFlZzY4ZENzNFltalgzXzVqeFNQb2ZzOUHSAdABQVVfeXFMT3RQVEF3cDFwVGEyU1UyRGxlZ1Q4NzFfRFN1aV9KMGVhRXlEWXJBMkxJeWUyS2FfZWp2QmVpamRteTBWT2Vvc1NZYl9QLXpEOTlMNFluVkJuQnZZQ21xUW5GV0czVVN2cjM3WFNGSXAxQU9TeEJCWVh1cUdpSVZib1BONHRGLWs1OTNJaGFtQVZtdnJteFpyTUlRQnBVRUNjSDZIbUNlWWpSRnRQRnplSWc5d2cyU"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45798v1 Announce Type: new Abstract: Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss. We construct one fixed coherent four-level Fock device for which immediate twirling strictly reduces distillable entanglement on every thermal-loss, thermal-amplifier, and additive Gaussian channel that is not entanglement breaking. We bound this loss directly by a Bell coherence. A separate shared probe establishes a fivefold finite-blocklength separation, and a peak photon cutoff strictly lowers two-way capacity near the quantum limit at fixed mean energy.",
-          "id": "adjacent:b069aaa9b4e3364e50",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Irreversible Entanglement Loss from Bell Twirling in Bosonic Channels",
-          "url": "https://arxiv.org/abs/2612.45798"
+          "excerpt": "Critical Decision from US Court Against Coinbase and Kalshi! Stock-Based Forward Trading Approvals Suspended Cryptonews.net",
+          "id": "adjacent:0c3cdd2e5d151f7adf",
+          "published_utc": "2026-12-29T21:44:08Z",
+          "title": "Critical Decision from US Court Against Coinbase and Kalshi! Stock-Based Forward Trading Approvals Suspended - Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wYkc0WGNHMVVZbGVkZDNaMG80VndzX0VIWTgtTFhKVXNoVDFkQzN1dk9xTE5EOWNWSThfVWdiVHVLazlLb2lnaHNSWGV5cUNTYnFidzF3?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46023v1 Announce Type: new Abstract: The eigenstate thermalization hypothesis (ETH) accounts for the emergence of thermal equilibrium in isolated quantum many-body systems through a characteristic structure of observable matrix elements in the energy eigenbasis. In particular, it postulates that the off-diagonal matrix elements follow random-matrix statistics. We investigate how randomness emerges among neighboring energy levels and where it breaks down. We truncate observables to narrow energy windows and study the distribution of their eigenvalues in a many-body system, a locally perturbed spin-$\\frac12$ \\XXZ{} chain, and in a fe",
-          "id": "adjacent:e66b28827d412a35fa",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Eigenstate thermalization and the emergence of random-matrix universality in observables: From few-body to many-body quantum systems",
-          "url": "https://arxiv.org/abs/2612.46023"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45678v1 Announce Type: new Abstract: How often does a node have to wake up to repair a maximal matching after a fault? We study this number, known as the awake complexity, in the self-stabilizing SLEEPING model of Fages, Johnen and Rabie. In this model, nodes save energy by sleeping most of the time. When they wake up, they can read the public states of their neighbours, even of those that are still asleep. A fault can change the whole memory of the network, including the clocks that decide when to wake up. We show that the answer is the maximum degree $\\Delta$, up to at most two additional wake-ups. Our main algorithm is determini",
-          "id": "adjacent:77c5189f764475b1b4",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Nearly Optimal Awake Complexity of Self-Stabilizing Maximal Matching",
-          "url": "https://arxiv.org/abs/2612.45678"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve Yahoo Finance",
-          "id": "adjacent:90c55dda516c739a43",
-          "published_utc": "2026-12-30T12:02:28Z",
-          "title": "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmFMdXlJOERIUGt6bDVlU1pfVHgzMkZfUEY1ZUJOMFhOZ051dmxMeFFnYUIzZFZQSk90Q0ptdTQ3dHd1QkpUOVNaeXBNMnJXZy1PZXR6MVpaZWVxMEtSQWszSEVwa0ZYc2hIUGlWUC0xSHl6MTBrbTNOUzlZYjF1ZDc0bVJMdElWb3BaQ1ZUMGxKWXBURVJYOGkzbFd0ZTVCeXYtMA?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State Decrypt",
-          "id": "adjacent:15a34fd4c367e87726",
-          "published_utc": "2026-12-29T19:16:03Z",
-          "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State - Decrypt",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KdFlHTXROTkhSZlplU1R2V2huREVtakNnZVlTRE9hYzl0UmltU3dqT2g1SmxrSTN5YXZFV2doVFliUEhweXFieHU2eDdLdzEzSF9lc0RoWllQdXZFRVRhV3Z3bnM2bGdzR2NIVThKOG12UVR0X0IzNF9uSmY?oc=5"
-        }
-      ],
-      "theme": "ENERGY_MINING"
-    },
-    {
-      "lead_count": 15,
-      "sample": [
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the end state or the final output. In order to close t",
-          "id": "adjacent:b1e9c95d02fa613e20",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-          "url": "https://arxiv.org/abs/2612.45506"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45853v1 Announce Type: new Abstract: In this Viewpoint, I propose Timeline Engineering for Digital Wastewater Treatment Plants (WWTPs). Conventional WWTP operating histories are dominated by routine compliance logs that rarely capture failures or operational responses, limiting their value for training frontier artificial intelligence (AI) models. To address this gap, Timeline Engineering shifts from formulating mechanistic models back to empirical reasoning through a Three-Council AI framework (Initiation, Decision, and Projection) supported by codified engineering evidence bases and a standalone Timeline Keeper that monitors acti",
-          "id": "adjacent:f474145639173d848a",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
-          "url": "https://arxiv.org/abs/2612.45853"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45533v1 Announce Type: new Abstract: Language models are commonly fine-tuned to imitate other models. We study two distinct questions about the safety consequences of this practice in two ways: behaviorally, whether imitation produces target-specific convergence in safety behavior, and representationally, whether benign activation differences between models causally contribute to refusal. In a 12-model matrix over four target-output datasets, supervised fine-tuning (SFT) and direct preference optimization (DPO) produce small average changes in harmful compliance (+0.02% after SFT and a small but nonzero +0.77% after DPO), with a wi",
-          "id": "adjacent:882f4f997e8c9bbe38",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
-          "url": "https://arxiv.org/abs/2612.45533"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav 2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don’t offer gambling at all. Market leader Kalshi boasted in January 2025 of bringing “ 100% legal sports trading to all 50 states ,” even states that ban or heavily restrict sports gambling. Kalshi advertisements insist that “we operate under US law,” and its lawyers argue that it doesn’t have to follow state laws. But Kalshi sports bets are ",
-          "id": "adjacent:6286367c5e8f4df1ff",
-          "published_utc": "2026-12-30T12:00:04Z",
-          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Hyperliquid price slides 8% as US court ruling clouds its Wall Street ambitions Crypto News",
-          "id": "adjacent:2a67faf253225e7b5e",
-          "published_utc": "2026-12-30T07:26:00Z",
-          "title": "Hyperliquid price slides 8% as US court ruling clouds its Wall Street ambitions - Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUOXkzWXh5OGhSWGdmVkt0M2E3a2NXSlFEdVJ1ZllVNmtDWDNqREw5MjdsV0pYMTMxbzcxOVRBMFQ4S1RPZGVKTzRkWXAxYUNTd3gyb2lOMzlqNWJHZUR3clhwYXk5ZlJhWW1xRm5DQ3JQOVU?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Court ruling threatens Hyperliquid’s Wall Street ambitions Traders Union",
-          "id": "adjacent:9a93753a0cd6e77590",
-          "published_utc": "2026-12-30T07:09:04Z",
-          "title": "Court ruling threatens Hyperliquid’s Wall Street ambitions - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVNFUW5xdmFfZ050Q25tZElzcjNqa0dQQm9STmFWcFJTVmJFaDZoSURua2dPamhSNVRtNzl2dDRIcno3OVNJZURmelZpU3d4MUpDcWt2bzRWLTFzanBmd2VfemROTHI3ZjluQjBBN29KcVhTOVpJeEFNREVWMTlpLXdFdmFyVEQ0RWZBUTV3?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "US court halts approvals for stock perpetual trading grafa.com",
-          "id": "adjacent:d92e5f97dec3c20de4",
-          "published_utc": "2026-12-30T00:09:49Z",
-          "title": "US court halts approvals for stock perpetual trading - grafa.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1Jzb3JuOG9BbVRPQ1poNHg1Y05USk5qcjhBSktfRFdlQjFGUmM1VnVwRUhQM2tNUkxKSHhyR1EtbElJSUFHdUJMSS1iUUNWN1lCVlh0bzNnWlB4MmF6bUw2UF9ZMklRNERMam5pdlJtNHF6NUprM2NidVZLYzVUeTVqM01KOWo4SVE?oc=5"
+          "excerpt": "Finance panel seeks crypto taxonomy, warns against sweeping regulation The Economic Times",
+          "id": "adjacent:48285a72fae1c4f4e2",
+          "published_utc": "2026-12-29T19:26:54Z",
+          "title": "Finance panel seeks crypto taxonomy, warns against sweeping regulation - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR2RpaTk1Q1NXeVV0cFEybE9EaTlNMThUMnlsdlBSbjlFb1BqQXVDckVfa2FwcURaVmhEWXAyeXVNWTlHN3Utems4dUpWRE9BUDhYUXVzYjM1VXQ0M0dnRFBkZzlHUmctT1VjVWF1RW4tQzQ1cGRvVHd4MUltUy1JSjIxWmtnU3lqcC16Wm55M3dhUGdMaVBaMEdNUy1NbkVQUDJNZGw2TmI0dEU1RHNmS2xHWXpRYU1wa3NibDZMYTc2NGJxVEVUTTZ0YmpmSWJHUGNfSWM4ZHdWa0U10gHiAUFVX3lxTE5vQ2RIWEVFQWRfNTBZWXdjNFU1Q0F4S1VDNVVPUERhSWdqYXp0dHBkUTNfZmtMaVBoSXdnZXFobmlLcFdjM3E3UU42MmJpcUdHRUNyd1BIeUpyWlpra2RneGplUWtJYnZLLXFtNmNuUnhVZmNhYTN2dlJOVUdBTHJEZk51S1ZhSENNU09vc2RzR2EwSTBBVGlna0Y4a"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -1102,11 +1188,11 @@
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Starknet to leave Ethereum settlement and court other layer-2 networks Cryptopolitan",
-          "id": "adjacent:b9b846f03a53e6c57a",
-          "published_utc": "2026-12-29T15:35:00Z",
-          "title": "Starknet to leave Ethereum settlement and court other layer-2 networks - Cryptopolitan",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kT19lSFBuMVlwWDlpVHJNVzhQVkRrVWdNVGZpS3RKdkhSdDFjdVJId1JKMGxvdGJ2VEI0dlhDdEpQQVU3cHI4VC1lLWh5Y2ZuVWE2MmFIaFF6Y0hyMUo0UDl3Qi01N0lTV294ZXp1aU9oYjhYRXNncklXODI?oc=5"
+          "excerpt": "Parliamentary Panel Seeks Crypto Investor Protections but Advises Against Full Regulation for Now The Policy Edge",
+          "id": "adjacent:79fbdbde5a7794cc95",
+          "published_utc": "2026-12-29T17:35:45Z",
+          "title": "Parliamentary Panel Seeks Crypto Investor Protections but Advises Against Full Regulation for Now - The Policy Edge",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWJLQU1scDFpRE8yVDZNaXlRQmg4R0hXVy1QemR4eFl2ODlCeDREdWhIUTAxdnpacXpOR3BxYTJkSjh2bVl3cHVRcGlJNHFkenl3NHNLLXZkbnljaWxjVVhUOFVoZGJkNGdJaGJJTDljLV9Sb3d1YlJIeU9FZ281SlVjUXJFUllaVUpuWngxWEVheTNOMXQ1Q1dfRlg0QkpYWTd6TmhmUWs1YlFVZllJdm8ySWpsa3FSYTF1NzRTcUROVWs?oc=5"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
@@ -1120,100 +1206,70 @@
       "theme": "REGULATION"
     },
     {
-      "lead_count": 7,
+      "lead_count": 6,
       "sample": [
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45402v1 Announce Type: new Abstract: The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, imputation, and full-scale data synthesis. This transition is motivated by the critical need to simulate rare market regimes, reconstruct incomplete historical records, and produce privacy-preserving synthetic environments for stress testing and trading execution. However, empirical financial properties - including heavy tails, volatility clustering, n",
-          "id": "adjacent:319f5b1693f829afb9",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
-          "url": "https://arxiv.org/abs/2612.45402"
+          "excerpt": "### Impact An attacker on the network path between `pumactl` and a Puma control server reached over `ssl://` can steal the control token and use it to stop, restart, or inspect Puma. `pumactl` support for `ssl://` control URLs was added in v4.3.0 ([#2052](https://github.com/puma/puma/pull/2052)). When `pumactl` connects to an `ssl://` control URL, it accepts any TLS certificate. It should check that a trusted authority issued the certificate and that the certificate matches the hostname in the URL. An attacker who",
+          "id": "adjacent:dccaece0c6959b0938",
+          "published_utc": "2026-12-31T00:14:48Z",
+          "title": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+          "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.45764v1 Announce Type: new Abstract: Graph clustering aims to uncover latent communities by jointly exploiting graph structure and node attributes in an unsupervised manner. In real-world applications, however, some nodes may have completely missing attributes due to privacy constraints, data acquisition failures, and cold-start nodes. Missing semantic information makes learning discriminative representations for clustering more challenging. Despite substantial recent efforts on attribute-missing graph clustering, it remains unclear how much genuine progress has been made and how much model complexity is actually needed. Current ev",
-          "id": "adjacent:e2321cb244c4dc000c",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework",
-          "url": "https://arxiv.org/abs/2612.45764"
+          "excerpt": "arXiv:2612.47454v1 Announce Type: new Abstract: Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication. Although post quantum cryptography (PQC) is proposed as a mitigation to address this threat, adapting such PQC techniques into immutable classical Boot ROMs of embedded controllers is challenging. We implement and evaluate ML-DSA-65 kernel authentication in U-Boot for embedded devices whose immutable Boot ROMs still rely on classical signatures. U-Boot extracts the signing key from a self-signed X.509 certificate, checks the SHA-256 digest of the complete DER-encoded Pub",
+          "id": "adjacent:932a41663f2bb84d38",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot",
+          "url": "https://arxiv.org/abs/2612.47454"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Zcash co-founder Sean Bowe aims to make privacy proofs quantum-resistant within weeks Crypto Briefing",
-          "id": "adjacent:44ad026693a5cf0034",
-          "published_utc": "2026-12-30T13:57:34Z",
-          "title": "Zcash co-founder Sean Bowe aims to make privacy proofs quantum-resistant within weeks - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIMUNaNVE4b0Z0NnhvZDFqbWpUQkhBZWVpY2Z0ZHc5VWRkS18zLUhwNjJ6cklQYm9SN3FTUWpYTnJCMGhBbEVGUTFrUUhpdGpsVUN2TlRkYVlRQUNXT0dhVkJ4VWxCczIzd1NiSmxRTjJ2RDhOZUY3aGZGOVRvZw?oc=5"
+          "excerpt": "arXiv:2612.47854v1 Announce Type: new Abstract: Which features should we compare when we have one labeled example per class? A change in handwriting can preserve the letter and obscure the identity of its writer. The universality of Information Distance allows a different explanation for each pair of objects. We ask how to choose a comparison in practice when the task is known and the examples are given. Using earlier labeled studies, we fixed a rule that averages twelve rankings for language identification and uses one method for each of four other tasks. We then tested it on new sources in these five task families. Across 40,000 decisions i",
+          "id": "adjacent:60a93a16a263205d4b",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Training-Free One-Shot Learning Across Domains",
+          "url": "https://arxiv.org/abs/2612.47854"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Buybacks and privacy lifted Hyperliquid, Pump.fun, Zcash and Monero in 2026 Crypto Briefing",
-          "id": "adjacent:ca14c220caeadfd075",
-          "published_utc": "2026-12-29T22:03:38Z",
-          "title": "Buybacks and privacy lifted Hyperliquid, Pump.fun, Zcash and Monero in 2026 - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3ZybE9VR011RlBFV2NvMmNQOVZNRjd4bXZpay1WMVJZLW5PQmsxVXN5R2h2OFFUWV9tOHBFQzhYSFhEMTJvOUR0eG55Vm4tM21jcHJ2a1Bfbk8wZVItem9IeHhBcEZNY1BQbHRRS194S05zZWM3dFlfaU1mdmdEbg?oc=5"
+          "excerpt": "arXiv:2612.48473v1 Announce Type: new Abstract: Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller. We capture these needs as three requirements: step-up authentication, asynchronous long-running tasks, and a rich set of identity and context cl",
+          "id": "adjacent:2baa0f58c54b0639c9",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+          "url": "https://arxiv.org/abs/2612.48473"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Lucid Computing's Kristian Rönn says a US-China AI pact hinges on chip location keys and zero-knowledge proofs BigGo Finance",
-          "id": "adjacent:f32461b81c4089f537",
-          "published_utc": "2026-12-29T12:08:00Z",
-          "title": "Lucid Computing's Kristian Rönn says a US-China AI pact hinges on chip location keys and zero-knowledge proofs - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43blJBdVFabElFTUtvM0lYTU1DR3dmMFJxenZxdG1BRmJMZWVYYlZxeWh0d3EyaVdHb3pPM1RSQUhNYlNZLWRuY21DdlVPYU5uTTB0ZHZzMTYwOUk?oc=5"
+          "excerpt": "arXiv:2612.48687v1 Announce Type: new Abstract: Multi-step agentic workflows may require authorization to evolve as participants restrict permissions and incorporate information produced at runtime. Such evolution should remain verifiable without repeated issuer interaction, while supporting selective disclosure of authorization information. This paper presents Selective Authorization for Cooperative agenTs (SACT), an issuer-rooted token construction combining locally authenticated extensions with selective presentation of committed authorization states. Extensions are authenticated through identity-bound signatures or bearer continuation mat",
+          "id": "adjacent:a485ac59cfb3820a21",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "SACT: Selective Authorization for Cooperative agenTs",
+          "url": "https://arxiv.org/abs/2612.48687"
         },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "Solana price: Helius activates signed proofs for Privacy Rings AD HOC NEWS",
-          "id": "adjacent:e14f9b4d1a6e74cabd",
-          "published_utc": "2026-12-29T06:01:11Z",
-          "title": "Solana price: Helius activates signed proofs for Privacy Rings - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmpwZmdrdEhkS1ZoMnhLaWViMEFpUTRRVmpwWmxuZ0ZkUFRXNm54ZlpWOVZiYzljMzI0MUFlWHA0RWZxX0RURDFGV2RNbG5IZGF2WHo5UjJTbmtwR2Ric3RURGMxazZfejNkdkdfVmFTZnpuWkNjZG1BOGlXTlJpcEVXS0k4Mkdnc2dGenBrMl9HSFBnUEdlS0kxN2RJdW9OSEdGSTcyZ3F3ZEMycUJXdEpZaUVhUVlLZVl1VnV5X2w?oc=5"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "XRP Ledger privacy upgrade needs 7 more votes as 13 validators hold back Crypto News",
-          "id": "adjacent:ae9307f8fb79f3dd09",
-          "published_utc": "2026-12-28T17:54:07Z",
-          "title": "XRP Ledger privacy upgrade needs 7 more votes as 13 validators hold back - Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRRXEzSFJMcllTYVVYTmViazVTV2RfYy1LMW5NX1FmZXdxY19aQTJNZ1VCby01WTNxRm0tOGMyWVdqSjhUWFFaSHJOZEU5TEdkZ0NxY3FtY0UzVU50ZlRfNF82NGc5ZnUyQVFiVmZB?oc=5"
-        }
-      ],
-      "theme": "PRIVACY_ZK"
-    },
-    {
-      "lead_count": 3,
-      "sample": [
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "### Summary node-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although the parsed data differs from what was authenticated. Fixed in node-forge 1.4.6. ### Details `asn1.fromDer()` returns a BMPString as a string of 16-bit characters. The places above used the value as a binary string, with one byte per char",
-          "id": "adjacent:ddb24b99f4a4d493c7",
-          "published_utc": "2026-12-30T00:48:15Z",
-          "title": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
-          "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2608.16271v2 Announce Type: replace-cross Abstract: We study decentralized stochastic gradient tracking over a time-varying network of $N$ agents under a uniform window-mixing condition. Products of $\\tau$ consecutive doubly stochastic mixing matrices contract disagreement by a factor $\\lambda<1$, although individual matrices need not contract disagreement strictly and individual communication graphs may be disconnected. We construct a time-varying quadratic norm that converts window contraction into an exact one-step Lyapunov identity for the disagreement mixing dynamics. This leads to coupled one-step recursions for the centroid and d",
-          "id": "adjacent:4540578a8bdf6829a4",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Stochastic Gradient Tracking over Time-Varying Networks: One-Step Lyapunov Analysis",
-          "url": "https://arxiv.org/abs/2608.16271"
-        },
-        {
-          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
-          "excerpt": "arXiv:2612.46320v1 Announce Type: new Abstract: Leader election is a fundamental problem in distributed computing: an algorithm must elect exactly one node. Classic algorithms assume nodes behave honestly, follow the protocol, and are indifferent to the identity of the winner; their goal is to reduce measures such as message and round complexity [Kutten et al., J. ACM 2016]. In rational distributed computing, nodes are selfish agents with preferences over outcomes and may deviate when a deviation gives them a preferred outcome. Thus, the algorithm must not only elect a leader correctly when all nodes follow the protocol, but also ensure that",
-          "id": "adjacent:f78cd85e240e70e2a2",
-          "published_utc": "2026-12-30T05:00:00Z",
-          "title": "Towards Socially Optimal Distributed Leader Election and Team Formation",
-          "url": "https://arxiv.org/abs/2612.46320"
+          "excerpt": "‼️ Apache Software Foundation Hacked Via Identity Management Vulnerability LinkedIn",
+          "id": "adjacent:738f54b4997b724e80",
+          "published_utc": "2026-12-30T21:30:03Z",
+          "title": "‼️ Apache Software Foundation Hacked Via Identity Management Vulnerability - LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTB3UjI3VGFremxfbzlaeTk4WjJSUFdZa3RZREQyanFoUlhEell6OGVjalEzTkRVaDRGblRnN0laLWV0WnBBckZ6MVdCamdnSzEtQzVLdGo3NEFXQTYxS0loM0dueTBPZjZ5V1VLSEo4ZjdSa0Nwdm4tUWxraG5HWFBTSkZ0aXNCdjdZ?oc=5"
         }
       ],
       "theme": "BIO_IDENTITY"
     },
     {
-      "lead_count": 1,
+      "lead_count": 2,
       "sample": [
+        {
+          "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
+          "excerpt": "arXiv:2612.47360v1 Announce Type: new Abstract: Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators. Across late-2026 systems such as MIT FormalGen, fracture_lean, and Google DeepMind's formal-quantum-computation, reduced formal models pass kernel checks (Lean PASS) yet fail in unmodified simulators (Simulator FAIL), leaving counterexamples uncompiled. We introduce SeamForge (v0.5.0), a counterexample-guided scientific compiler implementing Dual-Oracle Epistemic Inversion: it qualifies physical failures through",
+          "id": "adjacent:a684b8e3132aa9fddf",
+          "published_utc": "2026-12-31T05:00:00Z",
+          "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+          "url": "https://arxiv.org/abs/2612.47360"
+        },
         {
           "claim_status": "NOT_INDEPENDENTLY_VERIFIED",
           "excerpt": "OpenAI uses GPT-6.3 Astra in Codex to build soundscapes for three virtual worlds Crypto Briefing",
