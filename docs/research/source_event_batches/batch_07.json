@@ -1,6 +1,405 @@
 {
-  "capture_utc": "2026-12-31T22:40:23Z",
+  "capture_utc": "2027-01-01T03:49:08Z",
   "events": [
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2f816cc382cd201220352caf",
+      "excerpt": "arXiv:2612.47919v1 Announce Type: new Abstract: Peak Security completed 5,660 AI-assisted web security assessments across two operational waves in November 2026 (4,488 two-hour lead assessments and 1,172 3.5-hour enterprise assessments). We investigate how industry comparisons across ten economic verticals shift once assessment access, outcome-blind application structure, evidence adjudication, and intra-sector business heterogeneity are measured explicitly. In the lead cohort, original High or Critical report yield was 21.5 percentage points higher in real estate and hospitality (57.7%) than in finance and insurance (36.2%); in the separate enterprise cohort, the same contrast was +14.7 points (42.4% vs. 27.7%). Direct standardization on outcome-blind homepage archetype and achieved access reduced the lead contrast modestly to +18.2 points (95% CI 9.4 to 24.8; n >= 5 cells: +16.9 points), whereas conditioning on report-derived assessed surface -- a post-outcome variable subject to collider bias and 60% transcript concordance -- compressed the descriptive contrast to +12.5 points (n = 840). Across 240 stratified lead packets undergoing blinded multi-LLM archive review (no independent human security-engineer validation yet), model-adjudicated High or Critical yield declined from 4",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Comparing Industries in Automated Web Security Assessments: Measurement, Standardization, and Blinded Archive Audit",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.47919"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2f75ac4052c27ec31b64f775",
+      "excerpt": "arXiv:2612.47473v1 Announce Type: new Abstract: The importance of cyber security education for children is increasing due to the risks associated with their interaction with digital platforms and the need to introduce technical cyber security concepts early. As teachers and parents are at the forefront of this mission, their perspectives are important to identifying gaps and designing effective interventions. However, little has been reported about the perspectives of teachers and parents regarding the extent to which children apply their cyber security lessons in their everyday online interactions. Our work addresses this gap by conducting a codebook-based thematic analysis of data collected from 29 semi-structured interviews with 15 school teachers/staff and 16 parents, who shared their views on existing cyber security education for children aged 11--14 in England and what could be done to improve current practices. Teachers reported that most children are receptive to the education provided and aware of online safety practices in class but take unsafe actions in real online settings. This is common especially on social media and gaming platforms, which were highlighted as central risk environments. Parents reported a similar awareness-action gap and questioned the generic less",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Perspectives of Teachers and Parents on Cyber Security Education for Children in England",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.47473"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2dd3db5163aaff08d3ae24dd",
+      "excerpt": "arXiv:2612.48034v1 Announce Type: cross Abstract: Quantizing the key-value (KV) cache to 4 bits substantially reduces memory traffic during large language model decoding. However, the resulting speedup depends on how the GPU distributes work across sequences. In large batches with mixed sequence lengths, existing attention kernels often restrict thread blocks to a single execution wave. This limits the parallelism available to long sequences and leaves much of the GPU idle once shorter sequences finish. We present WaveFit, an INT4 decode attention kernel that adapts parallelism to the sequence lengths in each batch. WaveFit uses smaller thread blocks to double the number of blocks that can execute concurrently on an NVIDIA H200. Its wave-aware split selection assigns more blocks to longer sequences and predicts when the additional parallelism outweighs the cost of extra execution waves and reductions. Across 94 large mixed-length batches, WaveFit achieves a median kernel speedup of 2.87x over FOSCAR. Median effective KV bandwidth rises from 1.56 to 3.89 TB/s. Ablation experiments show that wave-aware split selection contributes most of the performance gain, raising the cumulative speedup from 1.10x with the kernel alone to 2.62x. In vLLM, WaveFit delivers 1.65-1.85x the throughpu",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.48034"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2bc79b7d79ee4f20dd12f9a6",
+      "excerpt": "arXiv:2502.15940v2 Announce Type: replace-cross Abstract: Asynchronous federated learning improves the efficiency of conventional synchronous protocols by integrating updates as they arrive. However, asynchrony and data heterogeneity make learning objectives at global and local levels inherently inconsistent -- global optimization trajectories can conflict with ongoing local updates. Existing methods simply distribute the latest global weights to clients, which may overwrite local progress and cause model drift. We propose OrthoFL, an orthogonal calibration framework that decouples global and local learning progress to reduce interference. Upon receiving an update, the server aggregates it into the global weights via an adaptive moving average. For local training, OrthoFL computes the global shift due to updates from other clients during the client's delay and removes its projection onto the received update. The resulting parameters lie in a subspace orthogonal to the client update and preserve the closest component of global progress within the orthogonal hyperplane. The calibrated shift is then merged into the client model for further training. Extensive experiments across five datasets demonstrate that OrthoFL improves accuracy by 7.4 percentage points and achieves up to a 12$",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Taming Update Drift in Asynchronous Federated Learning via Orthogonal Calibration",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2502.15940"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2ab06aef59b2eca7a11c7dea",
+      "excerpt": "arXiv:2612.48065v1 Announce Type: new Abstract: Linear Temporal Logic on finite traces (LTLf) provides a natural declarative language for specifying tasks, constraints, and desired behaviors over finite executions. In this paper, we develop an automata-theoretic approach to reasoning and synthesis in LTLf. We present translations of LTLf formulas into alternating, nondeterministic, and deterministic finite automata, and show how these constructions support reasoning through automata nonemptiness and synthesis through reachability games. Reasoning in LTLf has the same computational complexity as in classical LTL and benefits from essentially the same well-established automata-theoretic techniques. More significantly, although LTLf synthesis is 2EXPTIME-complete, as is classical LTL synthesis, it relies on the simpler determinization of finite-word automata and symbolic reachability games, enabling increasingly effective implementations. We then introduce Linear Dynamic Logic on finite traces (LDLf), which extends LTLf with regular-expression modalities and captures the full expressive power of regular languages. We show that the automata-theoretic constructions and techniques developed for LTLf extend to LDLf, preserving the same computational complexity and the potential for simi",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "Temporal Logics on Finite Traces: Automata-Theoretic Reasoning and Synthesis",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.48065"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "287fff596d56a2b0cb27a152",
+      "excerpt": "arXiv:2611.00256v2 Announce Type: replace Abstract: Large language models (LLMs) make it increasingly feasible to generate synthetic survey respondents, but their empirical usefulness cannot be judged by a single notion of accuracy. A synthetic sample may perform weakly at the respondent level while still preserving distributional or substantive relationships relevant to social-science analysis. We develop a use-dependent, multi-dimensional validation framework distinguishing predictive, distributional, and substantive validity, and illustrate it using Eurobarometer data on attitudes toward artificial intelligence and its use in the workplace. Four off-the-shelf LLMs generate responses conditional on observed respondent profiles, while supervised machine learning provides a predictive reference for interpreting their performance. The results reveal substantial differences across validation dimensions: some LLM-generated samples preserve meaningful marginal heterogeneity, demographic ordering, cross-country variation, and predictor structure despite imperfect respondent-level correspondence. Performance varies across models and outcomes, but the broader picture is cautiously constructive. Synthetic samples should therefore be evaluated against the empirical properties required by ",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Validating LLM-Generated Synthetic Survey Samples: A Use-Dependent Multi-Dimensional Framework for Social-Science Applications",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2611.00256"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "26c8cd0b682eb0bcf7864de6",
+      "excerpt": "arXiv:2612.47968v1 Announce Type: new Abstract: When should a language model call a tool, and when should it abstain? We study this decision in Bangla, English and Banglish (romanised, code-mixed Bangla). We introduce RWB-500, which contains 250 template-generated scenarios, each in all three registers. The 250 target tools come from 180 websites. Six scored task types cover single calls, tool selection, parallel calls and abstention when a request is irrelevant, lacks information or supplies an invalid value. We document six generations of R-Max adapters trained using quantised low-rank adaptation on free T4 GPUs. Without the added policy prompt, R-Max v5 achieves a macro score of 97.8 on RWB-500, compared with 55.3 for its Qwen3.8-27B base. Of 702 items scored for both models, v5 alone solves 243 and the base alone solves two, a pooled gain of 34.3 percentage points. The difference from prompted Claude Opus 5.5 remains unresolved under scenario-level analysis (pooled difference 2.3 percentage points, 95% confidence interval -0.4 to 5.1). Five scenarios with debatable labels account for 12 of the 16 net wins. On a 294-item subset of the Berkeley Function Calling Leaderboard (BFCL) that informed the training recipe, v5 scores 84.4% versus 77.6% for its base (exact paired p = 0.00",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Tool Calling and Abstention in Bangla, English, and Banglish: Prompting and Parameter-Efficient Fine-Tuning",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.47968"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "2648dbcfde49051212de6dbb",
+      "excerpt": "arXiv:2612.13092v2 Announce Type: replace Abstract: Existing black-box parameter-extraction attacks on multilayer Transformers require 64-to-128-bit arithmetic and evaluate only simplified, randomly initialized models. Lowering target inference to standard 32-bit (FP32) precision on a real pretrained language model introduces severe rounding noise, realistic architectural complexities, large families of continuous parameter symmetries, and irregular trained weights that break prior probing methods. We present a deterministic cryptanalytic framework for complete black-box parameter recovery of parallel-residual Transformers under native FP32 arithmetic. Instead of fragile high-order finite differences or unconstrained numerical search, our framework removes continuous parameter symmetries analytically and recovers the output head, all attention heads, all feed-forward neurons, layer ordering and biases, and long-range rotary alignment in a five-stage pipeline. Targeting unmodified EleutherAI/pythia-14m under audited native FP32 post-embedding queries (recovering the 50,304-token output head from logits and the 6-layer backbone from pre-Final-LN queries with zero ground-truth access), our attack recovers the complete post-embedding model--the outer head, all 24/24 attention heads, ",
+      "first_observed_utc": "2026-12-09T19:12:04Z",
+      "headline": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.13092"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "23c585c251b76b2c73efec69",
+      "excerpt": "arXiv:2612.47906v1 Announce Type: new Abstract: Federated learning (FL) keeps raw data on user devices, but non-IID data bias the global classifier toward common classes. Because large language models (LLMs) can read neural network weights as text, a server operator could repair this bias without training: an LLM reads the global output layer, estimates the class prior, and the server adjusts the logits. We show that this convenience is also a privacy risk. Applied to a single device update, the same inference recovers the private label distribution of that device. We evaluate both uses under a blinded, information-matched protocol in which LLMs and closed-form rules receive identical output-layer parameters, on four datasets including smartphone activity data. Repair gains little: no estimate recovers more than part of the worst-class accuracy available with the true prior. Leakage is substantial: from one first-round update, low-cost commercial LLMs recover the class ranking of a device's data with Spearman correlations of 0.50 to 0.75, approaching a dedicated attack rule (0.80 to 0.89), and often state the rule's gradient relation without being told it. Client-side clipping with small Gaussian noise hides late-round updates but not first-round ones. Any LLM-assisted tooling th",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.47906"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2303eb4225579d65cd07177e",
+      "excerpt": "arXiv:2612.48697v1 Announce Type: cross Abstract: Finding heavy hitters among $n$ records over a large domain of size $d$ under $\\epsilon$-differential privacy is a classical problem whose optimal additive error is $\\Theta(\\tfrac{1}{\\epsilon}(\\ell + \\ln\\tfrac{1}{\\beta}))$ with failure probability $\\beta$ and $\\ell \\doteq \\log_2 d$. In this paper, we study its hierarchical generalization on the binary trie: representing each element by its $\\ell$-bit binary expansion, we aim to simultaneously identify all prefixes whose frequencies exceed a threshold $\\tau > 0$ up to additive error $\\alpha$. We show that discovering all frequent prefixes is asymptotically no harder than single-level heavy hitters: we achieve the same error $\\alpha \\in O(\\tfrac{1}{\\epsilon}(\\ell+ \\ln\\tfrac{1}{\\beta}))$. Moreover, our $\\epsilon$-DP mechanism, PrunedTreeEM, runs in $O(n\\ell)$ expected time and space, avoiding any polynomial dependence on $d = 2^\\ell$. PrunedTreeEM first privately prunes the trie via top-down exploration into a compact candidate subtree, and then applies a tailored exponential mechanism on that subtree. Our framework extends to general public rooted trees via a standard binarization reduction, and remains asymptotically optimal for complete trees of arbitrary branching factor.",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Hierarchies for Free: Optimal Pure-DP Heavy Hitters on Trees",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.48697"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "22b8c7709013a18fc360a89c",
+      "excerpt": "arXiv:2612.48281v1 Announce Type: new Abstract: When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants a rule. In successful traces, FLEET masks each action it flags as policy-dependent along with the immediate result that could reveal the decision. For failures, FLEET asks the model to write a conditional rule only when the trace, a successful retry, or a test report indicates what to change. Across three frozen models, combining examples and rules yields higher mean scores than either alone in 10 of 11 procedural transfer settings. FLEET outscores Memp on average across six Qwen settings at nearly the same input cost. With examples fixed, reports raise Qwen's completion rate by 11 percentage points on AppWorld scenarios no peer solved in practice. We score each Airline and Retail outcome under both policies to identify errors that would count as successes for the peer. On Airline tasks where policies disagree, Qwen makes 63 such errors in 112 trials with unedited demonstrations and 16 with FLEET.",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.48281"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2187a8c0418f6274fdd37ccf",
+      "excerpt": "arXiv:2612.47918v1 Announce Type: new Abstract: Many decisions are made by weighing a fixed set of arguments, while the perspectives that take part in the evaluation vary. An agent who controls which perspectives are active can change the outcome without changing any argument. We study this lever in perspective-labeled argumentation frameworks, where the agent chooses the active perspectives and an institution fixes their priority. Switching a perspective off blocks its attacks. A blocked attack can be removed, or reversed against its source; we read reversal as a burden-of-proof rule. In a four-argument review, the target is rejected under every priority while its own perspective is active, but can be accepted by switching that perspective off under suitable priorities. Removal deletes the attacks of silenced arguments and can accept arguments that attack each other. Reversal keeps extensions conflict-free, turns silenced objections against their source, and reaches an outcome that no value-based audience reaches. Under a constant priority, active arguments have the same grounded, complete, and preferred acceptance status under both readings. Deciding whether a winning choice exists is, under both readings, NP-complete for credulous acceptance under grounded, stable, and preferr",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.47918"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1fbd0d5abdb6c7e151173679",
+      "excerpt": "arXiv:2612.47987v1 Announce Type: new Abstract: High-throughput LLM decoding relies on batching concurrent requests to amortize fixed per-step weight-read and kernel-launch costs. Sparse linear attention improves long-context recall with large per-request state, which can reach gigabytes in Sparse Delta Memory (SDM), while touching few rows per token. Keeping these large states in GPU memory restricts batch size and leaves compute idle, making host memory attractive because each token touches so little state. Yet offloading strategies built for append-only key-value caches face a different tradeoff here: every token modifies old rows in place, touches little data, and runs a model-specific GPU kernel. We present GhostCake, a serving system and compiler that turns host memory into decode concurrency while some states stay on the GPU. All requests share one decode step, and pinned CPU threads update host rows in place, returning output dependencies before deferred writes. A compiler derives this split CPU update directly from each model's compiled GPU kernel, reproducing its bit-level outputs across tiers. On a consumer GPU, offloading lifts our larger SDM model to 4.5x full-GPU decoding throughput and our smaller SDM model to 2.2x. Under random arrivals at a tight token-latency ta",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "GhostCake: Your GPU Doesn't Need the Recurrent State",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.47987"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1f69c74dcdc636fe1222688d",
+      "excerpt": "arXiv:2612.47526v1 Announce Type: new Abstract: As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out. Yet linear logs of reasoning, tool calls, and outputs make it difficult to reconstruct how agents reached their decisions. Under delivery pressure, gaps in understanding can accumulate as cognitive debt. We therefore introduce hierarchical cognitive compression, a method that reduces the amount of information presented at a given level of inspection while preserving access to the original evidence. The method organizes lengthy execution records into interconnected conceptual representations that users can progressively expand. We implement this method in TraceVista, an interactive visualization system that supports hierarchical exploration and evidence-grounded dialogue. It organizes heterogeneous logs into interconnected hierarchical summaries linked to the original records. Users can explore four levels of granularity through a zoomable visualization, switching between execution-order and version-tree views. They can also ask a large language model about any node or the entire trajectory and follow citations back to the original evidence. TraceVista helps users decide whether t",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.47526"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1d6dc854074977c803d0e9dc",
+      "excerpt": "arXiv:2612.47801v1 Announce Type: new Abstract: Frozen Vision-Language Models (VLMs) often behave unreliably when acting as agents with visual tools due to dual-level tool unawareness: (1) tool-preference unawareness, where the agent blindly applies fixed label sets, and (2) tool-cooperation unawareness, where it fails to compose effective multi-tool strategies. These two failure modes stem from the sequential nature of serial tool-calling agents, motivating us to organize tool-generated visual evidence as a tree structure to improve tool-calling reliability. We therefore introduce VTETree, a training-free, zero-shot framework that builds the Visual-Centric Tool-Evidence Tree to organize tool-generated visual evidence and enable evidence-grounded branching. It is further supported by the macro-level Tree Planner and the micro-level Parallel Executor to enable tool-level operational exploration. Across a range of visual perception and reasoning benchmarks, VTETree consistently outperforms serial visual agents and remains effective even with 7B-scale VLMs, confirming its architectural robustness.",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.47801"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1d6157fbbd8dbf981a170e8c",
+      "excerpt": "arXiv:2612.48019v1 Announce Type: new Abstract: Firewall logs can record the action and deciding rule before and after a policy change committed at once, but not intermediate policies with only some edits applied. Attributing a fixed model's error change to individual edits depends on what endpoint logs identify, which this paper characterizes for first-match rule lists under commuting single-slot mutations. A symbolic evaluator reads the endpoint log, change grammar, traffic weights and model predictions. It brackets every coalition risk through a status and an action channel, identifying it when neither is open. Where the grammar realizes every assignment the evaluator leaves open, as unconstrained-region grammars do, non-identification occurs exactly at open channels, and under a rank condition Shapley values are identified exactly when all coalition risks are. Predictions frozen before the census held over 60.2 million stratum-world evaluations of three larger grammars, with no census criterion violated, negative controls detecting planted violations and an independent verifier agreeing. Exact grammar realizability narrowed share bounds materially beyond a cellwise first-match box in 28% to 46% of problems, below the prespecified 50%. Standard incomplete-game completion class",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "Identifiability of Policy-Change Attribution from Endpoint Logs of First-Match Firewalls",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.48019"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1d010a78821c1db03b84443c",
+      "excerpt": "arXiv:2612.47814v1 Announce Type: new Abstract: Work agents learn by interacting with environments, yet few reflect real workplaces. Existing methods use static demonstrations by annotators, hand-built company simulations, model-generated environments, or public files matched to expert-written workflows. Built outside operating organizations, these environments can omit real roles, business systems, operational records, cross-role handovers and downstream review. Front-line practitioners are experts in their own context, and expertise is distributed across everyday work practices. We present AoR (Always-on Real-world Environments), an Environment First framework that turns observed work into executable agent environments. First, under practitioner control, AoR captures spoken coordination via a wearable badge (AoR-Badge) and software operations via a desktop probe (AoR-Probe) during shifts, converting both offline into de-identified personal workflows. Second, a Work Environment Graph (WEG) links workflows via observed cross-role handovers to model the organization and scope reconstruction. Third, within this scope, AoR rebuilds software assets into a resettable shared-state simulator (AoR-Sim) and uses a Tri-source Rubric Generator to derive reusable workflow criteria from syste",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "AoR: Always-on Real-world Environments from Everyday Occupational Workflows",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.47814"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1b18a1d805ef6d437010d0d9",
+      "excerpt": "arXiv:2612.44616v2 Announce Type: replace Abstract: When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two b",
+      "first_observed_utc": "2026-12-31T22:40:33Z",
+      "headline": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.44616"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "19639d4cf979f1f96896df02",
+      "excerpt": "arXiv:2612.48086v1 Announce Type: new Abstract: Large language models have surpassed human experts in coding and mathematical theorem proving. However, they still struggle to tackle natural science problems in the real world, thereby limiting their potential for autonomous scientific discovery. We find that organic chemistry is a rich and challenging testbed grounded in real-world chemistry for evaluating AI chemists. To this end, we introduce OrganicBench, a multimodal benchmark comprising over 1,200 challenging organic chemistry problems grounded in published research literature. Given problem descriptions in images, SMILES strings, or molecular graphs, models are tasked with predicting reaction products, inferring key intermediates, and reasoning about reaction mechanisms. These tasks require models to understand realistic reaction conditions, apply correct knowledge, and perform complex reasoning in multistep synthetic routes, going beyond factual question answering based on memorization. Our evaluation demonstrates that frontier proprietary and open-source models fail to achieve competitive performance on these problems, and they exhibit consistent failure modes. Process-level analyses further reveal failures across multiple stages of problem-solving, exposing the gap betwee",
+      "first_observed_utc": "2026-12-31T22:40:32Z",
+      "headline": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2026-12-31T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.48086"
+    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -12,7 +411,7 @@
       "excerpt": "arXiv:2612.47599v1 Announce Type: new Abstract: To address the challenges in constrained optimization problems (COPs), such as sparse feasible regions and the coexistence of conflicts between objective functions and constraints, this paper proposes a Competitive-Cooperative Bi-strategy Nutcracker Optimization Algorithm (CCBiNOA). The algorithm employs the Competition and Cooperation Evolutionary Framework (CCEF) for constraint handling, utilizing the dual-strategy Nutcracker Optimization Algorithm (NOA) as its core search engine. It further incorporates the restart strategy from the Search and Rescue Optimization Algorithm (SAR) and the local escape mechanism of the Artificial Bee Colony (ABC) algorithm, thereby significantly enhancing its global exploration capability in highly discontinuous feasible regions. Experimental validation conducted across 13 classical constrained test functions and the CEC2010 benchmark suite demonstrates that CCBiNOA exhibits outstanding feasible solution discovery capability and convergence performance in low-dimensional, highly constrained problems, while maintaining competitive efficacy in high-dimensional constrained scenarios. In summary, CCBiNOA establishes an effective paradigm for intelligent constrained optimization, offering a dual capabili",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -33,7 +432,7 @@
       "excerpt": "arXiv:2612.48555v1 Announce Type: cross Abstract: Modern mobile networks span multiple generations, network domains, and signaling protocols, making asset discovery and security assurance increasingly challenging. This paper presents a knowledge-based framework integrating telecom asset discovery, security control assessment, topology-aware risk analysis, and deterministic remediation through a shared knowledge base. Network probing, service fingerprinting, and telecom signaling observations are combined using first-order logic (FOL) to classify network assets and identify their communication relationships. Infrastructure vulnerabilities and signaling test results inform local risk scores, while graph reachability and interface coupling are used to estimate potential downstream impact. The framework also maps identified security findings to remediation and verification procedures.Evaluation on a controlled interconnect testbed detected all 18 network function instances and correctly classified 14, resolving seven of nine reference roles with a classification precision of 1.00 and a macro-F1 score of 0.778. The classifier abstained from assigning roles to the remaining four instances due to insufficient distinguishing evidence. All 39 baseline executions of 13 security control tes",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "A Knowledge-Based Framework for Topology-Aware Security Assurance in Mobile Networks",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -54,7 +453,7 @@
       "excerpt": "arXiv:2612.47866v1 Announce Type: new Abstract: Coding agents can incur substantial inference costs (i.e., token budgets) as they investigate, edit, and test code. In this paper, we study whether two agents can decide when to transfer control, what to communicate, and how to divide the remaining work. Towards this end, we introduce CATOM, a protocol where the active agent uses its frozen model to choose both task and coordination actions. Concretely, a lower-cost agent investigates the task and decides when to make a required handoff; and a higher-cost agent can act directly or delegate work and specify whether the result requires review. Across four configurations of three model pairs on Terminal-Bench 2.1 and SWE-rebench, CATOM reduced estimated model-call costs by 33.7-79.6% relative to the higher-cost model alone. Observed resolve rates rose in three settings, tied in one and fell by 0.9-7.9 percentage points in four. At equal expected cost, CATOM exceeded the best task-independent mixture of the evaluated within-family baselines by 1.17-2.86 points in seven of eight settings and fell short by 1.23 points in the remaining setting. With GPT-6 Luna (medium) and GPT-6.1 Sol (xhigh), full CATOM improved observed resolve rates over transfers carrying only execution evidence by 4.5",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -75,7 +474,7 @@
       "excerpt": "arXiv:2612.47488v1 Announce Type: new Abstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it. A model can be abliterated, its refusal behaviour removed by projecting a few directions out of its weights, and republished on a public hub as an ordinary fine-tune, so that its users inherit a model whose safeguards are silently gone. Existing weight-based audits compare a checkpoint with its base, but an editor can disguise the edit by reparameterising the weights without changing the model's function. We propose UNVEIL, which undoes these reparameterisations and tests whether the content removed from the base is concentrated in a few directions. Under reparameterisation, repair and decoy attacks on public checkpoints of up to 9B parameters, UNVEIL detects 97% of 209 attacked cases with no false alarm on 60 benign fine-tunes 96% with one threshold for all attacks), against 74% for the strongest baseline, and 97% at a 2.6% false-positive rate with cross-family thresholds.",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "Unveil: Detecting Disguised Refusal Removal in Language Models",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -96,7 +495,7 @@
       "excerpt": "arXiv:2612.47389v1 Announce Type: new Abstract: Research on interconnection networks for parallel computers, data centres and networks-on- chip repeatedly follows the same chain of work: build a topology, compute its structural parameters, test claimed properties on small instances, study its behaviour under faults, try routing algorithms, and finally draw figures and tabulate comparisons. These steps are often carried out with separate tools and one-off scripts, which makes results harder to reproduce and lets figures drift away from the numbers they illustrate. This paper describes Interconnect Studio, a framework that covers the whole chain with a single engine, usable as a self-contained web page, as a Node.js library and from the command line. It provides 34 built-in network families and several ways to define new ones; structural, fault-tolerance, embedding, routing and simulation analyses, including Eulerian circuits and minimum trail decompositions under faults; witnesses that are checked before they are reported; answers explicitly labelled as exact, bounded or unknown; and publication-oriented vector figures and LATEX tables generated from a declarative description. We describe its architecture and main algorithms, check its output through 476 comparisons with closed-fo",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "Interconnect Studio: A Unified Framework for Constructing, Analysing, Stress-Testing and Publishing Interconnection Networks",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -117,7 +516,7 @@
       "excerpt": "arXiv:2612.48806v1 Announce Type: cross Abstract: Longitudinal data consists of repeated observations of the same individuals over time and thus allows us to learn trajectories, trends, and potential causal relations between events. We study the continual release of differentially private synthetic data in a longitudinal data collection setting of $n$ users. At every time step each user reports a private bit and the synthetic dataset must be updated in a differentially private manner (with regard to each user's data), such that desired statistics are close between the original and the synthetic dataset. Prior work by Bun, Gaboardi, Neunhoeffer, and Zhang (PODS 2024) studies as statistics the frequency of every pattern $s\\in \\{0,1\\}^k$ occurring in the dataset of $n$ users in the last $k$ time steps. We introduce a new differentially private mechanism for continually generating synthetic data which improves upon prior work in three directions. (1) It maintains the same number of individuals as the original dataset, avoiding an exponential in $k$ blow up in the size of the generated synthetic dataset of Bun et al. (2) Our mechanism simultaneously achieves lower worst-case asymptotic error for the class of queries considered by Bun et al. when the pattern frequencies are normalized ",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "Cardinality-Preserving Continual Release of Private Synthetic Longitudinal Data",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -138,7 +537,7 @@
       "excerpt": "arXiv:2612.48776v1 Announce Type: new Abstract: AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor must carefully decide when to invoke audits. We provide tight bounds on evaluation ambiguity, the worst-case ratio of optimal interception probabilities across systems under identical evaluation settings. With one harmful action, ambiguity grows as audits become scarcer, while recording joint score sequences slows this growth. With multiple harms, we show how the benefit of recording a random sample of action labels depends on the sample size and the audit budget. Our work quantifies how reporting choices affect evaluation ambiguity, and AI control evaluators should thus retain sufficient information about the system for effective evaluation.",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "Scaling Laws for Evaluation Ambiguity in AI Control",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -159,7 +558,7 @@
       "excerpt": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minimality as a quantitative principle for understanding contextual probability and provide a theoretical b",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -180,7 +579,7 @@
       "excerpt": "arXiv:2602.13499v3 Announce Type: replace Abstract: When a group has to choose between two or more options, the useful information is often scattered among its members. We describe the Epistemic Shared-Choice Mechanism (ESCM), a procedure in which the members write questions on the facts, evaluate some questions of the others, answer different ones, see the right answers and finally vote. Those who answer better have a heavier vote: every vote counts at least one, and at most a maximum fixed in advance. We study the case of two options, which is the basis for the extension to more of them. The same algorithm works for every group, from three persons on: in a small group each member meets all the questions, in a large one a sample. We follow an example with five persons, describe the algorithm and prove its elementary properties, in small and in large groups. Then we discuss when it is convenient to weigh the votes and how large the maximum weight can be, and we show that the weights can counter misinformation, but only up to a point. Finally we describe some additions, among them a check against capture and a variant in which each participant does everything in a single session.",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "The Epistemic Shared-Choice Mechanism: Weighting Votes by Peer-Assessed Knowledge",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -201,7 +600,7 @@
       "excerpt": "arXiv:2605.01086v2 Announce Type: replace Abstract: Many sensing systems generate signal data that must be compressed efficiently on resource-constrained acquisition devices and decompressed at scale on centralized servers. Lossy compression reduces storage and transmission costs, yet existing methods rarely combine low-complexity encoding, highly parallel decoding, and effective exploitation of signal structure. We introduce FPTC, an asymmetric signal codec pairing a lightweight sequential encoder with a parallel GPU decoder for server-side batch decompression. FPTC applies a discrete cosine transform (DCT) to exploit frequency-domain sparsity, applies a three-zone mapping that quantizes some coefficients and truncates the rest, and entropy codes the result with a novel packing scheme. The quantization and entropy structures are built offline and generalize across deployments based on spectral profiles. The decoder fuses Huffman decoding, dequantization, and inverse DCT in one kernel, using warp-cooperative packet search and shared memory to avoid an intermediate global coefficient array. We evaluate FPTC on ten biomedical, seismic, power, and meteorological datasets. FPTC outperforms existing frameworks in server-side decoding throughput while maintaining a low-complexity encod",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -222,7 +621,7 @@
       "excerpt": "arXiv:2612.47964v1 Announce Type: new Abstract: Multi-turn language model serving must make session history available as users or tools return while keeping device memory free for active batches. We introduce compute--state (CS) disaggregation, which schedules computation and state maintenance independently. Each batch waits for its own state, and each copy remains allocated until its accesses finish. GenNova implements this design on Ascend using captured graphs and native transfers with shared state addressing. In paired tests on the same runtime, enabling CS increased throughput by geometric-mean factors of 1.33 at 64 sessions and 1.18 at 96, with longer first-token waits at 64. In 27 externally clocked runs, GenNova, vLLM and SGLang met the joint completion and latency target in nine, nine and six runs, respectively. GenNova led both baselines in throughput at all six concurrency settings on three of four models. The repaired Qwen runtime answered 9,576 of 12,032 MMLU-Pro questions correctly.",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "GenNova: Compute--State Disaggregation for Efficient LLM Serving",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -243,7 +642,7 @@
       "excerpt": "arXiv:2612.48111v1 Announce Type: new Abstract: In agentic RL, sampling a tool action does not guarantee it gets appreciable weight in the objective. We audit this gap at three granularities -- the tool-use decision, the plan conditioned on the tool observation, and the instruction spans describing each output -- on a nine-panel product-layout task, where the agent decides after a first retrieval whether to retrieve again or stop, then writes one description per panel. GRPO and advantage amplification both fail to learn stopping (0 of 279 validation products), whereas constructed groups that force the legal action labels into each group and change the advantage baseline, with planned trajectory counts held fixed, learn it on 47 of the same 279. Yet sampling those labels does not spread training weight: the late effective branch count by base weight is 1.02-1.15 across four layout runs, and falls from 1.816 to 1.373 in all four seeds on a text-only HotpotQA adaptation. Forced continuations separate selection from generation: preferred and non-preferred labels differ in return, but not in panel quality. Routing outcome feedback to the spans that specify a panel improves the rendered panels, but the span weight w governs a trade-off with that decision: w=0.5 lowers the low-panel rat",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -264,7 +663,7 @@
       "excerpt": "arXiv:2612.48039v1 Announce Type: new Abstract: The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs into strategy formulation, financial computation and execution give rise to risks distinct from those inherent in financial markets. In this paper we propose Vibe-Trading GAOS, a dual-engine architecture that separates probabilistic reasoning from deterministic financial computation and execution through explicit privilege boundaries. The probabilistic reasoning engine translates investment intentions into structured strategy specifications, subject to verification and investor confirmation. The deterministic computation engine conducts quantitative research through controlled interactions with the financial data and computational tools of the agent, linking research outputs to their computational provenance. The framework integrates factor refinement, modular strategy construction and persistent research memory with multidimensional strategy evaluation to examine financial viability under varying market conditions and investment scales. The architecture further inco",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -285,7 +684,7 @@
       "excerpt": "arXiv:2612.47444v1 Announce Type: new Abstract: AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an agent's work with small CPU classifiers and rules, and lets a readable policy file decide each action. No large language model is used for detection. In a live AgentDojo test with one local agent model and one attack, successful attacks fell from 79 of 914 to 69 with keyword rules alone and to 11 with the classifier added. No arm redacted the same share of outputs at random, so this drop cannot be separated from the effect of redaction itself. Completed tasks under attack fell from 274 to 162, and in a matched test the classifier flagged 45% of harmless statements and 56% of harmless requests in tool outputs, much like a public detector. On structured tool calls, a DeBERTa-v3-small classifier trained on public injection text flagged 170 of 200 harmless tool calls of ours and 111 of 165 from AgentDojo. Adding tool-call rows to its training data cut this at every seed, to 0-14 and 5-10, though one seed of three missed its bar. A public detector flagged only 7 of the 165, so the failure is not universal. By d",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -306,7 +705,7 @@
       "excerpt": "arXiv:2612.47437v1 Announce Type: new Abstract: We have entered an era where, alongside traditional cyber risks, new and even more sophisticated AI-related risks have emerged. These must be taken into account so that computer systems and networks are prepared for the latest cyber and AI threats. Companies and institutions often rush to implement artificial intelligence to remain competitive in the market, without fully assessing or considering the associated new AI risks. This approach makes them an easy target for malicious hackers who leverage newly available AI models to launch attacks. The solution proposed in this paper addresses this danger. It serves as an enhancement to an existing asset-based cyber risk assessment tool, integrating CIS Controls v8.1 (Implementation Group 1) with Google's relatively new Secure AI Framework (SAIF). Under this methodology, AI risks are incorporated into the six existing asset categories defined by CIS v8.1, resulting in 56 security controls and 40 AI-specific assessment questions. Furthermore, a solution has been designed to ingest telemetry data from a hardware firewall (Red Piranha Limited's Crystal Eye 20) and convert it into suggested responses, supported by the underlying telemetry logs. The responses address specific questions based o",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "Human-in-the-Loop, Telemetry-Assisted Risk Assessment for Cyber and AI Risks",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -327,7 +726,7 @@
       "excerpt": "arXiv:2612.47482v1 Announce Type: new Abstract: Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage. To counter MAS-enabled autonomous binary exploitation, we propose DefCode, a defensive strategy that injects carefully constructed code fragments before compilation to hinder autonomous vulnerability discovery and exploitation. These injections preserve normal program behavior, introduce no new true vulnerabilities, and serve as plausible but non-exploitable targets for MAS. DefCode leverages two intrinsic properties of autonomous exploit discovery: the exploration-exploitation tradeoff imposed by bounded reasoning budgets, and the training-induced saliency bias toward code regions resembling known vulnerability patterns. We exploit these properties by constructing injection sites that first attract the MAS's exploration budget through high-saliency vulnerability signals and then absorb its exploitation budget on paths that do not yield a working exploit, consuming the attacker's bounded time and compute. Building on these properties, we develop a defensive approach that makes use of three complementary d",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -348,7 +747,7 @@
       "excerpt": "arXiv:2612.48300v1 Announce Type: new Abstract: Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer's MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received smashed data via analog-domain MVM; during backward propagation (BP), the cut layer's error signal is computed in the analog domain and fed back to the user device, thereby reducing the computational burden on the user side. The results confirm that the proposed ACE-SL significantly reduces the training latency and energy consumption of users compared with conventional fully digital SL.",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -369,7 +768,7 @@
       "excerpt": "arXiv:2612.48285v1 Announce Type: new Abstract: Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficient to assess two key judgements in autonomous research, namely what evidence is needed to test a hypothesis and which conclusions that evidence supports. To compare agents' autonomous research capabilities without prescribing a research approach, we developed ChemScientistBench, a benchmark comprising 40 open-ended computational chemistry questions drawn from the literature. Using published findings verified by recalculation as a reference, we assessed each scientific conclusion submitted by the agents and its supporting computational evidence. In the main experiment, mean scientific scores for autonomous research ranged from 13.54 to 64.67 out of 100 across 14 chemistry agents. Computational job success rates showed only a weak positive correlation with scientific scores. Providing six of these agents with reference research plans raised their scores by an average of 9.21 points per task. Even with method guidance, some agents omitted cal",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "ChemScientistBench: can AI agents work as computational chemists?",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -390,7 +789,7 @@
       "excerpt": "arXiv:2612.47882v1 Announce Type: new Abstract: We present NEBULA, a points-to-points (P2P) monocular depth estimator for panoramas that represents and processes the scene as a point cloud on the unit sphere rather than as a distorted 2D image. Unlike conventional models operating directly on equirectangular images, which must account for severe projection distortion near the poles, or tangent-projection approaches that require processing and reconciling multiple projected views, NEBULA lifts image pixels onto a Fibonacci sphere lattice and predicts per-point depth directly on the sphere, without intermediate 2D reprojection. A hierarchical spherical slot convolution network captures local geometry through learned stencil convolutions over spherical neighborhoods and subsequently aggregates global scene context through a compact, face-partitioned bottleneck. We train NEBULA from random initialization with native metric-depth supervision using only the target dataset, without external images, pretrained backbones, or depth teachers. We evaluate on Stanford 2D-3D-S, Matterport3D, and Structured3D, with parameter-matched U-Net and ViT controls and protocol-specific comparisons to non-foundation panoramic methods. Beyond depth estimation, we investigate per-point aleatoric uncertaint",
       "first_observed_utc": "2026-12-31T22:40:32Z",
       "headline": "NEBULA: A Spherical Representation for Panoramic Depth Estimation",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
+      "last_observed_utc": "2027-01-01T03:49:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -411,7 +810,7 @@
       "excerpt": "arXiv:2612.48625v1 Announce Type: new Abstract: How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-hour. Across rigid, soft-body, and cloth workloads on eight NVIDIA A800 GPUs, we find that tuned cloth simulation outpaces storage and that cloning parallel environments masks this bottleneck. Randomizing initial poses reduces lossless compression ratios from 7.07x to 1.13x on cloth and from 14.75x to 1.07x on a small Incremental Potential Contact (IPC) scene. Switching solvers costs 15-30 s per scene rebuild, making frequent work stealing expensive. We present HetOpt, which combines per-solver data contracts and standalone verification with targeted solver optimizations, asynchronous persistence, and affinity-aware scheduling. In 100-step cloth runs, HetOpt achieves 1.79x the durable throughput of a tuned native baseline (2.97x the default). Over 60 s, asynchronous persistence sustains 2.00x the throughput of synchronous writes on cloth and 1.324x on rigid bodies. When demand shifts in a 180 s mixed workload, HetOpt improves durable throughput by 19.0% and the quota cycle rate by 10.5% over static proportional allocation.",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
+      "last_observed_utc": "2027-01-01T03:49:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T05:00:00Z",
@@ -432,7 +831,7 @@
       "excerpt": "Tokenized stocks were one of the standout sectors in 2026. According to data from Token Terminal , about 6.7 million wallets hold at least one token representing shares of a publicly traded company as of December 31. That is an increase around 31x from 215.6K at the start of the year. Back in September, Cryptopolitan reported the asset holder count at 4.3 million, which means around 2.4 million wallets have been added since. It’s important to note here that the count refers to wallets rather than people and this is an important distinction because one person can potentially hold several wallets. The total market capitalization of the sector also increased by about 458% to about $6 billion. Of that, approximately $1.5 billion represents shares of Bullish, the cryptocurrency exchange whose own stock is listed on Solana. Without Bullish the total would be closer to $4.5B, which is still around four times the January level. How chain dominance in tokenized stocks changed during 2026 At the start of the year, Ethereum led the pack at $321.3 million, with Arbitrum One second at $307.2 million. The combined total was about 58% of the roughly $1 billion total market capitalization. Solana held $189.6 million, with BNB Chain trailing with $44.6 million, or about 4%. As of December 31, Sol",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "Tokenized Stock Holders Grow 31x to 6.7 Million in 2026 as Market Cap Reaches $6 Billion",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T04:58:59Z",
@@ -453,7 +852,7 @@
       "excerpt": "Experimental code from the XRP Ledger Foundation has processed more than 10,000 transactions per second (TPS) on its own test network. However, there’s still one unresolved challenge: keeping every ledger within the 4-second closing target. XRPL Researchers Identify Remaining Performance Bottlenecks The research started on October 22 using seven validators and two regular servers, and according to XRPLF’s Denis Angell, the team has been fixing whatever they found was slowing things down after every test, making adjustments to the test code, and then running new experiments. Some of the changes they made include building ledgers across several CPU cores at the same time and batching transactions between servers. The researchers also reduced the points where processing threads had to wait for one another. Usually, on the real network, a user’s transaction gets to a validator through intermediary servers, and the testers measured that path. But they also sent them to validators directly, and here, they confirmed 10,994 TPS, with most ledgers closing in less than 2 seconds, the median being about 1.62 seconds. The problem was that ledger closing times exceeded four seconds for approximately four minutes, while the slowest 5% took at least 5.73 seconds. Meanwhile, these were the resul",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T04:56:21Z",
@@ -477,7 +876,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {
         "1": "FULL_NAME",
         "131": "UNAMBIGUOUS_TICKER_CANDIDATE"
@@ -504,7 +903,7 @@
       "excerpt": "Blockchain analytics company Chainalysis found links between the Bittensor hack on December 30, 2026, and at least six DeFi exploits that took place in the weeks leading up to this incident. According to Chainalysis, while trying to transfer the stolen TAO to Ethereum, the attacker unintentionally transferred 10,000 TAO to an account previously associated with the SynFutures hack on December 21. The transfer aided the investigators in identifying a direct link between the two hacks. According to Chainalysis, the connection was attributed to what appears to have been the attacker’s mistake, which it described this way: An apparent operational error by the attacker ties them together. Further inspection indicated similar behavior related to coordinated fund transfers via wallets linked to other DeFi exploits on December 25 and 30. Blockchain investigator Naeven identified the protocols associated with the wallets. These include Neptune (December 15, $329,000 stolen), Kai Finance (December 20, $448,000), and SynFutures (December 21, under $650,000). Separate attacks on o2 and Onyx on December 24 resulted in losses of about $497,000 from o2 and $29,200 in funds escaping Onyx’s network. Naeven also identified Decibel. However, the attack date and losses are still not confirmed. It sho",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "Chainalysis links Bittensor’s $37 million hack to six DeFi exploits",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "22974": "FULL_NAME"
       },
@@ -529,7 +928,7 @@
       "excerpt": "The developers working on Waystone, a proposed upgrade to strengthen the cryptography in Bitcoin, have posted three draft proposals and will now allow users to keep relying on the network’s current signature system. Matt Corallo, a Bitcoin core developer who works at Spiral (Block’s open source project), highlighted the change on December 30. Cryptopolitan previously reported on December 18 that Waystone had removed Tripwire, a mechanism built to switch off some spending methods if Bitcoin’s cryptography was considered broken. The latest update removes another strict requirement, this time on which signatures the new addresses must use. Waystone Will Allow secp256k1 On Its Own All current addresses on Bitcoin are checked with secp256k1 to ensure that whoever is spending coins is actually the owner of the coins. Waystone adds another type of address, and as originally announced on 17 December, all such addresses would need to be secured with a method more robust than just secp256k1. With this requirement gone, wallets could use the new addresses with today’s signatures alone. Corallo said developers still disagree on whether secp256k1 should be avoided completely. “A consensus change needs broad agreement,” he wrote, and in his view the stricter version would not have had it. Ways",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "Bitcoin Developers Publish Three Draft BIPs for Waystone Quantum Upgrade",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -552,7 +951,7 @@
       "excerpt": "There's a lot going on in XRP's market right now.",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "XRP price prediction — OI down by 89%, but there may be good news in 2027!",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T04:00:36Z",
@@ -573,7 +972,7 @@
       "excerpt": "AG-UI’s new Pi adapter addresses a specific infrastructure challenge: bridging Pi’s native run events and conversation history to the formats required by an AG-UI client. By providing a translation layer, this adapter allows these two distinct interfaces to communicate, but it does not assume the host’s responsibilities for governing or executing the agent itself. The adapter acts as a conduit, giving compatible clients a defined representation of Pi events and history while leaving the core control logic with the host. AG-UI PR #3357 , which was merged on Dec. 30, introduces this TypeScript adapter alongside a coding-session server designed for web and Flutter Dojo examples. The adapter is responsible for translating assistant text, tool calls, and native results into a usable format. Within this architecture, the host retains critical control: it must provide stable message IDs and determine exactly when a run is considered finished. The web Dojo implementation exposes Agentic Chat, while the Flutter example supports both Agentic Chat and Tool-based UI, notably while retaining its existing Go server default. The adapter’s history projection is designed to be selective. It preserves caller-supplied IDs, public text, and tool calls, while intentionally omitting internal messages ",
       "first_observed_utc": "2026-12-31T22:40:38Z",
       "headline": "AG-UI adds a Pi adapter for web and Flutter Dojos",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T03:43:58Z",
@@ -596,7 +995,7 @@
       "excerpt": "Krypto-Analyst Benjamin Cowen steckt deutlich mehr Geld in Aktien als in Krypto. Wie viel Prozent sollte Bitcoin im Portfolio ausmachen? Source: BTC-ECHO BTC-ECHO",
       "first_observed_utc": "2026-12-31T03:42:45Z",
       "headline": "Nur 10 bis 15 Prozent in Bitcoin? So würde Benjamin Cowen investieren",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -619,7 +1018,7 @@
       "excerpt": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
       "first_observed_utc": "2026-12-31T03:42:45Z",
       "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T03:26:20Z",
@@ -640,7 +1039,7 @@
       "excerpt": "On December 29, 2026, Jamf Threat Labs detailed RPG Stealer, Mac malware disguised as a Chrome updater. It steals sensitive data and allows hackers to remotely control infected devices. Criminals can use stolen browser cookies to access accounts without entering passwords or undergoing another two-factor authentication (2FA) check. Apple (NASDAQ: AAPL) has revoked the developer certificate involved, but victim numbers and financial losses remain unconfirmed. How does RPG Stealer infect Macs? RPG Stealer uses ClickFix, which is a social engineering technique where end-users are induced to run malicious commands. Users who fall for ClickFix are instructed to paste a command into Terminal to get past Gatekeeper, the security feature built in Apple apps. It is still unclear which websites and ads were used to distribute the malware. The program that installs RPG Stealer, known as a malware loader, was signed with a valid Apple Developer ID certificate issued to DRASA STUDIO LTD. However, the loader had not undergone Apple’s notarization process, which checks software for known malware. After installation, a malicious program, pretending to be an Apple service, restarts RPG Stealer every time the software is stopped by the user. Also, hackers can take over the victim’s browser remotel",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "New Mac malware disguises itself as Chrome update to steal crypto",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T03:01:25Z",
@@ -649,48 +1048,6 @@
         "cryptopolitan_news"
       ],
       "url": "https://www.cryptopolitan.com/fake-chrome-update-lets-hackers-hijack-mac-browser-sessions-and-ai-logins/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b7ef41953c5222abaade5bc6",
-      "excerpt": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T03:42:30Z",
-      "headline": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T03:01:09Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6fe762604b8941e2112d457b",
-      "excerpt": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing tools? Watch to find out! https://github.com/LukasNiessen/ArchUnitTS https://github.com/LukasNiessen/ArchUnitPython https://www.archunit.net/ https://lukasniessen.com/ Did you know you can watch the live recording of the show right on our YouTube Channel ? Have someone you’d like us to interview? Let us know, or have the guest contact us! Take a look at the schedule here . Direct Download in DRM-free MP3. If you’d rather read along, here’s the transcript for this week’s episode . Places to follow the FLOSS Weekly Podcast: Google Podcasts --> iTunes --> Spotify Stitcher --> RSS YouTube --> Theme music: “Newer Wave” Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License",
-      "first_observed_utc": "2026-12-31T03:42:47Z",
-      "headline": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
-      "last_observed_utc": "2026-12-31T22:40:40Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T03:00:45Z",
-      "source_id": "hackaday_news",
-      "source_ids": [
-        "hackaday_news"
-      ],
-      "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/"
     },
     {
       "cmc_ids": [
@@ -707,7 +1064,7 @@
       "excerpt": "Solana will schon im Februar quantensicher werden, bei Bitcoin gibt es noch keinen Termin. Sind die großen Netzwerke ausreichend vorbereitet? Source: BTC-ECHO BTC-ECHO",
       "first_observed_utc": "2026-12-31T03:42:45Z",
       "headline": "Quanten-Wettlauf: Wo Bitcoin, Ethereum und Solana jetzt stehen",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "1": "FULL_NAME",
         "1027": "FULL_NAME",
@@ -728,32 +1085,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "955f6758fdf90203ab45ada9",
-      "excerpt": "New traders can fund accounts with USDC from four networks. Existing deposits and positions stay on Arbitrum until a later phase.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T03:42:30Z",
-      "headline": "Variational Opens All New Omni Accounts on Circle’s Arc",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T02:44:20Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/news/defi/variational-opens-all-new-omni-accounts-on-circle-s-arc"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "77d376f029bc6426d0182863",
       "excerpt": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
       "first_observed_utc": "2026-12-31T03:42:45Z",
       "headline": "China's factory activity contracts for a third straight month",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T02:42:53Z",
@@ -776,7 +1112,7 @@
       "excerpt": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
       "first_observed_utc": "2026-12-31T03:42:30Z",
       "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -799,7 +1135,7 @@
       "excerpt": "The Agentproto 8.0.0 release adds a durable batch service to @agentproto/runtime for API-key authentication profiles. Every batch submission must include maxCostUsd . The runtime uses batch pricing to estimate cost and compares that estimate with the submitted ceiling before writing the job. The release gives two conditions for refusing a submission: the estimate exceeds maxCostUsd , or the selected model has no batch rate. In either case, the service refuses the submission without writing a job. The value therefore participates in the admission decision; it is not a field attached after the job has entered the service. That decision is based on an estimate, not a promise about final spend. The release says actual cost is recorded when a job closes. It does not describe maxCostUsd as a guarantee that a job’s eventual cost will remain below that amount. Builders should distinguish the estimated-cost check at submission from the later recording of actual cost. The batch service also has a durable-job model: jobs survive restarts, submissions are deduplicated on idempotencyKey , and one daemon-wide poller handles polling. These describe separate parts of the service. The cost check happens before a job is written; the restart, deduplication and polling behavior concern jobs handled ",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "Agentproto 8.0.0 Introduces Batch Submission Cost Estimates",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T02:13:36Z",
@@ -822,7 +1158,7 @@
       "excerpt": "Dollar strength, rate hike expectations, and gold's seasonal performance are reshaping market sentiment.",
       "first_observed_utc": "2026-12-31T03:42:43Z",
       "headline": "Another red January for crypto? Bitcoin faces a dollar-driven liquidity test!",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -845,7 +1181,7 @@
       "excerpt": "The WoRV-0 paper , dated Dec. 29, describes a 9B vision-language model for robot control trained on simulated demonstrations. The paper states that its weights, code and data are available. Its project page displays links to the paper, code, and weights. For builders, this is a concrete model-and-training setup to study in simulation, not evidence that this model has operated a physical robot. The model receives task instructions and camera observations. Across turns, it maintains memory and reasoning, forms a plan, and issues robot actions; later turns incorporate new images, gripper poses and openings, and feedback on the previous command. Rather than producing a single isolated action, it places these elements in a multi-turn text conversation. Adaptive Keypose lets the model specify a sequence of gripper poses and a deadline for the next observation. The authors note that in LIBERO and RoboMME, which run at 20 Hz, changing the next-observation deadline from 8 to 20 control steps shifts the next model call from the reach (0.4 seconds) to finger closure (1 second) without changing the motion. The authors describe planning a grasp and lift in one response, then checking whether the grasp holds before continuing. That makes observation timing part of the control method, not just ",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "WoRV-0 pairs robot memory and action in simulation",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T01:25:24Z",
@@ -862,32 +1198,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "f56a6fe368f9d02f5b24709f",
-      "excerpt": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T03:42:30Z",
-      "headline": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T01:24:50Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "216aa3c420a66a1b59f9962a",
       "excerpt": "The proposals start from different points in the AI supply chain. H.R. 11301’s introduced text would put registration at a platform gate for certain models. H.R. 11453’s introduced text would create a commission and assign duties to developers and deployers based on system risk and use. Both remain proposals, not enacted law. For readers tracking agent compliance , the distinction is not simply that one bill regulates platforms and the other regulates AI systems. It is what each would register, and what must happen before its rules apply. Identity and transaction records at the platform gate The TRACE Act would require a covered platform to collect specified information before someone uploads or downloads a covered model. A covered platform is an online service that hosts or distributes a covered model for download and is based in the United States or serves U.S. users. The model must have a foreign-entity-of-concern connection. For foundation models, the bill adds possible triggers: a parameter threshold set by the Commerce Secretary, a designation by the Secretary, or an uploader declaration that the model was trained, tuned or marketed for a covered use. The bill defines those uses as offensive cyber operations or development of chemical, biological, radiological or nuclear we",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "Two AI bills, two regulatory levers: platform access and system duties",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T01:15:55Z",
@@ -904,32 +1219,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "cdee94ef7b1c7423f7f65682",
-      "excerpt": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T03:42:30Z",
-      "headline": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T01:09:19Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "4ad290eb0789936c41f241c8",
       "excerpt": "● ARB is trading close to its December low. ● Arbitrum’s tokenized asset total is back at its October level. ● Priority fees go to the DAO, with no direct share for holders. ● Monthly team and investor unlocks are due to end in March. The ARB price stood at $0.0971 on December 30, about 62% below its September peak of $0.2555, two days after Arbitrum, a network built to make Ethereum transactions cheaper, published an update listing more than $1.2 billion in tokenized real-world assets (RWAs). The daily candle was up 2.5%, but ARB is still down almost 10% over the week. Most of the activity in that update earns nothing directly for people who hold the token. ARB Price Rejected at $0.1088 Sellers stepped in again near $0.1088 last week, and the price has since slid toward the bottom of its December range. The low of that range, $0.0892, was set by a single sharp wick early in the month and has not been retested. ARB remains bearish. TradingView / Alexander Stefanov. The 50-day exponential moving average, which gives more weight to recent prices, crossed below the 200-day in late November. Both are falling, and ARB would need to gain about 19% just to reach the shorter one. The Relative Strength Index, a gauge of momentum, reads 38. That is weak, although still above the 30 mark th",
       "first_observed_utc": "2026-12-31T03:42:45Z",
       "headline": "ARB Price Nears December Low: Why RWAs Aren’t Helping",
-      "last_observed_utc": "2026-12-31T22:40:39Z",
+      "last_observed_utc": "2027-01-01T03:49:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T01:01:46Z",
@@ -950,7 +1244,7 @@
       "excerpt": "ByteDance’s SeedWorld 1.0 Preview is a programmable world model designed for creating and interacting with simulated environments. For robotics teams and technical decision-makers, the first practical hurdle is access: the preview is currently restricted to invited enterprise partners, with ByteDance stating that availability will expand gradually based on feedback. Builders must first determine if they can secure the necessary permissions to evaluate the system directly, making early assessment contingent on these access constraints. ByteDance frames its world model as a system that simulates both visual appearance and underlying governing rules. This approach informs the model’s control features, which allow users to structure simulated environments through spatial layout, object motion, camera viewpoints, and event logic. The model can generate worlds from images, videos, sketches, and 3D shapes. By combining 3D layouts with motion trajectories, the system aims to connect static scenes into a 4D world that evolves over time. The preview offers granular control over these environments. Users can manipulate camera movement along paths and freeze scenes at specific moments while maintaining camera motion. ByteDance claims that objects remain represented even after leaving the fie",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "What ByteDance’s SeedWorld Preview Offers Robot-Agent Builders",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T00:56:58Z",
@@ -971,7 +1265,7 @@
       "excerpt": "For AI builders, a new study by Jinghan Yu and co-authors asks whether a checkpoint saved after model blending still reflects the requested mix. In One BF16 Step Away , the authors report that nearest BF16 rounding shifted the applied share of a safety model far from the requested share in one controlled experiment. The finding is a paper-reported result, not evidence that deployed agents have experienced the same behavior. BF16 can represent only a finite set of numeric values. When two checkpoint weights are one representable step apart, no BF16 value lies between them. A blend can calculate a value between those endpoints, but nearest rounding must store one endpoint or the other. As the requested ratio crosses the midpoint, many such weights can switch together. A small adjustment in the configuration can therefore produce a larger discontinuity in the checkpoint’s applied mix. The authors report that among changed weights in ten model pairs, 49% to 65% moved exactly one BF16 step. Those figures describe the studied checkpoint pairs, not every weight or model. In a controlled test, the researchers blended the Skywork reasoning model with STAR-1, a safety model. Raising STAR-1’s requested share from 49% to 51% led nearest BF16 rounding to apply shares of 28% and 72%, respectiv",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "How BF16 Rounding Shifted a 49% Safety-Model Share to 28%",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T00:56:57Z",
@@ -988,32 +1282,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "0b37ba775f46cba597c08cdd",
-      "excerpt": "Some transfers sent straight from company software to banks now face human review. Chinese police said hackers used AI to look for weaknesses in business software.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T03:42:30Z",
-      "headline": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T00:48:10Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "3e385d314ce46a056a83d9d9",
       "excerpt": "Requires ERC-20 , ERC-165 , ERC-721 , ERC-7631 Abstract This proposal extends ERC-7631 so an owner can burn the ERC-20 tokens associated with a particular NFT and keep that NFT at the same contract address and token ID. We call this operation activation . The owner can retain a transferable right to recover the tokens by burning the NFT, or give up that right permanently. The extension defines how to discover which modes a pair supports, inspect the rights attached to each NFT, count outstanding redemption rights, and enforce a buyer’s expected state at settlement. Motivation Alice owns 1,000 tokens and NFT #42 in a pair that associates one NFT with every 1,000 tokens. Those are two representations of the same allocation. Sending #42 to Bob also sends him the 1,000 tokens. Selling the tokens separately can cause Alice to lose #42 . Alice wants to keep this particular NFT even if her liquid balance falls to zero. She activates #42 , burning the 1,000 tokens she already holds. She can now transfer #42 without moving an ERC-20 balance. If she chose redeemable activation, its next owner can burn #42 to recover 1,000 tokens. Now suppose Alice lists redeemable #42 for sale and then surrenders the redemption right. The collection address, token ID, owner, and marketplace operator approv",
       "first_observed_utc": "2026-12-31T03:42:35Z",
       "headline": "Activation for Dual Nature Token Pairs",
-      "last_observed_utc": "2026-12-31T22:40:29Z",
+      "last_observed_utc": "2027-01-01T03:49:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T00:37:39Z",
@@ -1034,7 +1307,7 @@
       "excerpt": "After a big push to get home mining manufactures to build small Zcash miners, the first models are now being released. Interest in Zcash mining has skyrocketed on a commercial level, but now on the hobbyist front as well. I wanted to create a way for miners to easily install and run their own Zcash node and solo mining pool on Umbel servers, since Umbrel can be installed on a wide range of hardware allowing users to run multiple nodes from repurposed mini pc or even Raspberry Pi. Zokor is the first Umbrel-native node Zcash node solution, and can be used and enjoyed by both miners and non-miners alike. More nodes equal a stronger, and more decentralized ZEC network and I encourage anyone with even a passive interest to run one. Zokor is open source, community verifiable, and free to use. I’ve seen a number of requests for grants to develop similar projects for the Umbrel ecosystem. This was something I really wanted to have for myself, and something I also wanted provide to the community so I’ve put a lot of work into getting it done. It’s still in experimental phase at current, and once it’s proven to produce blocks I will share the community store app for anyone who would like to install it. The miner shown in the photo, the Z1 Mini built by Vimu in China, is currently running m",
       "first_observed_utc": "2026-12-31T03:42:34Z",
       "headline": "Zokor: Zakura Node and Solo Pool for Umbrel",
-      "last_observed_utc": "2026-12-31T22:40:28Z",
+      "last_observed_utc": "2027-01-01T03:49:13Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T00:33:39Z",
@@ -1059,7 +1332,7 @@
       "excerpt": "As 2026 draws to a close, Zcash leads the cryptocurrency market with a powerful recovery, while Dogecoin and Shiba Inu struggle to regain momentum and Ethereum remains relatively neutral.",
       "first_observed_utc": "2026-12-31T03:42:44Z",
       "headline": "Zcash (ZEC), Dogecoin (DOGE) and Shiba Inu (SHIB) Price Analysis for December 31: Injection of Bullish Capital",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "1437": "FULL_NAME",
         "5994": "FULL_NAME",
@@ -1086,7 +1359,7 @@
       "excerpt": "Runes-led activity raises questions about Bitcoin's fundamental strength.",
       "first_observed_utc": "2026-12-31T03:42:43Z",
       "headline": "Bitcoin’s 1M transactions milestone — Stronger network activity, but is demand missing?",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1109,7 +1382,7 @@
       "excerpt": "Ethereum is retiring 0x00 (BLS) withdrawal credentials. Starting with the Heze network upgrade on the consensus layer, expected in 2027, Ethereum will no longer create validators with 0x00 credentials. A deposit that tries to create one will be skipped, and the deposited ETH will not be recoverable. Existing 0x00 validators...",
       "first_observed_utc": "2026-12-31T22:40:25Z",
       "headline": "0x00 Validators Are Going Away, Starting with Heze",
-      "last_observed_utc": "2026-12-31T22:40:25Z",
+      "last_observed_utc": "2027-01-01T03:49:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T00:00:00Z",
@@ -1130,7 +1403,7 @@
       "excerpt": "Description The tiered review policy accepts AI reviews from claude-opus-5-5 only, so a review that ran on a newer Opus model does not count. This also accepts later Opus versions. Test plan Prose only. Release notes Check each box that your changes affect. If none of the boxes relate to your changes, release notes aren't required. For each box you select, include information after the relevant heading that describes the impact of your changes that a user might notice and any actions they must take to implement updates. Protocol: Nodes (Validators and Full nodes): gRPC: JSON-RPC: GraphQL: CLI: Rust SDK: Indexing Framework:",
       "first_observed_utc": "2026-12-31T03:42:32Z",
       "headline": "sui_v1.87.0_1798681630_ci: Allow AI reviews on Claude Opus 5.5 or later (#29014)",
-      "last_observed_utc": "2026-12-31T22:40:26Z",
+      "last_observed_utc": "2027-01-01T03:49:11Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T23:58:03Z",
@@ -1139,27 +1412,6 @@
         "sui_releases"
       ],
       "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1798681630_ci"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9b73555c4cb5122a757885d3",
-      "excerpt": "The regulator’s chairman bought a ticket for a flight at the award ceremony, but EHang’s planned tourist service at Sigiriya is subject to regulatory approvals.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T03:42:30Z",
-      "headline": "Sri Lanka Clears EHang’s Pilotless Air Taxis for Paid Flights",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T23:36:35Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/technology/sri-lanka-clears-ehang-s-pilotless-air-taxis-for-paid-flights"
     },
     {
       "cmc_ids": [
@@ -1174,7 +1426,7 @@
       "excerpt": "Look, I love what the team is building with the Polkadot App. Having a private app with encrypted messages, calls, and cash payments all in one place is awesome for bringing in regular people. The big issue right now is that you can only message one person at a time. We urgently need native group chat added now, not later down the road. Think about how people actually use their phones today, especially teens and younger crowds. Everything goes down in group chats. People use them to schedule events, set up get togethers, and plan parties. Nobody has the time to text twenty different people individually just to coordinate a night out. And when a party is actually lit, like the ones I throw, everybody ends up downloading whatever private app the group chat is on so they don’t miss the time and location drop. That is how apps blow up in the real world. One person makes a group, ten friends download the app so they aren’t left out, and you get real growth. Onboarding people one by one is way too slow if we want to compete with Telegram and WhatsApp. Plus look at our own community. All the Polkadot groups, DAOs, and trading chats live on Telegram and Discord right now. If we had group chats inside the Polkadot App today, we could move our daily hangouts over immediately. Being able to",
       "first_observed_utc": "2026-12-31T03:42:34Z",
       "headline": "We urgently need native group chat in the Polkadot App right now",
-      "last_observed_utc": "2026-12-31T22:40:28Z",
+      "last_observed_utc": "2027-01-01T03:49:14Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -1197,7 +1449,7 @@
       "excerpt": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
       "first_observed_utc": "2026-12-31T03:42:30Z",
       "headline": "NSA names cryptographic algorithms at risk from AI advances",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T23:26:58Z",
@@ -1218,7 +1470,7 @@
       "excerpt": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
       "first_observed_utc": "2026-12-31T03:42:45Z",
       "headline": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T23:13:14Z",
@@ -1241,7 +1493,7 @@
       "excerpt": "South Korean crypto exchange Upbit and Bithumb have both paused TAO deposits and withdrawals.",
       "first_observed_utc": "2026-12-30T23:17:39Z",
       "headline": "Bittensor halts block production after suspected security breach — How far will TAO fall?",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {
         "22974": "FULL_NAME"
       },
@@ -1264,7 +1516,7 @@
       "excerpt": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge.",
       "first_observed_utc": "2026-12-30T23:17:40Z",
       "headline": "The EPA won’t pull the plug on its online archive just yet",
-      "last_observed_utc": "2026-12-31T22:40:39Z",
+      "last_observed_utc": "2027-01-01T03:49:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:59:07Z",
@@ -1285,7 +1537,7 @@
       "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
       "first_observed_utc": "2026-12-30T23:17:40Z",
       "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "last_observed_utc": "2026-12-31T22:40:39Z",
+      "last_observed_utc": "2027-01-01T03:49:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:47:28Z",
@@ -1306,7 +1558,7 @@
       "excerpt": "Discussion topic for EIP-8591: System Registry . Update Log 2026-12-28: Initial draft, EIPs PR #13053 . External Reviews None as of 2026-12-30. Outstanding Issues 2026-12-30: Specify the registry deployment address, account prestate, and initial consumer grants at Izar, EIPs PR #13053 . 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-12-30T23:17:31Z",
       "headline": "EIP-8591: System Registry",
-      "last_observed_utc": "2026-12-31T22:40:29Z",
+      "last_observed_utc": "2027-01-01T03:49:14Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:36:36Z",
@@ -1329,7 +1581,7 @@
       "excerpt": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price roared to within $54 of $50,000 on Wednesday evening, reaching $49,946.35 at 5:11 p.m. ET in a late surge after U.S. stock markets closed lower. At its peak, bitcoin price was up 3.8%, or about $1,818, from its 1:14 p.m. ET low of $48,128.43. The climb began at 4:13 p.m. ET, shortly after Wall Street closed, with bitcoin price near $48,200. It topped $49,000 before 5 p.m., slipped to about $48,620, and then accelerated again after 5 p.m. The sharpest move came between 5:10 and 5:11 p.m., when bitcoin jumped from about $49,094 to its evening high. Short liquidations accompany sudden rally The bitcoin price surged more than two hours after the Federal Reserve released its meeting minutes, and the cause of the jump was not immediately clear. Earlier on Wednesday, bitcoin traded near $48,600 and climbed to $49,191.30 during the 9 a.m. ET hour. It then drifted lower and remained below $48,500 for the rest of the afternoon, until the late rally began. A development among bitcoin developers came about half an hour before the rally. At 3:41 p.m. ET, Matt Corallo announced that Waystone, a proposed upgrade to bitcoin’s cryptography , would let wallets continue using today’s signature system on i",
       "first_observed_utc": "2026-12-30T23:17:27Z",
       "headline": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1354,7 +1606,7 @@
       "excerpt": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Bitcoin developers moved closer to agreement Wednesday on a new output type for the network’s post-quantum upgrade, after the team behind Waystone dropped a restriction that supporters of a rival proposal had opposed. Bitcoin developer Matt Corallo announced on the Delving Bitcoin developer forum at 3:41 p.m. ET that Waystone will let wallets use Bitcoin’s current secp256k1 curve on its own. The proposed soft fork still strongly recommends stronger cryptography, including hash-based SHRINCS signatures designed to resist quantum computers. “A consensus change needs broad agreement, and an output type that requires a stronger scheme in every leaf would not have it,” Corallo wrote. He said there appears to be broad agreement on adding stronger schemes, but developers still disagree over whether current uncertainty warrants avoiding secp256k1 entirely. Two rival proposals come together Waystone and Hashstone, a competing proposal that developer James O’Beirne posted on Dec. 19, both use a new output type called Pay-to-Merkle-Root (P2MR). Both would add SHRINCS and signatures using the larger secp521r1 curve, also known as P-521, while Hashstone allowed standalone secp256k1 from the start. Bi",
       "first_observed_utc": "2026-12-30T23:17:27Z",
       "headline": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1379,7 +1631,7 @@
       "excerpt": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The National Security Agency and four other U.S. government offices urged private companies on Wednesday to speed up their move to post-quantum cryptography, naming four categories of algorithms that should be replaced first. One category covers the elliptic curve used by bitcoin, though the statement does not mention the network. The NSA issued the statement with the Office of the Director of National Intelligence, the Office of the National Cyber Director, the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST). The agencies said mathematical discoveries by U.S. frontier super intelligence labs “pose a risk to some traditional public key cryptography.” The statement follows up on the government’s warning on Dec. 2, when three of the offices said the new discoveries did not present an “immediate and widespread threat.” The agencies wrote Wednesday that their assessment “has not changed,” while asking organizations to act with “an increased sense of urgency and prioritization.” Which algorithms come first The NSA and its partners said three categories are the most vulnerable and should be mitigated immediately: the olde",
       "first_observed_utc": "2026-12-30T23:17:27Z",
       "headline": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1404,7 +1656,7 @@
       "excerpt": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
       "first_observed_utc": "2026-12-30T23:17:27Z",
       "headline": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1427,7 +1679,7 @@
       "excerpt": "South Korea’s decision to block Naver Financial’s proposed acquisition of Dunamu has dealt a significant setback to the country’s digital finance ambitions. The deal, which was worth approximately $11.34 billion, was expected to bring together two major players in the country’s digital economy: Naver, a dominant force in online search and digital payments, and Dunamu, the operator of Upbit, South Korea’s largest crypto exchange. However, after more than a year of reviewing the proposed share swap, the Fair Trade Commission (FTC) concluded that the merger could create excessive market concentration and pose serious competition concerns. Monopoly Fears The regulator feared the deal could give the combined company excessive control over the emerging won-backed stablecoin market, including how these digital currencies are issued, distributed, and used for payments. The concerns were not without reason, considering that Upbit accounts for around 70% of South Korea’s crypto exchange trading, while Naver holds approximately 59% of the online simple payment market and 62% of online search. Although the companies had offered to introduce safeguards and promised fair treatment for competing businesses, the FTC was not convinced that these commitments would prevent the abuse of market power",
       "first_observed_utc": "2026-12-30T23:17:39Z",
       "headline": "Naver’s Big Crypto Ambition Hits a Wall as South Korea Rejects $11.3 Billion Dunamu Takeover",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
+      "last_observed_utc": "2027-01-01T03:49:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:25:52Z",
@@ -1448,7 +1700,7 @@
       "excerpt": "I’m looking at the BODEGACOOLER 53QT 12V car refrigerator for weekend camping trips and occasional road trips, mainly to keep drinks and a few days of food cold without buying ice. My car has a 12V outlet in the cargo area, and I’d sometimes pair it with a portable power station or a small folding solar panel if we stay put for a couple of days. The 53QT size seems right for two people, but I’m unsure how much it will actually draw overnight in warm weather and whether the 12V plug stays powered when the car is off. I also don’t want it draining the starter battery during a long stop. For those who use a similar 12V cooler, how does real-world power use compare with the rated numbers, and do you run it off the car battery, a power station, or solar? Small update: BODEGA BODEGACOOLER 53QT 12V Car Refrigerator Review gives me a better sense of the unit, so I’m considering a power station for overnight use. I still need to confirm whether the cargo outlet stays live with the engine off before trusting it. 1 post - 1 participant Read full topic",
       "first_observed_utc": "2026-12-30T23:17:30Z",
       "headline": "Anyone using a 12V car fridge with a small solar setup on weekend trips?",
-      "last_observed_utc": "2026-12-31T22:40:28Z",
+      "last_observed_utc": "2027-01-01T03:49:13Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:25:22Z",
@@ -1469,7 +1721,7 @@
       "excerpt": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
       "first_observed_utc": "2026-12-30T23:17:27Z",
       "headline": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
+      "last_observed_utc": "2027-01-01T03:49:09Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:11:27Z",
@@ -1486,32 +1738,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "bac6f1b0ba5417706e7afcbd",
-      "excerpt": "The FAA has two years to issue a noise-based certification rule. The longstanding US restriction on routine supersonic flights over land remains in effect.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-30T23:17:27Z",
-      "headline": "Trump Signs Law Requiring FAA Supersonic Noise Rules",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T22:11:03Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "361699c8c3464fd91e8ef47a",
       "excerpt": "GitHub Release v0.1.0-beta.6 · zcash/zallet Read this first This release is not audited. It is a beta. z_sendmany can now send the funds of old Sapling addresses to the Ironwood pool. This includes keys from z_importkey and wallets migrated... - Who needs it: operators with Sapling funds at old `zcashd` addresses or at imported keys. - What it does: `z_sendmany` can send these funds to the Ironwood pool. `z_sendfromaccount` and the PCZT methods cannot send them yet. Steps: Migrating from zcashd - The Zallet Book - Why now: a public proposal pauses Sapling transactions from 2027-01-12. The proposal is not decided. - This beta is not audited. An audited release follows. - A wallet migrated with 0.1.0-beta.5 or earlier must be migrated again from the original `wallet.dat`. An upgrade alone does not show the funds. Steps: Migrating from zcashd - The Zallet Book - The release packages contain no `db_dump` program, which the migration needs. Take one from a source that you trust. 2 posts - 2 participants Read full topic",
       "first_observed_utc": "2026-12-30T23:17:31Z",
       "headline": "Zallet 0.1.0-beta.6 is available",
-      "last_observed_utc": "2026-12-31T22:40:28Z",
+      "last_observed_utc": "2027-01-01T03:49:13Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-30T22:04:18Z",
@@ -1520,261 +1751,6 @@
         "zcash_governance"
       ],
       "url": "https://forum.zcashcommunity.com/t/zallet-0-1-0-beta-6-is-available/60692"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "36ddf9d7cb6d2e007f5b2954",
-      "excerpt": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
-      "first_observed_utc": "2026-12-30T23:17:27Z",
-      "headline": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T22:00:42Z",
-      "source_id": "theblock",
-      "source_ids": [
-        "theblock"
-      ],
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO",
-        "TOKEN_SUPPLY"
-      ],
-      "event_id": "e6155c8ad90208490f639285",
-      "excerpt": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-      "first_observed_utc": "2026-12-30T23:17:27Z",
-      "headline": "Fed officials float larger rate hikes as inflation progress stalls",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:46:13Z",
-      "source_id": "cointelegraph",
-      "source_ids": [
-        "cointelegraph"
-      ],
-      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "0edf2301db39dfe500f2546f",
-      "excerpt": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a 70B-parameter model often exceed 130 GB, so each download is slow and can saturate the cluster’s outbound bandwidth. MatrixHub , a CNCF Sandbox project, is an open source, self-hosted model registry that is compatible with the Hugging Face Hub API. Point HF_ENDPOINT at a MatrixHub instance on your internal network and vLLM keeps using the same repository names, while the weights come from an internal cache. This post walks through the full path, using Qwen/Qwen3-0.6B as the example model: deploy MatrixHub, cache the model, deploy vLLM, then load the model and send a request. Why put a registry in front of the Hub No client changes. vLLM, SGLang, hf download , and hf upload all speak the Hugging Face protocol. The only thing you change is HF_ENDPOINT. Pull once, reuse everywhere. The first request pulls a model from upstream and caches it. Every later node reads it over the internal network instead of going back to the public internet. One interface for connected and isolated environments. Where internet access is available, use the proxy cache. Where it is not, bring models in with",
-      "first_observed_utc": "2026-12-30T23:17:35Z",
-      "headline": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
-      "last_observed_utc": "2026-12-31T22:40:33Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:45:28Z",
-      "source_id": "cncf_blog",
-      "source_ids": [
-        "cncf_blog"
-      ],
-      "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "TITLE_ONLY",
-      "event_classes": [
-        "GOVERNANCE",
-        "UPGRADE"
-      ],
-      "event_id": "a5988209ca83dbb36b24f419",
-      "excerpt": "",
-      "first_observed_utc": "2026-12-30T23:17:27Z",
-      "headline": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:43:03Z",
-      "source_id": "coindesk",
-      "source_ids": [
-        "coindesk"
-      ],
-      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "79c1a62c29062eecab20b066",
-      "excerpt": "The community has long dreamed of being able to 3D print metal parts, but that possibility has mostly eluded us and has remained locked away behind enormous price tags. Fortunately, things may change soon. There are a couple of relatively affordable metal 3D printers launching through Kickstarter and now InMachines has released the design for their open source OISK (Open Industrial Starter Kit) metal 3D printer . This is an LPBF (laser powder bed fusion) 3D printer, which means it uses a laser to melt and bond powdered metal material, layer by layer, to form the part. It is similar to SLS (selective laser sintering), but differs in that the laser fully melts the metal powder. That results in denser, stronger parts, without the need for additional processing in a furnace. The LPBF printing process is extremely dependent on the laser — the effective power, the spot size, and the wavelength. Interestingly, the OISK Metal 3D Printer has been tested with two different laser sources. The first is a LASER TREE K60 blue diode laser (450nm) with a mean measured optical power output of 70.4. The second is a Raycus RFL-C200A fiber laser with rated optical power of 200W. As designed the OISK Metal 3D Printer can use both of those laser sources. The first mounts to a gantry, while the second ",
-      "first_observed_utc": "2026-12-31T03:42:47Z",
-      "headline": "The InMachines Open Source Metal 3D Printer Looks Very Promising",
-      "last_observed_utc": "2026-12-31T22:40:40Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:14:30Z",
-      "source_id": "hackster_news",
-      "source_ids": [
-        "hackster_news"
-      ],
-      "url": "https://hackster.imgix.net/uploads/attachments/2046832/_ikBddEkQ5h.blob?auto=compress%2Cformat&w=400&h=300&fit=min"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "4eaa315f1edc2f78f4c1a55e",
-      "excerpt": "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just \"a green globule\" behind; and a fourth blew up onstage in the film's final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal. Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific \"papers.\" This year's crop covers such topics as statistical issues with Santa's classification of children into \"naughty\" and \"nice\"; possible concussions suffered by Home Alone 's \"wet bandits,\" Harry and Marv; the efficacy of video game health potions ; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our s",
-      "first_observed_utc": "2026-12-30T23:17:34Z",
-      "headline": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "last_observed_utc": "2026-12-31T22:40:32Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:07:58Z",
-      "source_id": "ars_technica",
-      "source_ids": [
-        "ars_technica"
-      ],
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
-    },
-    {
-      "cmc_ids": [
-        1,
-        1437
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "73aa893842a2376f5940314e",
-      "excerpt": "This week’s top crypto news: XRP, BTC and ZEC.",
-      "first_observed_utc": "2026-12-30T23:17:39Z",
-      "headline": "Top Weekly Crypto News: XRP Ledger Passes Quantum Security Test, Bitcoin Hits New Record in Daily Transactions, Zcash (ZEC) Price Rallies 39% in One Week",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
-      "match_methods": {
-        "1": "FULL_NAME",
-        "1437": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:05:00Z",
-      "source_id": "utoday_news",
-      "source_ids": [
-        "utoday_news"
-      ],
-      "url": "https://u.today/top-weekly-crypto-news-xrp-ledger-passes-quantum-security-test-bitcoin-hits-new-record-in-daily"
-    },
-    {
-      "cmc_ids": [
-        74,
-        1027,
-        5426
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "DEFI_ACTIVITY"
-      ],
-      "event_id": "d4dd10d35d5a1b3eccea08ac",
-      "excerpt": "21Shares' latest exits expose the limits of Wall Street's altcoin ETF push.",
-      "first_observed_utc": "2026-12-30T23:17:39Z",
-      "headline": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem?",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
-      "match_methods": {
-        "1027": "FULL_NAME",
-        "5426": "FULL_NAME",
-        "74": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T21:00:15Z",
-      "source_id": "ambcrypto_news",
-      "source_ids": [
-        "ambcrypto_news"
-      ],
-      "url": "https://ambcrypto.com/21shares-drops-dogecoin-ethereum-staking-solana-staking-etfs-demand-problem/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "1479f5bdaf6fd90cbe512a20",
-      "excerpt": "21Shares is set to shut down three of its US-listed crypto ETFs following a routine review of its product lineup. The funds affected are the 21shares Ethereum Staking ETF (TETH), the Solana Staking ETF (TSOL), and the Dogecoin ETF (TDOG), which are listed on Cboe BZX Exchange and Nasdaq. Together, the three funds hold approximately $16.14 million in assets. Investor Demand Weakens According to the announcement, all three funds are expected to stop trading after the close of regular market hours on January 28, 2027. Liquidation is scheduled for February 4, 2027. Investors who wish to sell their holdings can do so through their brokers before trading ends on January 28, subject to normal brokerage fees, the fund manager stated. Ahead of the closure, 21Shares expects to move the portfolios into cash, cash equivalents, or other liquid assets on or before February 4. Shareholders who retain their investments until liquidation will automatically receive a cash payment based on the net asset value (NAV) of their shares as of February 4. The money will be distributed through their brokerage accounts, which means that investors will not need to submit a separate request or take any additional steps to receive the proceeds. The three closures are part of a much bigger cutback at 21Shares. ",
-      "first_observed_utc": "2026-12-30T23:17:39Z",
-      "headline": "21Shares Pulls the Plug on Three More Crypto ETFs With Combined $16.14 Million AUM",
-      "last_observed_utc": "2026-12-31T22:40:37Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T20:57:03Z",
-      "source_id": "cryptopotato_news",
-      "source_ids": [
-        "cryptopotato_news"
-      ],
-      "url": "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "c8f0c944331ca66e27d4c458",
-      "excerpt": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
-      "first_observed_utc": "2026-12-30T23:17:27Z",
-      "headline": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-      "last_observed_utc": "2026-12-31T22:40:24Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T20:56:52Z",
-      "source_id": "decrypt",
-      "source_ids": [
-        "decrypt"
-      ],
-      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "cecc3e29c37d377403fb2f82",
-      "excerpt": "Key takeaways OKB lost 20.7% through December 29. X Layer deposits reached $282.9 million. Trading fell 20% between two 30-day periods. OKB closed above both short moving averages. A $112 price would value 21 million coins at $2.35 billion. On December 29, X Layer had $283 million locked in its finance apps. It started January with $22 million. OKB, the coin people use to pay for work on the network, lost 21% over 2026 through that date. That gap is a useful starting point for anyone trying to put a price on OKB network fees . A dollar parked in an app can stay there for months without generating another cent in fees. A small trading account can spend money on the network all day. My OKB price prediction for the end of 2027 is $112, up 29% from $86.90. For the coin to get there I want to see what happens when the people who brought all that money to X Layer start using it. An $842 million month can still be a slowdown At the start of 2026 the value locked in X Layer DeFi was $22.1 million. The first 30 days brought in $55.1 million of trades on decentralized exchanges. By December 29 the same 30-day measure stood at $841.9 million. Taken together those numbers make a good case for a much busier network. Zoom in on the final two months and the picture changes. The earlier 30 days ",
-      "first_observed_utc": "2026-12-30T23:17:39Z",
-      "headline": "OKB Lost 21% in 2026 Even With X Layer Deposits Up Nearly 1,200%",
-      "last_observed_utc": "2026-12-31T22:40:38Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-30T20:39:12Z",
-      "source_id": "bitcoinist_news",
-      "source_ids": [
-        "bitcoinist_news"
-      ],
-      "url": "https://bitcoinist.com/okb-price-prediction-2027-x-layer/"
     }
   ]
 }
