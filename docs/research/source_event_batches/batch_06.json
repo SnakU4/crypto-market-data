@@ -1,6 +1,494 @@
 {
-  "capture_utc": "2027-01-01T22:45:35Z",
+  "capture_utc": "2027-01-02T03:30:06Z",
   "events": [
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "2a32a05097c37074d61ac803",
+      "excerpt": "arXiv:2612.49931v1 Announce Type: cross Abstract: Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one context and withholding in another, even when the tool and destination remain fixed. We introduce StrayKeys, a counterfactual benchmark that isolates these shifts in disclosure obligations through controlled workspace and task variations, blind-verified by two annotators ($\\kappa = 0.850$). Across six agents, paired evaluation reveals opposing disclosure behaviors behind aggregate leakage rates: agents distinguish 39.3%-68.2% of counterfactual flip pairs where the same credential is read in both variants, even though five frontier models read 98.2%-100.0% of trust sheets. Explicit Q1-Q3 policy prompting substantially reduces leakage on DeepSeek-V4-Pro, while pair-level tracking reveals how corrected disclosure errors coincide with newly introduced withholding errors. Static diagnostics further show that policy and consumer records substantially improve disclosure accuracy across two cross-vendor LLM judges. With pre-extracted evidence, both judges still exhibit positively associated disclosure actions across opposing contexts. StrayKeys provides a framework for ",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_ai",
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.49931"
+    },
+    {
+      "cmc_ids": [
+        29420
+      ],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "29268a1d4b877b0269e66880",
+      "excerpt": "arXiv:2612.50691v1 Announce Type: new Abstract: Scientific agents can design experiments in simulation, but their decisions must also be tested against measurements from physical instruments. We present Agent-Driven Lab (ADL), a platform that gives agents a common interface to simulated and physical instruments. Agents can refine protocols in simulation and execute them in the laboratory without changing their code or prompts. We evaluated six models on 60 tasks spanning biology, chemistry, materials science and physics. The models generally performed well on predefined workflows but struggled with iterative exploration guided by experimental feedback. None scored above zero on any of five long-horizon, cross-device tasks. In a separate study, we trained Qwen3.8-27B with reinforcement learning on 64 simulated single-instrument tasks using rewards derived from raw instrument readings and action logs. Its mean score on 16 held-out simulation tasks increased by 35.9%, with gains on 7 of 11 tasks involving instrument categories absent from training. We also tested Qwen4-Max in two physical laboratory workflows. The agent completed nanopore sequencing library loading and operated the sequencing software in both simulation and the laboratory. In a single-sample protein assay, the agent",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Verifiable autonomous experimentation across virtual and physical laboratories",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {
+        "29420": "UNAMBIGUOUS_TICKER_CANDIDATE"
+      },
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.50691"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "238c36cc58f53f7d0a52a517",
+      "excerpt": "arXiv:2612.49728v1 Announce Type: new Abstract: Benchmarks guide the development of large language model (LLM) agents that find and exploit web vulnerabilities. However, existing benchmarks fall short of being realistic and reliable, so their results may not reflect how well agents discover vulnerabilities in practice. We present VulnCage-Web, a platform for evaluating agentic white-box web vulnerability discovery that builds realistic tasks from disclosed CVEs and scores agents on them automatically, so it can keep refreshing its tasks with newly disclosed CVEs. It centers on a general oracle that reliably verifies exploits of any CVE, which lets it confirm which CVEs coexist in an application and score agents' submissions faithfully. Evaluating Claude Code with four frontier models on the first release of VulnCage-Web, we find that even the best agent exploits only 36.2% of the CVEs. Our further analysis of where agents fail offers several insights for improving LLM agents in web vulnerability discovery.",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.49728"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1fe6e84e4637593c9b91f059",
+      "excerpt": "arXiv:2612.49671v1 Announce Type: cross Abstract: Keeping derived copies in sinks such as a search index or data warehouse synchronized with a primary database is a common problem in data infrastructure. With log access, change data capture (CDC) tails the transaction log to propagate live changes. Because logs have limited retention, tailing captures only recent changes, so populating a new sink or repairing a drifted one also requires copying existing rows. Some primaries withhold log access and allow only read-only queries. Other sources expose no change log at all. Querying the source observes current state rather than intermediate changes, which suffices when sinks serve the latest values. Still, two problems arise. If live writes and separate backfill or repair jobs update a sink independently, they can race and overwrite newer data. If an overdue retry or direct edit modifies a sink while the source stays unchanged, inspecting only the source sees no change and leaves that sink stale. ZeroCDC replicates current state from one source to many sinks using read-only primary-key queries. One local hub reads the source in chunks and shares scans across sinks to populate new and update existing ones. The hub can also receive optional key-only hints from applications and read thos",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "ZeroCDC: One-to-Many Database Replication Without a Change Log",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.49671"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1c89d6f6c5b9daf7396a6939",
+      "excerpt": "arXiv:2508.08797v2 Announce Type: replace Abstract: Executive accountability is increasingly viewed as a critical mechanism for improving corporate environmental performance, especially in state-owned enterprises (SOEs) that dominate high-emission sectors such as energy, infrastructure, and heavy industry. This study examines whether China's Accountability System for Irregular Operations and Investments (ASIOI) curbs environmental violations in SOEs. Exploiting the staggered regional implementation of ASIOI as a quasi-natural experiment, we find that the policy leads to a significant reduction in SOEs' environmental misconduct. Grounded in the criminological cost-benefit framework and deterrence theory, we identify three underlying mechanisms: strengthened internal control, increased green investment, and enhanced green innovation. Heterogeneity analyses show that ASIOI's deterrent effect is stronger among SOEs with higher sensitivity to increased violation costs, reflected in greater managerial career-cost sensitivity, weaker firm-level environmental-governance capabilities, and less favorable external governance conditions. By focusing on politically embedded SOEs, this study shows how accountability mechanisms can catalyze proactive green transformation, enhancing the strategi",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Executive Accountability Systems and Environmental Violations of State-Owned Enterprises in China",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2508.08797"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1c0bd5316ea29a9658225749",
+      "excerpt": "arXiv:2612.49646v1 Announce Type: new Abstract: Cyber attack paths in satellite-ground systems are constrained by orbital contact, yet network penetration-testing simulators commonly treat reachability as static. We present SpaceNASim, a Gymnasium-compatible wrapper around unmodified NASim 0.12.0 that adds mission time, half-open contact windows, multi-tick actions, waiting, critical telemetry, tracking, and command (TT&C) phases, and a mission-consequence rule. We instantiate three synthetic benchmarks containing 1, 3, and 6 low-Earth-orbit spacecraft, generate 48-hour contact traces from archived public two-line elements, and evaluate static and temporal variants with 200 paired deterministic seeds per condition (3,600 episodes). For a transparent cost-first scheduler, always-on reachability overestimated six-hour mission-impact probability by 39.5 percentage points (95% paired-bootstrap CI: 32.5-46.5) at every size and underestimated restricted mean time-to-impact by 3.10-3.78 hours. A contact-aware earliest-impact scheduler raised temporal impact probability by 39.0-39.5 points, reduced restricted mean time-to-impact by 3.10-3.73 hours, and eliminated a 93.4% temporally blocked-action fraction relative to cost-first scheduling. Temporal checking sustained 4,671 environment st",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "SpaceNASim: Contact-Aware Penetration-Testing Simulation for Satellite-Ground Systems",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.49646"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "1b151a1f460f4ab6597d8416",
+      "excerpt": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.49353"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "15d9e5a9e26e0708d1305905",
+      "excerpt": "arXiv:2612.50693v1 Announce Type: new Abstract: Western Africa's electricity demand could triple by 2050, and the region is widely seen as a future exporter of green hydrogen. Yet it remains unclear whether coordinated regional planning is cheaper than national planning, where cost-optimal infrastructure would be built, and who would pay for it. We co-optimize electricity and hydrogen generation, storage, and transmission for 2050 at sub-national resolution across 15 West African countries. Cross-border cooperation lowers annual system costs by about 9 billion EUR, nearly halves battery storage needs, and secures 80% of these savings at 65% of the cost-optimal cross-border transmission capacity. It does so by shifting generation and hydrogen production from coastal economies to Niger and Mali, leaving Niger to host infrastructure worth more than 20 times its historical power-investment capacity. Allocating costs along energy flows keeps every country below its stand-alone cost, showing that regional integration needs cost-sharing institutions as much as transmission lines.",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "The Value of Energy Cooperation in Renewable Energy Systems in Western Africa",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2612.50693"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "SECURITY"
+      ],
+      "event_id": "11cb42fe7f9b70335ebcd2bb",
+      "excerpt": "arXiv:2608.23785v4 Announce Type: replace Abstract: This paper evaluates quantum and AI-accelerated risks to TLS 1.3 cryptographic dependencies under an evidence-tiered model, distinguishing mechanism-backed threats (Shor's algorithm against RSA and ECC) from contingency-backed risks to lattice-based post-quantum cryptography (PQC) and hypothesis-only risks to hash-based and symmetric primitives. We do not identify any known breaks of ML-KEM, ML-DSA, SLH-DSA, or AES-256. Instead, we use explicit scenario assumptions, organized as a four-scenario capability model with parameters and pseudocode for reproducibility, to stress-test migration timelines accompanied by parameter sensitivity analysis and explicit falsification analysis. The primary methodological contribution is a reproducible scenario-estimation instrument together with its explicit update mechanics: every parameter is a named, anchored quantity that can be varied and the model rerun; a stated protocol maps observed conformance to, or deviation from, the modeled curves onto revisions of specific parameters, so progressive refinements can be tested against accumulating historical data. The paper is a methodological companion to quantum resource-estimation studies and to expert-elicitation timeline surveys such as the Glo",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "A Scenario-Based Evaluation of CRQC+AI Vulnerability Spectrum for TLS 1.3 Cryptographic Dependencies",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2608.23785"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "110a9c89ce2058bd305c8152",
+      "excerpt": "arXiv:2612.49260v1 Announce Type: cross Abstract: Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A deterministic validator checks each plan before any tool runs, and deterministic code executes it. We ask whether this plan layer makes small open-weight models viable tool operators, and whether their remaining shortfalls, malformed plans and tasks too hard for them to plan, can be repaired. On a simulated industrial fermentation, the answer is yes for Qwen2.5-14B on everyday operating and monitoring tasks, and no for Qwen2.5-7B. For three Claude models, state-machine plans cut model calls by 39--45\\% with no loss in task completion. Served on a single GPU, with four repair rules applied in code, the 14B model completed every run of five everyday operating tasks. On six monitoring tasks, it significantly outperformed its own stepwise operation, completing 28 of 30 runs with state-machine plans and 16 of 30 with stepwise tool calls ($p = 0.0009$). St",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Verifiable State-Machine Plans for Small Language Model Agents",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.49260"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "10620f81e765ea10fb996e84",
+      "excerpt": "arXiv:2612.49951v1 Announce Type: new Abstract: Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, field order, and serialization, while the model predicts short, input-dependent field values. Recent work has explored speculative decoding to accelerate these structured generation workloads. However, these methods typically draft the complete serialized token sequence, allocating prediction positions to schema-determined structure and risking avoidable rejections on tokens that need not be predicted. We present DChord, a schema-aware speculative decoding framework with two components: PairDraft and PairCut. PairDraft predicts only field values and end markers, conditioned on the current decoding position through a decoding state encoder. A pair state machine tracks this position and injects schema-determined structure at the predicted boundaries to reconstruct the complete draft. For concurrent serving, PairCut treats schema-determined structure as certain in its verification decisions, increasing acceptance length with negligible addition",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.49951"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0fbca58d661e8fc102935be3",
+      "excerpt": "arXiv:2612.50982v1 Announce Type: new Abstract: Fault-tolerant quantum computers could threaten public-key cryptography based on integer factorisation and discrete logarithms. Grover's algorithm could reduce exhaustive-search complexity against symmetric-key and hash-based schemes. Organisations need to identify cryptographic implementations, assess quantum risks, and plan migration. This paper presents PQ-Forge, a Python prototype integrating source-code analysis, quantum-risk classification, migration recommendations, verification, cryptographic bill of materials (CBOM) generation, and continuous integration (CI) enforcement. Its detector combines abstract syntax tree features and manual rules with TF-IDF, singular value decomposition, and logistic regression. Detected uses are assigned to four categories: vulnerable to Shor-type attacks, classically deprecated, weakened under the Grover query model, and provisionally acceptable under stated assumptions. The prototype creates migration tasks and applies syntax checks, rescanning, structural validation, and sandbox self-tests. Small Qiskit demonstrations of order finding for N = 15 and Grover search over 2 to 10-bit spaces illustrate algorithmic behaviour and simplified depolarising noise; they are not cryptographic-scale attack",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "An Integrated Framework for Quantum-Risk Assessment and Automated Migration of Cryptographic Code",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.50982"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0f4ca611f09e0473d54c06e4",
+      "excerpt": "arXiv:2612.49595v1 Announce Type: new Abstract: A weaker controller can delegate safeguard design to a stronger adviser, reducing its own task to verification. Relying on the adviser's rationale goes further by outsourcing part of the reasoning required for verification itself. We investigate the resulting delegation dilemma in a formal adversarial environment, where increasing reliance on a potentially untrusted adviser amplifies both the benefits of cooperation and the risks of opposition. Among policies that passed their authors' own tests, a fresh same-model search exposed vulnerabilities in 3.6% of cases, compared with 66.0% for a frontier model. Delegating safeguard design to an aligned adviser substantially improved protection, but retaining decision authority partially eroded that benefit. Explanations made controllers more receptive without making them more selective. Acceptance increased almost equally for cooperative and opposing proposals, sometimes leading controllers to abandon demonstrably secure alternatives. Selective disclosure was the most common tactic among opposing advisers and was associated with the largest increase in acceptance. Advisers demonstrated how their proposals preserved essential functionality while withholding vulnerabilities they had identifi",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "The Delegation Dilemma: AI Control Across Intelligence Gaps",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.49595"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0dbcf42c7ea778846dc1170e",
+      "excerpt": "arXiv:2612.49847v1 Announce Type: new Abstract: People bring AI assistants to help them deal with the state, and many hold views on what AI should change in government. We examine both in 187,098 public interviews that an AI interviewer held with users of Claude, an AI assistant, in late 2026. We use the tags released with the interviews and three country measures in 81 countries: compliance burden (the time and procedures that official requirements take), online public services, and control of corruption. Six tests were specified before any model was run. Several findings go against or qualify two expectations from earlier research. On one view, red tape creates openings for bribery, so people who want less red tape should also want less corruption. Wishes for less red tape (friction wishes) and wishes for less corruption or less concentrated power (integrity wishes) rarely come together. Among interviews with a wish about government, an integrity wish is present in 13.0% of those with a friction wish and in 28.2% of those without. Among interviews with either kind of wish, the share with an integrity wish decreases by 5.8 percentage points when control of corruption increases by one standard deviation. In an exploratory analysis among interviews with a wish about government, th",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Using AI to deal with the state: paperwork, corruption, and what people want kept human",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2612.49847"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0c8de3f9d2e6f549aa0c4f07",
+      "excerpt": "arXiv:2612.49712v1 Announce Type: cross Abstract: In GPU-based 3D computational fluid dynamics (CFD) simulations, memory capacity often limits per-GPU cell count before computational speed becomes the bottleneck, forcing simulations onto more GPUs. However, existing evaluations lack a clear reference metric for how efficiently a solver translates available memory into usable grid capacity. Inspired by the Roofline model, we propose a framework that establishes an algorithm's minimum inherent memory requirement as the theoretical memory lower bound, defines memory efficiency accordingly, and combines it with speed to estimate the required GPU count and total GPU-hour cost. We applied this framework to JANC, a JAX-based 3D reacting flow solver. Module-level and full-step evaluations pinpointed low efficiency in the point-implicit chemical integration and MUSCL reconstruction modules, yielding a baseline full-step efficiency of 7.4% and revealing substantial memory overhead. Analysis traced this overhead mainly to implementation-level redundancy within these modules and numerous intermediate fields retained in global memory across module boundaries. Eliminating internal redundancy and fusing consecutive modules to avoid storing temporary variables raised full-step memory efficiency ",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "A Memory-Efficiency Evaluation Framework for GPU-Based CFD Solvers: Theoretical Lower Bounds, Cost Modeling, and Guided Optimization",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.49712"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0c7651882c9784e2349182a5",
+      "excerpt": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave. A genera",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.49496"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0be4dbc5bdf720058be87a28",
+      "excerpt": "arXiv:2612.50347v1 Announce Type: new Abstract: A field that separates attack traffic from benign traffic in flow-based network intrusion detection can also reflect the service layout or attack schedule of the benchmark. We examine how much of the reported NetFlow score survives the cumulative removal of service and protocol information, stack and application metadata, and absolute capture time. The study covers four benchmark families, three NetFlow generations and nine classifiers evaluated separately for binary and multiclass classification. The 648 evaluations form 216 score traces. Median attack-class F1 changed from 0.9940 to 0.9924, while median multiclass macro-F1 changed from 0.4809 to 0.3569. The net drop was larger for multiclass classification in 17 of 24 comparisons by dataset release and model family. When we summed the declines across stages without offsetting them against gains, the number rose to 21. For the neural networks in the third generation, removing the two timestamps coincided with median within-classifier drops in multiclass macro-F1 of 0.2653 on ToN-IoT and 0.2545 on CICIDS2018. On BoT-IoT, both model families obtained higher median multiclass scores after the same removal. Because duplicate removal followed feature selection, different flows could ent",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.50347"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0b73b4a464f41bc2d42c6a73",
+      "excerpt": "arXiv:2612.50984v1 Announce Type: new Abstract: When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests can persist as the benchmark grows. In each of three archives, the mean power of the exact McNemar test exceeds the two-score upper bound. Across 74 non-tied SWE-bench Verified pairs, matching the mean power of our monotone paired test (Mono) on 160 tasks requires at least 287 tasks with the totals alone. We recommend reporting one disagreement count per planned pair.",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.50984"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "09459ad9a9a792b7023e88c6",
+      "excerpt": "arXiv:2612.49905v1 Announce Type: new Abstract: In-generation watermarking has emerged as a promising approach to verifying the provenance of images generated by Latent Diffusion Models (LDMs). However, existing schemes remain vulnerable to removal and forgery attacks, which can cause verifiers to reject legitimately watermarked images and accept forged ones, respectively. In this paper, we uncover a key limitation of removal attacks that induce spatial misalignment: such attacks often evade detection without erasing the watermark, as correcting the resulting offsets largely restores detection. Building on this insight, we present TETHER, a watermarking framework that combines blind latent synchronization with content binding to resist watermark removal and forgery. First, we embed a predefined synchronization template to guide blind alignment of recovered latents. Second, we derive content-dependent carriers through a keyed projection of semantic features and inject them during the final denoising steps. The verifier then extracts the watermark from the aligned latent and checks its consistency with the received image's semantics. Through extensive evaluations alongside representative watermarking schemes, we show that TETHER achieves an average true positive rate of 90.8% acros",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "TETHER: Robust Watermarking for Diffusion Models via Latent Synchronization and Content Binding",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_security",
+      "source_ids": [
+        "arxiv_security"
+      ],
+      "url": "https://arxiv.org/abs/2612.49905"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "072ab783ba70cf6c2a7fb904",
+      "excerpt": "arXiv:2612.50342v1 Announce Type: cross Abstract: Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-precision wall. On Kimi-K3.1-Pro (2.78T total / 104B active parameters, 1.35 TiB native MXFP4 experts), over half of routed experts reside in coherent host memory and stream over NVLink-C2C. Auditing n=96 real experts (3.17B weights) establishes a block-32 lossless conditional entropy floor of 3.6400 bpw, ruling out lossless 2-3 bpw compression, while dual-copy storage overflows host RAM. We present MXFP4-BP211, a progressive bit-plane layout and register-level unpack primitive providing per-request 2/3/4-bit precision with 0 B extra RAM, 0 B extra disk, 0 extra CUDA graphs, and 0.52 MiB HBM for per-mode scales. It transposes native OCP E2M1 nibbles into three 64 KiB-page- and 128 B-cache-line-disjoint planes ([hi2 | mid1 | fine1]), unpacked via 5 SWAR ops directly into Blackwell FP4 Tensor Cores (SM103 tcgen05, SM120 mxf4) with warp-level mixed-batch max safety and 0-ULP 4-bit HBM promotion. Across n=16 real experts (48 matrices), balanced (3.04 bpw) lowers relative L2 error by 7.3% vs. standalone 3-bit p3-trick-vm (0.215648 vs. 0.232577) while keeping 0-ULP 4-bit recovery. On live silicon (0 spills, ",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.50342"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "03b4f51c8bf224c80963c729",
+      "excerpt": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_ai",
+      "source_ids": [
+        "arxiv_ai"
+      ],
+      "url": "https://arxiv.org/abs/2612.49633"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "038cd148088468b431e8f93c",
+      "excerpt": "arXiv:2612.49505v1 Announce Type: new Abstract: Do establishments that train workers for multiple tasks respond differently to automation? I link each of 9,760 establishment-year observations in the Korean Workplace Panel Survey for 2017-2023 to the preceding survey wave. Establishments with prior multiskilling training report additional automation more often than those without it. Most of the difference comes from cases in which existing workers take charge of automated tasks or move to other tasks. The adjusted probability of reporting automation together with either response is 8.90 percentage points higher with prior training (95% confidence interval, 6.49 to 11.30). For automation accompanied by headcount reduction, the difference is -0.27 points (-0.88 to 0.34). Among the 1,084 reports of automation, the adjusted share citing headcount reduction is 7.20 points lower with prior training. This gap narrows when the model includes training in the outcome wave. Annual direct employment remains stable or rises in 42 of the 107 cases reporting headcount reduction. The lower share of reductions among automation reports does not imply fewer reduction reports overall or establish that training protects jobs.",
+      "first_observed_utc": "2027-01-01T22:45:43Z",
+      "headline": "Multiskilling Training and Staffing Responses to Automation: Evidence from the Korean Workplace Panel Survey, 2015-2023",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_economics",
+      "source_ids": [
+        "arxiv_economics"
+      ],
+      "url": "https://arxiv.org/abs/2612.49505"
+    },
+    {
+      "cmc_ids": [],
+      "coin_tags_are_verified_catalysts": false,
+      "context_origin": "PUBLISHER_FEED_SUMMARY",
+      "event_classes": [
+        "GENERAL_NEWS"
+      ],
+      "event_id": "0359db5da8cf4c695fc0b247",
+      "excerpt": "arXiv:2612.37080v2 Announce Type: replace Abstract: Sparse-dense matrix multiplication (SpMM) is a fundamental kernel in graph neural networks and scientific computing. Modern NPUs feature physically decoupled matrix and vector engines, offering opportunities for concurrent SpMM execution. However, the irregularity of sparse workloads, coupled with the distinct computational granularities and data movement patterns of the two engines, makes it challenging to accurately estimate execution costs and balance workloads across and within engines. We present Duet-SpMM, a framework that co-designs sparse storage formats and hierarchical workload partitioning for dual-engine NPUs. At its core is a multi-granularity cost model that captures the interplay between sparse data organization and hardware execution paths. Our key insight is that partitioning itself can introduce additional execution costs, potentially altering the workload distribution predicted before partitioning. Building on this insight, we develop a hierarchical partitioning strategy that exploits the relative execution advantages of heterogeneous engines and explicitly accounts for the additional costs incurred when distributing tasks across physical cores. We further introduce a three-stage adaptive reordering strategy t",
+      "first_observed_utc": "2026-12-23T21:56:27Z",
+      "headline": "Duet-SpMM: Co-Designing Sparse Formats and Hierarchical Workload Partitioning for NPUs",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
+      "match_methods": {},
+      "published_time_status": "VERIFIED_FEED_DATE",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "source_id": "arxiv_distributed",
+      "source_ids": [
+        "arxiv_distributed"
+      ],
+      "url": "https://arxiv.org/abs/2612.37080"
+    },
     {
       "cmc_ids": [],
       "coin_tags_are_verified_catalysts": false,
@@ -12,7 +500,7 @@
       "excerpt": "arXiv:2612.50663v1 Announce Type: new Abstract: Reasoning models gain accuracy by generating long chains of thought, but incur substantial inference cost and often continue reasoning after reaching a correct answer. Early stopping aims to remove redundant computation while limiting accuracy loss. Existing learned stoppers use supervision based on current-answer correctness, answer agreement, or later answer stability. These targets do not directly capture lost-correct events: stopping yields a wrong answer although full reasoning would answer correctly. The probability of this event upper-bounds the accuracy drop, yet the loss used for certification differs from these supervision targets. We call this event stop harm and introduce StopHarm to supervise it directly at each checkpoint, aligning the learning target with the policy loss at the actual stopping point. StopHarm learns a lightweight predictor from paired stopping and full-reasoning outcomes offline, and stops online when the predicted stop harm stays below a certified threshold. Independent request-level certification bounds lost-correct risk, guaranteeing an accuracy drop of at most $\\alpha$ with confidence $1-\\delta$ under i.i.d. sampling. We prove that even Bayes-optimal proxy predictions can discard stop-harm informa",
       "first_observed_utc": "2027-01-01T22:45:43Z",
       "headline": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
-      "last_observed_utc": "2027-01-01T22:45:43Z",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T05:00:00Z",
@@ -35,7 +523,7 @@
       "excerpt": "An unusual disconnect in Worldcoin (WLD) was flagged by Santiment, where a sharp rise in token price came with surprisingly little growth in actual network activity. The anomaly showed that WLD had gained 40.8% between December 15 and December 24, while daily active addresses increased from just 488 to 557. Unexplained Social Hype, Dormant Supply Shift Santiment explained that it treats this price-network activity divergence as a warning sign, particularly when a rally is not accompanied by a meaningful increase in users interacting with the network. The pattern is not limited to Worldcoin, however. The analytics platform also detected a suspicious burst of social activity around Binance Life (币安人生), a BNB Chain meme coin, where daily mentions jumped from one on December 26 to 240 on December 28. Almost all of that activity came from Telegram. In fact, 238 mentions were recorded there, with no identifiable news development to explain the sudden attention. The token gained 12.7% during the December 22-29 period, but Santiment believes the unusual concentration of discussion could point to coordinated promotion and considers manipulation highly likely. Another notable anomaly emerged in Arbitrum (ARB), where previously inactive coins suddenly began moving. Santiment’s old_coins_mov",
       "first_observed_utc": "2027-01-01T22:45:47Z",
       "headline": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "11841": "FULL_NAME"
       },
@@ -54,32 +542,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "acc796e54f99aff8aa0b6dc6",
-      "excerpt": "Fixes #195569 . remove_identity assumed a single positional arg. TorchInductor can also call the module with input= as a kwarg, which hit the assert. Handled both forms and added a regression test for the kwarg case. Debugged and fixed by me, using AI-assisted tooling for parts of the implementation. Pull Request resolved: #195693 Approved by: https://github.com/anijain2305",
-      "first_observed_utc": "2027-01-01T22:45:47Z",
-      "headline": "viable/strict/1798793416: Fix remove_identity crash on keyword-form Identity call (#195693)",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2027-01-01T04:51:30Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798793416"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "00a8b953e3ee2ea55952f8ee",
       "excerpt": "The latest NSA warning has renewed concerns about crypto's encryption systems.",
       "first_observed_utc": "2027-01-01T22:45:47Z",
       "headline": "NSA urges faster cryptography upgrades, but how are major crypto networks responding?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T04:00:26Z",
@@ -101,7 +568,7 @@
       "excerpt": "It's not just the end of the working week, it's the end of the working year, and a lot of projects are pushing to prod before they knock off. First and probably set to be the most popular was Linux Mint 27. The new version débuted a week before Christmas , and the project has pages describing what's new in the release nicknamed \"Adrien \" and more detailed release notes which also include some caveats and gotchas. We looked at the beta at the start of the month and detailed what we thought were the most important changes. Sharing a version number, the Chinese Deepin 27 is also out, as is an updated installation guide . This restores the superficially Mac-like Fashion Mode desktop layout, now offers a Wayland desktop session via its own Treeland compositor, and includes a desktop AI Assistant. It can also take dictation in English. We last looked at Deepin 25 in January and if you're not worried about running a Chinese OS, this is one of the shiniest and most attractive desktops in the Linux world. It does recommend slightly newer, higher-spec hardware than many distros, though. There's also a new release of the Arch-based EndeavourOS, with its new Triton release . This is moving away from X11 in the direction of Wayland: this release includes the COSMIC desktop, replaces i3 with S",
       "first_observed_utc": "2027-01-01T22:45:43Z",
       "headline": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-      "last_observed_utc": "2027-01-01T22:45:43Z",
+      "last_observed_utc": "2027-01-02T03:30:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T03:55:00Z",
@@ -110,48 +577,6 @@
         "the_register"
       ],
       "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "944e109a79bb0df18a33be48",
-      "excerpt": "[inductor][cpu] Use launcher def_args and GridExpr in CPU Triton AOTI…",
-      "first_observed_utc": "2027-01-01T22:45:47Z",
-      "headline": "viable/strict/1798788099",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2027-01-01T03:45:41Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798788099"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "06ba155ef830017abef8293c",
-      "excerpt": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the individual. Inside is the blood-brain barrier (BBB) which keeps the smaller stuff out. Any medication for the brain needs to pass this barrier, and that limits the types of life-saving drugs that can be used – unless you strap them to a nanoscale rocket and fire them through [via CalTech]. Injected BrainBots seek their target. Hang on, shouldn’t that be a mouse? A powerful propellant is contra-indicated, and the back end of the 250 nanometre BrainBot projectile (which we think looks disturbingly like an airgun pellet ) is instead packed with ammonium bicarbonate. A seal of waxy lauric acid keeps body fluids out, forming a very cunning aiming mechanism. A near infrared beam shines through the skull, directed at the tumor or other target. Lauric acid melts at 43 °C , and a bit of indocyanine green in it absorbs the infrared. The waxy cap melts, the heated ammonium bicarbonate decomposes in body fluids, and BrainBot does a tiny but more controlled impression of a vinegar and soda rocket. It flies away from the beam, and hits the BBB. The payload end is coated with DNA molecules called aptamers which selectively bind t",
-      "first_observed_utc": "2027-01-01T03:49:26Z",
-      "headline": "Nanobots On The Brain",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2027-01-01T03:00:27Z",
-      "source_id": "hackaday_news",
-      "source_ids": [
-        "hackaday_news"
-      ],
-      "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/"
     },
     {
       "cmc_ids": [
@@ -166,7 +591,7 @@
       "excerpt": "Die Abschaffung der Bitcoin-Haltefrist ist vorerst vertagt. Trotzdem könnte ein einziger Tag darüber entscheiden, wie Krypto-Gewinne künftig besteuert werden. Source: BTC-ECHO BTC-ECHO",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "Bitcoin-Haltefrist vor der Abschaffung: Das müssen Anleger für 2027 wissen",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -189,7 +614,7 @@
       "excerpt": "Sui v1.88.0 Version Bump Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
       "first_observed_utc": "2027-01-01T22:45:37Z",
       "headline": "sui_v1.88.0_1798778053_ci: Sui v1.88.0 Version Bump (#29017)",
-      "last_observed_utc": "2027-01-01T22:45:37Z",
+      "last_observed_utc": "2027-01-02T03:30:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T02:33:12Z",
@@ -210,7 +635,7 @@
       "excerpt": "Sui v1.87.0 Framework Bytecode snapshot Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
       "first_observed_utc": "2027-01-01T22:45:37Z",
       "headline": "sui_v1.87.0_1798776966_release: Sui v1.87.0 Framework Bytecode snapshot (#29016)",
-      "last_observed_utc": "2027-01-01T22:45:37Z",
+      "last_observed_utc": "2027-01-02T03:30:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T02:32:02Z",
@@ -231,7 +656,7 @@
       "excerpt": "Sui v1.87.0 Framework Bytecode snapshot Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
       "first_observed_utc": "2027-01-01T22:45:37Z",
       "headline": "sui_v1.87.0_1798780274_release: Sui v1.87.0 Framework Bytecode snapshot (#29016)",
-      "last_observed_utc": "2027-01-01T22:45:37Z",
+      "last_observed_utc": "2027-01-02T03:30:10Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T02:32:02Z",
@@ -240,27 +665,6 @@
         "sui_releases"
       ],
       "url": "https://github.com/MystenLabs/sui/releases/tag/sui_v1.87.0_1798780274_release"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "8cefaca9c739c2906daa40db",
-      "excerpt": "[dynamo] Deprecate torch.compile(...).aot_compile() and take torch.pr…",
-      "first_observed_utc": "2027-01-01T22:45:47Z",
-      "headline": "viable/strict/1798784978",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2027-01-01T02:17:49Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798784978"
     },
     {
       "cmc_ids": [
@@ -275,7 +679,7 @@
       "excerpt": "Latest rejection led to a short-term bearish DOGE price structure shift.",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "Why Dogecoin traders should watch out for THESE key short-term price targets",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "74": "FULL_NAME"
       },
@@ -298,7 +702,7 @@
       "excerpt": "LEGO Grant Proposal: Web3Signer Summary This proposal is our response to the Lido RFP and its Amendment 1. We propose an on-prem TEE signer that is part of Web3Signer, the open source remote signer developed by Consensys. We don’t run the existing Web3Signer inside a TEE. The BLS and leanXMSS keys are held by a separate signer program, written for TEEs, that runs alone in a guest on the operator’s own server, on AMD SEV-SNP or Intel TDX. It computes each signing root and applies its own slashing protection and the operator’s signing rules before signing. The existing Web3Signer integrates with this program. It stays on the host, untrusted, serves the remote signing API to validator clients and passes their requests to the signer. The signer extends our AWS Nitro Enclave signer, which relies on Web3Signer for slashing protection. This proposal adds slashing protection and signing rules inside the TEE, leanXMSS signing, key release by the operator without a cloud key service, and support for SEV-SNP and TDX. None of these is built yet. We ask for $48,000. The first release, with leanXMSS on SEV-SNP, is planned for February 2027. The 30 days of live leanXMSS duties start once a public post quantum network accepts outside validators. Team and prior work The Web3Signer team at Consens",
       "first_observed_utc": "2027-01-01T03:49:17Z",
       "headline": "LEGO Grant Proposal: Web3Signer",
-      "last_observed_utc": "2027-01-01T22:45:42Z",
+      "last_observed_utc": "2027-01-02T03:30:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T01:37:40Z",
@@ -315,32 +719,11 @@
       "event_classes": [
         "GENERAL_NEWS"
       ],
-      "event_id": "84dc1e55a1492e9f3ae399d4",
-      "excerpt": "[dynamo] Keep pytest from rewriting the asserts in test_repros_dynami…",
-      "first_observed_utc": "2027-01-01T22:45:47Z",
-      "headline": "viable/strict/1798780935",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2027-01-01T01:23:02Z",
-      "source_id": "pytorch_releases",
-      "source_ids": [
-        "pytorch_releases"
-      ],
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798780935"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
       "event_id": "21eb3161be28ed20f0c36cab",
       "excerpt": "AI is accelerating cybersecurity research and raising concerns about the long-term resilience of blockchain encryption.",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "AI and Crypto 2027: Year of the Big Shift",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T01:00:00Z",
@@ -364,7 +747,7 @@
       "excerpt": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "1": "FULL_NAME",
         "1437": "FULL_NAME"
@@ -388,7 +771,7 @@
       "excerpt": "River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "River AI Releases Its 2.66 Trillion-Parameter Model",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T00:31:28Z",
@@ -409,7 +792,7 @@
       "excerpt": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
       "first_observed_utc": "2027-01-01T03:49:18Z",
       "headline": "The government squeezes in one more startup stake before 2027",
-      "last_observed_utc": "2027-01-01T22:45:43Z",
+      "last_observed_utc": "2027-01-02T03:30:18Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T00:27:13Z",
@@ -429,10 +812,10 @@
         "GENERAL_NEWS"
       ],
       "event_id": "3e1d472ead2ef9911747ce9c",
-      "excerpt": "Read the 2026 Report earlier - really liked the format and data. No mention of JAM; any views as to why? it would be great if more regular focused updates could occur throughout the year to sit under the annual updates 1 post - 1 participant Read full topic",
+      "excerpt": "Read the 2026 Report earlier - really liked the format and data. No mention of JAM; any views as to why? it would be great if more regular focused updates could occur throughout the year to sit under the annual updates 2 posts - 2 participants Read full topic",
       "first_observed_utc": "2027-01-01T03:49:14Z",
       "headline": "2026 Annual Polkadot Report -",
-      "last_observed_utc": "2027-01-01T22:45:39Z",
+      "last_observed_utc": "2027-01-02T03:30:12Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -457,7 +840,7 @@
       "excerpt": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts called it directly.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -480,7 +863,7 @@
       "excerpt": "The EF warning on BN254 of 6 December and the US agencies’ follow-up statement of 30 December both put pairing-based cryptography first in line to be replaced. Neither says how much of Ethereum L1 uses it today, and I did not find a count here or on Ethereum Magicians. This is a small one: which transactions reach the pairing precompiles, and through how many contracts. Method. Every 50th block of the 50,400 blocks up to 26,750,000 (about 24 to 31 December 2026), as two separate samples of 504 blocks each (offsets 0 and 50 in steps of 100). Each block is read with debug_traceBlockByNumber and the call tracer, and every call to a precompile address is counted, at any depth. A row is given only where the two samples agree within about 10%. ECRECOVER is there as a yardstick. Precompile Transactions in 1,008 blocks Share of all transactions Per block Destination addresses of those transactions Top 5 / top 20 share Samples agree within ECRECOVER (0x01) 20,832 8.5% 20.7 3,710 28% / 50% 1% BN254 pairing (0x08) 415 0.17% 0.41 61 42% / 80% 5% KZG point evaluation (0x0a) 188 0.08% 0.19 10 89% / 100% 2% BN254 is used by about one transaction in 600 , one every two and a half blocks. Scaled to the week that is about 20,700 transactions (the sample is 415, so read it as 19,000 to 23,000). It ",
       "first_observed_utc": "2027-01-01T03:49:18Z",
       "headline": "How much of L1 reaches the pairing precompiles? A one-week sample",
-      "last_observed_utc": "2027-01-01T22:45:42Z",
+      "last_observed_utc": "2027-01-02T03:30:17Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2027-01-01T00:09:22Z",
@@ -503,7 +886,7 @@
       "excerpt": "Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -529,7 +912,7 @@
       "excerpt": "Bitcoin and Ethereum are ending 2026 with a tentative recovery, while XRP continues to struggle, leaving the cryptocurrency market facing an uncertain but potentially promising start to 2027.",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "Bitcoin (BTC), XRP and Ethereum (ETH) Price Analysis For January 1: Kicking Off 2027 After a Defining Year in 2026",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {
         "1": "FULL_NAME",
         "1027": "FULL_NAME"
@@ -556,7 +939,7 @@
       "excerpt": "STRK has rallied past the $0.06-$0.07 resistance zone once again.",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "Starknet rallies by 41% after announcing pivot away from Ethereum — What next?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "1027": "FULL_NAME",
         "22691": "FULL_NAME"
@@ -580,7 +963,7 @@
       "excerpt": "Artificial Analysis found that Opus and Sonnet ranked higher for warmth but lower for organization than their 5.5 predecessors.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "Claude 5.6 Gives Shorter, Less Informative Replies in Test",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T23:50:05Z",
@@ -603,7 +986,7 @@
       "excerpt": "OpenAI says it disabled the desktop feature and began deleting the data. Testers found the uploads included files unrelated to their requests.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "OpenAI Says Codex Sent Local Code With Analytics Off",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "38868": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -628,7 +1011,7 @@
       "excerpt": "The reported reserve rose by 89 BTC after the October IMF waiver. The fund had already documented a private donation delivered one bitcoin at a time.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "El Salvador’s Bitcoin Reserve Grew, but Daily Buys Aren’t Proven",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -651,7 +1034,7 @@
       "excerpt": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "first_observed_utc": "2026-12-31T22:40:38Z",
       "headline": "Trump hikes Canada auto tariffs to 35%",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T23:22:08Z",
@@ -672,7 +1055,7 @@
       "excerpt": "The amendment, which takes effect April 1, 2027, brings the digital yuan under China’s rule against refusing renminbi payments for domestic debts, but leaves checkout requirements unspecified.... Read the full story at The Defiant",
       "first_observed_utc": "2027-01-01T03:49:09Z",
       "headline": "China Writes the Digital Yuan Into Legal-Tender Law",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T23:16:03Z",
@@ -695,7 +1078,7 @@
       "excerpt": "Justin Drake has flagged a potential BN254 vulnerability that could expose funds.",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "$500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -718,7 +1101,7 @@
       "excerpt": "Iran is taking a more direct approach to regulating its crypto industry, and exchanges operating in the country will now have to deal with a formal licensing process. The Central Bank of Iran (CBI) announced on December 30 that the cabinet had approved a resolution giving it official authority to supervise crypto trading platforms under the country’s existing central banking law. New Licensing Rules and Stricter Oversight This is not just a requirement for businesses planning to launch new exchanges. Platforms already serving customers in Iran will also have to meet the regulator’s conditions and bring their operations in line with the new framework. The application process will run through Iran’s National Licensing Portal. The central bank, however, is yet to set a deadline for existing exchanges to secure their permits. For the time being, they can continue operating under the laws already in force. The licensing arrangements have actually been in preparation for some time. Application forms covering the establishment and operation of exchanges, as well as compliance requirements for existing businesses, were submitted to the Deregulation and Business Environment Improvement Board. The board approved them at a meeting on December 21. Sanctions Pressure Iran’s crypto sector is f",
       "first_observed_utc": "2027-01-01T03:49:24Z",
       "headline": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T22:42:28Z",
@@ -736,10 +1119,10 @@
         "GENERAL_NEWS"
       ],
       "event_id": "c32bfe570863cb1622bc6ee2",
-      "excerpt": "ZEC Route and ZecPocket are live, deployed non-custodial ZEC swap and browser-wallet infrastructure. This grant of $45,000 would fund open-sourcing both codebases under MIT and building a shielded-by-default post-swap experience. It would also support hardening the BNB Chain route, publishing wallet and merchant integration guides, and delivering verifiable public analytics transparency. GitHub application: Grant Application - ZEC Route & ZecPocket: Open-Source Non-Custodial ZEC Swap Infrastructure, Shielded-by-Default UX & Wallet Integration · Issue #720 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Source: GitHub - BAESY2/zecroute: ZecRoute: non-custodial cross-chain swaps into shielded Zcash (Cloudflare Workers) · GitHub and GitHub - BAESY2/zecpocket: ZecPocket: non-custodial Zcash privacy swap & pocket wallet UI (Cloudflare Workers) · GitHub Feedback welcome. 6 posts - 5 participants Read full topic",
+      "excerpt": "ZEC Route and ZecPocket are live, deployed non-custodial ZEC swap and browser-wallet infrastructure. This grant of $45,000 would fund open-sourcing both codebases under MIT and building a shielded-by-default post-swap experience. It would also support hardening the BNB Chain route, publishing wallet and merchant integration guides, and delivering verifiable public analytics transparency. GitHub application: Grant Application - ZEC Route & ZecPocket: Open-Source Non-Custodial ZEC Swap Infrastructure, Shielded-by-Default UX & Wallet Integration · Issue #720 · ZcashCommunityGrants/zcashcommunitygrants · GitHub Source: GitHub - BAESY2/zecroute: ZecRoute: non-custodial cross-chain swaps into shielded Zcash (Cloudflare Workers) · GitHub and GitHub - BAESY2/zecpocket: ZecPocket: non-custodial Zcash privacy swap & pocket wallet UI (Cloudflare Workers) · GitHub Feedback welcome. 7 posts - 5 participants Read full topic",
       "first_observed_utc": "2026-12-31T22:40:28Z",
       "headline": "Grant Application - ZEC Route & ZecPocket: Open-Source Non-Custodial ZEC Swap Infrastructure, Shielded-by-Default UX & Wallet Integration",
-      "last_observed_utc": "2027-01-01T22:45:39Z",
+      "last_observed_utc": "2027-01-02T03:30:12Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T22:35:46Z",
@@ -760,7 +1143,7 @@
       "excerpt": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T22:32:13Z",
@@ -781,7 +1164,7 @@
       "excerpt": "",
       "first_observed_utc": "2026-12-31T22:40:39Z",
       "headline": "US to set 15% tariff on refined copper imports",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
+      "last_observed_utc": "2027-01-02T03:30:27Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T22:30:31Z",
@@ -804,7 +1187,7 @@
       "excerpt": "The US stock benchmark outperformed Bitcoin by nearly 50 percentage points, using the same 4 p.m. ET year-end cutoff for both.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -829,7 +1212,7 @@
       "excerpt": "Key takeaways : Dash’s 2026 price forecast suggests a maximum of $100, although its December outlook remains subdued. DASH could reach a maximum price of $125 in 2029. By 2032, DASH could climb as high as $165 under a bullish scenario. Since entering the cryptocurrency space, Dash has held the attention of investors and crypto enthusiasts as a Bitcoin fork . It has been around for some years, and Dash Crypto has maintained an impressive performance all this while. However, the price action in recent times has been unremarkable. Investors who are considering adding DASH to their crypto portfolio should ask the following questions: How high can DASH go? Will Dash (DASH) recapture its all-time high of $1,642? Let’s get into the Dash price prediction for 2026 – 2032. Overview Metric Value Cryptocurrency Dash Coin symbol DASH Price $34.25 Market cap $440.99M Trading volume (24h) $60.64M Circulating supply 12.88M DASH Maximum supply 18.92M DASH All-time high $1,493.59 (Dec. 19, 2017) All-time low $0.213899 (Feb. 13, 2014) 24-hour high $36.89 24-hour low $32.44 Price change (24h) +4.16% Price change (7d) +16.04% Dash price prediction: Technical analysis Metric Value Price prediction (1 month) $35.48 Volatility 7.50% (High) 50-day SMA $32.40 14-day RSI 62.38 (Neutral) Current sentiment N",
       "first_observed_utc": "2026-12-07T20:50:53Z",
       "headline": "Dash price prediction 2026-2032: Is DASH recovering soon?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {
         "131": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -852,7 +1235,7 @@
       "excerpt": "Key takeaways: Internet Computer’s full-year 2026 price forecast suggests a maximum of $4.85. ICP could reach a maximum price of $5.25 in 2029. By 2032, Internet Computer could climb as high as $8.50 under favourable market conditions. Internet Computer (ICP) is a decentralized computing network developed by the DFINITY Foundation. It enables developers to host applications, websites and software services directly on blockchain infrastructure. Its native token supports network governance, staking and the payment of computing resources through cycles. Despite continued technical development, ICP has experienced substantial price losses, trading more than 99% below its historical peak. The project’s recovery prospects depend on whether its decentralized cloud infrastructure can attract sustained commercial demand. How high can ICP go? Will Internet Computer recover its previous highs? Let’s examine the Internet Computer price prediction for 2026–2032. Overview Metric Value Cryptocurrency Internet Computer Coin symbol ICP Price $1.39 Market cap $778.58M Trading volume (24h) $30.91M Circulating supply 560.14M ICP All-time high $700.65 (May 10, 2021) All-time low $1.31 (Dec. 16, 2026) 24-hour high $1.48 24-hour low $1.38 Internet Computer Network technical analysis Metric Value Price ",
       "first_observed_utc": "2026-12-25T21:57:41Z",
       "headline": "ICP price prediction 2026-2032: Is ICP a good investment?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T21:29:00Z",
@@ -875,7 +1258,7 @@
       "excerpt": "Key takeaways Polkadot’s full-year 2026 price forecast suggests a maximum of $2.35. DOT could reach a maximum price of $2.40 in 2029. By 2032, Polkadot could climb as high as $3.60 under favourable market conditions. Polkadot (DOT) is a next-generation blockchain network designed to connect and secure multiple blockchains, enabling them to share data and operate together seamlessly. Created by Ethereum co-founder Gavin Wood, Polkadot aims to solve key issues such as scalability, interoperability, and security through its unique multi-chain architecture. The network’s central relay chain coordinates specialized blockchains known as parachains, allowing transactions to be processed in parallel for greater efficiency. DOT, the native token, is used for network governance, staking to secure the ecosystem, and bonding to add new parachains, making it a core component of Polkadot’s growing Web3 infrastructure. Will DOT reach new heights soon? Let’s get into the Polkadot price prediction for 2026-2032. Overview Metric Value Cryptocurrency Polkadot Coin symbol DOT Price $0.5196 Market cap $893.49M Trading volume (24h) $66.07M Circulating supply 1.72B DOT Maximum supply 2.10B DOT All-time high $55.00 (Nov. 4, 2021) All-time low $0.4634 (Dec. 5, 2026) Price change (24h) -0.47% Price change",
       "first_observed_utc": "2026-12-22T21:57:43Z",
       "headline": "Polkadot price prediction 2026-2032: Will DOT recapture $20 soon?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {
         "6636": "FULL_NAME"
       },
@@ -898,7 +1281,7 @@
       "excerpt": "Building Gleyo in the Zcash Ecosystem When we started building Gleyo for the Zcash ecosystem, we had one primary goal, which we outlined in our retroactive grant application: Gleyo is a Zcash-native community growth platform that enables any online community to reward contributors directly in shielded ZEC, making Zcash onboarding a natural outcome of community participation rather than a prerequisite. That was the initial direction, but as we started building, getting feedback and seeing real communities use the platform, we began discovering more possibilities for what Gleyo could become. The ZecHub Hackathon was one of our first opportunities to put the product in front of the ecosystem, and from there, we started getting real usage, feedback and opportunities to work with different communities. One thing that became clear was that Gleyo could do more than reward community participation. It could also help communities identify and recognise the people contributing to the growth of the ecosystem, whether they were developers, translators, educators or other contributors. We introduced features that made it easier for communities to identify these contributors, track their activities and organise participation around different types of contributions. These features have already p",
       "first_observed_utc": "2026-12-31T22:40:28Z",
       "headline": "Gleyo 2026: What We Built, What We Learned, and What's Next",
-      "last_observed_utc": "2027-01-01T22:45:39Z",
+      "last_observed_utc": "2027-01-02T03:30:12Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T21:21:52Z",
@@ -919,7 +1302,7 @@
       "excerpt": "For reportable sales of crypto transferred in, Coinbase sends the IRS the proceeds but not the purchase costs customers enter.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Coinbase’s Dec. 31 Cutoff for Costs on Your Form 1099-DA",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T21:17:58Z",
@@ -940,7 +1323,7 @@
       "excerpt": "In his 61-page judgment, US District Judge Edward J. Davila of the Northern District of California ruled that the companies were unlikely to succeed on the merits of their First Amendment arguments. He noted that personalized feed algorithms, regardless of whether they are created by humans or AI, do not... Read Entire Article",
       "first_observed_utc": "2026-12-31T22:40:40Z",
       "headline": "Judge denies Google, Meta, and TikTok request to block California's addictive social media law for kids",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
+      "last_observed_utc": "2027-01-02T03:30:27Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T21:09:00Z",
@@ -963,7 +1346,7 @@
       "excerpt": "Ethereum co-founder Vitalik Buterin said on Wednesday that existing Ethereum (ETH) wallets would switch to quantum-safe keys in one transaction under the revised EIP-8141. The proposal, known as Frames, has changed significantly over the past month in response to feedback, he wrote in an X thread. It splits a transaction into a series of calls, with signature checks handled separately from the transfer itself. The design unlinks an account from its current signing key, so the owner can replace that key. A wallet’s first Frames transaction would carry two signatures: one from the old key and one from a new key built on leanSPHINCS, a hash-based signature scheme. The same transaction records the new key and turns the old one off, and later transactions need only the new signature. Upgraded wallets would run on a default account, whose code is built into Ethereum. “The default account is deliberately complexity-minimized, trust-minimized. You don’t need to bring any EVM wallet code to either authenticate or execute transactions,” Buterin wrote. Owners who want more control could pick a different signature scheme or a multisig. Most owners can wait for a leanSPHINCS wallet and then switch to it, he advised earlier this month. New Signatures Carry a Limit A leanSPHINCS signature takes",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "1027": "FULL_NAME"
       },
@@ -986,7 +1369,7 @@
       "excerpt": "Grok 5’s high and max settings both scored 60. Artificial Analysis estimated a 57% lower benchmark cost per task at high than at max.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Grok 5 Scores 60 Against Grok 4.7’s 34 in Independent Test",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T21:03:40Z",
@@ -1009,7 +1392,7 @@
       "excerpt": "Crypto markets saw over $750 million in liquidations in the past 24 hours, primarily on the short side.",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "Here’s why another 25% hike could be next for Canton Network’s CC",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "37263": "FULL_NAME"
       },
@@ -1032,7 +1415,7 @@
       "excerpt": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "first_observed_utc": "2026-12-31T22:40:39Z",
       "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
+      "last_observed_utc": "2027-01-02T03:30:26Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:56:54Z",
@@ -1055,7 +1438,7 @@
       "excerpt": "Key takeaways: Aave’s full-year 2026 price forecast suggests a maximum of $190. AAVE could reach a maximum price of $280 in 2029. By 2032, Aave could climb as high as $420 under favourable market conditions. Since entering the cryptocurrency space, Aave has held the attention of investors and crypto enthusiasts as a decentralized lending protocol. It allows users to earn interest on crypto they supply or borrow against their holdings, while the AAVE token gives holders a say in how the protocol is run. However, the price action in recent times has been weak. Investors who are considering adding AAVE to their crypto portfolio should ask the following questions: How high can AAVE go? Will Aave (AAVE) recapture its all-time high of $666.86? Let’s get into the Aave price prediction for 2026–2032. Overview Metric Value Cryptocurrency Aave Coin symbol AAVE Price $89.08 Market cap $1.37B Trading volume (24h) $101.1M Circulating supply 15.44M AAVE All-time high $666.86 (May 18, 2021) All-time low Not reported by CoinMarketCap 24-hour high $93.23 24-hour low $89.03 Aave price prediction: Technical analysis Metric Value Price prediction (1 month) $134.52 Volatility 5.37% (High) 50-day SMA $101.52 14-day RSI 47.29 (Neutral) Current sentiment Bearish Fear & Greed Index 12 (Extreme Fear) Gree",
       "first_observed_utc": "2026-12-12T08:46:19Z",
       "headline": "Aave price prediction 2026-2032: Is AAVE a good investment?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {
         "7278": "UNAMBIGUOUS_TICKER_CANDIDATE"
       },
@@ -1078,7 +1461,7 @@
       "excerpt": "I spent my teenage years and early adulthood living in the suburbs of Atlanta, where a popular activity is heading to Stone Mountain to watch the laser show. For that show, they use powerful lasers to literally project animations onto the relatively flat north face of the mountain, which also hosts the world’s largest bas-relief sculpture (we’ll just ignore what it depicts). I always thought the laser projection technology was fascinating and assumed it was too expensive for individuals to own. But Ben Makes Everything just built his own RGB laser projector that proves me wrong. This is the same technology used for the laser show at Stone Mountain, just on a smaller scale — so much smaller that the projector itself is portable. It is roughly the size of a mini PC and runs on battery power, so Ben can take it anywhere. It works by shining a laser onto a projection surface, which can simply be the side of a building or even an unusually flat boulder. It moves the laser point so fast that it tricks your eye into seeing a solid line. And as long as they aren’t too complicated, it can draw entire vector images. In this case, it can also do so in full color. That’s because it actually has three laser diodes inside: red, green, and blue. Those all combine via special mirrors, so the pro",
       "first_observed_utc": "2026-12-31T22:40:40Z",
       "headline": "This DIY RGB Laser Project Is Amazing",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
+      "last_observed_utc": "2027-01-02T03:30:28Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:50:06Z",
@@ -1101,7 +1484,7 @@
       "excerpt": "Cypherpunk already holds and mines Zcash. HeartSciences’ exposure hinges on a proposed merger with miner Fortitude.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Two Zcash-Linked Stocks Outpace ZEC in Year-End Rally",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {
         "1437": "FULL_NAME"
       },
@@ -1124,7 +1507,7 @@
       "excerpt": "Registry operators could claim their domain endings in ENS with two DNS proofs instead of individual DAO votes, subject to a 14-day veto window.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Draft Would Route Onchain DNS Imports Directly to ENSv2",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:29:30Z",
@@ -1146,7 +1529,7 @@
       "excerpt": "The bank estimated that AI-related costs added about half a percentage point to annual US core PCE inflation in late 2026, including 0.2 point from how prices are measured, Investing.com reported.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:13:42Z",
@@ -1167,7 +1550,7 @@
       "excerpt": "The Information says S&P removed an insurance dataset from its free Press Pass program, making it harder for reporters to trace who financed specific AI deals.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "S&P Cuts Press Access to Insurers’ Holdings Data: Report",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:13:24Z",
@@ -1188,7 +1571,7 @@
       "excerpt": "A Ruby 4.1 preview used about 16% less memory than Ruby 4.0 on a small Rails test app. Most of the savings came from storing code more compactly.... Read the full story at The Defiant",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "What Ruby 4.1’s Memory Benchmark Means for Rails Apps",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:13:06Z",
@@ -1209,7 +1592,7 @@
       "excerpt": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "first_observed_utc": "2026-12-31T22:40:38Z",
       "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:07:56Z",
@@ -1230,7 +1613,7 @@
       "excerpt": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
       "first_observed_utc": "2026-12-31T22:40:40Z",
       "headline": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
+      "last_observed_utc": "2027-01-02T03:30:27Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T20:00:00Z",
@@ -1251,7 +1634,7 @@
       "excerpt": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio",
       "first_observed_utc": "2026-12-31T22:40:39Z",
       "headline": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
-      "last_observed_utc": "2027-01-01T22:45:49Z",
+      "last_observed_utc": "2027-01-02T03:30:27Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T19:52:00Z",
@@ -1274,7 +1657,7 @@
       "excerpt": "Federal Reserve officials expect further interest rate rises as inflation remains high. However, US spot Bitcoin exchange-traded funds (ETFs) have experienced net outflows of $706.5 million since December 14th. Concerns exist that strong economic performance and substantial spending on Artificial Intelligence (AI) may maintain high inflation levels whilst labour market conditions worsen. Bitcoin ETFs represent a key route for corporate demand for Bitcoin and currently have net assets of $55.79 billion. How many rate rises will there be? Pricing suggests that there will be around three 25-basis-point rate rises by late 2027, according to the minutes from the December 8th-9th FOMC meeting . One basis point equals 1/100th of 1 percentage point. However, the Open Market Desk survey (a survey of market professionals) was more conservative. The most likely scenario identified by respondents was two rate rises. Market views suggest that further rate rises will occur in both the first and second quarters of 2027. Two Fed officials considered a 50-basis-point rise. Most officials stated that progress towards a 2% inflation rate had come to a halt and estimated core PCE (excluding food and energy) inflation at 3.4%, SoSoValue stated. There is an 85% chance of a further 25-basis-point rate ",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "Fed Minutes Point to More Hikes while Bitcoin Demand Weakens",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:25Z",
       "match_methods": {
         "1": "FULL_NAME"
       },
@@ -1297,7 +1680,7 @@
       "excerpt": "An AI researcher has found a way to play his tunes without a needle, relying instead on his iPhone camera and AI-written software to read and interpret the grooves in vinyl records. Matt Beton, a Cambridge mathematics graduate who helped establish the research team at open source AI company EXO Labs, put his expertise to work this December reconstructing record audio using OpenAI’s GPT-6.3 Astra in Codex and footage of a spinning record captured with his iPhone 17 Pro Max’s ultrawide camera. Based on the somewhat muffled audio he posted on X , it worked. Normally, one would use a needle that follows a record’s groove and transmits tiny vibrations to a cartridge that converts them into an electrical signal, which is amplified and turned into sound. But in a blog post accompanying the video demonstration, Beton explains how he did it optically. It seems simple at first glance: Point a camera at a spinning record, shoot a video, and get an AI model to write the software to figure out the rest. Broadly, yes: Video of the spinning record was captured at a shutter speed of 1/8,000 of a second at 60 fps, and AI was used to reconstruct the audio, but it was tricky, Beton explained. Reconstructing the audio required “some fiddly math,” Beton wrote, as well as considerable work aligning im",
       "first_observed_utc": "2026-12-31T22:40:33Z",
       "headline": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "last_observed_utc": "2027-01-01T22:45:43Z",
+      "last_observed_utc": "2027-01-02T03:30:19Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T19:42:50Z",
@@ -1318,7 +1701,7 @@
       "excerpt": "Tool changers are really hot in the world of 3D printing right now, because they enable rapid color changes for multi-color printing. That same concept can apply to other kinds of machines. CNC mills, for example, have used tool changers for several decades now. Alex Yu brought that same capability to drawing with this super fast tool changer pen plotter . Yu based this pen plotter on his own 3D printer that he designed about six months ago, so it has more in common with 3D printers than it does with conventional pen plotters. In fact, the entire motion system is essentially the same as on a CoreXY 3D printer, just without a Z axis. That is why it can draw so fast: the CoreXY kinematics keep the moving mass very low. Instead of an extruder, this has a servo-actuated mechanism to lift the pen away from the paper. It also has the ability to switch between tools. Those tools are just pens secured in purpose-built mounts. This is especially cool, because it doesn’t require any additional actuation. The existing movement in XY and the lifting motion in Z are all the machine needs to grab or release a tool. It is very clever and also very fast — a tool change only takes about a second. On the electronics side, the pen plotter has a Fly-CDYv3 control board. That’s typically used for 3D ",
       "first_observed_utc": "2026-12-31T22:40:40Z",
       "headline": "This Super Fast Pen Plotter Has a Tool Changer",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
+      "last_observed_utc": "2027-01-02T03:30:28Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T19:38:41Z",
@@ -1342,7 +1725,7 @@
       "excerpt": "The popular privacy coin has been among the best-performing cryptocurrencies lately, with its price surging 43% over the past week and once again surpassing the psychological level of $1,000. The major move north has caught some traders off guard, while several analysts believe more gains are on the horizon. Traders and Whales One possible reason behind ZEC’s resurgence is the recent announcement of Hinoki, a post-quantum proof system designed to strengthen the security of Zcash’s shielded pool, which holds approximately 4.4 million tokens. The proposed upgrade aims to replace the existing elliptic-curve proofs with hash-based alternatives, making them resistant to potential quantum attacks. It is expected to take effect next month, though the exact activation date remains undecided. Meanwhile, the price increase to roughly $1,050 has caused substantial losses for some traders betting on a correction. According to Lookonchain, the largest ZEC short trader was fully liquidated on a position involving 14,116 tokens, worth approximately $14.5 million. The market participant reportedly lost $2.57 million but quickly opened another 10x-leveraged short worth $4.85 million, with a liquidation price of $1,086.12. The analytics platform also revealed that whales have been accumulating the",
       "first_observed_utc": "2026-12-31T22:40:37Z",
       "headline": "ZEC Trader Loses Millions as Zcash Price Crosses $1,000: Further Pump Incoming?",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
+      "last_observed_utc": "2027-01-02T03:30:24Z",
       "match_methods": {
         "1437": "FULL_NAME",
         "36507": "UNAMBIGUOUS_TICKER_CANDIDATE"
@@ -1366,7 +1749,7 @@
       "excerpt": "Hong Kong Polytechnic University developed the network in collaboration with telecommunications operators China Mobile Hong Kong and Hong Kong Broadband Network. Read Entire Article",
       "first_observed_utc": "2026-12-31T22:40:40Z",
       "headline": "Hong Kong built a 93-mile quantum encryption network on regular fiber",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
+      "last_observed_utc": "2027-01-02T03:30:27Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T19:33:00Z",
@@ -1387,7 +1770,7 @@
       "excerpt": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
       "first_observed_utc": "2026-12-31T22:40:24Z",
       "headline": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
+      "last_observed_utc": "2027-01-02T03:30:07Z",
       "match_methods": {},
       "published_time_status": "VERIFIED_FEED_DATE",
       "published_utc": "2026-12-31T19:31:02Z",
@@ -1396,408 +1779,6 @@
         "theblock"
       ],
       "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f9a7ab9e4738c783d78057e8",
-      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "first_observed_utc": "2026-12-31T22:40:38Z",
-      "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:29:07Z",
-      "source_id": "cnbc_news",
-      "source_ids": [
-        "cnbc_news"
-      ],
-      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html"
-    },
-    {
-      "cmc_ids": [
-        1027
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "9f977e63a4098f879a1e2c63",
-      "excerpt": "A draft of the upgrade would leave ETH locked for validators still using legacy withdrawal credentials. Stakers who still have their withdrawal keys can update now.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "Ethereum Hasn’t Decided Izar Plan for 0x00 Validators",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {
-        "1027": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:28:32Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/news/blockchains/ethereum-hasn-t-decided-izar-plan-for-0x00-validators"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "3e567ddae446f2b870d4f2e7",
-      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "first_observed_utc": "2026-12-31T22:40:32Z",
-      "headline": "AI is coming up with math that even experts find strange",
-      "last_observed_utc": "2027-01-01T22:45:43Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:27:58Z",
-      "source_id": "techcrunch",
-      "source_ids": [
-        "techcrunch"
-      ],
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "b7a8ebb1a76e555ee074bc81",
-      "excerpt": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890. \"We have determined that hosting the parade that day is not a safe or viable option,\" Rose Parade organizers determined on Wednesday. The storm system has been supercharged by a record-breaking El Niño event , which - along with climate change - ha … Read the full story at The Verge.",
-      "first_observed_utc": "2026-12-31T22:40:39Z",
-      "headline": "What made California storms bad enough to postpone the Rose Parade",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:24:54Z",
-      "source_id": "theverge_news",
-      "source_ids": [
-        "theverge_news"
-      ],
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "0175ae01375fa276c7c3cafd",
-      "excerpt": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "first_observed_utc": "2026-12-31T22:40:38Z",
-      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:21:31Z",
-      "source_id": "cnbc_news",
-      "source_ids": [
-        "cnbc_news"
-      ],
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "SECURITY"
-      ],
-      "event_id": "48093f0218eaf8dd0763640d",
-      "excerpt": "The intrusion was into a Datadog system, according to a security notice the company sent to a partner on Wednesday and The Information reviewed.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "Datadog Breach Exposed Partner Data, Report Says",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:19:31Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/technology/datadog-breach-exposed-partner-data-report-says"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "08de6b496fbefd527d8a5458",
-      "excerpt": "The exchange would give 58 existing contracts a December 2036 expiration, including those with open positions. The filing does not lift the court’s stay.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "Coinbase Files to Add Expiry Dates to Stock Perps",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:18:05Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/converge/regulation/coinbase-files-to-add-expiry-dates-to-stock-perps"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "f60838d43f893515dbad9f00",
-      "excerpt": "Air Space Intelligence already has an FAA contract worth up to $876 million to modernize how the agency manages flight traffic.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "FAA Announces Option to Buy Stake in Air Traffic AI Firm",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:14:12Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/ai/us-gets-option-to-buy-stake-in-air-traffic-ai-firm-report"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "MACRO"
-      ],
-      "event_id": "233afd55fab64dd98f251b7b",
-      "excerpt": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:01:38Z",
-      "source_id": "theblock",
-      "source_ids": [
-        "theblock"
-      ],
-      "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "919e5d38c609fc4de19ea16e",
-      "excerpt": "Altcoins could be preparing for their biggest comeback since 2021.",
-      "first_observed_utc": "2026-12-31T22:40:37Z",
-      "headline": "Altcoins eye a 2027 comeback, but stocks could spoil the party — Details",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:00:13Z",
-      "source_id": "ambcrypto_news",
-      "source_ids": [
-        "ambcrypto_news"
-      ],
-      "url": "https://ambcrypto.com/altcoins-eye-a-2027-comeback-but-stocks-could-spoil-the-party-details/"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d8a10537570298c5db5ee508",
-      "excerpt": "U.Today looks back at the 15 biggest cryptocurrency stories that defined 2026.",
-      "first_observed_utc": "2026-12-31T22:40:37Z",
-      "headline": "Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026",
-      "last_observed_utc": "2027-01-01T22:45:47Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T19:00:00Z",
-      "source_id": "utoday_news",
-      "source_ids": [
-        "utoday_news"
-      ],
-      "url": "https://u.today/ripples-big-year-bitcoins-brutal-price-crash-quantum-scare-and-other-top-crypto-stories-of-2026"
-    },
-    {
-      "cmc_ids": [
-        36507
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d26d389fd01c5f170d941786",
-      "excerpt": "The memecoin launchpad’s co-founder said trades routed to Hyperliquid totaled $4 billion over 35 days after an initial $1 billion over 58 days.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {
-        "36507": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:56:57Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/news/defi/pump-fun-figures-show-6-6-fold-rise-in-average-daily-perps-volume"
-    },
-    {
-      "cmc_ids": [
-        1
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "d40f78b221d5c3ac603e25ce",
-      "excerpt": "The 30-day measure more than doubled from late November after Bitcoin fell about 27% over three days in early December and rebounded 8% the next day.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "Bitcoin’s 30-Day Realized Volatility Hits 4-Year High: Black Almanak",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {
-        "1": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:55:56Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/news/markets/bitcoin-s-30-day-realized-volatility-hits-4-year-high-black-almanak"
-    },
-    {
-      "cmc_ids": [
-        5426
-      ],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "DEFI_ACTIVITY"
-      ],
-      "event_id": "1a877aefd71dd143ede46210",
-      "excerpt": "Solana closed its worst quarter since the FTX collapse. Bitcoin and Ethereum also fell sharply, though SOL lost more. The network processed more transactions but collected far less in fees. New SOL issuance is worth many times what the chain earns. The daily chart shows stabilization without a confirmed reversal. Solana ended 2026 at $[closing price], having lost almost half its value since the start of October. Binance data put the quarterly decline at [final figure]%, the third-worst quarter since SOL began trading there in 2020. Only the second quarter of 2022 and the FTX quarter that closed the same year were worse, with losses of 72.5% and 70.02%. Most of the damage came from the wider market. On Coinbase’s dollar pairs, Bitcoin fell 42.5% and Ethereum 42.8% between September 30 and December 29, against 49.8% for SOL. That leaves a gap of roughly seven percentage points that a general crypto sell-off does not account for, and the network’s own numbers offer a plausible explanation for it. More Transactions, 68% Less in Fees Four years ago, investors were asking whether Solana would survive the bankruptcy of one of its largest backers. Survival is no longer the main concern. In October the network handled more than four times as many transactions as Ethereum and its largest l",
-      "first_observed_utc": "2026-12-31T22:40:39Z",
-      "headline": "Solana Price Ends Worst Quarter Since 2022, Yearly Fees Down 68%",
-      "last_observed_utc": "2027-01-01T22:45:48Z",
-      "match_methods": {
-        "5426": "FULL_NAME"
-      },
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:42:25Z",
-      "source_id": "crypto_news_flash",
-      "source_ids": [
-        "crypto_news_flash"
-      ],
-      "url": "https://www.crypto-news-flash.com/solana-price-worst-quarter-since-2022/?utm_source=rss&utm_medium=rss&utm_campaign=solana-price-worst-quarter-since-2022"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "01069689bc6d161f1c0d03ca",
-      "excerpt": "Hello everyone, We wish you a happy and healthy New Year with your loved ones. We would like to share some information about the CampuZ app and our plans for 2027. One of our main goals when planning the university tour we started in Türkiye was to stay in touch with university clubs even after the events were over. With this in mind, we have now launched the platform we had previously planned. What is CampuZ? CampuZ is a platform we aim to bring together university blockchain clubs in Türkiye and, eventually, in different countries around the world. Interest in and adoption of cryptocurrencies have been growing lately. We want to build on this interest by focusing on Zcash and creating a space where stronger and more lasting connections can be made. The platform was designed to allow university clubs to create their own profiles, add members, organize internal events and competitions, share announcements, and chat with each other. We are currently on the first version and will continue to improve the platform based on the feedback we receive. With AI support, the platform is available in six languages. Our ultimate goal is for communities within the Zcash ecosystem to invite the blockchain clubs they are in contact with in their own countries to CampuZ, helping us build a global",
-      "first_observed_utc": "2026-12-31T22:40:28Z",
-      "headline": "CampuZ Platform 2027",
-      "last_observed_utc": "2027-01-01T22:45:39Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:31:19Z",
-      "source_id": "zcash_governance",
-      "source_ids": [
-        "zcash_governance"
-      ],
-      "url": "https://forum.zcashcommunity.com/t/campuz-platform-2027/60707"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "6d27551caca933060fb2715d",
-      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "first_observed_utc": "2026-12-31T22:40:32Z",
-      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "last_observed_utc": "2027-01-01T22:45:43Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:30:00Z",
-      "source_id": "techcrunch",
-      "source_ids": [
-        "techcrunch"
-      ],
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "64210431ab882b67f7844e34",
-      "excerpt": "VMware Workstation Pro, the free desktop virtualization tool, now supports Windows 11 26H2 and Fedora 45 as both host and guest operating systems. The update also addresses nine security vulnerabilities. Workstation Pro is an excellent tool for testing systems, experimenting with software, and running isolated virtual machines on your PC. Read Entire Article",
-      "first_observed_utc": "2026-12-14T07:03:41Z",
-      "headline": "VMware Workstation Pro 26H2 adds Windows 11 26H2 and Fedora 45 support",
-      "last_observed_utc": "2027-01-01T22:45:50Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:22:00Z",
-      "source_id": "techspot_news",
-      "source_ids": [
-        "techspot_news"
-      ],
-      "url": "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html"
-    },
-    {
-      "cmc_ids": [],
-      "coin_tags_are_verified_catalysts": false,
-      "context_origin": "PUBLISHER_FEED_SUMMARY",
-      "event_classes": [
-        "GENERAL_NEWS"
-      ],
-      "event_id": "628b35d21c9c2830f8f36c89",
-      "excerpt": "The network uses existing commercial fiber and remains in field testing. PolyU gave no date for a customer launch.... Read the full story at The Defiant",
-      "first_observed_utc": "2026-12-31T22:40:24Z",
-      "headline": "PolyU Tests 150-Kilometer Quantum Network in Hong Kong",
-      "last_observed_utc": "2027-01-01T22:45:35Z",
-      "match_methods": {},
-      "published_time_status": "VERIFIED_FEED_DATE",
-      "published_utc": "2026-12-31T18:21:38Z",
-      "source_id": "defiant",
-      "source_ids": [
-        "defiant"
-      ],
-      "url": "https://thedefiant.io/frontier/technology/polyu-tests-150-kilometer-quantum-network-in-hong-kong"
     }
   ]
 }
